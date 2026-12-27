@@ -64,5 +64,6 @@ Còn lại (sửa lỗi, đổi chữ, chỉnh giao diện trong một tiện í
 
 ## Bản đã duyệt (để tra khi cần, không đọc mỗi phiên)
 - Quyết định: `docs/DECISIONS.md`
+- Nháp chờ duyệt: `docs/PRD-dot-1.md`, `docs/ROADMAP.md`, `docs/KE-HOACH-DOT-1.md`
 - Báo cáo thiết kế: https://claude.ai/artifact/9sC4iKnQnXGApjZzxDVVSc
 - Khung sườn màn hình: https://claude.ai/artifact/BpzQUUFNn9ZeBpc44MXWpd
