@@ -1,0 +1,273 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-25T05:00:00Z"
+ },
+ "title": "Khung sườn app kế hoạch cá nhân",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Hôm nay",
+   "is_interactive": true
+  },
+  "Onboarding.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 1 · Cấp quyền nhắc",
+   "is_interactive": true
+  },
+  "ImportReview.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 2 · Kiểm tra TKB từ ảnh",
+   "is_interactive": true
+  },
+  "QuickCapture.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 3 · Ghi nhanh",
+   "is_interactive": true
+  },
+  "Milestone.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 4 · Mốc và checklist",
+   "is_interactive": true
+  },
+  "Roadmap.dc.html": {
+   "x": 0,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 5 · Lộ trình học",
+   "is_interactive": true
+  },
+  "Reminder.dc.html": {
+   "x": 470,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Luồng 6 · Nhắc hẹn",
+   "is_interactive": true
+  },
+  "Calendar.dc.html": {
+   "x": 940,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Lịch tuần",
+   "is_interactive": true
+  },
+  "Notes.dc.html": {
+   "x": 1410,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Ghi chú",
+   "is_interactive": true
+  },
+  "Tools.dc.html": {
+   "x": 1880,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Tiện ích",
+   "is_interactive": true
+  },
+  "Plan.dc.html": {
+   "x": 2350,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Kế hoạch",
+   "is_interactive": true
+  },
+  "WebToday.dc.html": {
+   "x": 0,
+   "y": 2480,
+   "w": 1280,
+   "h": 820,
+   "expand": "fill",
+   "title": "Web · Hôm nay",
+   "is_interactive": true
+  },
+  "WebCalendar.dc.html": {
+   "x": 1360,
+   "y": 2480,
+   "w": 1280,
+   "h": 820,
+   "expand": "fill",
+   "title": "Web · Lịch tuần",
+   "is_interactive": true
+  },
+  "WebRoadmap.dc.html": {
+   "x": 2720,
+   "y": 2480,
+   "w": 1280,
+   "h": 820,
+   "expand": "fill",
+   "title": "Web · Lộ trình học",
+   "is_interactive": true
+  },
+  "VocabToday.dc.html": {
+   "x": 0,
+   "y": 3620,
+   "w": 390,
+   "h": 844,
+   "title": "Từ vựng · Hôm nay",
+   "is_interactive": true
+  },
+  "VocabWord.dc.html": {
+   "x": 470,
+   "y": 3620,
+   "w": 390,
+   "h": 844,
+   "title": "Từ vựng · Chi tiết từ",
+   "is_interactive": true
+  },
+  "VocabSettings.dc.html": {
+   "x": 940,
+   "y": 3620,
+   "w": 390,
+   "h": 844,
+   "title": "Từ vựng · Cài đặt",
+   "is_interactive": true
+  },
+  "VocabLock.dc.html": {
+   "x": 1410,
+   "y": 3620,
+   "w": 390,
+   "h": 844,
+   "title": "Từ vựng · Màn khóa",
+   "is_interactive": true
+  },
+  "VocabCard.dc.html": {
+   "x": 1880,
+   "y": 3620,
+   "w": 390,
+   "h": 844,
+   "title": "Từ vựng · Thẻ trên Hôm nay",
+   "is_interactive": true
+  },
+  "VocabReview.dc.html": {
+   "x": 0,
+   "y": 4900,
+   "w": 390,
+   "h": 844,
+   "title": "Đề xuất · Ôn bằng câu hỏi",
+   "is_interactive": true
+  },
+  "VocabSearch.dc.html": {
+   "x": 470,
+   "y": 4900,
+   "w": 390,
+   "h": 844,
+   "title": "Đề xuất · Sổ từ và tra từ",
+   "is_interactive": true
+  },
+  "VocabDrip.dc.html": {
+   "x": 940,
+   "y": 4900,
+   "w": 390,
+   "h": 844,
+   "title": "Đề xuất · Rải từ trong ngày",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Onboarding.dc.html",
+  "ImportReview.dc.html",
+  "QuickCapture.dc.html",
+  "Milestone.dc.html",
+  "Roadmap.dc.html",
+  "Reminder.dc.html",
+  "Calendar.dc.html",
+  "Notes.dc.html",
+  "Tools.dc.html",
+  "Plan.dc.html",
+  "WebToday.dc.html",
+  "WebCalendar.dc.html",
+  "WebRoadmap.dc.html",
+  "VocabToday.dc.html",
+  "VocabWord.dc.html",
+  "VocabSettings.dc.html",
+  "VocabLock.dc.html",
+  "VocabCard.dc.html",
+  "VocabReview.dc.html",
+  "VocabSearch.dc.html",
+  "VocabDrip.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Android · màn chính và luồng 1–4",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "t2": {
+   "x": 0,
+   "y": 940,
+   "text": "Android · luồng 5–6 và các mục còn lại",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "t3": {
+   "x": 0,
+   "y": 2180,
+   "text": "Web · cùng dữ liệu, điều hướng bên trái",
+   "kind": "title1",
+   "maxW": 4000
+  },
+  "s1": {
+   "x": 2350,
+   "y": 0,
+   "w": 360,
+   "text": "Bản thô để duyệt bố cục và luồng, chưa phải giao diện cuối. Dữ liệu trong khung chỉ là ví dụ. Bấm Play để đi thử giữa các màn."
+  },
+  "t4": {
+   "x": 0,
+   "y": 3360,
+   "text": "Tiện ích · Từ vựng hôm nay (chờ duyệt)",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "s2": {
+   "x": 2350,
+   "y": 3620,
+   "w": 360,
+   "text": "Từ, nghĩa và phiên âm trong khung lấy từ kho từ thật (8.140 từ). Bấm Play để đi thử: Lưu, Đã biết, Xem từ hardly, chọn chủ đề. Muốn xem thông báo kiểu ẩn nghĩa thì bật tuỳ chỉnh anNghia ở khung Màn khóa."
+  },
+  "t5": {
+   "x": 0,
+   "y": 4600,
+   "text": "Từ vựng · tính năng đề xuất thêm (chưa duyệt)",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "s3": {
+   "x": 1410,
+   "y": 4900,
+   "w": 360,
+   "text": "Ba màn này là đề xuất, chưa nằm trong đặc tả chính. Bấm Play để thử: trả lời câu hỏi, gõ vào ô tra (thử \"rec\"), bấm Đã biết trên thông báo."
+  }
+ },
+ "designSystems": []
+}

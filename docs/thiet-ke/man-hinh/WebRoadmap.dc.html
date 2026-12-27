@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Web · Lộ trình học</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="min-height: 820px; display: flex; flex-wrap: wrap; align-items: stretch; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <nav aria-label="Mục chính" style="flex: 1 0 220px; max-width: 100%; box-sizing: border-box; border-right: 1px solid #cbd1da; background: #f9fafb; padding: 20px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+    <div style="font-weight: 700; font-size: 16px; padding: 0 12px 14px">Kế hoạch của tôi</div>
+    <a href="WebToday.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Hôm nay</a>
+    <a href="WebCalendar.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Lịch</a>
+    <a href="WebRoadmap.dc.html" aria-current="page" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; border-radius: 10px; background: #dbeafe; color: #1e3a8a; font-weight: 700">Kế hoạch</a>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Ghi chú</div>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Tiện ích</div>
+  </nav>
+  <main style="flex: 999 1 640px; min-width: 0; box-sizing: border-box; padding: 24px 32px; display: flex; flex-direction: column; gap: 16px">
+    <h1 style="margin: 0; font-size: 24px; font-weight: 700">Lộ trình học</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <form style="flex: 1 1 280px; max-width: 360px; box-sizing: border-box; border: 1px solid #cbd1da; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4b5563">Bạn muốn học gì<input type="text" value="TypeScript cho front-end" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 12px; font: 400 14px 'Be Vietnam Pro', system-ui, sans-serif; color: #111827"></label>
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4b5563">Đã biết đến đâu<input type="text" value="JavaScript, React cơ bản" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 12px; font: 400 14px 'Be Vietnam Pro', system-ui, sans-serif; color: #111827"></label>
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4b5563">Giờ mỗi tuần<input type="number" value="5" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 12px; font: 400 14px 'Be Vietnam Pro', system-ui, sans-serif; color: #111827"></label>
+        <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4b5563">Trong mấy tuần<input type="number" value="4" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 12px; font: 400 14px 'Be Vietnam Pro', system-ui, sans-serif; color: #111827"></label>
+        <button type="button" style="min-height: 48px; border-radius: 12px; border: 0; background: #1d4ed8; color: #ffffff; font: 700 14px 'Be Vietnam Pro', system-ui, sans-serif">Gợi ý lộ trình</button>
+      </form>
+      <section style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+        <div style="font-size: 13px; background: #fffbeb; color: #78350f; border-radius: 10px; padding: 10px 14px">Bản gợi ý do AI soạn. Sửa được từng tuần trước khi lưu.</div>
+        <div style="border: 1px solid #cbd1da; border-radius: 12px; padding: 14px 16px"><div style="font-size: 12px; color: #4b5563">Tuần 1 · 5 giờ</div><div style="font-size: 15px; font-weight: 600">Kiểu cơ bản và thu hẹp kiểu</div><div style="font-size: 13px; color: #4b5563">Tài liệu chính thức, 1 bài tập</div></div>
+        <div style="border: 1px solid #cbd1da; border-radius: 12px; padding: 14px 16px"><div style="font-size: 12px; color: #4b5563">Tuần 2 · 5 giờ</div><div style="font-size: 15px; font-weight: 600">Interface, generics</div><div style="font-size: 13px; color: #4b5563">Viết lại 3 hàm tiện ích có kiểu</div></div>
+        <div style="border: 1px solid #cbd1da; border-radius: 12px; padding: 14px 16px"><div style="font-size: 12px; color: #4b5563">Tuần 3 · 5 giờ</div><div style="font-size: 15px; font-weight: 600">TypeScript trong React</div><div style="font-size: 13px; color: #4b5563">Props, state, sự kiện</div></div>
+        <div style="border: 1px solid #cbd1da; border-radius: 12px; padding: 14px 16px"><div style="font-size: 12px; color: #4b5563">Tuần 4 · 5 giờ</div><div style="font-size: 15px; font-weight: 600">Chuyển một app nhỏ sang TS</div><div style="font-size: 13px; color: #4b5563">Sản phẩm cuối để tự kiểm tra</div></div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px">
+          <button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: #111827; color: #ffffff; font: 700 13px 'Be Vietnam Pro', system-ui, sans-serif">Lưu và xếp vào lịch</button>
+          <button type="button" style="min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #cbd1da; background: #ffffff; color: #111827; font: 600 13px 'Be Vietnam Pro', system-ui, sans-serif">Gợi ý lại</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

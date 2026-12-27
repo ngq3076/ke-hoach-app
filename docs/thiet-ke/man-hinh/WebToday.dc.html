@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Web · Hôm nay</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="min-height: 820px; display: flex; flex-wrap: wrap; align-items: stretch; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <nav aria-label="Mục chính" style="flex: 1 0 220px; max-width: 100%; box-sizing: border-box; border-right: 1px solid #cbd1da; background: #f9fafb; padding: 20px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+    <div style="font-weight: 700; font-size: 16px; padding: 0 12px 14px">Kế hoạch của tôi</div>
+    <a href="WebToday.dc.html" aria-current="page" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; border-radius: 10px; background: #dbeafe; color: #1e3a8a; font-weight: 700">Hôm nay</a>
+    <a href="WebCalendar.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Lịch</a>
+    <a href="WebRoadmap.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Kế hoạch</a>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Ghi chú</div>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Tiện ích</div>
+  </nav>
+  <main style="flex: 999 1 640px; min-width: 0; box-sizing: border-box; padding: 24px 32px; display: flex; flex-direction: column; gap: 20px">
+    <input type="text" aria-label="Ghi nhanh" placeholder="Ghi nhanh một câu… (Ctrl + K)" style="height: 48px; border: 1px solid #cbd1da; border-radius: 12px; padding: 0 16px; font: 400 15px 'Be Vietnam Pro', system-ui, sans-serif">
+    <div>
+      <h1 style="margin: 0; font-size: 28px; font-weight: 700">Hôm nay</h1>
+      <div style="font-size: 14px; color: #4b5563">Thứ Sáu, 25/12 · 2 buổi · 3 việc · 1 mốc trong 7 ngày</div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <section style="flex: 2 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Lịch trong ngày</h2>
+        <div style="background: #f3f4f6; border-radius: 12px; padding: 14px 16px; display: flex; gap: 16px"><span style="width: 100px; color: #4b5563; font-size: 14px">07:00–09:30</span><span style="font-weight: 600; font-size: 14px">Môn E</span></div>
+        <div style="background: #f3f4f6; border-radius: 12px; padding: 14px 16px; display: flex; gap: 16px"><span style="width: 100px; color: #4b5563; font-size: 14px">18:00–20:30</span><span style="font-weight: 600; font-size: 14px">Web FE · trợ giảng</span></div>
+        <div style="border: 1px dashed #6b7280; border-radius: 12px; padding: 14px 16px; display: flex; gap: 16px"><span style="width: 100px; color: #4b5563; font-size: 14px">21:00–22:00</span><span style="font-size: 14px"><strong>Chốt dàn ý báo cáo</strong> · giờ gợi ý</span></div>
+        <h2 style="margin: 12px 0 0; font-size: 16px; font-weight: 600">Cần làm</h2>
+        <label style="display: flex; gap: 12px; align-items: center; min-height: 44px; border-bottom: 1px solid #e5e7eb; font-size: 14px"><input type="checkbox" style="width: 20px; height: 20px">Soạn 5 câu quiz cho tối nay</label>
+        <label style="display: flex; gap: 12px; align-items: center; min-height: 44px; border-bottom: 1px solid #e5e7eb; font-size: 14px"><input type="checkbox" style="width: 20px; height: 20px">Chốt dàn ý báo cáo đồ án</label>
+        <label style="display: flex; gap: 12px; align-items: center; min-height: 44px; font-size: 14px"><input type="checkbox" style="width: 20px; height: 20px">Học tuần 1 lộ trình (30 phút)</label>
+      </section>
+      <aside style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Sắp đến hạn</h2>
+        <div style="border: 1px solid #1d4ed8; border-radius: 12px; padding: 14px 16px">
+          <div style="font-size: 14px; font-weight: 600">Nộp báo cáo đồ án</div>
+          <div style="font-size: 13px; color: #4b5563">31/12 · 14:00 · 0/5 bước</div>
+          <div style="font-size: 13px; font-weight: 700; color: #1d4ed8; margin-top: 6px">còn 6 ngày</div>
+        </div>
+        <h2 style="margin: 8px 0 0; font-size: 16px; font-weight: 600">Lộ trình đang học</h2>
+        <div style="border: 1px solid #cbd1da; border-radius: 12px; padding: 14px 16px">
+          <div style="font-size: 14px; font-weight: 600">TypeScript cho front-end</div>
+          <div style="font-size: 13px; color: #4b5563">Tuần 1/4 · 2/3 việc</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

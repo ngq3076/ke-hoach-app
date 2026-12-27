@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Sổ từ và tra từ (đề xuất)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="padding: 8px 20px 10px; display: flex; flex-direction: column; gap: 8px">
+    <a href="VocabToday.dc.html" style="min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; font-weight: 600">‹ Từ vựng hôm nay</a>
+    <h1 style="margin: 0; font-size: 24px; font-weight: 700">Sổ từ</h1>
+    <label style="display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #4b5563">Tra cả kho, không cần mạng
+      <input type="search" value="{{ query }}" onChange="{{ type }}" style="min-height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 12px; font-family: inherit; font-size: 15px; color: #111827">
+    </label>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 16px">
+    <section style="display: flex; flex-direction: column">
+      <sc-for list="{{ results }}" as="item" hint-placeholder-count="4">
+        <div style="display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #e5e7eb; padding: 8px 0">
+          <div style="flex: 1; min-width: 0">
+            <a href="VocabWord.dc.html" style="font-size: 16px; font-weight: 700; color: #111827">{{ item.word }}</a>
+            <div style="font-size: 12px; color: #4b5563">{{ item.info }}</div>
+          </div>
+          <button type="button" onClick="{{ item.add }}" style="min-height: 44px; min-width: 84px; border: 1px solid #1d4ed8; border-radius: 10px; background: #ffffff; color: #1d4ed8; font-family: inherit; font-size: 13px; font-weight: 600">{{ item.label }}</button>
+        </div>
+      </sc-for>
+      <sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}">
+        <div style="font-size: 13px; color: #4b5563; padding: 8px 0">Không thấy trong kho. Bạn vẫn ghi từ này vào sổ và tự điền nghĩa được.</div>
+      </sc-if>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Đang trong sổ</h2>
+      <div style="display: flex; justify-content: space-between; font-size: 14px"><b>recipe</b><span style="color: #4b5563">ôn ngày mai</span></div>
+      <div style="display: flex; justify-content: space-between; font-size: 14px"><b>project</b><span style="color: #4b5563">ôn sau 3 ngày</span></div>
+      <div style="display: flex; justify-content: space-between; font-size: 14px"><b>hard</b><span style="color: #4b5563">ôn sau 8 ngày</span></div>
+    </section>
+    <button type="button" style="min-height: 48px; border: 1px dashed #1d4ed8; border-radius: 12px; background: #ffffff; color: #1d4ed8; font-family: inherit; font-size: 14px; font-weight: 700">+ Ghi một từ mới</button>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  state = { query: 'dep', added: {} };
+  renderVals() {
+    const bank = [
+      { word: 'depend', info: 'A2 · động từ · phụ thuộc, tuỳ' },
+      { word: 'department', info: 'B1 · danh từ · phòng, ban, khoa' },
+      { word: 'departure', info: 'B1 · danh từ · sự khởi hành' },
+      { word: 'deposit', info: 'B1 · danh từ · tiền gửi' },
+      { word: 'recipe', info: 'B2 · danh từ · công thức nấu ăn' },
+      { word: 'receipt', info: 'A2 · danh từ · biên lai, hoá đơn' },
+      { word: 'succeed', info: 'A2 · động từ · thành công' },
+    ];
+    const query = this.state.query.trim().toLowerCase();
+    const found = query ? bank.filter((item) => item.word.startsWith(query)) : [];
+    return {
+      query: this.state.query,
+      type: (event) => this.setState({ query: event.target.value }),
+      empty: !!query && !found.length,
+      results: found.map((item) => ({
+        ...item,
+        label: this.state.added[item.word] ? 'Đã thêm' : 'Thêm',
+        add: () => this.setState({ added: { ...this.state.added, [item.word]: !this.state.added[item.word] } }),
+      })),
+    };
+  }
+}
+</script>
+</body>
+</html>

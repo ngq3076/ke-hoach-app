@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thẻ từ vựng trên màn Hôm nay</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="padding: 24px 20px 12px">
+    <h1 style="margin: 0; font-size: 24px; font-weight: 700">Hôm nay</h1>
+    <div style="font-size: 13px; color: #4b5563; margin-top: 4px">Chủ nhật 27/12</div>
+  </header>
+  <main style="flex: 1; min-height: 0; padding: 0 20px; display: flex; flex-direction: column; gap: 12px">
+    <div style="border: 1px dashed #9ca3af; border-radius: 12px; min-height: 132px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px; font-size: 13px; color: #4b5563">Lịch và lời nhắc hôm nay<br>(phần của màn Hôm nay, giữ nguyên)</div>
+    <div style="border: 1px dashed #9ca3af; border-radius: 12px; min-height: 108px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px; font-size: 13px; color: #4b5563">Việc và mốc sắp tới<br>(giữ nguyên)</div>
+    <section style="border: 2px solid #1d4ed8; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; align-items: baseline; justify-content: space-between">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 700">Từ vựng hôm nay</h2>
+        <span style="font-size: 12px; color: #4b5563">5 từ · cấp B</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">
+        <div><b>recipe</b> · công thức nấu ăn</div>
+        <div><b>flavor</b> · hương vị</div>
+        <div style="color: #4b5563">và 3 từ nữa</div>
+      </div>
+      <a href="VocabToday.dc.html" style="min-height: 44px; border-radius: 10px; background: #1d4ed8; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700">Học 5 từ</a>
+    </section>
+  </main>
+  <nav aria-label="Mục chính" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid #cbd1da; height: 68px; flex-shrink: 0">
+    <a href="VocabCard.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 700; color: #1d4ed8"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>Hôm nay</a>
+    <a href="Calendar.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; color: #4b5563"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Lịch</a>
+    <a href="Plan.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; color: #4b5563"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h13l-3 4.5 3 4.5H5"/></svg>Kế hoạch</a>
+    <a href="Notes.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; color: #4b5563"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>Ghi chú</a>
+    <a href="Tools.dc.html" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; color: #4b5563"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Tiện ích</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

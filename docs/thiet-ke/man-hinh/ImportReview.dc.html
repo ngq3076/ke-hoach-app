@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Kiểm tra thời khóa biểu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif; padding: 20px 20px 20px; gap: 12px">
+  <div style="display: flex; align-items: center; gap: 8px">
+    <a href="Calendar.dc.html" aria-label="Quay lại" style="width: 44px; height: 44px; margin-left: -12px; display: flex; align-items: center; justify-content: center; color: #111827"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <h1 style="margin: 0; font-size: 20px; font-weight: 700">Kiểm tra trước khi lưu</h1>
+  </div>
+  <div style="height: 110px; border-radius: 12px; border: 1px dashed #9ca3af; background: #f3f4f6; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #4b5563">Ảnh bạn vừa chụp · chạm để phóng to</div>
+  <div style="font-size: 13px; color: #4b5563">Đọc được 5 buổi · <strong style="color: #92400e">1 ô chưa chắc</strong></div>
+  <div style="display: flex; flex-direction: column; gap: 8px">
+    <div style="border: 1px solid #cbd1da; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; align-items: center">
+      <div style="width: 40px; font-size: 14px; font-weight: 700">T2</div>
+      <div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Môn A</div><div style="font-size: 12px; color: #4b5563">07:00–09:30 · phòng X</div></div>
+      <button type="button" style="min-width: 44px; min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: 600 13px 'Be Vietnam Pro', system-ui, sans-serif">Sửa</button>
+    </div>
+    <div style="border: 1px solid #cbd1da; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; align-items: center">
+      <div style="width: 40px; font-size: 14px; font-weight: 700">T3</div>
+      <div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Môn B</div><div style="font-size: 12px; color: #4b5563">12:30–15:00 · phòng Y</div></div>
+      <button type="button" style="min-width: 44px; min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: 600 13px 'Be Vietnam Pro', system-ui, sans-serif">Sửa</button>
+    </div>
+    <div style="border: 2px solid #b45309; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; align-items: center; background: #fffbeb">
+      <div style="width: 40px; font-size: 14px; font-weight: 700">T5</div>
+      <div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Môn C</div><div style="font-size: 12px; color: #92400e">09:30–? · ảnh mờ, nhập giờ kết thúc</div></div>
+      <button type="button" style="min-width: 44px; min-height: 44px; border: 0; background: transparent; color: #92400e; font: 700 13px 'Be Vietnam Pro', system-ui, sans-serif">Sửa</button>
+    </div>
+    <div style="border: 1px solid #cbd1da; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; align-items: center">
+      <div style="width: 40px; font-size: 14px; font-weight: 700">T6</div>
+      <div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Môn E</div><div style="font-size: 12px; color: #4b5563">07:00–09:30 · phòng X</div></div>
+      <button type="button" style="min-width: 44px; min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: 600 13px 'Be Vietnam Pro', system-ui, sans-serif">Sửa</button>
+    </div>
+    <div style="border: 1px solid #cbd1da; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; align-items: center">
+      <div style="width: 40px; font-size: 14px; font-weight: 700">T7</div>
+      <div style="flex: 1"><div style="font-size: 14px; font-weight: 600">Môn D</div><div style="font-size: 12px; color: #4b5563">07:00–11:00 · phòng Z</div></div>
+      <button type="button" style="min-width: 44px; min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: 600 13px 'Be Vietnam Pro', system-ui, sans-serif">Sửa</button>
+    </div>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+    <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #4b5563">Học từ ngày<input type="text" value="[ngày bắt đầu]" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 10px; font: 400 13px 'Be Vietnam Pro', system-ui, sans-serif; min-width: 0"></label>
+    <label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #4b5563">Đến ngày<input type="text" value="[ngày kết thúc]" style="height: 44px; border: 1px solid #cbd1da; border-radius: 10px; padding: 0 10px; font: 400 13px 'Be Vietnam Pro', system-ui, sans-serif; min-width: 0"></label>
+  </div>
+  <label style="display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 13px"><input type="checkbox" checked style="width: 20px; height: 20px">Nhắc trước mỗi buổi 30 phút</label>
+  <div style="flex: 1"></div>
+  <a href="Calendar.dc.html" style="min-height: 48px; border-radius: 12px; background: #1d4ed8; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700">Lưu vào lịch</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

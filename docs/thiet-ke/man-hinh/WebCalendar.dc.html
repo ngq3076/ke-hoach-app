@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Web · Lịch tuần</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="min-height: 820px; display: flex; flex-wrap: wrap; align-items: stretch; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <nav aria-label="Mục chính" style="flex: 1 0 220px; max-width: 100%; box-sizing: border-box; border-right: 1px solid #cbd1da; background: #f9fafb; padding: 20px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+    <div style="font-weight: 700; font-size: 16px; padding: 0 12px 14px">Kế hoạch của tôi</div>
+    <a href="WebToday.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Hôm nay</a>
+    <a href="WebCalendar.dc.html" aria-current="page" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; border-radius: 10px; background: #dbeafe; color: #1e3a8a; font-weight: 700">Lịch</a>
+    <a href="WebRoadmap.dc.html" style="min-height: 44px; display: flex; align-items: center; padding: 0 12px; color: #111827">Kế hoạch</a>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Ghi chú</div>
+    <div style="min-height: 44px; display: flex; align-items: center; padding: 0 12px">Tiện ích</div>
+  </nav>
+  <main style="flex: 999 1 640px; min-width: 0; box-sizing: border-box; padding: 24px 32px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+      <h1 style="margin: 0; font-size: 24px; font-weight: 700">Tuần 21–27/12</h1>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px dashed #1d4ed8; background: #ffffff; color: #1d4ed8; font: 700 13px 'Be Vietnam Pro', system-ui, sans-serif">+ Nhập TKB từ ảnh</button>
+        <button type="button" style="min-height: 44px; padding: 0 16px; border-radius: 10px; border: 0; background: #1d4ed8; color: #ffffff; font: 700 13px 'Be Vietnam Pro', system-ui, sans-serif">+ Sự kiện</button>
+      </div>
+    </div>
+    <div style="overflow-x: auto">
+      <div style="min-width: 760px; display: grid; grid-template-columns: 56px repeat(7, minmax(0, 1fr)); grid-template-rows: 36px repeat(30, 18px); border-top: 1px solid #e5e7eb; font-size: 12px">
+        <div style="grid-column: 2; grid-row: 1; padding: 8px; color: #4b5563">T2 21</div>
+        <div style="grid-column: 3; grid-row: 1; padding: 8px; color: #4b5563">T3 22</div>
+        <div style="grid-column: 4; grid-row: 1; padding: 8px; color: #4b5563">T4 23</div>
+        <div style="grid-column: 5; grid-row: 1; padding: 8px; color: #4b5563">T5 24</div>
+        <div style="grid-column: 6; grid-row: 1; padding: 8px; color: #1d4ed8; font-weight: 700">T6 25</div>
+        <div style="grid-column: 7; grid-row: 1; padding: 8px; color: #4b5563">T7 26</div>
+        <div style="grid-column: 8; grid-row: 1; padding: 8px; color: #4b5563">CN 27</div>
+        <div style="grid-column: 1; grid-row: 2 / span 4; color: #4b5563; padding-top: 2px">07:00</div>
+        <div style="grid-column: 1; grid-row: 6 / span 4; color: #4b5563; padding-top: 2px">09:00</div>
+        <div style="grid-column: 1; grid-row: 10 / span 4; color: #4b5563; padding-top: 2px">11:00</div>
+        <div style="grid-column: 1; grid-row: 14 / span 4; color: #4b5563; padding-top: 2px">13:00</div>
+        <div style="grid-column: 1; grid-row: 18 / span 4; color: #4b5563; padding-top: 2px">15:00</div>
+        <div style="grid-column: 1; grid-row: 22 / span 4; color: #4b5563; padding-top: 2px">17:00</div>
+        <div style="grid-column: 1; grid-row: 26 / span 4; color: #4b5563; padding-top: 2px">19:00</div>
+        <div style="grid-column: 1; grid-row: 30 / span 4; color: #4b5563; padding-top: 2px">21:00</div>
+        <div style="grid-column: 2; grid-row: 2 / span 5; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #e5e7eb"><strong>Môn A</strong><br>07:00–09:30</div>
+        <div style="grid-column: 3; grid-row: 13 / span 5; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #e5e7eb"><strong>Môn B</strong><br>12:30–15:00</div>
+        <div style="grid-column: 5; grid-row: 7 / span 4; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #e5e7eb"><strong>Môn C</strong><br>09:30–11:30</div>
+        <div style="grid-column: 6; grid-row: 2 / span 5; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #e5e7eb"><strong>Môn E</strong><br>07:00–09:30</div>
+        <div style="grid-column: 6; grid-row: 24 / span 5; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #dbeafe; color: #1e3a8a"><strong>Web FE · trợ giảng</strong><br>18:00–20:30</div>
+        <div style="grid-column: 6; grid-row: 30 / span 2; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; border: 1px dashed #6b7280">Chốt dàn ý</div>
+        <div style="grid-column: 7; grid-row: 2 / span 8; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; background: #e5e7eb"><strong>Môn D</strong><br>07:00–11:00</div>
+        <div style="grid-column: 8; grid-row: 6 / span 4; margin: 1px 2px; border-radius: 8px; padding: 4px 8px; overflow: hidden; border: 1px dashed #6b7280">Viết bản nháp</div>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: #4b5563"><span>Ô xám: lịch học</span><span>Ô xanh: lịch dạy</span><span>Viền đứt: giờ gợi ý, chưa chốt</span></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

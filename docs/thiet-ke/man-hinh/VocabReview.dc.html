@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn lại từ vựng (đề xuất)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="padding: 8px 20px 10px">
+    <a href="VocabToday.dc.html" style="min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; font-weight: 600">‹ Từ vựng hôm nay</a>
+    <h1 style="margin: 0; font-size: 24px; font-weight: 700">Ôn lại</h1>
+    <div style="font-size: 13px; color: #4b5563; margin-top: 2px">{{ progress }}</div>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+    <sc-if value="{{ running }}" hint-placeholder-val="{{ true }}">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="font-size: 13px; font-weight: 600; color: #374151">{{ kind }}</div>
+        <div style="font-size: 19px; font-weight: 600; line-height: 1.4">{{ prompt }}</div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <sc-for list="{{ options }}" as="option" hint-placeholder-count="4">
+            <button type="button" onClick="{{ option.pick }}" aria-pressed="{{ option.on }}" style="{{ option.style }}">{{ option.text }}</button>
+          </sc-for>
+        </div>
+        <sc-if value="{{ answered }}" hint-placeholder-val="{{ false }}">
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <div style="{{ feedbackStyle }}"><b>{{ verdict }}</b> {{ why }}</div>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+              <button type="button" onClick="{{ forgot }}" style="min-height: 48px; border: 1px solid #cbd1da; border-radius: 12px; background: #ffffff; color: #111827; font-family: inherit; font-size: 14px; font-weight: 600">Quên mất</button>
+              <button type="button" onClick="{{ remembered }}" style="min-height: 48px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 700">Nhớ rồi</button>
+            </div>
+            <div style="font-size: 12px; color: #4b5563; text-align: center">Trả lời xong, app tự tính ngày ôn tiếp theo.</div>
+          </div>
+        </sc-if>
+      </div>
+    </sc-if>
+    <sc-if value="{{ finished }}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px">
+        <div style="font-size: 18px; font-weight: 700">Xong lượt ôn hôm nay</div>
+        <div style="font-size: 14px; color: #374151">{{ summary }}</div>
+        <button type="button" onClick="{{ restart }}" style="min-height: 48px; border: 1px solid #1d4ed8; border-radius: 12px; background: #ffffff; color: #1d4ed8; font-family: inherit; font-size: 14px; font-weight: 700">Làm lại lượt này</button>
+      </div>
+    </sc-if>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  state = { index: 0, choice: null, kept: 0 };
+  renderVals() {
+    const questions = [
+      { kind: 'Chọn dạng đúng trong họ từ', prompt: 'She ___ in passing the driving test.', options: ['success', 'successful', 'succeeded', 'successfully'], answer: 'succeeded', why: 'succeed là động từ (succeed in + V-ing). success là danh từ, successful là tính từ, successfully là trạng từ.' },
+      { kind: 'Cặp dễ nhầm', prompt: 'It was so noisy that I could ___ hear you.', options: ['hard', 'hardly'], answer: 'hardly', why: 'hardly là "hầu như không". hard là khó hoặc chăm chỉ.' },
+      { kind: 'Chọn nghĩa', prompt: 'recipe', options: ['biên lai', 'công thức nấu ăn', 'thực đơn', 'công thức toán'], answer: 'công thức nấu ăn', why: 'Đừng nhầm với receipt (biên lai, chữ p câm).' },
+    ];
+    const { index, choice, kept } = this.state;
+    const finished = index >= questions.length;
+    const q = questions[Math.min(index, questions.length - 1)];
+    const answered = choice !== null;
+    const right = choice === q.answer;
+    const base = 'min-height: 48px; padding: 0 14px; text-align: left; border-radius: 12px; font-family: inherit; font-size: 15px; font-weight: 600; ';
+    const next = (remembered) => () => this.setState({ index: index + 1, choice: null, kept: kept + (remembered ? 1 : 0) });
+    return {
+      running: !finished,
+      finished,
+      progress: finished ? '3 từ đã ôn' : 'Câu ' + (index + 1) + ' / ' + questions.length + ' · từ đến hạn ôn',
+      kind: q.kind,
+      prompt: q.prompt,
+      options: q.options.map((text) => ({
+        text: answered && text === q.answer ? text + '  (đáp án)' : text,
+        on: choice === text,
+        style: base + (answered && text === q.answer ? 'border: 2px solid #047857; background: #ecfdf5; color: #065f46' : choice === text ? 'border: 2px solid #b91c1c; background: #fef2f2; color: #991b1b' : 'border: 1px solid #cbd1da; background: #ffffff; color: #111827'),
+        pick: () => { if (!answered) this.setState({ choice: text }); },
+      })),
+      answered,
+      verdict: right ? 'Đúng.' : 'Chưa đúng.',
+      why: q.why,
+      feedbackStyle: 'border-radius: 12px; padding: 12px; font-size: 14px; ' + (right ? 'background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46' : 'background: #fef2f2; border: 1px solid #fca5a5; color: #991b1b'),
+      forgot: next(false),
+      remembered: next(true),
+      summary: 'Nhớ ' + kept + ' / ' + questions.length + ' từ. Từ đã quên sẽ quay lại ngày mai, từ đã nhớ giãn ra xa hơn.',
+      restart: () => this.setState({ index: 0, choice: null, kept: 0 }),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chi tiết từ hard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e40af}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #111827; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+  <header style="padding: 8px 20px 10px">
+    <a href="VocabToday.dc.html" style="min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; font-weight: 600">‹ Từ vựng hôm nay</a>
+    <div style="display: flex; align-items: center; gap: 12px">
+      <h1 style="margin: 0; font-size: 32px; font-weight: 700">hard</h1>
+      <span style="font-size: 12px; color: #374151; background: #f3f4f6; border-radius: 6px; padding: 2px 8px">A1</span>
+      <button type="button" onClick="{{ speak }}" aria-label="Nghe phát âm hard" style="margin-left: auto; width: 48px; height: 48px; border: 1px solid #cbd1da; border-radius: 12px; background: #ffffff; color: #1d4ed8; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4zM17 9a4 4 0 0 1 0 6M19.5 6.5a8 8 0 0 1 0 11"/></svg></button>
+    </div>
+    <div style="font-size: 14px; color: #4b5563">/hɑːd/</div>
+  </header>
+  <main style="flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 20px; display: flex; flex-direction: column; gap: 16px">
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Nghĩa</h2>
+      <div style="font-size: 15px"><span style="color: #4b5563">tính từ</span> · khó; cứng</div>
+      <div style="font-size: 15px"><span style="color: #4b5563">trạng từ</span> · chăm chỉ; mạnh</div>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 4px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Họ từ</h2>
+      <div style="display: grid; grid-template-columns: 96px 72px minmax(0, 1fr); column-gap: 8px; row-gap: 6px; font-size: 13px; align-items: baseline">
+        <span style="font-weight: 600">harden</span><span style="color: #4b5563">động từ</span><span>làm cho cứng, làm cho rắn</span>
+        <span style="font-weight: 600">hardness</span><span style="color: #4b5563">danh từ</span><span>sự cứng rắn</span>
+        <span style="font-weight: 600">hardship</span><span style="color: #4b5563">danh từ</span><span>sự gian khổ</span>
+      </div>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 600">Ví dụ</h2>
+      <div style="font-size: 14px">She works very hard.<div style="color: #4b5563; font-size: 13px">Cô ấy làm việc rất chăm.</div></div>
+      <div style="font-size: 14px">Why is it so hard for you to keep a secret?</div>
+    </section>
+    <section style="background: #fffbeb; border: 1px solid #fcd34d; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0; font-size: 14px; font-weight: 700; color: #92400e">Lưu ý</h2>
+      <div style="font-size: 14px">Trạng từ của hard vẫn là hard (work hard = làm việc chăm chỉ). Hardly là từ khác hẳn, nghĩa “hầu như không”.</div>
+      <button type="button" onClick="{{ toggleHardly }}" style="align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: transparent; color: #1d4ed8; font-family: inherit; font-size: 13px; font-weight: 600">{{ hardlyLabel }}</button>
+      <sc-if value="{{ showHardly }}" hint-placeholder-val="{{ false }}">
+        <div style="font-size: 13px; border-top: 1px solid #fcd34d; padding-top: 8px">hardly (trạng từ): hầu như không<br>I can hardly hear you. Tôi hầu như không nghe thấy bạn.</div>
+      </sc-if>
+    </section>
+    <div style="display: flex; gap: 8px">
+      <button type="button" style="flex: 1; min-height: 48px; border: 1px solid #cbd1da; border-radius: 12px; background: #ffffff; color: #111827; font-family: inherit; font-size: 14px; font-weight: 600">Đã biết</button>
+      <button type="button" onClick="{{ toggleSave }}" style="flex: 2; min-height: 48px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 700">{{ saveLabel }}</button>
+    </div>
+    <button type="button" onClick="{{ report }}" style="min-height: 44px; border: 0; background: transparent; color: #4b5563; font-family: inherit; font-size: 13px; text-decoration: underline">{{ reportLabel }}</button>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  state = { hardly: false, saved: false, reported: false };
+  renderVals() {
+    return {
+      showHardly: this.state.hardly,
+      hardlyLabel: this.state.hardly ? 'Ẩn từ hardly' : 'Xem từ hardly',
+      toggleHardly: () => this.setState({ hardly: !this.state.hardly }),
+      saveLabel: this.state.saved ? 'Đã lưu vào sổ từ' : 'Lưu vào sổ từ',
+      toggleSave: () => this.setState({ saved: !this.state.saved }),
+      reportLabel: this.state.reported ? 'Đã ghi lại, sẽ sửa ở bản kho sau' : 'Báo nghĩa sai',
+      report: () => this.setState({ reported: true }),
+      speak: () => {
+        try {
+          const voice = new SpeechSynthesisUtterance('hard');
+          voice.lang = 'en-US';
+          window.speechSynthesis.speak(voice);
+        } catch (error) {}
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>

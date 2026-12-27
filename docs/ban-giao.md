@@ -1,5 +1,5 @@
 # Bàn giao: app kế hoạch cá nhân
-Cập nhật: 27/12/2026. Nhánh và commit: `main`, `99bf5db` (chưa tính commit bàn giao). Repo chỉ có ở máy làm việc trên cloud, chưa có remote.
+Cập nhật: 27/12/2026. Nhánh và commit: `main`, xem `git log`. Repo chỉ có ở máy làm việc trên cloud, chưa có remote.
 
 ## Mục tiêu
 App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Thêm tiện ích mới không sửa phần cũ.
@@ -9,6 +9,8 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 
 ## Mới làm (nháp, chờ duyệt)
 - Theo skill product: `docs/PRD-dot-1.md`, `docs/ROADMAP.md`, `docs/KE-HOACH-DOT-1.md`.
+
+- Đã chép báo cáo và khung sườn vào `docs/thiet-ke/` để dùng ở tài khoản khác (link claude.ai cũ sẽ không mở được). Muốn xem, sửa trên bảng thì dựng bảng mới từ `man-hinh/`.
 
 ## Còn lại
 1. Người dùng trả lời câu hỏi chặn bên dưới. Xong khi PRD và `DECISIONS.md` ghi câu trả lời.
