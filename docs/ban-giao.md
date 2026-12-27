@@ -1,6 +1,8 @@
 # Bàn giao: app kế hoạch cá nhân
 Cập nhật: 27/12/2026. Nhánh và commit: `main`, xem `git log`. Repo chỉ có ở máy làm việc trên cloud, chưa có remote.
 
+Tổng kết đã làm, chờ duyệt, không làm: `docs/TONG-KET.md`.
+
 ## Mục tiêu
 App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Thêm tiện ích mới không sửa phần cũ.
 
