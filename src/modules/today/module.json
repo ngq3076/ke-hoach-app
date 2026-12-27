@@ -1,0 +1,16 @@
+{
+  "id": "today",
+  "name": "Hôm nay",
+  "phase": 1,
+  "status": "planned",
+  "nav": "main",
+  "routes": [
+    "/"
+  ],
+  "tables": [],
+  "screens": [
+    "Main.dc.html",
+    "WebToday.dc.html"
+  ],
+  "provides": {}
+}

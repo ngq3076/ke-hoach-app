@@ -1,0 +1,21 @@
+# today: Hôm nay
+
+## Mục đích
+Mở app là biết hôm nay có gì và mốc nào sắp tới.
+
+## Màn hình
+Một màn trên điện thoại, một trên web. Còn thiếu: màn chi tiết việc.
+
+## Dữ liệu
+Không có bảng riêng. Đọc sự kiện, việc, mốc từ `data`.
+
+## Luật
+- 3 khối: lịch trong ngày, cần làm, sắp đến hạn.
+- Mốc sắp đến ghi rõ còn mấy ngày.
+- Tiện ích khác muốn hiện ở đây thì khai `provides.today`, không sửa màn này.
+
+## Kiểm thử
+Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc đúng hôm nay.
+
+## Lịch sử
+- 25/12/2026: tạo từ khung sườn đã duyệt.

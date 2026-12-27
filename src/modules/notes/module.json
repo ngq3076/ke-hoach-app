@@ -1,0 +1,21 @@
+{
+  "id": "notes",
+  "name": "Ghi chú",
+  "phase": 1,
+  "status": "planned",
+  "nav": "main",
+  "routes": [
+    "/notes"
+  ],
+  "tables": [
+    "notes_items",
+    "notes_ideas"
+  ],
+  "screens": [
+    "Notes.dc.html"
+  ],
+  "provides": {
+    "search": true,
+    "quickCapture": true
+  }
+}

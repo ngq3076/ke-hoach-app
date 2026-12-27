@@ -1,0 +1,109 @@
+# vocab: Từ vựng hôm nay
+
+Trạng thái: **bản đặc tả chờ duyệt**. Kho từ đã dựng, chưa viết mã app.
+
+## Mục đích
+Mỗi ngày đưa vài từ tiếng Anh theo chủ đề bạn chọn, kèm nghĩa, họ từ, ví dụ và lưu ý; thấy ngay ở màn khoá hoặc khi mở app.
+
+## Màn hình
+| Artboard | Có gì |
+|---|---|
+| `VocabToday` | Từ của hôm nay, xếp theo chủ đề. Mỗi từ: phiên âm, nghĩa chính, họ từ, dấu "có lưu ý". Nút Nghe, Đã biết, Lưu |
+| `VocabWord` | Một từ đầy đủ: nghĩa theo từ loại, bảng họ từ, ví dụ Anh và Việt, lưu ý, "Báo nghĩa sai" |
+| `VocabSettings` | Chủ đề (chọn nhiều hoặc ngẫu nhiên), số từ mỗi ngày, cấp độ, giờ nhắc, ẩn nghĩa ở màn khoá, gói đã tải |
+| `VocabLock` | Thông báo trên màn khoá |
+| `VocabCard` | Thẻ của tiện ích trên màn Hôm nay (không sửa màn của `today`) |
+
+Web dùng cùng bố cục, chỉ rộng hơn (chưa vẽ riêng). Thêm một ô "Từ vựng hôm nay" ở màn `Tools`.
+
+## Dữ liệu
+Bảng riêng, đồng bộ qua Supabase:
+
+| Bảng | Giữ gì |
+|---|---|
+| `vocab_settings` | chủ đề, số từ, cấp độ, giờ nhắc, ẩn nghĩa |
+| `vocab_days` | ngày và danh sách từ của ngày đó |
+| `vocab_words` | từ đã gặp: đang học, đã biết, đã lưu, báo sai |
+
+**Kho từ** không nằm trong cơ sở dữ liệu. Đó là các tệp JSON trong `data/`: 8.140 từ, 15 chủ đề, 3 nhóm cấp (A, B, C).
+
+**Giữ app nhẹ** (số đo trên bản kho hiện tại):
+
+| Phần | Dung lượng (đã nén) |
+|---|---|
+| Đi kèm app: 120 từ khởi đầu và mục lục | khoảng 16 KB |
+| Một gói tải thêm (tối đa 200 từ) | khoảng 13 KB, lớn nhất 30 KB |
+| Nếu tải hết 64 gói | khoảng 0,8 MB (2,5 MB trên máy) |
+
+- Gói để ở Supabase Storage (bucket công khai `vocab`, tạo trong file migration). Chỉ tải gói sắp dùng, giữ lại trên máy, xóa được trong cài đặt.
+- Mục lục có mã nội dung từng gói: kho được sửa thì app chỉ tải lại gói đã đổi, không phải cài lại.
+- Mã và màn của tiện ích chỉ nạp khi mở.
+- Phương án đơn giản hơn: gói sẵn cả kho vào app, nặng thêm khoảng 0,8 MB, không cần mạng.
+
+Không đọc bảng nào của tiện ích khác.
+
+## Luật
+**Chọn từ**
+- Mặc định: 5 từ một ngày (chỉnh 1 đến 30), cấp B, chủ đề ngẫu nhiên.
+- "Ngẫu nhiên": mỗi ngày lấy một chủ đề. "Tự chọn": chia đều số từ cho các chủ đề đã chọn.
+- Trong chủ đề: từ dễ và hay gặp trước. Không lặp từ đã đưa ra hoặc đã bấm "Đã biết".
+- Chọn sẵn 30 ngày và lưu trên máy, để thông báo có chữ cả khi mất mạng hay lâu không mở app. Đổi cài đặt thì chọn lại từ ngày mai.
+- Sau ngày cuối đã chọn, có một lời nhắc "mở app để nhận từ mới", không im lặng.
+- "Đã biết" đổi ngay một từ khác cùng chủ đề.
+- Hết từ ở chủ đề hoặc cấp đã chọn: báo và gợi ý cấp kế tiếp, không tự đổi.
+
+**Hiện từ**
+- Mỗi ngày một thông báo lúc giờ đã chọn (mặc định 07:00), thấy ở màn khoá. Ghi tối đa 5 từ, còn lại là "và N từ nữa". Chạm để mở.
+- Có tùy chọn ẩn nghĩa ở màn khoá để tự đoán.
+- Mở app: thẻ "Từ vựng hôm nay" trên màn Hôm nay.
+- Tắt quyền thông báo: thẻ vẫn có, cài đặt hiện cách bật lại.
+- Widget màn khoá để sau (Android mới có, tùy hãng máy).
+
+**Khác**
+- Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài.
+- Không gọi AI, không tốn phí theo lượt.
+- "Báo nghĩa sai" ghi lại từ đó để sửa ở bản kho sau.
+
+**Cần ở lõi:** `reminders` đặt được thông báo lặp theo ngày với nội dung dài nhiều dòng, và mở đúng màn khi chạm. Lõi chưa viết, nên đưa luôn vào khi viết.
+
+## Chất lượng kho từ
+- Khoảng 4.300 từ có nghĩa soạn tay: toàn bộ cấp A, và các từ cấp B, C mà từ điển nguồn thiếu ví dụ.
+- Từ nào cũng có ví dụ; 84% có kèm câu dịch tiếng Việt.
+- Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
+- Họ từ: 59% số từ có (số còn lại dữ liệu không nối được từ nào). Lưu ý riêng: 348 từ, phần lớn là cặp dễ nhầm.
+- Phiên âm: 98% số từ. Phần từ điển nguồn ghi sai hoặc thiếu lấy từ CMUdict (giọng Mỹ), nên có chỗ kiểu Anh, có chỗ kiểu Mỹ.
+- Nghĩa tiếng Việt lấy một phần từ từ điển chưa rõ giấy phép: dùng riêng thì được, phát hành công khai phải thay. Chi tiết ở `build/SOURCES.md`.
+
+## Đề xuất thêm (chờ bạn chọn)
+Chưa nằm trong luật ở trên. Màn minh hoạ: `VocabReview`, `VocabSearch`, `VocabDrip`.
+
+| # | Tính năng | Bạn được gì | Công làm | Mình đề xuất |
+|---|---|---|---|---|
+| 1 | Ôn lại giãn cách | Từ đã học quay lại đúng lúc sắp quên (thuật toán FSRS, thư viện `ts-fsrs`, khoảng 13 KB nén). Mỗi ngày gồm từ mới và từ đến hạn; bạn chỉ bấm Nhớ hoặc Quên | vừa | làm ngay |
+| 2 | Câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ, nghe rồi gõ. Không gọi AI | vừa | làm ngay, cùng số 1 |
+| 3 | Rải từ trong ngày, có nút trên thông báo | Thay một thông báo gộp bằng mỗi lần một từ, rải đều trong giờ bạn chọn (mặc định 07:00 đến 21:00). Nút "Đã biết", "Xem" mở app và ghi nhận | nhỏ | làm ngay |
+| 4 | Tra từ và sổ từ riêng | Cả kho thành từ điển; ghi nhanh một từ gặp ở lớp là có sẵn nghĩa, họ từ, ví dụ. Cần thêm mục lục tra khoảng 37 KB nén | vừa | làm ngay |
+| 5 | Chủ đề "Lập trình web" | Khoảng 150 thuật ngữ (deploy, cache, commit, render...) với nghĩa trong ngữ cảnh lập trình | nhỏ (soạn dữ liệu) | làm nếu bạn cần |
+| 6 | Dán đoạn văn, lọc từ khó | Dán tài liệu tiếng Anh, app chỉ ra từ trên cấp của bạn, chọn để thêm vào sổ | vừa | để sau |
+| 7 | Widget màn hình chính | Từ của ngày ngay ngoài màn hình, phải viết thêm mã Android | lớn | để sau |
+| 8 | Chấm phát âm | Đọc vào máy rồi so bằng nhận giọng nói, độ chính xác hạn chế | vừa | để sau |
+
+Không nên làm: bảng xếp hạng, chuỗi ngày bắt buộc, AI sinh ví dụ hằng ngày (tốn phí mà kho đã đủ ví dụ).
+
+**Vì sao ôn lại đứng đầu:** tổng hợp 48 thí nghiệm (Kim và Webb, 2022, tạp chí Language Learning) cho thấy học giãn cách giúp học ngoại ngữ ở mức trung bình đến lớn; giãn dài hơn thì nhớ lâu hơn. Chỉ đưa từ mới mỗi ngày mà không ôn là thiếu phần này.
+
+## Kiểm thử
+Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`.
+
+Khi có mã, thử trên điện thoại thật:
+- bình thường; chưa chọn chủ đề; chọn 1 từ và 30 từ;
+- qua ngày, qua tuần, đổi múi giờ, chỉnh giờ nhắc sát giờ hiện tại;
+- mất mạng khi cần gói mới; tải dở rồi mở lại;
+- hết từ trong một chủ đề; bấm "Đã biết" liên tiếp;
+- tắt quyền thông báo; app đã đóng; máy khởi động lại;
+- không có giọng đọc tiếng Anh;
+- đổi cài đặt trên web thì điện thoại thấy.
+
+## Lịch sử
+- 27/12/2026: tạo. Dựng kho 8.140 từ, viết đặc tả, vẽ 5 màn trên bảng khung sườn (chờ duyệt).
+- 27/12/2026: bổ sung ví dụ cho mọi từ, thêm lưu ý, nới lịch thông báo thành 30 ngày, thêm mục đề xuất và 3 màn minh hoạ.

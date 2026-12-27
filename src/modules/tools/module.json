@@ -1,0 +1,15 @@
+{
+  "id": "tools",
+  "name": "Tiện ích",
+  "phase": 1,
+  "status": "planned",
+  "nav": "main",
+  "routes": [
+    "/tools"
+  ],
+  "tables": [],
+  "screens": [
+    "Tools.dc.html"
+  ],
+  "provides": {}
+}

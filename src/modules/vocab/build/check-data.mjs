@@ -1,0 +1,105 @@
+// Kiểm tra kho từ đã xuất. Chạy sau build.mjs: node check-data.mjs [thư mục data]
+import { createHash } from 'node:crypto'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { gzipSync } from 'node:zlib'
+
+const DATA = resolve(process.argv[2] ?? join(dirname(fileURLToPath(import.meta.url)), '..', 'data'))
+const BUDGET = { pack: 100 * 1024, packGzip: 35 * 1024, starter: 80 * 1024, index: 20 * 1024, partSize: 200 }
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const BAND = { A1: 'A', A2: 'A', B1: 'B', B2: 'B', C1: 'C', C2: 'C' }
+const POS = ['v', 'n', 'a', 'r']
+
+const problems = []
+const fail = (message) => problems.push(message)
+const read = (path) => readFileSync(join(DATA, path), 'utf8')
+const hash = (text) => createHash('sha256').update(text).digest('hex').slice(0, 10)
+const isText = (value) => typeof value === 'string' && value.trim() === value && value.length > 0
+const balanced = (text) => {
+  let open = 0
+  for (const c of text) {
+    if (c === '(') open++
+    else if (c === ')' && --open < 0) return false
+  }
+  return open === 0
+}
+// Nghĩa mà chỉ trỏ sang từ khác hoặc còn rác của từ điển nguồn.
+const junk = (text) => /^(xem|\(như\))\s+[a-z' -]+$/.test(text) || text.includes('(từ Mỹ') || !balanced(text)
+
+const index = JSON.parse(read('index.json'))
+if (Buffer.byteLength(read('index.json')) > BUDGET.index) fail('index.json vượt ngân sách')
+
+const listed = new Set(index.packs.map((p) => p.file.replace('packs/', '')))
+for (const file of readdirSync(join(DATA, 'packs'))) if (!listed.has(file)) fail(`Gói thừa không có trong index: ${file}`)
+
+const byWord = new Map()
+const checkEntry = (entry, where) => {
+  const name = `${where}: ${entry.w}`
+  if (!isText(entry.w)) fail(`${where}: mục thiếu từ`)
+  if (!LEVELS.includes(entry.lv)) fail(`${name}: cấp độ sai "${entry.lv}"`)
+  if (!index.topics[entry.t]) fail(`${name}: chủ đề sai "${entry.t}"`)
+  if (!Array.isArray(entry.m) || !entry.m.length) return fail(`${name}: không có nghĩa`)
+  const seen = new Set()
+  for (const [pos, senses] of entry.m) {
+    if (!POS.includes(pos) || seen.has(pos)) fail(`${name}: từ loại sai hoặc lặp "${pos}"`)
+    seen.add(pos)
+    if (!senses?.length) fail(`${name}: từ loại "${pos}" không có nghĩa`)
+    for (const sense of senses ?? []) if (!isText(sense) || junk(sense)) fail(`${name}: nghĩa lỗi "${sense}"`)
+  }
+  for (const [word, pos, gloss] of entry.f ?? []) {
+    if (!isText(word) || !POS.includes(pos) || !isText(gloss) || !balanced(gloss)) fail(`${name}: họ từ lỗi "${word} ${pos} ${gloss}"`)
+    if (word === entry.w) fail(`${name}: họ từ chứa chính nó`)
+  }
+  for (const pair of entry.x ?? []) if (pair.length !== 2 || !isText(pair[0]) || typeof pair[1] !== 'string') fail(`${name}: ví dụ lỗi`)
+  if (entry.n !== undefined && !isText(entry.n)) fail(`${name}: lưu ý lỗi`)
+}
+
+let total = 0
+for (const pack of index.packs) {
+  if (!existsSync(join(DATA, pack.file))) {
+    fail(`Thiếu gói ${pack.file}`)
+    continue
+  }
+  const text = read(pack.file)
+  const list = JSON.parse(text)
+  if (hash(text) !== pack.h) fail(`${pack.file}: mã nội dung không khớp index`)
+  if (list.length !== pack.count) fail(`${pack.file}: số từ không khớp index`)
+  if (list.length > BUDGET.partSize) fail(`${pack.file}: quá ${BUDGET.partSize} từ`)
+  if (Buffer.byteLength(text) > BUDGET.pack || gzipSync(text).length > BUDGET.packGzip) fail(`${pack.file}: vượt ngân sách dung lượng`)
+  total += list.length
+  for (const entry of list) {
+    checkEntry(entry, pack.file)
+    if (entry.t !== pack.topic || BAND[entry.lv] !== pack.band) fail(`${pack.file}: "${entry.w}" nằm sai gói`)
+    if (byWord.has(entry.w)) fail(`Từ lặp: ${entry.w}`)
+    byWord.set(entry.w, entry)
+  }
+}
+if (total !== index.words) fail(`Tổng số từ ${total} khác index ${index.words}`)
+
+const starterText = read('starter.json')
+const starter = JSON.parse(starterText)
+if (Buffer.byteLength(starterText) > BUDGET.starter) fail('starter.json vượt ngân sách')
+if (hash(starterText) !== index.starter.h || starter.length !== index.starter.count) fail('starter.json không khớp index')
+for (const entry of starter) if (JSON.stringify(byWord.get(entry.w)) !== JSON.stringify(entry)) fail(`starter: "${entry.w}" khác bản trong gói`)
+if (hash(index.packs.map((p) => p.h).join('') + index.starter.h) !== index.version) fail('index.version không khớp nội dung')
+
+// Những điều người dùng sẽ để ý ngay nếu sai.
+const posOf = (word) => (byWord.get(word)?.m ?? []).map(([pos]) => pos)
+const familyOf = (word) => (byWord.get(word)?.f ?? []).map(([other]) => other)
+const expect = (test, message) => test || fail(`Ca mẫu: ${message}`)
+expect(posOf('hard').includes('a') && posOf('hard').includes('r'), '"hard" phải có cả tính từ và trạng từ')
+expect(/hardly/i.test(byWord.get('hard')?.n ?? ''), '"hard" phải có lưu ý về "hardly"')
+expect(!familyOf('hard').includes('hardly'), '"hardly" không được nằm trong họ của "hard"')
+expect(JSON.stringify(byWord.get('hardly')?.m).includes('hầu như không'), '"hardly" phải nghĩa là "hầu như không"')
+expect(familyOf('happy').includes('happiness') && familyOf('happy').includes('unhappy'), 'họ của "happy" thiếu "happiness" hoặc "unhappy"')
+const basic = [...byWord.values()].filter((e) => e.lv === 'A1' || e.lv === 'A2')
+const noViExample = basic.filter((e) => !(e.x ?? []).some((pair) => pair[1]))
+expect(!noViExample.length, `${noViExample.length} từ cấp A thiếu ví dụ tiếng Việt: ${noViExample.slice(0, 5).map((e) => e.w)}`)
+
+if (problems.length) {
+  console.log(problems.slice(0, 40).join('\n'))
+  console.log(`LỖI: ${problems.length} vấn đề`)
+  process.exit(1)
+}
+console.log(`OK: ${total} từ trong ${index.packs.length} gói, phiên bản ${index.version}`)

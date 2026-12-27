@@ -1,0 +1,16 @@
+{
+  "id": "calendar",
+  "name": "Lịch",
+  "phase": 1,
+  "status": "planned",
+  "nav": "main",
+  "routes": [
+    "/calendar"
+  ],
+  "tables": [],
+  "screens": [
+    "Calendar.dc.html",
+    "WebCalendar.dc.html"
+  ],
+  "provides": {}
+}

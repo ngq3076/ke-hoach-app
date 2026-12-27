@@ -1,0 +1,24 @@
+# Nguồn của kho từ và giấy phép
+
+Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng `build.mjs`. Tải lại nguồn bằng `fetch-sources.sh`.
+
+| Nguồn | Dùng để | Giấy phép |
+|---|---|---|
+| [CEFR-J Vocabulary Profile 1.5](https://github.com/openlanguageprofiles/olp-en-cefrj) (A1–B2) | Danh sách từ, cấp độ, từ loại | Dùng miễn phí, phải ghi nguồn. Bản quyền: Tono Laboratory, TUFS |
+| Octanove Vocabulary Profile C1/C2 (cùng kho trên) | Danh sách từ cấp C | CC BY-SA 4.0 |
+| [EVDictionaryGUI](https://github.com/meokisama/EVDictionaryGUI), tệp `EVDatabase.db` | Nghĩa tiếng Việt, phiên âm, một số ví dụ | **Chưa rõ.** Kho mã ghi UNLICENSE, nhưng dữ liệu có vẻ là từ điển FVDP (Hồ Ngọc Đức): trang FVDP ghi GPL và "chỉ dùng cá nhân, phi thương mại" |
+| [WordNet 3.1](https://wordnet.princeton.edu/) (gói npm `wordnet-db`) | Câu ví dụ tiếng Anh, từ cùng gốc | Giấy phép Princeton WordNet (dùng tự do, giữ thông báo bản quyền) |
+| [MorphyNet](https://github.com/kbatsuren/MorphyNet) | Từ phái sinh | CC BY-SA 3.0 |
+| [CMUdict](https://github.com/words/cmu-pronouncing-dictionary) (gói npm `cmu-pronouncing-dictionary`) | Phiên âm giọng Mỹ cho từ mà từ điển Anh - Việt ghi sai hoặc thiếu | Gói npm: ISC; dữ liệu CMUdict dùng tự do, giữ thông báo bản quyền |
+| [FrequencyWords](https://github.com/hermitdave/FrequencyWords) `en_50k` | Xếp từ hay gặp lên trước | CC BY-SA 4.0 |
+| [nmt-en-vi](https://github.com/stefan-it/nmt-en-vi) (IWSLT'15, bài nói TED) | **Chỉ đếm** để xếp nghĩa hay dùng lên trước; không chép câu nào vào kho | README không ghi; nội dung TED thường là CC BY-NC-ND |
+
+Tệp soạn tay (của dự án): `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).
+
+## Việc phải làm trước khi phát hành công khai
+
+Dùng riêng thì không sao. Nếu đưa app cho người khác hoặc lên cửa hàng ứng dụng:
+
+1. Thay hoặc xin phép phần nghĩa tiếng Việt lấy từ `EVDatabase.db`.
+2. Thêm màn "Nguồn dữ liệu" trong app, ghi CEFR-J, WordNet, MorphyNet, FrequencyWords, CMUdict.
+3. Chia sẻ lại kho từ theo CC BY-SA (do Octanove, MorphyNet, FrequencyWords yêu cầu).

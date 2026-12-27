@@ -1,0 +1,36 @@
+# Hợp đồng giữa lõi và tiện ích
+
+Làm hay sửa tiện ích chỉ cần đọc file này, không cần đọc ruột lõi. Đổi file này phải xin duyệt.
+
+## Khai báo trong `module.json`
+| Trường | Ý nghĩa |
+|---|---|
+| `id` | trùng tên thư mục; chữ thường, số, gạch nối |
+| `name` | tên hiện cho người dùng |
+| `phase` | 1, 2, 3 hoặc `"later"` |
+| `status` | `planned`, `designed`, `building`, `live`, `off` |
+| `nav` | `main` (5 mục chính) hoặc `tools` (nằm trong mục Tiện ích) |
+| `routes` | đường dẫn của tiện ích, không trùng nhau |
+| `tables` | bảng riêng, tiền tố là id (`timetable-photo` thành `timetable_photo_`) |
+| `screens` | tên artboard trong bản thiết kế |
+| `provides` | những chỗ tiện ích cắm vào lõi |
+
+## Chỗ cắm (`provides`)
+| Khóa | Khi bật thì |
+|---|---|
+| `today` | đưa mục vào màn Hôm nay |
+| `quickCapture` | thêm cách hiểu câu gõ nhanh |
+| `reminders` | thêm loại lời nhắc |
+| `search` | cho tìm kiếm thấy dữ liệu riêng |
+| `settings` | thêm một phần trong mục Tiện ích |
+
+## Tiện ích được dùng
+- `data`: đọc, ghi sự kiện, việc, mốc và vai (học, dạy, dự án).
+- `reminders`: đặt, hoãn, hủy lời nhắc.
+- `ui`: màu, chữ, thành phần dùng chung.
+
+## Quy ước
+- Đăng ký ở `src/modules/registry.ts`, mỗi tiện ích một dòng.
+- Lõi không gọi tên riêng tiện ích nào, chỉ đọc danh sách đó rồi đưa cho mục Tiện ích.
+- Tắt một tiện ích không được làm hỏng phần khác.
+- Hai tiện ích cần chung thứ gì thì đưa xuống lõi, theo mục 3 của `docs/WORKFLOW.md`.

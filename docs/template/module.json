@@ -1,0 +1,13 @@
+{
+  "id": "{{id}}",
+  "name": "{{name}}",
+  "phase": "later",
+  "status": "planned",
+  "nav": "tools",
+  "routes": [
+    "/{{id}}"
+  ],
+  "tables": [],
+  "screens": [],
+  "provides": {}
+}

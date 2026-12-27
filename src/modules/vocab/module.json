@@ -1,0 +1,32 @@
+{
+  "id": "vocab",
+  "name": "Từ vựng hôm nay",
+  "phase": "later",
+  "status": "planned",
+  "nav": "tools",
+  "routes": [
+    "/vocab",
+    "/vocab/word/:word",
+    "/vocab/settings"
+  ],
+  "tables": [
+    "vocab_settings",
+    "vocab_days",
+    "vocab_words"
+  ],
+  "screens": [
+    "VocabToday.dc.html",
+    "VocabWord.dc.html",
+    "VocabSettings.dc.html",
+    "VocabLock.dc.html",
+    "VocabCard.dc.html",
+    "VocabReview.dc.html",
+    "VocabSearch.dc.html",
+    "VocabDrip.dc.html"
+  ],
+  "provides": {
+    "today": true,
+    "reminders": true,
+    "settings": true
+  }
+}

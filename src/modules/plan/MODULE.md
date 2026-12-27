@@ -1,0 +1,23 @@
+# plan: Kế hoạch
+
+## Mục đích
+Mốc quan trọng được chia sẵn thành việc chuẩn bị và nhắc từng bước.
+
+## Màn hình
+Danh sách mốc và việc, chi tiết một mốc. Còn thiếu: màn tạo mốc từ mẫu, màn sửa mẫu checklist.
+
+## Dữ liệu
+Bảng riêng: mẫu checklist (`plan_templates`). Mốc và việc nằm ở `data`.
+
+## Luật
+- 3 mẫu: nộp bài, thi, buổi dạy. Sửa được từng bước và ngày.
+- Bước tính lùi từ ngày của mốc (T-6 đến T).
+- Mốc quá gần thì dồn các bước vào những ngày còn lại (đề xuất).
+- Dời mốc thì các bước chưa xong dời theo (đề xuất).
+- Xếp bước vào giờ trống là việc của đợt 2.
+
+## Kiểm thử
+Mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn việc dở.
+
+## Lịch sử
+- 25/12/2026: tạo từ khung sườn đã duyệt.

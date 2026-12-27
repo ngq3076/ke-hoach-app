@@ -1,0 +1,20 @@
+{
+  "id": "plan",
+  "name": "Kế hoạch",
+  "phase": 1,
+  "status": "planned",
+  "nav": "main",
+  "routes": [
+    "/plan"
+  ],
+  "tables": [
+    "plan_templates"
+  ],
+  "screens": [
+    "Plan.dc.html",
+    "Milestone.dc.html"
+  ],
+  "provides": {
+    "settings": true
+  }
+}

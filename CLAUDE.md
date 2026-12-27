@@ -1,0 +1,68 @@
+# App kế hoạch cá nhân
+
+Web và Android: lịch tuần, ghi chú, mốc có checklist, nhắc hẹn. Mỗi tiện ích là một module riêng, thêm mới không sửa phần cũ.
+
+Phiên nào cũng chỉ bắt đầu từ file này, rồi mở đúng phần cần sửa.
+
+## Bắt đầu một phiên
+1. Đọc `docs/ban-giao.md`: đang ở đâu, việc số 1 là gì.
+2. Tra bảng dưới, chỉ mở những gì ở cột "Đọc".
+
+| Việc | Đọc | Không đọc |
+|---|---|---|
+| Sửa một tiện ích | `src/modules/<id>/` | tiện ích khác, ruột lõi |
+| Thêm tiện ích | `docs/WORKFLOW.md` mục 1, `src/core/CONTRACT.md` | mã của tiện ích khác |
+| Sửa một dịch vụ lõi | `src/core/<dịch vụ>/`, `src/core/CONTRACT.md` | tiện ích không dùng dịch vụ đó |
+| Sửa một màn thiết kế | tên artboard ở `module.json` hoặc README của lõi | các artboard khác |
+
+Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trước khi sửa.
+
+## Tiện ích (`src/modules/`)
+<!-- modules:start -->
+| id | Tên | Đợt |
+|---|---|---|
+| `today` | Hôm nay | 1 |
+| `calendar` | Lịch | 1 |
+| `plan` | Kế hoạch | 1 |
+| `notes` | Ghi chú | 1 |
+| `tools` | Mục Tiện ích (bật tắt, cài đặt) | 1 |
+| `vocab` | Từ vựng hôm nay | sau |
+<!-- modules:end -->
+
+Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập thời khóa biểu từ ảnh (đợt 2, đã có khung `ImportReview`), lộ trình học (đợt 3, đã có khung `Roadmap`, `WebRoadmap`), Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.
+
+## Lõi (`src/core/`)
+| Dịch vụ | Lo việc gì |
+|---|---|
+| `auth` | đăng nhập, xin quyền lần đầu |
+| `data` | sự kiện, việc, mốc dùng chung và đồng bộ |
+| `reminders` | lời nhắc, thông báo Android |
+| `capture` | ghi nhanh một câu |
+| `search` | tìm kiếm |
+| `ui` | màu, chữ, thành phần dùng chung |
+
+## Luật cứng
+1. Tiện ích chỉ import từ `src/core/` và thư mục của chính nó.
+2. Bảng riêng của tiện ích mang tiền tố là id của nó. Không ghi vào bảng của tiện ích khác.
+3. Thêm tiện ích chỉ chạm ngoài thư mục của nó ở 3 chỗ: 1 dòng trong `src/modules/registry.ts`, 1 dòng ở bảng trên, file migration mang id của nó.
+4. Đổi phần nào thì sửa luôn `MODULE.md` hoặc `README.md` của phần đó.
+5. Khóa bí mật không nằm trong mã hay repo. AI chỉ gọi qua hàm máy chủ.
+6. Commit mở đầu bằng tên phần, ví dụ `[notes] thêm lọc theo thẻ`.
+
+## Phải xin duyệt trước khi làm
+- Tiện ích mới, hoặc đổi phạm vi một đợt.
+- Sửa lõi (kể cả `CONTRACT.md` và bảng dùng chung), xóa dữ liệu.
+- Thêm dịch vụ tốn phí, phát hành bản mới.
+
+Còn lại (sửa lỗi, đổi chữ, chỉnh giao diện trong một tiện ích) thì làm rồi báo.
+
+## Trước khi báo xong
+- Sửa một tiện ích: `node scripts/check.mjs <id>` và test của tiện ích đó.
+- Sửa lõi: `node scripts/check.mjs` và toàn bộ test.
+- Ghi một dòng "Lịch sử" ở phần đã sửa.
+- Dừng phiên thì ghi đè `docs/ban-giao.md`, tối đa 60 dòng.
+
+## Bản đã duyệt (để tra khi cần, không đọc mỗi phiên)
+- Quyết định: `docs/DECISIONS.md`
+- Báo cáo thiết kế: https://claude.ai/artifact/9sC4iKnQnXGApjZzxDVVSc
+- Khung sườn màn hình: https://claude.ai/artifact/BpzQUUFNn9ZeBpc44MXWpd
