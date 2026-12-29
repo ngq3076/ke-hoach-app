@@ -1,0 +1,728 @@
+# Từ cấp B hay gặp nhất, soạn lại 29/12/2026: nghĩa đang dùng, câu ví dụ trọn vẹn. Cùng định dạng với core.vi.txt.
+god|n=Chúa, thần|Many people believe in God.|Nhiều người tin vào Chúa.
+found|v=thành lập, sáng lập|He founded the company in 2010.|Ông ấy thành lập công ty năm 2010.
+hell|n=địa ngục|The traffic was hell this morning.|Sáng nay đường sá như địa ngục.
+trying|a=mệt mỏi, khó chịu|It has been a trying week.|Đó là một tuần mệt mỏi.
+working|a=đang đi làm; hoạt động được|n=cách hoạt động|Both of my parents are working.|Cả bố và mẹ tôi đều đang đi làm.
+means|n=phương tiện, cách thức|The bus is a cheap means of transport.|Xe buýt là phương tiện đi lại rẻ.
+able|a=có thể, có khả năng|I wasn't able to finish on time.|Tôi đã không thể xong đúng giờ.
+sometimes|r=thỉnh thoảng, đôi khi|I sometimes walk to school.|Thỉnh thoảng tôi đi bộ đến trường.
+sort|n=loại, kiểu|v=sắp xếp, phân loại|What sort of music do you like?|Bạn thích loại nhạc nào?
+hang|v=treo|Hang your coat on the door.|Treo áo khoác của bạn lên cửa nhé.
+master|v=nắm vững, thành thạo|n=chủ; bậc thầy|It takes years to master a language.|Mất nhiều năm để thành thạo một ngôn ngữ.
+bet|v=cá, cược; chắc là|n=vụ cá cược|I bet it will rain tomorrow.|Tôi cá là mai trời mưa.
+absolutely|r=hoàn toàn, tuyệt đối|You are absolutely right.|Bạn hoàn toàn đúng.
+darling|n=anh yêu, em yêu, con yêu|Good night, darling.|Chúc ngủ ngon, em yêu.
+moving|a=cảm động; đang chuyển động|It was a very moving speech.|Đó là một bài phát biểu rất cảm động.
+amazing|a=tuyệt vời, đáng kinh ngạc|The view from here is amazing.|Cảnh nhìn từ đây thật tuyệt.
+weird|a=kỳ lạ, kỳ quặc|I had a weird dream last night.|Đêm qua tôi có một giấc mơ kỳ lạ.
+general|a=chung, tổng quát|n=vị tướng|The general idea is simple.|Ý tưởng chung thì đơn giản.
+suppose|v=cho là, nghĩ là; giả sử|I suppose you are tired.|Tôi đoán là bạn mệt rồi.
+completely|r=hoàn toàn|I completely forgot about it.|Tôi quên béng mất chuyện đó.
+totally|r=hoàn toàn|I totally agree with you.|Tôi hoàn toàn đồng ý với bạn.
+forgive|v=tha thứ|Please forgive me for being late.|Xin tha lỗi vì tôi đến muộn.
+entire|a=toàn bộ|He spent the entire day in bed.|Anh ấy nằm trên giường cả ngày.
+swear|v=thề; chửi thề|I swear I didn't take it.|Tôi thề là tôi không lấy.
+army|n=quân đội|Her brother is in the army.|Anh trai cô ấy ở trong quân đội.
+marriage|n=hôn nhân, cuộc hôn nhân|They have a happy marriage.|Họ có một cuộc hôn nhân hạnh phúc.
+prison|n=nhà tù|He spent two years in prison.|Anh ta ở tù hai năm.
+stick|v=dán; dính; mắc kẹt|n=cái que, cây gậy|Stick the photo on the wall.|Dán bức ảnh lên tường đi.
+proud|a=tự hào|Your parents must be proud of you.|Bố mẹ hẳn rất tự hào về bạn.
+service|n=dịch vụ, sự phục vụ|The food was good but the service was slow.|Đồ ăn ngon nhưng phục vụ chậm.
+soul|n=tâm hồn, linh hồn|Music is good for the soul.|Âm nhạc tốt cho tâm hồn.
+fighting|n=sự đánh nhau, giao tranh|Stop fighting and listen to me.|Đừng đánh nhau nữa, nghe tôi nói này.
+standing|a=đứng; lâu dài|n=vị thế, địa vị|There was standing room only on the bus.|Trên xe buýt chỉ còn chỗ đứng.
+respect|v=tôn trọng, kính trọng|n=sự tôn trọng|We should respect other opinions.|Chúng ta nên tôn trọng ý kiến khác.
+tough|a=khó khăn; cứng rắn; dai|It was a tough exam.|Đó là một bài thi khó.
+drunk|a=say rượu|He was too drunk to drive.|Anh ta say quá không lái xe được.
+honest|a=trung thực, thành thật|To be honest, I don't like it.|Thành thật mà nói, tôi không thích nó.
+dare|v=dám; thách|How dare you say that?|Sao bạn dám nói thế?
+relationship|n=mối quan hệ|She has a good relationship with her boss.|Cô ấy có quan hệ tốt với sếp.
+prove|v=chứng minh|Can you prove that it's true?|Bạn có chứng minh được điều đó là thật không?
+bloody|a=đẫm máu, dính máu|His shirt was bloody.|Áo anh ấy dính máu.
+involved|a=tham gia, có liên quan|Many people were involved in the project.|Nhiều người tham gia dự án.
+evil|a=độc ác, xấu xa|n=cái ác|The evil queen gave her an apple.|Bà hoàng hậu độc ác đưa cho cô ấy quả táo.
+huge|a=khổng lồ, rất lớn|They live in a huge house.|Họ sống trong một ngôi nhà rất lớn.
+holy|a=linh thiêng, thánh|This is a holy place.|Đây là một nơi linh thiêng.
+decision|n=quyết định|It was a difficult decision.|Đó là một quyết định khó khăn.
+laughter|n=tiếng cười|I heard laughter in the next room.|Tôi nghe tiếng cười ở phòng bên.
+grab|v=chộp lấy, túm lấy; ăn vội|He grabbed my arm.|Anh ấy túm lấy tay tôi.
+stuck|a=bị kẹt, mắc kẹt|We were stuck in traffic for an hour.|Chúng tôi bị kẹt xe một tiếng.
+immediately|r=ngay lập tức|Call me immediately.|Gọi cho tôi ngay lập tức.
+victim|n=nạn nhân|The victims were taken to hospital.|Các nạn nhân được đưa đến bệnh viện.
+arrest|v=bắt giữ|n=vụ bắt giữ|The police arrested two men.|Cảnh sát bắt giữ hai người đàn ông.
+rid|v=giải thoát, loại bỏ|I want to get rid of these old clothes.|Tôi muốn bỏ hết đống quần áo cũ này.
+grand|a=lớn, tráng lệ|They stayed at a grand hotel.|Họ ở một khách sạn tráng lệ.
+mate|n=bạn, bạn bè|He went out with his mates.|Anh ấy đi chơi với bạn bè.
+press|v=ấn, nhấn|n=báo chí|Press the button to start.|Nhấn nút để bắt đầu.
+mission|n=nhiệm vụ, sứ mệnh|Their mission is to help the poor.|Sứ mệnh của họ là giúp người nghèo.
+heaven|n=thiên đường|This beach is heaven.|Bãi biển này đúng là thiên đường.
+race|n=cuộc đua; chủng tộc|v=chạy đua|She won the race.|Cô ấy thắng cuộc đua.
+risk|n=rủi ro, nguy cơ|v=liều, mạo hiểm|There is a risk of rain.|Có nguy cơ mưa.
+otherwise|r=nếu không thì; khác đi|Hurry up, otherwise we'll be late.|Nhanh lên, nếu không mình trễ mất.
+awesome|a=tuyệt vời, quá đỉnh|The concert was awesome.|Buổi hòa nhạc quá đỉnh.
+innocent|a=vô tội; ngây thơ|The judge said he was innocent.|Thẩm phán nói anh ấy vô tội.
+enemy|n=kẻ thù|They used to be enemies.|Họ từng là kẻ thù của nhau.
+battle|n=trận chiến|Many soldiers died in the battle.|Nhiều người lính hy sinh trong trận chiến.
+duty|n=nghĩa vụ, bổn phận; ca trực|It's my duty to help.|Giúp đỡ là bổn phận của tôi.
+bunch|n=bó, chùm; nhóm|He gave her a bunch of flowers.|Anh ấy tặng cô ấy một bó hoa.
+witness|n=nhân chứng|v=chứng kiến|The police spoke to a witness.|Cảnh sát nói chuyện với một nhân chứng.
+energy|n=năng lượng; sức lực|I don't have the energy to go out.|Tôi không còn sức để ra ngoài.
+pregnant|a=mang thai|She is five months pregnant.|Cô ấy mang thai năm tháng.
+waste|v=lãng phí|n=sự lãng phí; rác thải|Don't waste your time.|Đừng lãng phí thời gian.
+throat|n=cổ họng|I have a sore throat.|Tôi bị đau họng.
+applause|n=tiếng vỗ tay|The audience burst into applause.|Khán giả vỗ tay rào rào.
+weapon|n=vũ khí|The police found a weapon.|Cảnh sát tìm thấy một vũ khí.
+treat|v=đối xử; điều trị; đãi|n=món quà, sự chiêu đãi|He treats everyone fairly.|Anh ấy đối xử công bằng với mọi người.
+spirit|n=tinh thần; linh hồn|I like your team spirit.|Tôi thích tinh thần đồng đội của bạn.
+bomb|n=bom|v=đánh bom|The bomb didn't explode.|Quả bom không nổ.
+van|n=xe tải nhỏ, xe van|They moved house with a van.|Họ chuyển nhà bằng xe van.
+ridiculous|a=lố bịch, vô lý|That's a ridiculous price.|Cái giá đó thật vô lý.
+shooting|n=vụ nổ súng; việc quay phim|Two people were hurt in the shooting.|Hai người bị thương trong vụ nổ súng.
+shame|n=sự xấu hổ; điều đáng tiếc|What a shame you can't come!|Tiếc quá, bạn không đến được!
+deserve|v=xứng đáng|You deserve a holiday.|Bạn xứng đáng được nghỉ ngơi.
+lay|v=đặt xuống; đẻ (trứng)|She laid the baby on the bed.|Cô ấy đặt em bé xuống giường.
+willing|a=sẵn lòng|I'm willing to help you.|Tôi sẵn lòng giúp bạn.
+skin|n=da; vỏ|She has sensitive skin.|Cô ấy có làn da nhạy cảm.
+faith|n=niềm tin; đức tin|I have faith in you.|Tôi có niềm tin ở bạn.
+justice|n=công lý, sự công bằng|The family wants justice.|Gia đình muốn có công lý.
+commander|n=chỉ huy|The commander gave the order.|Chỉ huy ra lệnh.
+main|a=chính, chủ yếu|What's the main reason?|Lý do chính là gì?
+devil|n=quỷ dữ|He dressed up as a devil.|Anh ấy hóa trang thành quỷ.
+fellow|n=anh chàng|a=cùng cảnh, đồng (nghiệp, môn)|My fellow students are friendly.|Các bạn cùng học với tôi rất thân thiện.
+blind|a=mù|n=rèm cửa|He has been blind since birth.|Ông ấy bị mù từ khi sinh ra.
+hanging|a=đang treo|There is a lamp hanging over the table.|Có một cái đèn treo phía trên bàn.
+trial|n=phiên tòa; sự thử nghiệm|The trial lasted three weeks.|Phiên tòa kéo dài ba tuần.
+somehow|r=bằng cách nào đó|We'll get there somehow.|Bằng cách nào đó mình sẽ đến được.
+hearing|n=thính giác; phiên điều trần|My grandfather's hearing is poor.|Thính giác của ông tôi kém.
+career|n=sự nghiệp|She wants a career in design.|Cô ấy muốn theo nghề thiết kế.
+minister|n=bộ trưởng|The minister visited our school.|Bộ trưởng đến thăm trường chúng tôi.
+operation|n=ca phẫu thuật; sự vận hành|She had an operation on her knee.|Cô ấy phẫu thuật đầu gối.
+monster|n=quái vật|There's no monster under the bed.|Không có quái vật nào dưới gầm giường.
+loud|a=to, ồn ào|r=to (nói)|The music is too loud.|Nhạc to quá.
+horrible|a=kinh khủng, tồi tệ|The weather was horrible.|Thời tiết thật kinh khủng.
+planning|n=việc lên kế hoạch|A good trip needs careful planning.|Một chuyến đi tốt cần lên kế hoạch kỹ.
+nonsense|n=điều vô lý, chuyện nhảm|Don't talk nonsense.|Đừng nói nhảm.
+united|a=đoàn kết, thống nhất|The family stayed united.|Gia đình vẫn đoàn kết.
+incredible|a=khó tin; tuyệt vời|She told me an incredible story.|Cô ấy kể tôi nghe một câu chuyện khó tin.
+criminal|n=tội phạm|a=thuộc về tội phạm|The criminal was caught at the airport.|Tên tội phạm bị bắt ở sân bay.
+honestly|r=thành thật mà nói|Honestly, I don't know.|Thật lòng là tôi không biết.
+fake|a=giả|v=làm giả, giả vờ|n=đồ giả|He bought a fake watch.|Anh ấy mua phải đồng hồ giả.
+concerned|a=lo lắng; có liên quan|I'm concerned about your health.|Tôi lo cho sức khỏe của bạn.
+nowhere|r=không nơi nào|There's nowhere to sit.|Không có chỗ nào để ngồi.
+turning|n=chỗ rẽ|Take the second turning on the left.|Rẽ trái ở ngã rẽ thứ hai.
+recognize|v=nhận ra; công nhận|I didn't recognize you with short hair.|Bạn cắt tóc ngắn tôi không nhận ra.
+jealous|a=ghen tị|He's jealous of his brother.|Anh ấy ghen tị với anh trai.
+finding|n=phát hiện, kết quả nghiên cứu|The findings were surprising.|Các kết quả nghiên cứu gây bất ngờ.
+universe|n=vũ trụ|How old is the universe?|Vũ trụ bao nhiêu tuổi?
+aware|a=biết, nhận thức được|Are you aware of the problem?|Bạn có biết vấn đề này không?
+surely|r=chắc chắn, hẳn là|Surely you remember him?|Hẳn là bạn nhớ anh ấy chứ?
+lift|v=nâng lên, nhấc lên|n=thang máy; chuyến đi nhờ|Can you help me lift this box?|Bạn giúp tôi nhấc cái hộp này được không?
+command|n=mệnh lệnh, câu lệnh; sự thông thạo|v=ra lệnh, chỉ huy|Type the command and press Enter.|Gõ câu lệnh rồi nhấn Enter.
+proof|n=bằng chứng|Do you have any proof?|Bạn có bằng chứng gì không?
+afford|v=đủ tiền, có khả năng chi trả|I can't afford a new laptop.|Tôi không đủ tiền mua laptop mới.
+total|a=tổng cộng; hoàn toàn|n=tổng số|The total cost is 50 dollars.|Tổng chi phí là 50 đô la.
+dumb|a=ngốc nghếch|That was a dumb question.|Đó là một câu hỏi ngốc.
+opening|n=lễ khai trương; chỗ trống, cơ hội việc làm|a=mở đầu|The opening of the shop is on Monday.|Cửa hàng khai trương vào thứ Hai.
+bullet|n=viên đạn|The bullet missed him.|Viên đạn không trúng anh ấy.
+lately|r=dạo này, gần đây|Have you seen her lately?|Dạo này bạn có gặp cô ấy không?
+season|n=mùa; mùa giải; phần phim|v=nêm gia vị|Autumn is my favourite season.|Mùa thu là mùa tôi thích nhất.
+distance|n=khoảng cách|The school is within walking distance.|Trường ở gần, đi bộ được.
+responsibility|n=trách nhiệm|It's your responsibility to lock the door.|Khóa cửa là trách nhiệm của bạn.
+process|n=quá trình, quy trình|v=xử lý|Learning a language is a long process.|Học ngôn ngữ là một quá trình dài.
+sword|n=thanh kiếm|The knight carried a sword.|Hiệp sĩ mang theo một thanh kiếm.
+tiny|a=bé xíu, tí hon|The baby has tiny hands.|Em bé có đôi tay bé xíu.
+property|n=tài sản; bất động sản; đặc tính|This is private property.|Đây là tài sản tư nhân.
+settle|v=giải quyết; định cư; ổn định|They settled in Canada.|Họ định cư ở Canada.
+gang|n=băng nhóm|He joined a gang at sixteen.|Anh ta vào băng nhóm năm mười sáu tuổi.
+surgery|n=phẫu thuật|She needs heart surgery.|Bà ấy cần phẫu thuật tim.
+gentleman|n=quý ông, người đàn ông lịch thiệp|He is a real gentleman.|Anh ấy là một quý ông thực thụ.
+fate|n=số phận|They believe fate brought them together.|Họ tin số phận đưa họ đến với nhau.
+expected|a=được mong đợi, dự kiến|The expected time of arrival is 9 p.m.|Giờ đến dự kiến là 9 giờ tối.
+finger|n=ngón tay|I cut my finger.|Tôi bị đứt tay.
+access|n=quyền truy cập, quyền sử dụng; lối vào|v=truy cập|Students have free access to the library.|Sinh viên được vào thư viện miễn phí.
+insane|a=điên rồ|That's an insane idea.|Đó là một ý tưởng điên rồ.
+community|n=cộng đồng|She is active in the local community.|Cô ấy tích cực trong cộng đồng địa phương.
+signal|n=tín hiệu, dấu hiệu|v=ra hiệu|There's no phone signal here.|Ở đây không có sóng điện thoại.
+spare|a=dự phòng, rảnh|v=dành ra, chia sẻ|Do you have a spare pen?|Bạn có cái bút nào dư không?
+naked|a=trần truồng, trần|You can see it with the naked eye.|Bạn có thể nhìn thấy nó bằng mắt thường.
+damage|n=thiệt hại, hư hại|v=làm hỏng|The storm caused serious damage.|Cơn bão gây thiệt hại nặng.
+amount|n=số lượng, lượng|v=lên tới|He drinks a large amount of coffee.|Anh ấy uống một lượng lớn cà phê.
+safety|n=sự an toàn|Safety comes first.|An toàn là trên hết.
+divorce|n=sự ly hôn|v=ly hôn|They got a divorce last year.|Họ ly hôn năm ngoái.
+funeral|n=đám tang|Hundreds of people came to the funeral.|Hàng trăm người đến dự đám tang.
+reality|n=thực tế, hiện thực|In reality, it's not that easy.|Trên thực tế, không dễ vậy đâu.
+theory|n=lý thuyết, học thuyết|It works in theory, but not in practice.|Lý thuyết thì đúng, thực tế thì không.
+personally|r=theo ý cá nhân; đích thân|Personally, I prefer tea.|Cá nhân tôi thích trà hơn.
+artist|n=nghệ sĩ, họa sĩ|The artist sold his first painting.|Họa sĩ bán được bức tranh đầu tiên.
+barely|r=vừa đủ, hầu như không|I could barely hear her.|Tôi hầu như không nghe thấy cô ấy.
+growing|a=đang tăng, đang phát triển|There is a growing demand for programmers.|Nhu cầu lập trình viên đang tăng.
+loss|n=sự mất mát; khoản lỗ|I'm sorry for your loss.|Xin chia buồn cùng bạn.
+revenge|n=sự trả thù|He wanted revenge.|Anh ta muốn trả thù.
+connection|n=mối liên hệ; kết nối|The internet connection is slow.|Kết nối mạng bị chậm.
+rough|a=thô ráp; ước chừng; vất vả|This is just a rough plan.|Đây chỉ là kế hoạch sơ bộ.
+obvious|a=rõ ràng, hiển nhiên|The answer is obvious.|Câu trả lời quá rõ ràng.
+genius|n=thiên tài|You don't need to be a genius.|Bạn không cần phải là thiên tài.
+tongue|n=lưỡi; tiếng nói|I bit my tongue.|Tôi cắn phải lưỡi.
+cancer|n=bệnh ung thư|Smoking can cause cancer.|Hút thuốc có thể gây ung thư.
+ocean|n=đại dương|Plastic is polluting the ocean.|Nhựa đang làm ô nhiễm đại dương.
+bless|v=ban phước, phù hộ|God bless you.|Chúa phù hộ bạn.
+warning|n=lời cảnh báo|There was no warning before the flood.|Không có cảnh báo nào trước trận lũ.
+crash|n=vụ va chạm, vụ rơi|v=đâm, rơi; bị sập (máy tính)|My computer crashed again.|Máy tính của tôi lại bị sập.
+lower|v=hạ xuống, giảm|a=thấp hơn, phía dưới|Could you lower your voice?|Bạn nói nhỏ lại được không?
+complicated|a=phức tạp|The rules are too complicated.|Các quy tắc quá phức tạp.
+burning|a=đang cháy; cấp bách|Firefighters ran into the burning house.|Lính cứu hỏa lao vào ngôi nhà đang cháy.
+giant|a=khổng lồ|n=người khổng lồ; công ty lớn|We saw a giant tree.|Chúng tôi thấy một cái cây khổng lồ.
+scare|v=làm sợ, dọa|n=nỗi sợ|You scared me!|Bạn làm tôi sợ!
+suck|v=mút, hút; rất tệ (thân mật)|The baby is sucking his thumb.|Em bé đang mút ngón tay.
+particular|a=cụ thể, đặc biệt|Is there a particular reason?|Có lý do cụ thể nào không?
+horn|n=còi xe; sừng|Stop blowing your horn.|Đừng bấm còi nữa.
+ashamed|a=xấu hổ|You should be ashamed of yourself.|Bạn nên thấy xấu hổ.
+assume|v=cho rằng, mặc định là; đảm nhận|I assumed you were busy.|Tôi cứ tưởng bạn bận.
+rise|v=tăng lên; mọc (mặt trời)|n=sự tăng|Prices are rising again.|Giá cả lại đang tăng.
+fixed|a=cố định|We work fixed hours.|Chúng tôi làm việc theo giờ cố định.
+positive|a=tích cực; chắc chắn; dương tính|Try to stay positive.|Hãy cố giữ tinh thần tích cực.
+location|n=vị trí, địa điểm|The hotel is in a great location.|Khách sạn ở vị trí rất đẹp.
+useless|a=vô dụng, vô ích|This map is useless.|Tấm bản đồ này vô dụng.
+grant|n=khoản trợ cấp, tài trợ|v=cho, cấp|She got a grant to study abroad.|Cô ấy được trợ cấp để đi du học.
+saving|n=khoản tiết kiệm|He lost all his savings.|Anh ấy mất hết tiền tiết kiệm.
+deliver|v=giao hàng; phát biểu|They deliver within two days.|Họ giao hàng trong vòng hai ngày.
+switch|v=chuyển, đổi|n=công tắc|Can we switch seats?|Mình đổi chỗ được không?
+grave|n=ngôi mộ|a=nghiêm trọng|She put flowers on his grave.|Cô ấy đặt hoa lên mộ ông.
+chase|v=đuổi theo|n=cuộc rượt đuổi|The dog chased the cat.|Con chó đuổi theo con mèo.
+odd|a=kỳ lạ; lẻ (số)|That's odd. The door is open.|Lạ thật. Cửa đang mở.
+suffer|v=chịu đựng, khổ sở; mắc (bệnh)|She suffers from headaches.|Cô ấy bị chứng đau đầu.
+mercy|n=lòng thương xót, sự khoan dung|He asked for mercy.|Anh ta xin được tha thứ.
+bang|n=tiếng nổ, tiếng động lớn|v=đập mạnh|The door shut with a bang.|Cánh cửa đóng sầm lại.
+poison|n=chất độc|v=đầu độc|The bottle contains poison.|Cái chai chứa chất độc.
+wound|n=vết thương|v=làm bị thương|The wound is healing well.|Vết thương đang lành tốt.
+courage|n=lòng can đảm|It takes courage to say no.|Cần can đảm để nói không.
+hunt|v=săn; lùng sục|n=cuộc săn tìm|Lions hunt at night.|Sư tử săn mồi vào ban đêm.
+council|n=hội đồng|The city council will vote tomorrow.|Hội đồng thành phố sẽ bỏ phiếu ngày mai.
+crack|n=vết nứt|v=làm nứt, nứt|There's a crack in the screen.|Màn hình có một vết nứt.
+threat|n=mối đe dọa; lời đe dọa|Climate change is a serious threat.|Biến đổi khí hậu là mối đe dọa nghiêm trọng.
+victory|n=chiến thắng|The team celebrated their victory.|Đội ăn mừng chiến thắng.
+neighborhood|n=khu phố, khu dân cư|We live in a quiet neighborhood.|Chúng tôi sống ở một khu phố yên tĩnh.
+pure|a=nguyên chất, tinh khiết|The ring is pure gold.|Chiếc nhẫn làm bằng vàng nguyên chất.
+aside|r=sang một bên|He put the book aside.|Anh ấy để cuốn sách sang một bên.
+dawn|n=bình minh, rạng đông|We left at dawn.|Chúng tôi đi lúc rạng đông.
+violence|n=bạo lực|Violence is never the answer.|Bạo lực không bao giờ là cách giải quyết.
+firm|n=công ty, hãng|a=chắc chắn, cứng rắn|She works for a law firm.|Cô ấy làm ở một công ty luật.
+prime|a=chính, hàng đầu|Safety is our prime concern.|An toàn là mối quan tâm hàng đầu của chúng tôi.
+available|a=có sẵn; rảnh|Are you available on Friday?|Thứ Sáu bạn có rảnh không?
+central|a=trung tâm, chính|The hotel is in central London.|Khách sạn ở trung tâm London.
+union|n=công đoàn; liên minh|The workers joined a union.|Công nhân gia nhập công đoàn.
+studio|n=phòng thu, trường quay; căn hộ một phòng|They recorded the song in a studio.|Họ thu âm bài hát trong phòng thu.
+iron|n=sắt; bàn là|v=là, ủi|I need to iron my shirt.|Tôi cần ủi áo sơ mi.
+desire|n=mong muốn, khao khát|v=mong muốn|He has a strong desire to learn.|Anh ấy khao khát học hỏi.
+miracle|n=phép màu|It's a miracle that he survived.|Anh ấy sống sót đúng là phép màu.
+protection|n=sự bảo vệ|Wear a hat for protection from the sun.|Đội mũ để tránh nắng.
+treatment|n=sự điều trị; cách đối xử|The treatment lasted six months.|Việc điều trị kéo dài sáu tháng.
+rescue|v=giải cứu|n=cuộc giải cứu|They rescued a dog from the river.|Họ cứu một con chó khỏi dòng sông.
+capable|a=có khả năng, có năng lực|She is capable of doing better.|Cô ấy có khả năng làm tốt hơn.
+governor|n=thống đốc|The governor signed the law.|Thống đốc ký ban hành luật.
+literally|r=theo đúng nghĩa đen, thật sự|It literally took five minutes.|Thật sự chỉ mất có năm phút.
+remove|v=loại bỏ, xóa, tháo ra|Please remove your shoes.|Vui lòng cởi giày.
+vehicle|n=xe cộ, phương tiện|No vehicles are allowed here.|Không xe nào được vào đây.
+curious|a=tò mò|Children are naturally curious.|Trẻ con vốn tò mò.
+edge|n=mép, rìa; lợi thế|Don't sit on the edge of the table.|Đừng ngồi ở mép bàn.
+former|a=trước đây, cũ|n=cái trước, người trước|She is a former teacher.|Cô ấy từng là giáo viên.
+sue|v=kiện|He sued the company.|Anh ấy kiện công ty.
+remains|n=phần còn lại; tàn tích|They found the remains of an old temple.|Họ tìm thấy tàn tích một ngôi đền cổ.
+decent|a=tử tế, tươm tất|I need a decent night's sleep.|Tôi cần một đêm ngủ cho ra ngủ.
+penny|n=đồng xu, xu|It didn't cost me a penny.|Tôi chẳng tốn xu nào.
+desperate|a=tuyệt vọng; rất cần|He was desperate for a job.|Anh ấy cần việc đến tuyệt vọng.
+dramatic|a=đột ngột, đáng kể; kịch tính|There was a dramatic rise in prices.|Giá tăng đột ngột.
+refuse|v=từ chối|She refused to answer.|Cô ấy từ chối trả lời.
+theme|n=chủ đề|The theme of the party is the 1980s.|Chủ đề bữa tiệc là thập niên 1980.
+properly|r=đúng cách, tử tế|The door doesn't close properly.|Cửa đóng không khít.
+directly|r=trực tiếp, thẳng|Speak directly to the manager.|Nói trực tiếp với quản lý.
+surface|n=bề mặt|v=nổi lên, lộ ra|Clean the surface with a wet cloth.|Lau bề mặt bằng khăn ướt.
+cast|n=dàn diễn viên; bó bột|v=ném, quăng; chọn vai|The film has a great cast.|Bộ phim có dàn diễn viên tuyệt vời.
+silent|a=im lặng|The room fell silent.|Căn phòng chợt im lặng.
+punch|v=đấm|n=cú đấm|He punched the wall.|Anh ta đấm vào tường.
+convinced|a=tin chắc|I'm convinced that he's lying.|Tôi tin chắc là anh ta nói dối.
+warn|v=cảnh báo|I warned you not to touch it.|Tôi đã cảnh báo bạn đừng chạm vào.
+presence|n=sự có mặt|I didn't notice her presence.|Tôi không để ý cô ấy có mặt.
+precious|a=quý giá|Time is precious.|Thời gian rất quý.
+convince|v=thuyết phục|He convinced me to stay.|Anh ấy thuyết phục tôi ở lại.
+beast|n=con thú|The beast ran into the forest.|Con thú chạy vào rừng.
+drag|v=kéo, lôi|Drag the file to this folder.|Kéo tệp vào thư mục này.
+ordinary|a=bình thường, thông thường|It was just an ordinary day.|Đó chỉ là một ngày bình thường.
+shift|n=ca làm; sự thay đổi|v=dịch chuyển, thay đổi|I'm on the night shift this week.|Tuần này tôi làm ca đêm.
+exact|a=chính xác|What are his exact words?|Chính xác thì anh ấy nói gì?
+score|n=điểm số, tỷ số|v=ghi bàn, ghi điểm|The final score was 2-1.|Tỷ số chung cuộc là 2-1.
+series|n=loạt, chuỗi; phim nhiều tập|I'm watching a new series.|Tôi đang xem một bộ phim nhiều tập mới.
+darkness|n=bóng tối|He disappeared into the darkness.|Anh ấy biến mất trong bóng tối.
+destiny|n=định mệnh, số phận|You make your own destiny.|Bạn tự tạo ra số phận của mình.
+cure|n=cách chữa, thuốc chữa|v=chữa khỏi|There is no cure for this disease.|Bệnh này chưa có cách chữa.
+rare|a=hiếm; tái (thịt)|This is a rare bird.|Đây là loài chim hiếm.
+explosion|n=vụ nổ|The explosion was heard miles away.|Vụ nổ nghe được từ cách nhiều dặm.
+sacrifice|n=sự hy sinh|v=hy sinh|Parents make many sacrifices.|Cha mẹ hy sinh rất nhiều.
+prisoner|n=tù nhân|Two prisoners escaped.|Hai tù nhân trốn thoát.
+pie|n=bánh nướng có nhân|I'd like some apple pie.|Cho tôi một ít bánh táo.
+pot|n=cái nồi, ấm; chậu|Put the pot on the stove.|Đặt cái nồi lên bếp.
+parking|n=việc đỗ xe, chỗ đỗ xe|Parking is difficult downtown.|Đỗ xe trong trung tâm rất khó.
+ambulance|n=xe cứu thương|Call an ambulance!|Gọi xe cứu thương đi!
+progress|n=sự tiến bộ, tiến độ|v=tiến triển|You are making good progress.|Bạn đang tiến bộ tốt.
+county|n=hạt, quận (Anh, Mỹ)|They live in the next county.|Họ sống ở hạt bên cạnh.
+campaign|n=chiến dịch|v=vận động|The campaign starts next month.|Chiến dịch bắt đầu tháng sau.
+vision|n=thị lực; tầm nhìn|The company has a clear vision.|Công ty có tầm nhìn rõ ràng.
+equipment|n=thiết bị, dụng cụ|The gym has new equipment.|Phòng tập có thiết bị mới.
+mass|n=khối lượng; số đông|a=hàng loạt, đại chúng|Mass production lowers the cost.|Sản xuất hàng loạt làm giảm chi phí.
+route|n=tuyến đường, lộ trình|What's the best route to the airport?|Đường nào ra sân bay là tốt nhất?
+defend|v=bảo vệ, bênh vực|She defended her friend.|Cô ấy bênh vực bạn mình.
+trace|n=dấu vết|v=lần theo, truy tìm|He disappeared without a trace.|Anh ấy biến mất không dấu vết.
+nasty|a=khó chịu, xấu tính, tệ|That's a nasty cut.|Vết cắt đó trông ghê đấy.
+dump|v=đổ, vứt; bỏ (người yêu)|n=bãi rác|Don't dump rubbish here.|Đừng đổ rác ở đây.
+incident|n=sự việc, sự cố|The incident happened at night.|Sự việc xảy ra vào ban đêm.
+leading|a=hàng đầu; chính|She is a leading expert.|Cô ấy là chuyên gia hàng đầu.
+friendly|a=thân thiện|The staff are very friendly.|Nhân viên rất thân thiện.
+engaged|a=đã đính hôn; bận (máy)|They got engaged last week.|Họ đính hôn tuần trước.
+charming|a=duyên dáng, quyến rũ|He is a charming man.|Anh ấy là người có duyên.
+anger|n=sự tức giận|v=làm tức giận|He couldn't hide his anger.|Anh ấy không giấu được cơn giận.
+learning|n=việc học|Learning takes time.|Việc học cần có thời gian.
+sharp|a=sắc, nhọn; đột ngột|r=đúng (giờ)|Be careful, the knife is sharp.|Cẩn thận, dao sắc đấy.
+squad|n=đội, nhóm|He was chosen for the squad.|Anh ấy được chọn vào đội.
+sometime|r=một lúc nào đó|Let's meet sometime next week.|Tuần sau lúc nào đó mình gặp nhau nhé.
+understanding|n=sự hiểu biết, thông cảm|a=biết thông cảm|Thank you for being so understanding.|Cảm ơn bạn đã thông cảm.
+gorgeous|a=tuyệt đẹp, lộng lẫy|You look gorgeous tonight.|Tối nay trông bạn tuyệt đẹp.
+passion|n=niềm đam mê|Cooking is her passion.|Nấu ăn là đam mê của cô ấy.
+empire|n=đế chế|The empire lasted 400 years.|Đế chế tồn tại 400 năm.
+hire|v=thuê, tuyển dụng|We need to hire two people.|Chúng tôi cần tuyển hai người.
+estate|n=bất động sản, khu đất|He works in real estate.|Anh ấy làm bất động sản.
+device|n=thiết bị|Turn off all electronic devices.|Tắt hết các thiết bị điện tử.
+movement|n=sự chuyển động; phong trào|She joined the green movement.|Cô ấy tham gia phong trào xanh.
+thunder|n=sấm|I heard thunder in the distance.|Tôi nghe tiếng sấm ở xa.
+object|n=đồ vật; mục tiêu|v=phản đối|What is that strange object?|Đồ vật lạ kia là gì?
+politics|n=chính trị|I'm not interested in politics.|Tôi không quan tâm chính trị.
+trash|n=rác|Take out the trash, please.|Mang rác ra ngoài giúp nhé.
+prize|n=giải thưởng|She won first prize.|Cô ấy giành giải nhất.
+previously|r=trước đây|He previously worked in a bank.|Trước đây anh ấy làm ở ngân hàng.
+debt|n=nợ|It took years to pay off the debt.|Mất nhiều năm mới trả hết nợ.
+wire|n=dây điện, dây kim loại|Don't touch that wire.|Đừng chạm vào dây điện đó.
+approach|n=cách tiếp cận|v=đến gần, tiếp cận|We need a new approach.|Chúng ta cần cách tiếp cận mới.
+stock|n=hàng tồn kho; cổ phiếu|v=trữ, có bán|This size is out of stock.|Cỡ này hết hàng rồi.
+tail|n=cái đuôi|The dog is wagging its tail.|Con chó đang vẫy đuôi.
+authority|n=quyền hạn; nhà chức trách|You don't have the authority to do that.|Bạn không có quyền làm việc đó.
+current|a=hiện tại|n=dòng chảy, dòng điện|What's your current address?|Địa chỉ hiện tại của bạn là gì?
+failure|n=sự thất bại; sự hỏng hóc|Failure is part of learning.|Thất bại là một phần của việc học.
+glory|n=vinh quang|He dreamed of glory.|Anh ấy mơ về vinh quang.
+reputation|n=danh tiếng|The school has a good reputation.|Trường có danh tiếng tốt.
+confidence|n=sự tự tin; lòng tin|Speaking practice builds confidence.|Luyện nói giúp tự tin hơn.
+beloved|a=yêu quý|She lost her beloved dog.|Cô ấy mất chú chó yêu quý.
+actual|a=thực tế, thật sự|The actual cost was higher.|Chi phí thực tế cao hơn.
+mental|a=thuộc về tinh thần|Mental health is important.|Sức khỏe tinh thần rất quan trọng.
+flesh|n=thịt (người, động vật); cùi (quả)|The knife cut into his flesh.|Con dao cứa vào da thịt anh ấy.
+secure|a=an toàn, chắc chắn|v=bảo đảm, giành được|Choose a secure password.|Hãy chọn mật khẩu an toàn.
+highly|r=rất, hết sức|I highly recommend this book.|Tôi rất khuyên đọc cuốn này.
+federal|a=liên bang|It's a federal law.|Đó là luật liên bang.
+emotional|a=thuộc cảm xúc; dễ xúc động|It was an emotional moment.|Đó là một khoảnh khắc xúc động.
+setting|n=bối cảnh; cài đặt|Check the settings on your phone.|Kiểm tra phần cài đặt trên điện thoại.
+reward|n=phần thưởng|v=thưởng|There is a reward for finding the cat.|Ai tìm được mèo sẽ có thưởng.
+commit|v=phạm (tội); cam kết|He committed a crime.|Anh ta đã phạm tội.
+entirely|r=hoàn toàn|It's not entirely his fault.|Không hoàn toàn là lỗi của anh ấy.
+extraordinary|a=phi thường, khác thường|She has an extraordinary memory.|Cô ấy có trí nhớ phi thường.
+slip|v=trượt chân|n=sơ suất nhỏ; mảnh giấy|He slipped on the ice.|Anh ấy trượt chân trên băng.
+alert|a=tỉnh táo, cảnh giác|n=cảnh báo|v=báo động|Stay alert when you drive.|Hãy tỉnh táo khi lái xe.
+agreement|n=thỏa thuận; sự đồng ý|They signed an agreement.|Họ ký một thỏa thuận.
+solid|a=rắn, chắc chắn|n=chất rắn|The table is made of solid wood.|Cái bàn làm bằng gỗ đặc.
+intend|v=dự định|I intend to study abroad.|Tôi dự định đi du học.
+district|n=quận, khu vực|I live in a small district.|Tôi sống ở một quận nhỏ.
+ignore|v=phớt lờ, bỏ qua|He ignored my message.|Anh ấy lờ tin nhắn của tôi.
+naturally|r=tự nhiên; dĩ nhiên|Naturally, she was upset.|Dĩ nhiên là cô ấy buồn.
+abandoned|a=bị bỏ hoang, bị bỏ rơi|They found an abandoned car.|Họ tìm thấy một chiếc xe bị bỏ lại.
+guarantee|v=bảo đảm|n=sự bảo hành, bảo đảm|I can't guarantee success.|Tôi không thể bảo đảm thành công.
+policy|n=chính sách|What's your refund policy?|Chính sách hoàn tiền của bạn thế nào?
+bow|v=cúi chào|n=cây cung; cái nơ|The actors bowed to the audience.|Các diễn viên cúi chào khán giả.
+disaster|n=thảm họa|The trip was a disaster.|Chuyến đi là một thảm họa.
+revolution|n=cuộc cách mạng|The internet started a revolution.|Internet khởi đầu một cuộc cách mạng.
+coincidence|n=sự trùng hợp|What a coincidence!|Thật trùng hợp!
+terrific|a=tuyệt vời|You did a terrific job.|Bạn làm tốt tuyệt vời.
+identity|n=danh tính, bản sắc|He refused to reveal his identity.|Anh ta không chịu tiết lộ danh tính.
+impressive|a=ấn tượng|Her English is impressive.|Tiếng Anh của cô ấy thật ấn tượng.
+potential|n=tiềm năng|a=tiềm năng, có thể xảy ra|She has a lot of potential.|Cô ấy có nhiều tiềm năng.
+dozen|n=tá, mười hai|I bought a dozen eggs.|Tôi mua một tá trứng.
+delivery|n=việc giao hàng|Delivery is free this week.|Tuần này giao hàng miễn phí.
+advance|n=sự tiến bộ; tiền ứng trước|v=tiến lên|a=trước|Please book in advance.|Vui lòng đặt trước.
+teaching|n=việc dạy học|She went into teaching.|Cô ấy theo nghề dạy học.
+swing|v=đung đưa|n=cái xích đu|The children are playing on the swings.|Lũ trẻ đang chơi xích đu.
+dirt|n=bụi bẩn, đất|There's dirt on your shoes.|Giày bạn dính đất kìa.
+whistle|v=huýt sáo|n=cái còi, tiếng còi|He whistled a tune.|Anh ấy huýt sáo một giai điệu.
+deny|v=phủ nhận; từ chối|She denied stealing the money.|Cô ấy phủ nhận việc lấy tiền.
+urgent|a=khẩn cấp, gấp|It's urgent. Call me back.|Chuyện gấp. Gọi lại cho tôi nhé.
+assure|v=cam đoan, trấn an|I assure you it's safe.|Tôi cam đoan với bạn là an toàn.
+unique|a=độc nhất, độc đáo|Everyone's fingerprints are unique.|Dấu vân tay mỗi người là duy nhất.
+cruel|a=độc ác, tàn nhẫn|Don't be cruel to animals.|Đừng tàn nhẫn với động vật.
+mask|n=mặt nạ, khẩu trang|Please wear a mask.|Vui lòng đeo khẩu trang.
+behave|v=cư xử|He behaved badly at the party.|Anh ta cư xử tệ ở bữa tiệc.
+massive|a=to lớn, đồ sộ|They have a massive garden.|Họ có một khu vườn rất lớn.
+species|n=loài|This species is in danger.|Loài này đang gặp nguy.
+struggle|v=chật vật, vật lộn|n=sự đấu tranh, khó khăn|He struggles with maths.|Anh ấy chật vật với môn toán.
+channel|n=kênh|Subscribe to our channel.|Hãy đăng ký kênh của chúng tôi.
+bound|a=chắc chắn sẽ; bị ràng buộc|You're bound to make mistakes.|Bạn chắc chắn sẽ mắc lỗi thôi.
+navy|n=hải quân|He served in the navy.|Ông ấy từng phục vụ trong hải quân.
+transfer|v=chuyển|n=sự chuyển|I'll transfer the money today.|Hôm nay tôi sẽ chuyển tiền.
+supply|n=nguồn cung cấp|v=cung cấp|The water supply was cut off.|Nguồn nước bị cắt.
+sensitive|a=nhạy cảm|This is a sensitive topic.|Đây là một chủ đề nhạy cảm.
+hopefully|r=hy vọng là|Hopefully, it won't rain.|Hy vọng là trời không mưa.
+confess|v=thú nhận|He confessed to the crime.|Anh ta thú nhận tội.
+demand|n=nhu cầu; yêu cầu|v=đòi hỏi, yêu cầu|There is high demand for nurses.|Nhu cầu y tá đang cao.
+suspicious|a=nghi ngờ, đáng ngờ|I saw a suspicious man outside.|Tôi thấy một người đàn ông khả nghi ở ngoài.
+steady|a=đều đặn, ổn định|He has a steady job.|Anh ấy có việc làm ổn định.
+particularly|r=đặc biệt là|I'm not particularly hungry.|Tôi không đói lắm.
+joint|a=chung|n=khớp (xương)|They opened a joint account.|Họ mở tài khoản chung.
+package|n=gói hàng; trọn gói|A package arrived for you.|Có một gói hàng gửi cho bạn.
+possibility|n=khả năng|There is a possibility of snow.|Có khả năng có tuyết.
+civil|a=dân sự, công dân|The country went through a civil war.|Đất nước trải qua một cuộc nội chiến.
+miserable|a=khổ sở, tồi tệ|I felt miserable all day.|Cả ngày tôi thấy khổ sở.
+assault|n=vụ hành hung|v=hành hung|He was arrested for assault.|Anh ta bị bắt vì hành hung.
+trail|n=đường mòn; dấu vết|Follow the trail to the lake.|Đi theo đường mòn ra hồ.
+option|n=lựa chọn|We have two options.|Chúng ta có hai lựa chọn.
+recall|v=nhớ lại; thu hồi|I can't recall his name.|Tôi không nhớ ra tên anh ấy.
+mighty|a=hùng mạnh|The mighty river flooded the town.|Con sông hung dữ nhấn chìm thị trấn.
+accent|n=giọng (vùng miền)|She has a French accent.|Cô ấy nói giọng Pháp.
+embarrassed|a=ngượng, xấu hổ|I was so embarrassed.|Tôi ngượng quá.
+charity|n=tổ chức từ thiện, việc từ thiện|All the money goes to charity.|Toàn bộ số tiền dành cho từ thiện.
+balance|n=sự cân bằng; số dư|v=giữ cân bằng|He lost his balance and fell.|Anh ấy mất thăng bằng rồi ngã.
+nuclear|a=hạt nhân|They oppose nuclear weapons.|Họ phản đối vũ khí hạt nhân.
+impression|n=ấn tượng|She made a good impression.|Cô ấy gây ấn tượng tốt.
+reaction|n=phản ứng|What was his reaction?|Phản ứng của anh ấy thế nào?
+network|n=mạng lưới, mạng|v=mở rộng quan hệ|The network is down.|Mạng đang bị sập.
+version|n=phiên bản|Download the latest version.|Tải phiên bản mới nhất.
+gear|n=đồ dùng, trang bị; số xe|Don't forget your camping gear.|Đừng quên đồ cắm trại.
+defeat|v=đánh bại|n=thất bại|They defeated the champions.|Họ đánh bại nhà vô địch.
+blast|n=vụ nổ, luồng gió mạnh|v=nổ tung|The blast broke the windows.|Vụ nổ làm vỡ cửa sổ.
+ceremony|n=buổi lễ|The ceremony starts at ten.|Buổi lễ bắt đầu lúc mười giờ.
+league|n=giải đấu, liên đoàn|They are top of the league.|Họ đang đứng đầu giải.
+term|n=học kỳ; thuật ngữ; điều khoản|Read the terms before you sign.|Đọc các điều khoản trước khi ký.
+rip|v=xé rách|I ripped my jeans.|Tôi làm rách quần bò.
+tunnel|n=đường hầm|The train went into a tunnel.|Tàu đi vào đường hầm.
+comfort|n=sự thoải mái; sự an ủi|v=an ủi|She tried to comfort him.|Cô ấy cố an ủi anh.
+surrender|v=đầu hàng|n=sự đầu hàng|The army refused to surrender.|Đội quân không chịu đầu hàng.
+crush|v=nghiền nát|n=sự phải lòng|He has a crush on her.|Anh ấy phải lòng cô ấy.
+stress|n=căng thẳng; trọng âm|v=nhấn mạnh|Exercise helps reduce stress.|Tập thể dục giúp giảm căng thẳng.
+wing|n=cánh|The bird hurt its wing.|Con chim bị thương ở cánh.
+arrange|v=sắp xếp|I'll arrange a meeting.|Tôi sẽ sắp xếp một cuộc họp.
+noble|a=cao quý, cao thượng|It was a noble thing to do.|Đó là việc làm cao thượng.
+launch|v=ra mắt, phóng|n=buổi ra mắt|They launched a new app.|Họ ra mắt một ứng dụng mới.
+tax|n=thuế|v=đánh thuế|Everyone has to pay tax.|Ai cũng phải nộp thuế.
+gross|a=tổng (chưa trừ); ghê tởm (thân mật)|His gross salary is 1,000 dollars.|Lương chưa trừ thuế của anh ấy là 1.000 đô la.
+champion|n=nhà vô địch|She is a world champion.|Cô ấy là nhà vô địch thế giới.
+therapy|n=liệu pháp, trị liệu|Music can be a kind of therapy.|Âm nhạc có thể là một liệu pháp.
+experiment|n=thí nghiệm|v=thử nghiệm|We did an experiment in class.|Chúng tôi làm thí nghiệm trong lớp.
+cheat|v=gian lận, lừa dối|n=kẻ gian lận|He cheated in the exam.|Cậu ấy gian lận trong kỳ thi.
+attend|v=tham dự|All students must attend the class.|Mọi sinh viên phải dự lớp.
+servant|n=người hầu; công chức|The family had two servants.|Gia đình có hai người hầu.
+practically|r=gần như, hầu như|It's practically finished.|Gần như xong rồi.
+steel|n=thép|The bridge is made of steel.|Cây cầu làm bằng thép.
+wipe|v=lau|Wipe the table, please.|Lau bàn giúp nhé.
+financial|a=thuộc về tài chính|They have financial problems.|Họ gặp vấn đề tài chính.
+industry|n=ngành công nghiệp, ngành|She works in the film industry.|Cô ấy làm trong ngành điện ảnh.
+bond|n=mối gắn kết; trái phiếu|v=gắn kết|There is a strong bond between them.|Giữa họ có mối gắn kết bền chặt.
+deck|n=boong tàu; bộ bài|We sat on the deck of the ship.|Chúng tôi ngồi trên boong tàu.
+painful|a=đau đớn|The injection isn't painful.|Mũi tiêm không đau.
+religion|n=tôn giáo|People of all religions are welcome.|Mọi tôn giáo đều được chào đón.
+fuel|n=nhiên liệu|v=tiếp nhiên liệu, thúc đẩy|The car is running out of fuel.|Xe sắp hết nhiên liệu.
+virus|n=vi-rút|The virus spreads quickly.|Vi-rút lây lan nhanh.
+torture|n=sự tra tấn|v=tra tấn|Waiting was torture.|Chờ đợi đúng là cực hình.
+plain|a=đơn giản, trơn; dễ hiểu|n=đồng bằng|She wore a plain white dress.|Cô ấy mặc váy trắng trơn.
+sacred|a=thiêng liêng|This is a sacred place.|Đây là nơi thiêng liêng.
+robot|n=người máy|The robot can clean the floor.|Người máy biết lau sàn.
+confirm|v=xác nhận|Please confirm your booking.|Vui lòng xác nhận đặt chỗ.
+mile|n=dặm|The beach is two miles away.|Bãi biển cách đây hai dặm.
+division|n=phép chia; bộ phận; sự chia rẽ|She works in the sales division.|Cô ấy làm ở bộ phận bán hàng.
+scratch|v=gãi, cào|n=vết xước|The cat scratched me.|Con mèo cào tôi.
+valuable|a=có giá trị, quý giá|Thank you for your valuable advice.|Cảm ơn lời khuyên quý giá của bạn.
+distant|a=xa, xa xôi|He is a distant relative.|Ông ấy là họ hàng xa.
+motion|n=chuyển động|Don't open the door while the bus is in motion.|Đừng mở cửa khi xe đang chạy.
+electricity|n=điện|The electricity went off.|Điện bị cắt.
+seal|n=con hải cẩu; con dấu|v=niêm phong|He sealed the envelope.|Anh ấy dán kín phong bì.
+standard|n=tiêu chuẩn|a=tiêu chuẩn, thông thường|The work is not up to standard.|Công việc chưa đạt chuẩn.
+inform|v=thông báo|Please inform us of any changes.|Vui lòng báo cho chúng tôi nếu có thay đổi.
+status|n=tình trạng; địa vị|Check the status of your order.|Kiểm tra tình trạng đơn hàng của bạn.
+purse|n=ví nữ, túi xách tay|Someone stole her purse.|Ai đó lấy trộm ví của cô ấy.
+construction|n=việc xây dựng|The bridge is under construction.|Cây cầu đang được xây.
+trigger|v=gây ra, kích hoạt|n=cò súng; tác nhân|Stress can trigger headaches.|Căng thẳng có thể gây đau đầu.
+frankly|r=thẳng thắn mà nói|Frankly, I don't care.|Nói thẳng là tôi không quan tâm.
+cancel|v=hủy|They cancelled the flight.|Họ hủy chuyến bay.
+generous|a=hào phóng|He is generous with his time.|Anh ấy không tiếc thời gian giúp người khác.
+gain|v=đạt được, tăng thêm|n=lợi ích, sự tăng|I gained three kilos.|Tôi tăng ba cân.
+link|n=mối liên hệ; đường dẫn|v=liên kết|Click the link below.|Bấm vào đường dẫn bên dưới.
+underground|a=dưới lòng đất|r=dưới lòng đất|n=tàu điện ngầm|I go to work by underground.|Tôi đi làm bằng tàu điện ngầm.
+religious|a=thuộc tôn giáo; sùng đạo|His family is very religious.|Gia đình anh ấy rất sùng đạo.
+identify|v=nhận dạng, xác định|Can you identify the problem?|Bạn xác định được vấn đề không?
+chip|n=khoai tây chiên; con chip|I ordered fish and chips.|Tôi gọi cá và khoai tây chiên.
+routine|n=thói quen hằng ngày|a=thường lệ|Tell me about your daily routine.|Kể tôi nghe thói quen hằng ngày của bạn.
+deputy|n=cấp phó|She is the deputy manager.|Cô ấy là phó quản lý.
+headquarters|n=trụ sở chính|The company's headquarters is in Tokyo.|Trụ sở chính của công ty ở Tokyo.
+equal|a=bằng nhau, bình đẳng|v=bằng|Cut the cake into equal pieces.|Cắt bánh thành các phần bằng nhau.
+related|a=có liên quan; có họ hàng|Are you two related?|Hai bạn có họ hàng với nhau không?
+incredibly|r=vô cùng, cực kỳ|It was incredibly hot.|Trời nóng vô cùng.
+nerve|n=dây thần kinh; sự can đảm|He gets on my nerves.|Anh ta làm tôi phát cáu.
+stake|n=cọc; cổ phần, thứ có thể mất|Lives are at stake.|Nhiều mạng người đang bị đe dọa.
+port|n=cảng; cổng kết nối|The ship left the port.|Con tàu rời cảng.
+proceed|v=tiếp tục, tiến hành|Please proceed to gate 5.|Mời đi tiếp đến cổng số 5.
+landing|n=sự hạ cánh|We had a smooth landing.|Chúng tôi hạ cánh êm ái.
+outfit|n=bộ trang phục|I love your outfit.|Tôi thích bộ đồ của bạn.
+patience|n=sự kiên nhẫn|Teaching requires patience.|Dạy học cần kiên nhẫn.
+recording|n=bản ghi âm, ghi hình|Listen to the recording again.|Nghe lại bản ghi âm.
+costume|n=trang phục hóa trang, trang phục biểu diễn|She made her own costume.|Cô ấy tự may trang phục.
+injured|a=bị thương|Three people were injured.|Ba người bị thương.
+awkward|a=ngượng ngập, khó xử; vụng về|There was an awkward silence.|Có một khoảng lặng ngượng ngập.
+pattern|n=hoa văn; mẫu, khuôn mẫu|I like the pattern on your shirt.|Tôi thích họa tiết trên áo bạn.
+aim|n=mục đích|v=nhắm tới|Our aim is to help students.|Mục đích của chúng tôi là giúp sinh viên.
+cliff|n=vách đá|Stay away from the edge of the cliff.|Tránh xa mép vách đá.
+nail|n=móng tay; cái đinh|Stop biting your nails.|Đừng cắn móng tay nữa.
+environment|n=môi trường|We must protect the environment.|Chúng ta phải bảo vệ môi trường.
+western|a=phía tây; phương Tây|He is used to western food.|Anh ấy quen đồ ăn phương Tây.
+ease|n=sự dễ dàng, thoải mái|v=làm dịu|She passed the test with ease.|Cô ấy đỗ bài kiểm tra dễ dàng.
+interrupt|v=ngắt lời, làm gián đoạn|Sorry to interrupt.|Xin lỗi vì ngắt lời.
+election|n=cuộc bầu cử|The election is in May.|Cuộc bầu cử diễn ra vào tháng Năm.
+warrior|n=chiến binh|He was a brave warrior.|Ông ấy là một chiến binh dũng cảm.
+complex|a=phức tạp|n=khu phức hợp|It's a complex problem.|Đó là một vấn đề phức tạp.
+prayer|n=lời cầu nguyện|She said a prayer.|Cô ấy đọc lời cầu nguyện.
+skip|v=bỏ qua, bỏ (bữa, tiết)|Don't skip breakfast.|Đừng bỏ bữa sáng.
+conscience|n=lương tâm|My conscience is clear.|Lương tâm tôi thanh thản.
+officially|r=chính thức|The shop officially opens today.|Cửa hàng chính thức mở hôm nay.
+determined|a=quyết tâm|She is determined to win.|Cô ấy quyết tâm thắng.
+packed|a=chật kín|The train was packed.|Tàu chật kín người.
+wrap|v=gói, bọc|I need to wrap the presents.|Tôi cần gói quà.
+behalf|n=sự thay mặt|I'm calling on behalf of my father.|Tôi gọi thay mặt bố tôi.
+reasonable|a=hợp lý, phải chăng|The price is reasonable.|Giá cả phải chăng.
+trunk|n=thân cây; cốp xe; vòi voi|Put the bags in the trunk.|Cho túi vào cốp xe đi.
+motive|n=động cơ|The police don't know his motive.|Cảnh sát chưa biết động cơ của anh ta.
+dealer|n=người buôn bán, đại lý|He is a car dealer.|Anh ấy buôn ô tô.
+backup|n=bản sao lưu; sự hỗ trợ|Always keep a backup of your files.|Luôn giữ bản sao lưu các tệp.
+nearby|a=gần đây|r=ở gần|Is there a bank nearby?|Gần đây có ngân hàng không?
+benefit|n=lợi ích|v=có lợi, hưởng lợi|What are the benefits of yoga?|Yoga có những lợi ích gì?
+territory|n=lãnh thổ|The island is part of their territory.|Hòn đảo thuộc lãnh thổ của họ.
+apology|n=lời xin lỗi|You owe me an apology.|Bạn nợ tôi một lời xin lỗi.
+thus|r=do đó, vì vậy|He was late and thus missed the bus.|Anh ấy đến muộn nên lỡ xe buýt.
+pipe|n=ống; tẩu thuốc|A water pipe burst.|Một ống nước bị vỡ.
+goods|n=hàng hóa|The goods arrived late.|Hàng đến muộn.
+loyal|a=trung thành|Dogs are loyal animals.|Chó là loài vật trung thành.
+atmosphere|n=bầu không khí; khí quyển|The café has a nice atmosphere.|Quán cà phê có không khí dễ chịu.
+pit|n=cái hố|They dug a deep pit.|Họ đào một cái hố sâu.
+rotten|a=thối, hỏng|The apples are rotten.|Mấy quả táo thối rồi.
+organization|n=tổ chức|She works for a charity organization.|Cô ấy làm cho một tổ chức từ thiện.
+comment|n=lời bình luận|v=bình luận|Leave a comment below.|Để lại bình luận bên dưới.
+shelter|n=nơi trú ẩn|v=che chở|They found shelter from the rain.|Họ tìm được chỗ trú mưa.
+flow|v=chảy|n=dòng chảy|The river flows to the sea.|Con sông chảy ra biển.
+slightly|r=hơi, một chút|I feel slightly better today.|Hôm nay tôi thấy khá hơn một chút.
+judgment|n=sự phán xét, óc phán đoán|I trust your judgment.|Tôi tin vào phán đoán của bạn.
+existence|n=sự tồn tại|I didn't know of its existence.|Tôi không biết nó tồn tại.
+ward|n=khu bệnh, phường|She is in the children's ward.|Cô bé ở khoa nhi.
+individual|a=riêng lẻ, cá nhân|n=cá nhân|Every individual is different.|Mỗi cá nhân đều khác nhau.
+tattoo|n=hình xăm|He has a tattoo on his arm.|Anh ấy có hình xăm trên tay.
+limit|n=giới hạn|v=hạn chế|The speed limit is 50.|Tốc độ giới hạn là 50.
+precisely|r=chính xác|The meeting starts at precisely nine.|Cuộc họp bắt đầu đúng chín giờ.
+merely|r=chỉ, đơn thuần|I was merely asking.|Tôi chỉ hỏi thôi mà.
+relief|n=sự nhẹ nhõm; cứu trợ|What a relief!|Nhẹ cả người!
+patrol|n=đội tuần tra|v=tuần tra|Police patrol this area at night.|Cảnh sát tuần tra khu này ban đêm.
+circus|n=rạp xiếc|We took the kids to the circus.|Chúng tôi đưa bọn trẻ đi xem xiếc.
+mud|n=bùn|My boots are covered in mud.|Ủng của tôi dính đầy bùn.
+occasion|n=dịp|She only wears it on special occasions.|Cô ấy chỉ mặc nó vào dịp đặc biệt.
+pulse|n=mạch, nhịp đập|The nurse checked my pulse.|Y tá bắt mạch cho tôi.
+signature|n=chữ ký|I need your signature here.|Tôi cần chữ ký của bạn ở đây.
+monitor|n=màn hình|v=theo dõi, giám sát|Doctors are monitoring her heart.|Bác sĩ đang theo dõi tim của bà ấy.
+yell|v=hét, la lối|Don't yell at me.|Đừng hét vào mặt tôi.
+resist|v=chống lại, cưỡng lại|I can't resist chocolate.|Tôi không cưỡng lại được sô cô la.
+fantasy|n=điều tưởng tượng; thể loại kỳ ảo|He lives in a fantasy world.|Anh ấy sống trong thế giới tưởng tượng.
+passport|n=hộ chiếu|Don't forget your passport.|Đừng quên hộ chiếu.
+pitch|n=sân bóng; bài chào hàng; cao độ|The players walked onto the pitch.|Các cầu thủ bước ra sân.
+hammer|n=cái búa|v=đóng bằng búa|Pass me the hammer.|Đưa tôi cái búa.
+spin|v=quay, xoay|n=sự quay|My head is spinning.|Đầu tôi quay cuồng.
+charm|n=sự duyên dáng, sức hút|The old town has a lot of charm.|Khu phố cổ rất có sức hút.
+slap|v=tát, vỗ|n=cái tát|She slapped him in the face.|Cô ấy tát vào mặt anh ta.
+previous|a=trước, trước đó|I met him on a previous trip.|Tôi gặp anh ấy ở chuyến đi trước.
+farewell|n=lời tạm biệt|We had a farewell party.|Chúng tôi tổ chức tiệc chia tay.
+deaf|a=điếc|She was born deaf.|Cô ấy bị điếc bẩm sinh.
+snap|v=gãy tách; nói gắt|n=tiếng tách; ảnh chụp nhanh|The branch snapped.|Cành cây gãy tách một tiếng.
+humanity|n=loài người; tính nhân đạo|It was a crime against humanity.|Đó là tội ác chống lại loài người.
+producer|n=nhà sản xuất|He is a film producer.|Anh ấy là nhà sản xuất phim.
+technically|r=về mặt kỹ thuật, về lý thuyết|Technically, you're right.|Về lý thì bạn đúng.
+extreme|a=cực độ, cực đoan|n=thái cực|Be careful in extreme heat.|Hãy cẩn thận khi trời quá nóng.
+profile|n=hồ sơ, trang cá nhân|Update your profile picture.|Cập nhật ảnh đại diện của bạn.
+gene|n=gen|The disease is caused by a gene.|Bệnh này do một gen gây ra.
+minor|a=nhỏ, không quan trọng|n=trẻ vị thành niên|It's only a minor problem.|Chỉ là vấn đề nhỏ thôi.
+rocket|n=tên lửa|The rocket reached space.|Tên lửa đã vào không gian.
+stubborn|a=bướng bỉnh, cứng đầu|He's as stubborn as his father.|Anh ấy cứng đầu y như bố.
+intense|a=mãnh liệt, dữ dội|The heat was intense.|Trời nóng dữ dội.
+angle|n=góc; góc nhìn|Look at it from a different angle.|Hãy nhìn nó từ góc khác.
+invitation|n=lời mời, thiệp mời|Thanks for the invitation.|Cảm ơn vì đã mời.
+gambling|n=việc cờ bạc|He lost everything through gambling.|Anh ta mất tất cả vì cờ bạc.
+respond|v=trả lời, phản hồi|She didn't respond to my email.|Cô ấy không trả lời thư của tôi.
+procedure|n=thủ tục, quy trình|Follow the safety procedure.|Hãy làm theo quy trình an toàn.
+absolute|a=tuyệt đối, hoàn toàn|It was an absolute disaster.|Đó hoàn toàn là một thảm họa.
+investigate|v=điều tra|The police are investigating the case.|Cảnh sát đang điều tra vụ việc.
+stable|a=ổn định|n=chuồng ngựa|Her condition is stable.|Tình trạng của bà ấy ổn định.
+session|n=buổi, phiên|The training session lasts two hours.|Buổi tập kéo dài hai tiếng.
+capture|v=bắt được; ghi lại|n=sự bắt giữ|The photo captured the moment.|Bức ảnh ghi lại khoảnh khắc đó.
+stretch|v=duỗi, kéo dài|n=đoạn, quãng|Stretch before you run.|Hãy giãn cơ trước khi chạy.
+unable|a=không thể|I was unable to sleep.|Tôi không ngủ được.
+meanwhile|r=trong lúc đó|I'll cook. Meanwhile, set the table.|Tôi nấu ăn. Trong lúc đó bạn bày bàn nhé.
+chop|v=chặt, băm|n=miếng sườn|Chop the onions finely.|Băm nhỏ hành.
+commercial|a=thương mại|n=quảng cáo (TV)|The film was a commercial success.|Bộ phim thành công về thương mại.
+engagement|n=lễ đính hôn; cuộc hẹn; sự tương tác|They announced their engagement.|Họ thông báo đính hôn.
+worthy|a=xứng đáng|He is worthy of respect.|Ông ấy đáng được kính trọng.
+academy|n=học viện|She studied at a music academy.|Cô ấy học ở một học viện âm nhạc.
+transport|n=việc vận chuyển, giao thông|v=vận chuyển|I use public transport.|Tôi đi lại bằng phương tiện công cộng.
+creepy|a=rùng rợn, đáng sợ|That old house is creepy.|Ngôi nhà cũ đó rùng rợn thật.
+sneak|v=lẻn, lén|He sneaked out of the house.|Cậu ấy lẻn ra khỏi nhà.
+lightning|n=tia chớp|The tree was hit by lightning.|Cái cây bị sét đánh.
+instance|n=ví dụ, trường hợp|For instance, you could walk more.|Ví dụ, bạn có thể đi bộ nhiều hơn.
+exhausted|a=kiệt sức|I'm exhausted after work.|Tôi kiệt sức sau giờ làm.
+pin|n=cái ghim; mã PIN|v=ghim|Pin this note to the board.|Ghim tờ giấy này lên bảng.
+loyalty|n=lòng trung thành|Loyalty is important in friendship.|Lòng trung thành quan trọng trong tình bạn.
+liver|n=gan|Alcohol is bad for your liver.|Rượu có hại cho gan.
+typical|a=điển hình|It was a typical summer day.|Đó là một ngày hè điển hình.
+rubbish|n=rác; chuyện nhảm|Put the rubbish in the bin.|Bỏ rác vào thùng.
+powder|n=bột|Add two spoons of milk powder.|Cho hai thìa sữa bột.
+pole|n=cột, cọc; cực (trái đất)|The flag is on the pole.|Lá cờ ở trên cột.
+blade|n=lưỡi dao|The blade is very sharp.|Lưỡi dao rất sắc.
+moral|a=thuộc đạo đức|n=bài học đạo đức|It's a moral question.|Đó là vấn đề đạo đức.
+grief|n=nỗi đau buồn (khi mất người thân)|She was full of grief.|Cô ấy đau buồn khôn xiết.
+intention|n=ý định|I have no intention of leaving.|Tôi không có ý định rời đi.
+active|a=năng động, tích cực|My grandma is still very active.|Bà tôi vẫn rất năng động.
+safely|r=an toàn|We arrived safely.|Chúng tôi đến nơi an toàn.
+internal|a=bên trong, nội bộ|This is an internal matter.|Đây là chuyện nội bộ.
+talented|a=tài năng|She is a talented singer.|Cô ấy là ca sĩ tài năng.
+aid|n=sự viện trợ, sự giúp đỡ|v=giúp đỡ|The country needs food aid.|Đất nước cần viện trợ lương thực.
+core|n=lõi, cốt lõi|a=cốt lõi|This is the core of the problem.|Đây là cốt lõi của vấn đề.
+serial|a=hàng loạt; nối tiếp|n=phim nhiều kỳ|The serial number is on the back.|Số sê-ri ở mặt sau.
+objection|n=sự phản đối|Does anyone have an objection?|Có ai phản đối không?
+resistance|n=sự chống cự, sức đề kháng|There was strong resistance to the plan.|Kế hoạch bị phản đối mạnh.
+attached|a=gắn bó; đính kèm|Please see the attached file.|Vui lòng xem tệp đính kèm.
+brief|a=ngắn gọn|v=tóm tắt, phổ biến|He gave a brief answer.|Anh ấy trả lời ngắn gọn.
+punish|v=trừng phạt|He was punished for lying.|Cậu bé bị phạt vì nói dối.
+eternal|a=vĩnh cửu|They promised eternal love.|Họ hứa yêu nhau mãi mãi.
+naughty|a=nghịch ngợm, hư|He's a naughty boy.|Nó là một cậu bé nghịch ngợm.
+tend|v=có xu hướng, thường|I tend to forget names.|Tôi hay quên tên người.
+development|n=sự phát triển|Sleep is important for child development.|Giấc ngủ quan trọng với sự phát triển của trẻ.
+global|a=toàn cầu|It's a global problem.|Đó là vấn đề toàn cầu.
+bitter|a=đắng; cay đắng|The coffee is too bitter.|Cà phê đắng quá.
+tent|n=cái lều|We slept in a tent.|Chúng tôi ngủ trong lều.
+propose|v=đề xuất; cầu hôn|He proposed to her in Paris.|Anh ấy cầu hôn cô ấy ở Paris.
+constantly|r=liên tục|She is constantly on her phone.|Cô ấy dùng điện thoại liên tục.
+abuse|n=sự lạm dụng, ngược đãi|v=lạm dụng, ngược đãi|He was accused of abuse of power.|Ông ta bị cáo buộc lạm quyền.
+connect|v=kết nối, nối|Connect the printer to the computer.|Kết nối máy in với máy tính.
+salary|n=tiền lương|What's the starting salary?|Lương khởi điểm là bao nhiêu?
+maintain|v=duy trì; bảo dưỡng|It's hard to maintain a healthy weight.|Khó duy trì cân nặng hợp lý.
+possession|n=sự sở hữu; tài sản|He lost all his possessions in the fire.|Anh ấy mất hết đồ đạc trong đám cháy.
+upper|a=phía trên|My upper back hurts.|Tôi đau lưng trên.
+tale|n=câu chuyện, truyện kể|She told us a tale about a dragon.|Bà kể chúng tôi nghe chuyện con rồng.
+profit|n=lợi nhuận|v=có lợi|The company made a profit this year.|Năm nay công ty có lãi.
+colleague|n=đồng nghiệp|My colleagues are helpful.|Đồng nghiệp của tôi hay giúp đỡ.
+insult|v=xúc phạm|n=lời xúc phạm|He insulted me in front of everyone.|Anh ta xúc phạm tôi trước mặt mọi người.
+heal|v=lành, chữa lành|The cut will heal in a week.|Vết cắt sẽ lành trong một tuần.
+appeal|v=hấp dẫn; kêu gọi|n=sức hấp dẫn; lời kêu gọi|The idea appeals to me.|Ý tưởng đó hấp dẫn tôi.
+critical|a=chỉ trích; quan trọng, nguy kịch|She is in a critical condition.|Bà ấy đang nguy kịch.
+praise|v=khen ngợi|n=lời khen|The teacher praised her work.|Giáo viên khen bài làm của cô ấy.
+commission|n=hoa hồng; ủy ban|v=đặt làm|He earns a 10% commission.|Anh ấy được hoa hồng 10%.
+fraud|n=sự gian lận, lừa đảo|He was arrested for fraud.|Anh ta bị bắt vì lừa đảo.
+muscle|n=cơ bắp|I pulled a muscle in my leg.|Tôi bị căng cơ chân.
+tense|a=căng thẳng|n=thì (ngữ pháp)|Everyone was tense before the exam.|Ai cũng căng thẳng trước kỳ thi.
+management|n=sự quản lý; ban quản lý|Good time management is a skill.|Quản lý thời gian tốt là một kỹ năng.
+assignment|n=bài tập, nhiệm vụ được giao|The assignment is due on Friday.|Bài tập phải nộp vào thứ Sáu.
+stroke|n=cơn đột quỵ; cú đánh|v=vuốt ve|My grandfather had a stroke.|Ông tôi bị đột quỵ.
+facility|n=cơ sở vật chất, tiện nghi|The school has good sports facilities.|Trường có cơ sở thể thao tốt.
+motor|n=động cơ|The motor isn't working.|Động cơ không chạy.
+ambassador|n=đại sứ|The ambassador gave a speech.|Đại sứ đọc diễn văn.
+superior|a=tốt hơn, cao hơn|n=cấp trên|This model is superior to the old one.|Mẫu này tốt hơn mẫu cũ.
+currently|r=hiện tại|I'm currently looking for a job.|Hiện tại tôi đang tìm việc.
+deadly|a=chết người|It's a deadly disease.|Đó là căn bệnh chết người.
+depressed|a=chán nản, trầm cảm|He felt depressed after losing his job.|Anh ấy chán nản sau khi mất việc.
+multiple|a=nhiều|n=bội số|There are multiple ways to do it.|Có nhiều cách để làm việc đó.
+shortly|r=sắp, ngay sau đó|The bus will arrive shortly.|Xe buýt sắp đến.
+ultimate|a=cuối cùng; tột bậc|My ultimate goal is to start a business.|Mục tiêu cuối cùng của tôi là khởi nghiệp.
+payment|n=khoản thanh toán|We accept payment by card.|Chúng tôi nhận thanh toán bằng thẻ.
+squeeze|v=bóp, vắt, chen|n=sự siết chặt|Squeeze the lemon.|Vắt quả chanh đi.
+burden|n=gánh nặng|I don't want to be a burden.|Tôi không muốn là gánh nặng.
+fond|a=thích, mến|She is fond of children.|Cô ấy mến trẻ con.
+reception|n=quầy lễ tân; tiệc chiêu đãi; sóng|Leave your key at reception.|Để chìa khóa ở quầy lễ tân.
+lap|n=lòng (khi ngồi); vòng đua|The cat is sitting on my lap.|Con mèo đang ngồi trong lòng tôi.
+recommend|v=đề nghị, giới thiệu|Can you recommend a good dentist?|Bạn giới thiệu nha sĩ giỏi được không?
+rub|v=xoa, chà|He rubbed his eyes.|Anh ấy dụi mắt.
+soil|n=đất trồng|This soil is good for vegetables.|Đất này tốt cho rau.
+sail|v=đi thuyền buồm|n=cánh buồm|They sailed around the island.|Họ đi thuyền quanh đảo.
+badge|n=huy hiệu, thẻ đeo|Show your badge at the door.|Xuất trình thẻ ở cửa.
+measure|v=đo|n=biện pháp|Measure the length of the table.|Đo chiều dài cái bàn.
+foundation|n=nền tảng, nền móng; quỹ|Trust is the foundation of friendship.|Lòng tin là nền tảng của tình bạn.
+unfortunate|a=không may, đáng tiếc|It was an unfortunate accident.|Đó là một tai nạn đáng tiếc.
+log|n=khúc gỗ; nhật ký ghi chép|v=ghi lại|Put another log on the fire.|Cho thêm khúc củi vào lửa.
+polish|v=đánh bóng|n=chất đánh bóng|He polished his shoes.|Anh ấy đánh bóng giày.
+eagle|n=đại bàng|An eagle was flying above us.|Một con đại bàng bay phía trên chúng tôi.
+privacy|n=sự riêng tư|Please respect my privacy.|Vui lòng tôn trọng sự riêng tư của tôi.
+flip|v=lật, tung|Flip the pancake over.|Lật bánh kếp lại.
+temporary|a=tạm thời|It's only a temporary job.|Đó chỉ là việc tạm thời.
+effective|a=hiệu quả|This is an effective way to learn.|Đây là cách học hiệu quả.
+plot|n=cốt truyện; âm mưu|v=âm mưu|The film has a complicated plot.|Bộ phim có cốt truyện phức tạp.
+proposal|n=đề xuất; lời cầu hôn|The board accepted the proposal.|Hội đồng chấp nhận đề xuất.
+blessing|n=phước lành, điều may mắn|The rain was a blessing.|Cơn mưa đúng là điều may.
+rage|n=cơn thịnh nộ|His face was red with rage.|Mặt anh ấy đỏ bừng vì giận.
+recover|v=hồi phục; lấy lại|She is recovering from surgery.|Cô ấy đang hồi phục sau phẫu thuật.
+twist|v=vặn, xoắn|n=bước ngoặt bất ngờ|The story has an unexpected twist.|Câu chuyện có một cú xoay bất ngờ.
+leak|v=rò rỉ|n=chỗ rò|The roof is leaking.|Mái nhà bị dột.
+affect|v=ảnh hưởng đến|Lack of sleep affects your work.|Thiếu ngủ ảnh hưởng đến công việc.
+forbidden|a=bị cấm|Smoking is forbidden here.|Ở đây cấm hút thuốc.
+patch|n=miếng vá; mảng; bản vá lỗi|v=vá|There's a patch on his jeans.|Quần bò của anh ấy có miếng vá.
+necessarily|r=nhất thiết|Expensive doesn't necessarily mean better.|Đắt không nhất thiết là tốt hơn.
+humor|n=sự hài hước|She has a good sense of humor.|Cô ấy có khiếu hài hước.
+rocky|a=nhiều đá; trắc trở|The path was steep and rocky.|Con đường dốc và nhiều đá.
+betray|v=phản bội|He betrayed his friends.|Anh ta phản bội bạn bè.
+various|a=nhiều loại khác nhau|There are various reasons.|Có nhiều lý do khác nhau.
+dive|v=lặn, lao xuống|n=cú nhảy lặn|He dived into the pool.|Anh ấy lao xuống hồ bơi.
+vast|a=rộng lớn, mênh mông|The desert is vast.|Sa mạc mênh mông.
+pump|n=máy bơm|v=bơm|I need a pump for my bike.|Tôi cần cái bơm cho xe đạp.
+counter|n=quầy|v=phản bác|Pay at the counter.|Trả tiền ở quầy.
+marine|a=thuộc về biển|n=lính thủy đánh bộ|She studies marine life.|Cô ấy nghiên cứu sinh vật biển.
+sack|n=bao tải|v=sa thải|He got sacked last week.|Tuần trước anh ấy bị sa thải.
+bid|v=trả giá, đấu thầu|n=sự trả giá, nỗ lực|He bid 100 dollars for the painting.|Anh ấy trả 100 đô la cho bức tranh.
+require|v=yêu cầu, cần|This job requires experience.|Công việc này cần kinh nghiệm.
+palm|n=lòng bàn tay; cây cọ|She wrote it on her palm.|Cô ấy viết nó lên lòng bàn tay.
+constant|a=liên tục, không đổi|n=hằng số|He is in constant pain.|Ông ấy đau liên tục.
+solar|a=thuộc mặt trời|They use solar energy.|Họ dùng năng lượng mặt trời.
+height|n=chiều cao, độ cao|I'm afraid of heights.|Tôi sợ độ cao.
+terrified|a=khiếp sợ|She is terrified of spiders.|Cô ấy rất sợ nhện.
+fund|n=quỹ|v=tài trợ|The project is funded by the state.|Dự án do nhà nước tài trợ.
+phase|n=giai đoạn|The first phase is finished.|Giai đoạn đầu đã xong.
+lame|a=chán, dở; què|What a lame excuse!|Cái cớ dở quá!
+region|n=vùng, khu vực|It's the coldest region in the country.|Đó là vùng lạnh nhất cả nước.
+temper|n=tính khí, sự nóng nảy|He has a bad temper.|Anh ấy nóng tính.
+smash|v=đập vỡ|Someone smashed the window.|Ai đó đập vỡ cửa sổ.
+contrary|a=trái ngược|n=điều trái lại|On the contrary, I love it.|Ngược lại, tôi rất thích nó.
+tragic|a=bi thảm|It was a tragic accident.|Đó là một tai nạn bi thảm.
+nut|n=hạt (quả hạch)|He is allergic to nuts.|Anh ấy dị ứng với các loại hạt.
+limited|a=có hạn|We have limited time.|Chúng ta có ít thời gian.
+needle|n=cây kim|I need a needle and thread.|Tôi cần kim và chỉ.
+delicate|a=mỏng manh, tinh tế|Be careful, it's very delicate.|Cẩn thận, nó rất mỏng manh.
+independent|a=độc lập|She is an independent woman.|Cô ấy là người phụ nữ độc lập.
+executive|n=giám đốc điều hành|a=điều hành|He is a senior executive.|Ông ấy là lãnh đạo cấp cao.
+weakness|n=điểm yếu|What is your biggest weakness?|Điểm yếu lớn nhất của bạn là gì?
+permit|n=giấy phép|v=cho phép|You need a work permit.|Bạn cần giấy phép lao động.
+northern|a=phía bắc|They live in northern Italy.|Họ sống ở miền bắc nước Ý.
+technique|n=kỹ thuật, phương pháp|She taught me a new technique.|Cô ấy dạy tôi một kỹ thuật mới.
+gently|r=nhẹ nhàng|He gently closed the door.|Anh ấy nhẹ nhàng đóng cửa.
+petty|a=nhỏ nhặt, vặt vãnh|Don't fight over petty things.|Đừng cãi nhau vì chuyện vặt.
+promotion|n=sự thăng chức; khuyến mãi|She got a promotion.|Cô ấy được thăng chức.
+burst|v=nổ, vỡ tung; bật (khóc, cười)|n=sự bùng lên|The balloon burst.|Quả bóng bay bị nổ.
+permanent|a=lâu dài, vĩnh viễn|He has a permanent job.|Anh ấy có việc làm ổn định lâu dài.
+interfere|v=can thiệp, xen vào|Don't interfere in my life.|Đừng xen vào cuộc sống của tôi.
+conduct|v=tiến hành; chỉ huy|n=cách cư xử|They conducted a survey.|Họ tiến hành một cuộc khảo sát.
+sheet|n=ga giường; tờ (giấy)|Change the sheets every week.|Thay ga giường mỗi tuần.
+avenue|n=đại lộ|The shop is on Fifth Avenue.|Cửa hàng nằm trên Đại lộ số 5.
+reverse|v=đảo ngược; lùi xe|n=điều ngược lại|a=ngược|He reversed the car into the garage.|Anh ấy lùi xe vào ga-ra.
+investment|n=sự đầu tư|Education is a good investment.|Giáo dục là khoản đầu tư tốt.
+absurd|a=vô lý, ngớ ngẩn|That's an absurd idea.|Đó là một ý tưởng vô lý.
+tag|n=nhãn, thẻ|v=gắn thẻ|Tag me in the photo.|Gắn thẻ tôi vào ảnh nhé.
+terror|n=nỗi kinh hoàng; khủng bố|She screamed in terror.|Cô ấy hét lên kinh hoàng.
+replacement|n=người thay thế, vật thay thế|We need a replacement for the old printer.|Chúng tôi cần cái thay cho máy in cũ.
+moody|a=tính khí thất thường, hay buồn bực|Teenagers can be moody.|Thanh thiếu niên có thể hay thay đổi tâm trạng.
+prehistoric|a=thời tiền sử|They found prehistoric tools in the cave.|Họ tìm thấy công cụ thời tiền sử trong hang.
+numerical|a=thuộc về số, bằng số|Put the pages in numerical order.|Xếp các trang theo thứ tự số.
+noticeable|a=dễ nhận thấy|There is a noticeable difference.|Có sự khác biệt dễ nhận thấy.
+posture|n=tư thế, dáng người|Good posture prevents back pain.|Tư thế đúng giúp tránh đau lưng.
+inartistic|a=không có tính nghệ thuật|He is completely inartistic.|Anh ấy hoàn toàn không có khiếu nghệ thuật.
+ideology|n=hệ tư tưởng|The two parties have different ideologies.|Hai đảng có hệ tư tưởng khác nhau.
+madame|n=bà (cách gọi lịch sự, gốc tiếng Pháp)|Madame Curie won two Nobel Prizes.|Bà Curie giành hai giải Nobel.

@@ -173,9 +173,19 @@ const cut = (text, max) => {
 }
 // Nghĩa soạn tay: mỗi dòng "từ|từ loại=nghĩa; nghĩa|...|ví dụ Anh|ví dụ Việt". Từ loại nào không ghi thì bỏ.
 const overrides = new Map()
-for (const line of readFileSync(join(HERE, 'core.vi.txt'), 'utf8').split('\n')) {
+// extra.vi.txt thêm từ mà danh sách nguồn không có, nên có thêm cấp và chủ đề ngay sau từ.
+const extraTopic = new Map()
+const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'extra.vi.txt'].flatMap((file) => readFileSync(join(HERE, file), 'utf8').split('\n').map((line) => [file, line]))
+for (const [file, line] of curatedLines) {
   if (!line.trim() || line.startsWith('#')) continue
   const [word, ...fields] = line.split('|').map((field) => field.trim())
+  if (file === 'extra.vi.txt') {
+    const [level, topic] = fields.splice(0, 2)
+    if (!LEVELS.includes(level) || !TOPICS[topic]) throw new Error(`extra.vi.txt: "${word}" sai cấp hoặc chủ đề`)
+    const pos = new Set(fields.flatMap((f) => /^([vnar])=/.exec(f)?.[1] ?? []))
+    words.set(word.toLowerCase(), { variants: [word], pos, posLevel: {}, other: new Set(), level, labels: [], added: true })
+    extraTopic.set(word.toLowerCase(), topic)
+  }
   const key = word.toLowerCase(), senses = {}, texts = []
   if (overrides.has(key)) throw new Error(`core.vi.txt: "${word}" bị lặp`)
   for (const field of fields) {
@@ -420,11 +430,13 @@ const englishExample = (word, posList) => {
   }
   return ''
 }
+// Ví dụ tuyên truyền, xúc phạm hoặc lỗi chữ trong từ điển in từ giữa thế kỷ 20.
+const OUTDATED = /marxis|lenin|communis|socialis|imperialis|colonial|fascis|bourgeois|proletar|capitalis|cộng sản|đế quốc|thực dân|phát xít|giai cấp|đảng|negro|savage|vietnam|viet-nam|hochiminh|bycicle|bycycle|shouldder|familly|somthing|begining|colour of spectacles/i
 const examplesFor = (word, entry, posList) => {
   const match = formsOf(word)
   const pairs = posList
     .flatMap((pos) => entry.examples[pos] ?? [])
-    .filter(([en]) => en.length <= 60 && en.split(' ').length >= 2 && match.test(en) && !en.includes('('))
+    .filter(([en, vi]) => !OUTDATED.test(`${en} ${vi}`) && en.length <= 60 && en.split(' ').length >= 2 && match.test(en) && !en.includes('('))
   const chosen = [...pairs].sort((a, b) => Math.min(b[0].split(' ').length, 6) - Math.min(a[0].split(' ').length, 6)).slice(0, 2)
   const sentence = englishExample(word, posList)
   const full = chosen.filter(([en]) => en.split(' ').length >= 4)
@@ -449,6 +461,7 @@ const LABEL_TOPIC = {
 }
 const LEX_TOPIC = { 5: 'nature', 8: 'health', 12: 'feelings', 13: 'food', 18: 'people', 20: 'nature', 21: 'money' }
 const topicOf = (word, item) => {
+  if (extraTopic.has(word.toLowerCase())) return extraTopic.get(word.toLowerCase())
   const seeded = seedTopic.get(word) ?? seedTopic.get(word.toLowerCase())
   if (seeded) return seeded
   const labelled = item.labels.map((label) => LABEL_TOPIC[label]).find(Boolean)
@@ -467,13 +480,19 @@ for (const [keys, text] of Object.entries(curated('notes.vi.json'))) {
 }
 
 const homographs = curated('homographs.json')
+// Nghĩa có nhãn cổ, lóng, chuyên ngành hẹp: bỏ khi từ đó còn nghĩa thường.
+const NARROW = /^\((từ cổ|từ hiếm|từ lóng|thơ ca|hàng hải|quân sự|kỹ thuật|ngành|tôn giáo|pháp lý|sử học|săn bắn|đánh bài|âm nhạc|thể dục|thực vật|động vật|giải phẫu|điện học|hoá học|vật lý|toán học|nghĩa bóng|Ê-cốt|văn học|thông tục|sinh vật|địa lý|y học|ngôn ngữ|kiến trúc|thương nghiệp|rađiô|nông nghiệp|khoáng|triết học)/i
+const plainSenses = (list) => {
+  const kept = list.filter((sense) => !NARROW.test(sense))
+  return kept.length ? kept : list
+}
 
 // ---------- Ghép ----------
 const entries = []
 const skipped = { function: 0, form: 0, missing: 0 }
 const seenWords = new Map()
 for (const [key, item] of words) {
-  if (isFunctionWord(item)) {
+  if (!item.added && isFunctionWord(item)) {
     skipped.function++
     continue
   }
@@ -500,13 +519,15 @@ for (const [key, item] of words) {
   const chosen = Object.keys(overrides.get(word.toLowerCase())?.senses ?? {}).filter((pos) => senses[pos])
   const preferred = [...new Set([...chosen, ...POS_ORDER.filter((pos) => item.pos.has(pos) && senses[pos])
     .sort((a, b) => item.posLevel[a] - item.posLevel[b] || usageOf(word, b) - usageOf(word, a))])]
-  const posList = [...preferred, ...POS_ORDER.filter((pos) => senses[pos] && !preferred.includes(pos))]
+  // Từ chưa soạn tay: chỉ giữ từ loại có trong danh sách cấp độ. Từ loại khác thường là nghĩa cổ (career = chạy lung tung).
+  const curatedWord = overrides.has(word.toLowerCase())
+  const posList = !curatedWord && preferred.length ? preferred : [...preferred, ...POS_ORDER.filter((pos) => senses[pos] && !preferred.includes(pos))]
+  if (!curatedWord) for (const pos of posList) senses[pos] = plainSenses(senses[pos])
   if (!posList.length) {
     skipped.missing++
     continue
   }
-  const curatedWord = overrides.has(word.toLowerCase())
-  const meanings = posList.map((pos) => [pos, senses[pos].slice(0, curatedWord || preferred.includes(pos) || !preferred.length ? 4 : 2)])
+  const meanings = posList.map((pos) => [pos, senses[pos].slice(0, curatedWord || preferred.includes(pos) || !preferred.length ? 4 : 2).slice(0, curatedWord ? 4 : 3)])
   if (seenWords.has(word)) {
     seenWords.get(word).push(...item.variants.filter((v) => v !== word))
     continue
@@ -532,6 +553,8 @@ for (const [key, item] of words) {
   if (examples.length) record.x = examples
   const note = [word, key, ...item.variants].map((v) => notes.get(v)).find(Boolean)
   if (note) record.n = note
+  // d = nghĩa và ví dụ còn lấy từ từ điển cũ, chưa soạn lại: xếp sau trong cùng cấp.
+  if (!curatedWord) record.d = 1
   entries.push(record)
 }
 
@@ -544,7 +567,7 @@ for (const entry of entries) {
 // ---------- Xuất: gói nhỏ theo chủ đề và nhóm cấp độ ----------
 // Mỗi gói tối đa PART_SIZE từ, từ dễ và hay gặp nằm ở phần đầu: app chỉ tải phần sắp học.
 const PART_SIZE = 200
-const order = (a, b) => LEVELS.indexOf(a.lv) - LEVELS.indexOf(b.lv) || rankOf(a.w) - rankOf(b.w) || a.w.localeCompare(b.w)
+const order = (a, b) => LEVELS.indexOf(a.lv) - LEVELS.indexOf(b.lv) || (a.d ?? 0) - (b.d ?? 0) || rankOf(a.w) - rankOf(b.w) || a.w.localeCompare(b.w)
 rmSync(join(OUT, 'packs'), { recursive: true, force: true })
 mkdirSync(join(OUT, 'packs'), { recursive: true })
 const hash = (text) => createHash('sha256').update(text).digest('hex').slice(0, 10)
@@ -567,7 +590,7 @@ for (const topic of Object.keys(TOPICS)) {
 }
 // Gói khởi đầu đi kèm app để dùng được ngay khi chưa có mạng: mỗi chủ đề 8 từ cấp A2, B1.
 const starter = Object.keys(TOPICS).flatMap((topic) => entries
-  .filter((e) => e.t === topic && (e.lv === 'A2' || e.lv === 'B1'))
+  .filter((e) => e.t === topic && !e.d && (e.lv === 'A2' || e.lv === 'B1'))
   .sort((a, b) => Boolean(b.n) - Boolean(a.n) || rankOf(a.w) - rankOf(b.w))
   .slice(0, 8))
 const starterSize = save('starter.json', starter)

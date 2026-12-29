@@ -1,0 +1,399 @@
+# Ngữ pháp đi kèm từ, soạn tay. Bốn kiểu dòng:
+#   dt|go|went|gone                      động từ bất quy tắc (nguyên mẫu, quá khứ, phân từ)
+#   sn|child|children                    số nhiều bất quy tắc
+#   kd|advice, furniture, ...            danh từ không đếm được
+#   mau|enjoy|enjoy + V-ing|ví dụ        mẫu câu hoặc giới từ đi kèm
+#   loi|discuss|sai|đúng                 lỗi người Việt hay mắc
+
+dt|be|was, were|been
+dt|beat|beat|beaten
+dt|become|became|become
+dt|begin|began|begun
+dt|bend|bent|bent
+dt|bet|bet|bet
+dt|bite|bit|bitten
+dt|bleed|bled|bled
+dt|blow|blew|blown
+dt|break|broke|broken
+dt|bring|brought|brought
+dt|build|built|built
+dt|burn|burnt, burned|burnt, burned
+dt|burst|burst|burst
+dt|buy|bought|bought
+dt|catch|caught|caught
+dt|choose|chose|chosen
+dt|come|came|come
+dt|cost|cost|cost
+dt|creep|crept|crept
+dt|cut|cut|cut
+dt|deal|dealt|dealt
+dt|dig|dug|dug
+dt|do|did|done
+dt|draw|drew|drawn
+dt|dream|dreamt, dreamed|dreamt, dreamed
+dt|drink|drank|drunk
+dt|drive|drove|driven
+dt|eat|ate|eaten
+dt|fall|fell|fallen
+dt|feed|fed|fed
+dt|feel|felt|felt
+dt|fight|fought|fought
+dt|find|found|found
+dt|fly|flew|flown
+dt|forbid|forbade|forbidden
+dt|forget|forgot|forgotten
+dt|forgive|forgave|forgiven
+dt|freeze|froze|frozen
+dt|get|got|got, gotten
+dt|give|gave|given
+dt|go|went|gone
+dt|grow|grew|grown
+dt|hang|hung|hung
+dt|have|had|had
+dt|hear|heard|heard
+dt|hide|hid|hidden
+dt|hit|hit|hit
+dt|hold|held|held
+dt|hurt|hurt|hurt
+dt|keep|kept|kept
+dt|kneel|knelt|knelt
+dt|know|knew|known
+dt|lay|laid|laid
+dt|lead|led|led
+dt|lean|leant, leaned|leant, leaned
+dt|learn|learnt, learned|learnt, learned
+dt|leave|left|left
+dt|lend|lent|lent
+dt|let|let|let
+dt|lie|lay (nằm), lied (nói dối)|lain (nằm), lied (nói dối)
+dt|light|lit|lit
+dt|lose|lost|lost
+dt|make|made|made
+dt|mean|meant|meant
+dt|meet|met|met
+dt|pay|paid|paid
+dt|put|put|put
+dt|quit|quit|quit
+dt|read|read (đọc là /red/)|read (đọc là /red/)
+dt|ride|rode|ridden
+dt|ring|rang|rung
+dt|rise|rose|risen
+dt|run|ran|run
+dt|say|said|said
+dt|see|saw|seen
+dt|seek|sought|sought
+dt|sell|sold|sold
+dt|send|sent|sent
+dt|set|set|set
+dt|sew|sewed|sewn
+dt|shake|shook|shaken
+dt|shine|shone|shone
+dt|shoot|shot|shot
+dt|show|showed|shown
+dt|shrink|shrank|shrunk
+dt|shut|shut|shut
+dt|sing|sang|sung
+dt|sink|sank|sunk
+dt|sit|sat|sat
+dt|sleep|slept|slept
+dt|slide|slid|slid
+dt|smell|smelt, smelled|smelt, smelled
+dt|speak|spoke|spoken
+dt|spend|spent|spent
+dt|spill|spilt, spilled|spilt, spilled
+dt|spin|spun|spun
+dt|split|split|split
+dt|spoil|spoilt, spoiled|spoilt, spoiled
+dt|spread|spread|spread
+dt|stand|stood|stood
+dt|steal|stole|stolen
+dt|stick|stuck|stuck
+dt|sting|stung|stung
+dt|strike|struck|struck
+dt|swear|swore|sworn
+dt|sweep|swept|swept
+dt|swim|swam|swum
+dt|swing|swung|swung
+dt|take|took|taken
+dt|teach|taught|taught
+dt|tear|tore|torn
+dt|tell|told|told
+dt|think|thought|thought
+dt|throw|threw|thrown
+dt|understand|understood|understood
+dt|wake|woke|woken
+dt|wear|wore|worn
+dt|weep|wept|wept
+dt|win|won|won
+dt|wind|wound|wound
+dt|write|wrote|written
+
+sn|child|children
+sn|man|men
+sn|woman|women
+sn|person|people
+sn|foot|feet
+sn|tooth|teeth
+sn|goose|geese
+sn|mouse|mice
+sn|knife|knives
+sn|life|lives
+sn|wife|wives
+sn|leaf|leaves
+sn|half|halves
+sn|shelf|shelves
+sn|wolf|wolves
+sn|thief|thieves
+sn|loaf|loaves
+sn|sheep|sheep
+sn|deer|deer
+sn|species|species
+sn|series|series
+sn|crisis|crises
+sn|analysis|analyses
+sn|criterion|criteria
+sn|phenomenon|phenomena
+sn|hypothesis|hypotheses
+sn|potato|potatoes
+sn|tomato|tomatoes
+sn|hero|heroes
+sn|photo|photos
+
+kd|advice, information, furniture, luggage, baggage, equipment, homework, housework, knowledge, news, money, music, weather, traffic, research, progress, evidence, software, hardware, machinery, scenery, clothing, jewelry, cash, bread, rice, butter, cheese, meat, milk, water, sugar, salt, electricity, pollution, violence, happiness, health, luck, fun, laughter, applause, permission, behavior, accommodation, transport, rubbish, trash, garbage, stationery, dairy, courage, patience, honesty, safety, privacy, wealth, poverty, education, intelligence, nature, sunshine, thunder, lightning, dirt, dust, mud, sand, grass, hair, soil, fuel, petrol, wood, plastic, steel, feedback, vocabulary, wifi, biodiversity, plagiarism, burnout, congestion
+
+mau|enjoy|enjoy + V-ing|I enjoy cooking.
+mau|avoid|avoid + V-ing|Avoid eating late at night.
+mau|finish|finish + V-ing|Have you finished reading?
+mau|mind|mind + V-ing|Do you mind opening the window?
+mau|suggest|suggest + V-ing; suggest that + S + V|I suggest taking a taxi.
+mau|practice|practice + V-ing|Practice speaking every day.
+mau|consider|consider + V-ing|I'm considering changing jobs.
+mau|imagine|imagine + V-ing|Imagine living on Mars.
+mau|admit|admit + V-ing|He admitted breaking the window.
+mau|deny|deny + V-ing|She denied taking the money.
+mau|risk|risk + V-ing|Don't risk losing your job.
+mau|miss|miss + V-ing|I miss living by the sea.
+mau|keep|keep + V-ing|Keep trying.
+mau|delay|delay + V-ing|They delayed making a decision.
+mau|recommend|recommend + V-ing; recommend something to someone|I recommend booking early.
+mau|decide|decide + to V|We decided to stay.
+mau|want|want + to V; want someone + to V|I want you to come.
+mau|hope|hope + to V|I hope to see you soon.
+mau|plan|plan + to V|We plan to move next year.
+mau|agree|agree + to V; agree with someone; agree on something|I agree with you.
+mau|promise|promise + to V|He promised to call.
+mau|refuse|refuse + to V|She refused to pay.
+mau|offer|offer + to V|He offered to help me.
+mau|afford|can afford + to V|I can't afford to travel.
+mau|manage|manage + to V|We managed to finish on time.
+mau|fail|fail + to V|He failed to answer.
+mau|expect|expect + to V; expect someone + to V|I expect him to win.
+mau|learn|learn + to V; learn how to V|She learned to swim at five.
+mau|seem|seem + to V; seem + tính từ|You seem tired.
+mau|pretend|pretend + to V|He pretended to be asleep.
+mau|intend|intend + to V|I intend to apply.
+mau|tend|tend + to V|I tend to wake up early.
+mau|deserve|deserve + to V; deserve + danh từ|You deserve to win.
+mau|choose|choose + to V|She chose to study law.
+mau|arrange|arrange + to V; arrange for someone to V|We arranged to meet at six.
+mau|try|try + to V (cố gắng); try + V-ing (thử)|Try restarting the computer.
+mau|stop|stop + V-ing (thôi hẳn); stop + to V (dừng lại để)|He stopped smoking.
+mau|remember|remember + to V (nhớ phải làm); remember + V-ing (nhớ đã làm)|Remember to lock the door.
+mau|forget|forget + to V (quên phải làm); forget + V-ing (quên đã làm)|Don't forget to call me.
+mau|regret|regret + V-ing (tiếc đã làm); regret + to V (tiếc phải báo)|I regret saying that.
+mau|start|start + V-ing; start + to V|It started raining.
+mau|begin|begin + V-ing; begin + to V|She began to cry.
+mau|like|like + V-ing; would like + to V|I'd like to order now.
+mau|prefer|prefer + V-ing + to + V-ing; prefer something to something|I prefer tea to coffee.
+mau|let|let someone + V (không to)|Let me go.
+mau|make|make someone + V (không to)|She made me laugh.
+mau|help|help someone + V hoặc to V|Can you help me carry this?
+mau|allow|allow someone + to V; allow + V-ing|They don't allow us to park here.
+mau|ask|ask someone + to V; ask for something|She asked me to wait.
+mau|tell|tell someone + to V; tell someone something|Tell him to come in.
+mau|advise|advise someone + to V; advise + V-ing|The doctor advised me to rest.
+mau|encourage|encourage someone + to V|My parents encouraged me to study.
+mau|force|force someone + to V|Nobody forced you to go.
+mau|invite|invite someone + to V; invite someone to something|They invited us to dinner.
+mau|remind|remind someone + to V; remind someone of something|Remind me to buy milk.
+mau|persuade|persuade someone + to V|He persuaded me to join.
+mau|warn|warn someone + not to V; warn someone about something|I warned him not to go.
+mau|prevent|prevent someone from + V-ing|The rain prevented us from leaving.
+mau|stop|stop someone from + V-ing|Nothing can stop me from trying.
+mau|spend|spend time + V-ing; spend money on something|I spent two hours studying.
+mau|waste|waste time + V-ing|Don't waste time arguing.
+mau|see|see someone + V (thấy cả việc); see someone + V-ing (thấy đang làm)|I saw him crossing the road.
+mau|hear|hear someone + V; hear someone + V-ing|I heard her singing.
+mau|look|look forward to + V-ing; look + tính từ|I look forward to meeting you.
+mau|used|used to + V (đã từng); be used to + V-ing (quen với)|I used to live here.
+mau|get|get used to + V-ing; get something done|You'll get used to living here.
+mau|have|have something done (nhờ, thuê làm)|I had my hair cut.
+mau|need|need + to V; need + V-ing (cần được)|The car needs washing.
+mau|succeed|succeed in + V-ing|She succeeded in passing the exam.
+mau|insist|insist on + V-ing|He insisted on paying.
+mau|apologize|apologize to someone for + V-ing|I apologized for being late.
+mau|thank|thank someone for + V-ing|Thank you for helping me.
+mau|accuse|accuse someone of + V-ing|They accused him of lying.
+mau|blame|blame someone for something|Don't blame me for this.
+mau|forgive|forgive someone for + V-ing|Forgive me for shouting.
+mau|congratulate|congratulate someone on something|I congratulated her on her new job.
+mau|depend|depend on something|It depends on the weather.
+mau|rely|rely on someone|You can rely on me.
+mau|believe|believe in something|Do you believe in ghosts?
+mau|belong|belong to someone|This bag belongs to me.
+mau|listen|listen to something|Listen to this song.
+mau|wait|wait for someone|I'm waiting for the bus.
+mau|arrive|arrive at (nơi nhỏ); arrive in (thành phố, nước)|We arrived at the station.
+mau|apply|apply for a job; apply to a school|I applied for a scholarship.
+mau|consist|consist of something|The course consists of ten lessons.
+mau|concentrate|concentrate on something|I can't concentrate on my work.
+mau|focus|focus on something|Focus on one thing at a time.
+mau|participate|participate in something|Everyone participated in the game.
+mau|provide|provide someone with something; provide something for someone|They provided us with food.
+mau|compare|compare something with, to something|Compare your answer with mine.
+mau|pay|pay for something|Who paid for dinner?
+mau|borrow|borrow something from someone|I borrowed a pen from Lan.
+mau|lend|lend someone something; lend something to someone|Can you lend me some money?
+mau|explain|explain something to someone|Explain the rule to me.
+mau|laugh|laugh at someone|Don't laugh at me.
+mau|suffer|suffer from something|He suffers from asthma.
+mau|recover|recover from something|She recovered from the flu.
+mau|worry|worry about something|Don't worry about it.
+mau|complain|complain about something; complain to someone|He complained about the noise.
+mau|dream|dream of, about + V-ing|She dreams of becoming a doctor.
+mau|care|care about (quan tâm); care for (chăm sóc)|I care about you.
+mau|search|search for something|I'm searching for my keys.
+mau|object|object to + V-ing|I object to paying more.
+mau|respond|respond to something|He didn't respond to my message.
+mau|connect|connect something to, with something|Connect the phone to the wifi.
+mau|benefit|benefit from something|Everyone benefits from exercise.
+mau|specialize|specialize in something|She specializes in design.
+mau|good|good at + V-ing; good for something|She is good at drawing.
+mau|bad|bad at + V-ing; bad for something|I'm bad at maths.
+mau|interested|interested in + V-ing|I'm interested in learning Japanese.
+mau|afraid|afraid of + V-ing|He is afraid of flying.
+mau|scared|scared of something|She is scared of dogs.
+mau|proud|proud of someone|I'm proud of you.
+mau|tired|tired of + V-ing (chán); tired from (mệt vì)|I'm tired of waiting.
+mau|bored|bored with something|I'm bored with this game.
+mau|excited|excited about something|We are excited about the trip.
+mau|worried|worried about something|She's worried about the exam.
+mau|angry|angry with someone; angry about something|Are you angry with me?
+mau|surprised|surprised at, by something|I was surprised at the price.
+mau|disappointed|disappointed with, in something|He was disappointed with the result.
+mau|satisfied|satisfied with something|I'm satisfied with my grade.
+mau|pleased|pleased with something|She was pleased with the gift.
+mau|jealous|jealous of someone|He's jealous of his sister.
+mau|famous|famous for something|Hue is famous for its food.
+mau|responsible|responsible for + V-ing|Who is responsible for cleaning?
+mau|capable|capable of + V-ing|He is capable of winning.
+mau|aware|aware of something|Are you aware of the rules?
+mau|fond|fond of + V-ing|I'm fond of reading.
+mau|full|full of something|The bag is full of books.
+mau|different|different from something|This is different from mine.
+mau|similar|similar to something|Your phone is similar to mine.
+mau|married|married to someone|She is married to a doctor.
+mau|keen|keen on + V-ing|He's keen on football.
+mau|familiar|familiar with (biết rõ); familiar to (quen với ai)|I'm familiar with this app.
+mau|able|be able + to V|I was able to help.
+mau|likely|be likely + to V|It's likely to rain.
+mau|ready|ready for something; ready + to V|Are you ready to go?
+mau|sorry|sorry for + V-ing; sorry about something|I'm sorry for being late.
+mau|busy|busy + V-ing; busy with something|He's busy preparing dinner.
+mau|worth|worth + V-ing|The film is worth watching.
+mau|difficult|difficult + to V; have difficulty + V-ing|It's difficult to explain.
+mau|absent|absent from something|He was absent from class.
+mau|late|late for something|Don't be late for school.
+mau|kind|kind to someone; It's kind of you + to V|It's kind of you to help.
+mau|allergic|allergic to something|I'm allergic to seafood.
+mau|addicted|addicted to + V-ing|He's addicted to gaming.
+mau|reason|reason for something; reason why + S + V|What's the reason for the delay?
+mau|solution|solution to a problem|There's no easy solution to this.
+mau|answer|answer to a question|What's the answer to question five?
+mau|damage|damage to something|The damage to the car was serious.
+mau|increase|increase in something; increase by 10%|There was an increase in prices.
+mau|advantage|advantage of something; take advantage of|One advantage of living here is the quiet.
+mau|opportunity|opportunity + to V; opportunity for something|I had the opportunity to travel.
+mau|experience|experience in + V-ing; experience of something|She has experience in teaching.
+mau|effect|have an effect on something|The heat had a bad effect on him.
+mau|influence|influence on something|TV has a big influence on children.
+mau|demand|demand for something|The demand for houses is high.
+mau|relationship|relationship with someone; relationship between A and B|I have a good relationship with my teacher.
+mau|during|during + danh từ|during the lesson
+mau|despite|despite + danh từ, V-ing|Despite being tired, she smiled.
+mau|although|although + S + V|Although he was tired, he worked.
+mau|unless|unless + S + V (thể khẳng định)|Don't call unless it's urgent.
+mau|since|since + mốc thời gian; since + S + V|since Monday
+mau|between|between A and B|between you and me
+
+loi|discuss|discuss about the plan|discuss the plan
+loi|marry|marry with him|marry him; be married to him
+loi|enter|enter into the room|enter the room
+loi|contact|contact with me|contact me
+loi|answer|answer to me|answer me
+loi|approach|approach to the house|approach the house
+loi|lack|She lacks of confidence.|She lacks confidence. Lack of confidence is a problem.
+loi|mention|mention about it|mention it
+loi|attend|attend to the class|attend the class
+loi|request|request for help (động từ)|request help
+loi|explain|Explain me the rule.|Explain the rule to me.
+loi|suggest|He suggested me to go.|He suggested that I go. He suggested going.
+loi|although|Although it rained, but we went.|Although it rained, we went.
+loi|because|Because I was ill, so I stayed home.|Because I was ill, I stayed home.
+loi|agree|I am agree with you.|I agree with you.
+loi|depend|It depends of you.|It depends on you.
+loi|listen|listen music|listen to music
+loi|wait|wait me|wait for me
+loi|look|I look forward to see you.|I look forward to seeing you.
+loi|make|She made me to cry.|She made me cry.
+loi|let|Let me to help.|Let me help.
+loi|people|every people|everyone; all people
+loi|advice|an advice; many advices|a piece of advice; a lot of advice
+loi|information|informations|information; pieces of information
+loi|homework|many homeworks|a lot of homework
+loi|furniture|two furnitures|two pieces of furniture
+loi|news|The news are good.|The news is good.
+loi|money|How many money?|How much money?
+loi|research|do a research; researches|do research; do a piece of research
+loi|equipment|equipments|equipment; pieces of equipment
+loi|staff|a staff; staffs|a member of staff; the staff
+loi|home|go to home|go home
+loi|abroad|go to abroad|go abroad
+loi|here|come to here|come here
+loi|very|I very like it.|I like it very much.
+loi|like|I like very much coffee.|I like coffee very much.
+loi|have|There have two books on the table.|There are two books on the table.
+loi|age|I have 20 years old.|I am 20 years old.
+loi|open|Open the light.|Turn on the light.
+loi|close|Close the TV.|Turn off the TV.
+loi|say|He said me that he was tired.|He told me that he was tired.
+loi|tell|He told that he was tired.|He said that he was tired.
+loi|learn|My mother learns me English.|My mother teaches me English.
+loi|borrow|Can you borrow me a pen?|Can you lend me a pen?
+loi|bored|I am boring.|I am bored. (I am boring nghĩa là tôi là người tẻ nhạt)
+loi|interested|I am interesting in music.|I am interested in music.
+loi|hard|He works hardly.|He works hard. (hardly nghĩa là hầu như không)
+loi|good|She speaks English good.|She speaks English well.
+loi|used|I am used to live alone.|I am used to living alone.
+loi|spend|I spend two hours to study.|I spend two hours studying.
+loi|prefer|I prefer tea than coffee.|I prefer tea to coffee.
+loi|different|different with mine|different from mine
+loi|married|She is married with a doctor.|She is married to a doctor.
+loi|arrive|arrive to Hanoi|arrive in Hanoi
+loi|price|The price is expensive.|The price is high. It is expensive.
+loi|most|Most of students work.|Most students work. Most of the students here work.
+loi|almost|Almost students passed.|Almost all students passed. Most students passed.
+loi|since|I live here since 2020.|I have lived here since 2020.
+loi|ago|I have met him two days ago.|I met him two days ago.
+loi|can|I can to swim.|I can swim.
+loi|must|You must to go.|You must go.
+loi|medicine|drink medicine|take medicine
+loi|soup|drink soup|eat soup; have soup
+loi|traffic|The traffic is crowded.|The traffic is heavy.
+loi|population|The population is many.|The population is large.
+loi|crowded|It is crowded people.|It is crowded with people.
+loi|visit|visit to my friend (động từ)|visit my friend
+loi|join|join in the club|join the club
+loi|return|return back|return; go back
+loi|repeat|repeat again|repeat
+loi|remind|remember me to call|remind me to call

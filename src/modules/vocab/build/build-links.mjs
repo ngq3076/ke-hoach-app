@@ -2,6 +2,8 @@
 //   node build-links.mjs --src <thư mục nguồn>      (chạy sau build.mjs; nguồn: fetch-sources.sh)
 // Xuất data/links/<tên gói>.json, mỗi gói đi cùng một gói từ. Không sửa gói từ.
 //   c: [[mẹo, [[từ, nghĩa], ...]], ...]      p, k: [[cụm, nghĩa Việt, nghĩa Anh?], ...]
+//   v: [quá khứ, phân từ]   s: số nhiều bất quy tắc   u: 1 nếu không đếm được   o: từ trái nghĩa
+//   g: [[mẫu câu, ví dụ], ...]   e: [[sai, đúng], ...] lỗi người Việt hay mắc
 //   pn, kn: số cụm đầu danh sách là hay gặp (soạn tay); phần sau hiện khi bấm "Xem tất cả".
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -236,6 +238,51 @@ for (const pair of near) {
   link2(a, b, 'Hai từ viết chỉ lệch một chữ.', 'spell')
 }
 
+// ---------- Ngữ pháp đi kèm từ (soạn tay) ----------
+const grammar = new Map(), lost = new Set(), count = { dt: 0, sn: 0, kd: 0, mau: 0, loi: 0 }
+const slot = (word) => grammar.get(word) ?? grammar.set(word, {}).get(word)
+for (const line of lines('grammar.vi.txt')) {
+  const [kind, first, ...rest] = line.split('|').map((s) => s.trim())
+  const need = { dt: 2, sn: 1, kd: 0, mau: 2, loi: 2 }[kind]
+  if (need === undefined || rest.length !== need || rest.some((r) => !r)) {
+    problems.push(`grammar: sai mẫu "${line}"`)
+    continue
+  }
+  for (const word of kind === 'kd' ? first.split(',').map((s) => s.trim()) : [first]) {
+    if (!byWord.has(word)) {
+      lost.add(word)
+      continue
+    }
+    count[kind]++
+    const g = slot(word)
+    if (kind === 'dt') g.v = rest
+    else if (kind === 'sn') g.s = rest[0]
+    else if (kind === 'kd') g.u = 1
+    else (g[kind === 'mau' ? 'g' : 'e'] ??= []).push(rest)
+  }
+}
+
+// ---------- Từ trái nghĩa (WordNet), chỉ lấy ở nghĩa đầu tiên của từ ----------
+let opposites = 0
+for (const [file, pos] of [['adj', 'a'], ['adv', 'r'], ['verb', 'v'], ['noun', 'n']]) {
+  const body = dict(`data.${file}`)
+  for (const line of dict(`index.${file}`).split('\n')) {
+    const cells = line.split(' ')
+    if (line[0] === ' ' || !byWord.has(cells[0]) || byWord.get(cells[0]).m[0][0] !== pos) continue
+    const read = (offset) => body.slice(offset, body.indexOf('\n', offset)).split(' | ')[0].split(' ')
+    const row = read(Number(cells.find((c) => /^\d{8}$/.test(c))))
+    const n = parseInt(row[3], 16), names = Array.from({ length: n }, (_, i) => row[4 + 2 * i].replace(/\(.*\)/, '').toLowerCase())
+    const at = 4 + 2 * n, found = new Set()
+    for (let i = 0; i < Number(row[at]); i++) {
+      const [sign, offset, , ends] = row.slice(at + 1 + 4 * i, at + 5 + 4 * i)
+      if (sign !== '!' || names[parseInt(ends.slice(0, 2), 16) - 1] !== cells[0]) continue
+      const other = read(Number(offset))[4 + 2 * (parseInt(ends.slice(2), 16) - 1)].replace(/\(.*\)/, '').toLowerCase()
+      if (byWord.has(other)) found.add(other)
+    }
+    if (found.size) (slot(cells[0]).o = [...found]), opposites++
+  }
+}
+
 if (problems.length) {
   console.error(problems.join('\n'))
   process.exit(1)
@@ -251,11 +298,14 @@ for (const pack of packs) {
   const body = {}
   for (const { w } of pack.list) {
     const l = links.get(w.toLowerCase())
-    if (!l || !(l.c.length + l.p.length + l.k.length)) continue
-    const item = {}
+    const more = grammar.get(w.toLowerCase())
+    if (!more && (!l || !(l.c.length + l.p.length + l.k.length))) continue
+    const item = { ...more }
+    if (l) {
     if (l.c.length) item.c = l.c
     if (l.p.length) (item.p = l.p), (item.pn = l.pn ?? 0)
     if (l.k.length) (item.k = l.k), (item.kn = l.kn ?? 0)
+    }
     body[w] = item
   }
   const json = JSON.stringify(body), file = pack.file.replace('packs/', 'links/')
@@ -266,6 +316,8 @@ for (const pack of packs) {
 }
 writeFileSync(join(DATA, 'links', 'index.json'), JSON.stringify({ words: index.version, version: hash(out.map((o) => o.h).join('')), files: out }))
 const has = (test) => entries.filter((e) => test(links.get(e.w.toLowerCase()) ?? { c: [], p: [], k: [] })).length
+if (lost.size) console.log(`Ngữ pháp chưa gắn được (từ không có trong kho): ${[...lost].join(', ')}`)
+console.log(`Ngữ pháp: ${count.dt} động từ bất quy tắc, ${count.sn} số nhiều bất quy tắc, ${count.kd} danh từ không đếm được, ${count.mau} mẫu câu, ${count.loi} lỗi hay mắc; ${opposites} từ có trái nghĩa`)
 if (outside.size) console.log(`Không có mục riêng trong kho: ${[...outside].join(', ')}`)
 console.log(`Soạn tay: ${curated.groups} nhóm dễ nhầm, ${curated.p} phrasal verb, ${curated.k} collocation
 Thêm từ nguồn: phrasal verb ${fromDictP} (từ điển) + ${fromWordNet} (WordNet, nghĩa Anh), cụm từ ${fromDictK}, dễ nhầm tự tìm ${auto.sound} cặp đọc giống, ${auto.spell} cặp lệch một chữ

@@ -95,6 +95,8 @@ expect(!familyOf('hard').includes('hardly'), '"hardly" không được nằm tro
 expect(JSON.stringify(byWord.get('hardly')?.m).includes('hầu như không'), '"hardly" phải nghĩa là "hầu như không"')
 expect(familyOf('happy').includes('happiness') && familyOf('happy').includes('unhappy'), 'họ của "happy" thiếu "happiness" hoặc "unhappy"')
 expect(byWord.get('desert')?.ipa === 'ˈdezət' && byWord.get('desert')?.ip?.some(([pos]) => pos === 'v'), '"desert" (sa mạc) phải nhấn âm đầu, có thêm cách đọc của động từ')
+for (const entry of starter) if (entry.d) fail(`starter: "${entry.w}" chưa soạn lại`)
+for (const entry of byWord.values()) if (!entry.d && !(entry.x ?? []).some(([en, vi]) => vi && /^["“A-Z].*[.?!]$/.test(en))) fail(`"${entry.w}" đã soạn tay mà thiếu câu ví dụ trọn vẹn có dịch`)
 const basic = [...byWord.values()].filter((e) => e.lv === 'A1' || e.lv === 'A2')
 const noViExample = basic.filter((e) => !(e.x ?? []).some((pair) => pair[1]))
 expect(!noViExample.length, `${noViExample.length} từ cấp A thiếu ví dụ tiếng Việt: ${noViExample.slice(0, 5).map((e) => e.w)}`)
@@ -124,6 +126,16 @@ for (const item of linkIndex.files) {
     }
   }
 }
+for (const [word, link] of linked) {
+  const name = `links: ${word}`
+  if (link.v && (link.v.length !== 2 || !link.v.every(isText))) fail(`${name}: động từ bất quy tắc lỗi`)
+  for (const key of ['g', 'e']) for (const pair of link[key] ?? []) if (pair.length !== 2 || !pair.every(isText)) fail(`${name}: "${key}" lỗi`)
+  for (const other of link.o ?? []) if (!byWord.has(other) && ![...byWord.keys()].some((w) => w.toLowerCase() === other)) fail(`${name}: trái nghĩa "${other}" không có trong kho`)
+}
+expect(linked.get('go')?.v?.[0] === 'went' && linked.get('advice')?.u === 1, 'go/went, advice không đếm được')
+expect(linked.get('enjoy')?.g?.[0][0].includes('V-ing') && linked.get('discuss')?.e?.length, 'enjoy + V-ing, lỗi discuss about')
+expect(!familyOf('let').includes('letter') && !familyOf('take').includes('mistake'), 'họ từ không được có cặp sai nghĩa')
+expect(byWord.get('barely')?.m[0][1][0].includes('hầu như không'), '"barely" phải là "vừa đủ, hầu như không"')
 const confusedWith = (word) => (linked.get(word)?.c ?? []).flatMap(([, list]) => list.map(([other]) => other))
 const phrasesOf = (word, kind) => (linked.get(word)?.[kind] ?? []).map(([phrase]) => phrase)
 expect(confusedWith('desert').includes('dessert') && confusedWith('dessert').includes('desert'), 'desert và dessert phải trỏ tới nhau')

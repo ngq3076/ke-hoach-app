@@ -765,8 +765,8 @@ yogurt|n=sữa chua|I eat yogurt for breakfast.|Tôi ăn sữa chua buổi sáng
 young|a=trẻ|She is too young to drive.|Cô bé còn nhỏ, chưa lái xe được.
 zoo|n=sở thú|We saw elephants at the zoo.|Chúng tôi xem voi ở sở thú.
 # Từ mà từ điển nguồn thiếu hoặc xếp nghĩa hiếm lên trước.
-decide|v=quyết định; lựa chọn, chọn; giải quyết, phân xử
-record|n=kỷ lục; bản ghi, hồ sơ; đĩa hát|v=ghi lại, ghi chép; thu âm, thu hình
+decide|v=quyết định; lựa chọn, chọn; giải quyết, phân xử|I can't decide what to wear.|Tôi không quyết định được nên mặc gì.
+record|n=kỷ lục; bản ghi, hồ sơ; đĩa hát|v=ghi lại, ghi chép; thu âm, thu hình|She broke the world record.|Cô ấy phá kỷ lục thế giới.
 burger|n=bánh mì kẹp thịt băm|I'd like a burger and fries.|Cho tôi một bánh burger và khoai tây chiên.
 CD player|n=máy nghe đĩa CD|My old CD player still works.|Máy nghe CD cũ của tôi vẫn chạy.
 girlfriend|n=bạn gái, người yêu|His girlfriend is a nurse.|Bạn gái anh ấy là y tá.
@@ -2196,21 +2196,21 @@ categorization|n=sự phân loại|The categorization of files is clear.|Cách p
 coziness|n=sự ấm cúng|I love the coziness of this room.|Tôi thích sự ấm cúng của căn phòng này.
 unmistakably|r=rõ ràng, không thể nhầm|It was unmistakably her voice.|Đó rõ ràng là giọng cô ấy.
 maneuver|n=thao tác, sự điều động|v=điều khiển khéo léo|He maneuvered the car into the space.|Anh ấy khéo léo lái xe vào chỗ đỗ.
-subtly|r=một cách tinh tế, khéo léo
+subtly|r=một cách tinh tế, khéo léo|The taste is subtly different.|Vị hơi khác một cách tinh tế.
 collaborative|a=mang tính hợp tác|It was a collaborative project.|Đó là một dự án hợp tác.
-structurally|r=về mặt cấu trúc
-insensitively|r=một cách vô tâm
-superficially|r=một cách hời hợt, bề ngoài
-unmusically|r=không du dương
-unnerving|a=làm mất bình tĩnh, đáng sợ
-unequivocally|r=một cách dứt khoát, rõ ràng
-allegorical|a=mang tính ngụ ngôn, ẩn dụ
-athleticism|n=tố chất vận động, thể lực
-blubbery|a=nhiều mỡ, béo ị
-contractually|r=theo hợp đồng
-pervasiveness|n=sự lan tràn khắp nơi
-presentational|a=thuộc cách trình bày
-retrospection|n=sự hồi tưởng, nhìn lại
+structurally|r=về mặt cấu trúc|The building is structurally safe.|Tòa nhà an toàn về mặt cấu trúc.
+insensitively|r=một cách vô tâm|He spoke insensitively about her illness.|Anh ấy nói về bệnh của cô ấy một cách vô tâm.
+superficially|r=một cách hời hợt, bề ngoài|The two plans are superficially similar.|Hai kế hoạch giống nhau ở bề ngoài.
+unmusically|r=không du dương|He sang loudly and unmusically.|Anh ấy hát to và chẳng du dương gì.
+unnerving|a=làm mất bình tĩnh, đáng sợ|The silence was unnerving.|Sự im lặng thật đáng sợ.
+unequivocally|r=một cách dứt khoát, rõ ràng|She unequivocally denied the story.|Cô ấy dứt khoát phủ nhận câu chuyện.
+allegorical|a=mang tính ngụ ngôn, ẩn dụ|It is an allegorical tale about power.|Đó là truyện ngụ ngôn về quyền lực.
+athleticism|n=tố chất vận động, thể lực|The dancers showed great athleticism.|Các vũ công cho thấy thể lực tuyệt vời.
+blubbery|a=nhiều mỡ, béo ị|The seal has a blubbery body.|Con hải cẩu có thân hình nhiều mỡ.
+contractually|r=theo hợp đồng|You are contractually required to give notice.|Theo hợp đồng, bạn phải báo trước.
+pervasiveness|n=sự lan tràn khắp nơi|The pervasiveness of phones worries teachers.|Việc điện thoại có mặt khắp nơi làm giáo viên lo.
+presentational|a=thuộc cách trình bày|Work on your presentational skills.|Hãy rèn kỹ năng trình bày.
+retrospection|n=sự hồi tưởng, nhìn lại|The new year is a time for retrospection.|Năm mới là lúc nhìn lại.
 aluminum|n=nhôm|The can is made of aluminum.|Cái lon này bằng nhôm.
 backpacking|n=du lịch bụi|We went backpacking in Laos.|Chúng tôi đi du lịch bụi ở Lào.
 mold|n=nấm mốc; cái khuôn|v=đúc, nặn|There is mold on the bread.|Bánh mì bị mốc.
