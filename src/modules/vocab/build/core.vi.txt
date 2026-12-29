@@ -4307,3 +4307,5 @@ zoologist|n=nhà động vật học|The zoologist studies frogs.|Nhà động v
 emulate|v=noi gương, bắt chước; giả lập (máy tính)|He tries to emulate his father.|Anh ấy cố noi gương bố.
 wane|v=suy yếu, giảm dần; khuyết (trăng)|Interest began to wane.|Sự quan tâm bắt đầu giảm dần.
 render|v=khiến cho; hiển thị, kết xuất; trình diễn|The page takes long to render.|Trang mất lâu mới hiển thị xong.
+reject|v=từ chối, bác bỏ; loại bỏ|n=vật bị loại|They rejected my idea.|Họ bác bỏ ý tưởng của tôi.
+upgrade|v=nâng cấp|n=bản nâng cấp|I need to upgrade my phone.|Tôi cần nâng cấp điện thoại.

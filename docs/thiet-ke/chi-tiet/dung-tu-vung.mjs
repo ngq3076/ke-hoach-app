@@ -11,7 +11,7 @@ for (const { file } of read('index.json').packs) {
   for (const e of read(file)) if (pick.includes(e.w)) words[e.w] = { ...e, ...links[e.w], f: undefined }
 }
 const POS = { v: 'động từ', n: 'danh từ', a: 'tính từ', r: 'trạng từ' }
-const list = Object.fromEntries(pick.map((w) => [w, { ...words[w], m: words[w].m.map(([p, s]) => [POS[p], s.slice(0, 2).join('; ')]) }]))
+const list = Object.fromEntries(pick.map((w) => [w, { ...words[w], m: words[w].m.map(([p, s]) => [POS[p] + (words[w].ip?.find(([q]) => q === p) ? ` · /${words[w].ip.find(([q]) => q === p)[1]}/` : ''), s.slice(0, 2).join('; ')]) }]))
 const phrase = (name, key) => `<sc-if value="{{ ${key}.has }}" hint-placeholder-val="{{ true }}"><section style="display: flex; flex-direction: column">
       <h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">${name}</h2>
       <sc-for list="{{ ${key}.rows }}" as="r" hint-placeholder-count="6"><div style="padding: 10px 0; border-bottom: 1px solid #d9deea"><span style="display: block; font-weight: 600">{{ r.en }}</span><span lang="{{ r.lang }}" style="display: block; font-size: 14px; color: #515b73">{{ r.vi }}</span></div></sc-for>

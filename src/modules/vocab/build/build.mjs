@@ -466,6 +466,8 @@ for (const [keys, text] of Object.entries(curated('notes.vi.json'))) {
   if (!keys.startsWith('_')) for (const key of keys.split('|')) notes.set(key, text)
 }
 
+const homographs = curated('homographs.json')
+
 // ---------- Ghép ----------
 const entries = []
 const skipped = { function: 0, form: 0, missing: 0 }
@@ -514,7 +516,11 @@ for (const [key, item] of words) {
   if (other.length) record.alt = other
   seenWords.set(word, (record.alt ??= []))
   const ipa = pronounce(word, entry.ipa)
-  if (ipa) record.ipa = ipa
+  // Từ đọc khác nhau theo từ loại: phiên âm chính theo nghĩa đứng đầu, kèm cách đọc của từng từ loại.
+  const readings = homographs[word.toLowerCase()]
+  if (readings?.[posList[0]] ?? ipa) record.ipa = readings?.[posList[0]] ?? ipa
+  const byPos = posList.filter((pos) => readings?.[pos]).map((pos) => [pos, readings[pos]])
+  if (new Set(byPos.map(([, r]) => r)).size > 1) record.ip = byPos
   record.lv = item.level
   record.t = topicOf(word, item)
   record.m = meanings

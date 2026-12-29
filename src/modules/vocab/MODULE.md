@@ -82,6 +82,7 @@ Không đọc bảng nào của tiện ích khác.
 - Từ nào cũng có ví dụ; 84% có kèm câu dịch tiếng Việt.
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: 59% số từ có (số còn lại dữ liệu không nối được từ nào). Lưu ý riêng: 348 từ, phần lớn là cặp dễ nhầm.
+- Từ đọc khác nhau theo từ loại (desert, record, close...): 48 từ có phiên âm soạn tay trong `build/homographs.json`; trường `ip` giữ cách đọc từng từ loại.
 - Phiên âm: 98% số từ. Phần từ điển nguồn ghi sai hoặc thiếu lấy từ CMUdict (giọng Mỹ), nên có chỗ kiểu Anh, có chỗ kiểu Mỹ.
 - Liên kết: 391 nhóm dễ nhầm, 925 phrasal verb và 2.430 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (643 phrasal verb, 2.456 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 732 phrasal verb chỉ có nghĩa tiếng Anh.
 - Không có danh sách nào là "đủ hết": từ chưa có collocation nghĩa là chưa có dữ liệu, không phải là không có.
@@ -121,4 +122,4 @@ Khi có mã, thử trên điện thoại thật:
 ## Lịch sử
 - 27/12/2026: tạo. Dựng kho 8.140 từ, viết đặc tả, vẽ 5 màn trên bảng khung sườn (chờ duyệt).
 - 27/12/2026: bổ sung ví dụ cho mọi từ, thêm lưu ý, nới lịch thông báo thành 30 ngày, thêm mục đề xuất và 3 màn minh hoạ.
-- 29/12/2026: thêm từ dễ nhầm, phrasal verb, collocation (`data/links/`); vẽ lại màn chi tiết từ.
+- 29/12/2026: thêm từ dễ nhầm, phrasal verb, collocation (`data/links/`); vẽ lại màn chi tiết từ; sửa phiên âm các từ có hai cách đọc.

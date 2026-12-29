@@ -52,6 +52,7 @@ const checkEntry = (entry, where) => {
     if (word === entry.w) fail(`${name}: họ từ chứa chính nó`)
   }
   for (const pair of entry.x ?? []) if (pair.length !== 2 || !isText(pair[0]) || typeof pair[1] !== 'string') fail(`${name}: ví dụ lỗi`)
+  for (const [pos, ipa] of entry.ip ?? []) if (!entry.m.some(([p]) => p === pos) || !isText(ipa)) fail(`${name}: phiên âm theo từ loại lỗi`)
   if (entry.n !== undefined && !isText(entry.n)) fail(`${name}: lưu ý lỗi`)
 }
 
@@ -93,6 +94,7 @@ expect(/hardly/i.test(byWord.get('hard')?.n ?? ''), '"hard" phải có lưu ý v
 expect(!familyOf('hard').includes('hardly'), '"hardly" không được nằm trong họ của "hard"')
 expect(JSON.stringify(byWord.get('hardly')?.m).includes('hầu như không'), '"hardly" phải nghĩa là "hầu như không"')
 expect(familyOf('happy').includes('happiness') && familyOf('happy').includes('unhappy'), 'họ của "happy" thiếu "happiness" hoặc "unhappy"')
+expect(byWord.get('desert')?.ipa === 'ˈdezət' && byWord.get('desert')?.ip?.some(([pos]) => pos === 'v'), '"desert" (sa mạc) phải nhấn âm đầu, có thêm cách đọc của động từ')
 const basic = [...byWord.values()].filter((e) => e.lv === 'A1' || e.lv === 'A2')
 const noViExample = basic.filter((e) => !(e.x ?? []).some((pair) => pair[1]))
 expect(!noViExample.length, `${noViExample.length} từ cấp A thiếu ví dụ tiếng Việt: ${noViExample.slice(0, 5).map((e) => e.w)}`)
