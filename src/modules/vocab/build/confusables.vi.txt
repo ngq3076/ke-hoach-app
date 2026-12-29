@@ -1,0 +1,395 @@
+# Từ dễ nhầm, soạn tay. Mỗi dòng một nhóm: từ = nghĩa ngắn; từ = nghĩa ngắn | mẹo phân biệt
+# Thêm dòng ở đây rồi chạy: node build-links.mjs --src <thư mục nguồn>
+
+## Viết gần giống hoặc đọc gần giống
+desert = sa mạc, bỏ rơi; dessert = món tráng miệng | Tráng miệng thì muốn ăn thêm nên có hai chữ s.
+accept = chấp nhận; except = ngoại trừ; expect = mong đợi | Ex- trong except là loại ra.
+access = quyền vào, truy cập; excess = sự dư thừa; assess = đánh giá | Access có hai c, assess có hai cặp s.
+affect = ảnh hưởng đến (động từ); effect = tác động (danh từ) | Affect là Action, effect là End result.
+advice = lời khuyên (danh từ); advise = khuyên (động từ) | Chữ c là danh từ, chữ s là động từ.
+device = thiết bị (danh từ); devise = nghĩ ra (động từ) | Giống advice và advise.
+practice = sự luyện tập; practise = luyện tập (Anh-Anh) | Anh-Mỹ dùng practice cho cả hai.
+adapt = thích nghi; adopt = nhận nuôi, áp dụng; adept = thành thạo | Adapt là đổi cho hợp, adopt là nhận lấy.
+lose = mất, thua; loose = lỏng; loss = sự mất mát | Lose mất một chữ o.
+quiet = yên tĩnh; quite = khá; quit = bỏ, nghỉ | Quiet có hai âm: qui-et.
+principal = hiệu trưởng, chính; principle = nguyên tắc | Principal có pal: thầy hiệu trưởng là bạn.
+stationary = đứng yên; stationery = văn phòng phẩm | Chữ e trong stationery là envelope (phong bì).
+complement = bổ sung cho hợp; compliment = lời khen | Complement gần với complete (làm cho đủ).
+personal = cá nhân; personnel = nhân sự | Personnel nhấn ở cuối, có hai n.
+moral = đạo đức; morale = tinh thần (của nhóm) | Morale nhấn ở cuối.
+breath = hơi thở; breathe = thở | Thêm e thành động từ.
+bath = bồn tắm, việc tắm; bathe = tắm rửa | Thêm e thành động từ.
+cloth = vải; clothes = quần áo; clothe = mặc cho | Clothes luôn là số nhiều.
+weather = thời tiết; whether = liệu có hay không | Weather có ea như sea.
+piece = mảnh, miếng; peace = hòa bình | A piece of pie: cùng có pie.
+plain = đơn giản, đồng bằng; plane = máy bay | Plane là viết tắt của airplane.
+principal = chính, hiệu trưởng; principled = có nguyên tắc | Principled nói về người giữ nguyên tắc.
+steal = ăn trộm; steel = thép; still = vẫn, đứng yên | Steel có hai e.
+sweet = ngọt; sweat = mồ hôi; suite = phòng hạng sang, bộ | Sweat đọc giống wet: mồ hôi thì ướt.
+suit = bộ com-lê, hợp với; suite = phòng hạng sang, bộ | Suite đọc giống sweet.
+course = khóa học; coarse = thô ráp | Coarse có oa như board: tấm ván thô.
+board = tấm bảng, ban; bored = chán | Bored là bore thêm d.
+brake = phanh; break = làm vỡ, nghỉ | Brake của xe có chữ a như car.
+hear = nghe thấy; here = ở đây | Hear có ear (tai) bên trong.
+meat = thịt; meet = gặp | Meat có eat bên trong.
+weak = yếu; week = tuần | Week có hai e.
+whole = toàn bộ; hole = cái lỗ | Whole có w câm.
+wait = chờ; weight = cân nặng | Weight có eight: nặng tám cân.
+waist = eo; waste = lãng phí | Waist có is: vòng eo là 60.
+tail = cái đuôi; tale = câu chuyện | Tale như trong fairy tale.
+sail = đi thuyền buồm; sale = việc bán, giảm giá | Sale đi với sell.
+sale = việc bán, giảm giá (danh từ); sell = bán (động từ) | For sale là để bán, on sale là đang giảm giá.
+role = vai trò; roll = lăn, cuộn | Roll có hai l như hai bánh xe.
+root = rễ, gốc; route = tuyến đường | Route có out: đi ra ngoài.
+right = đúng, bên phải; write = viết | Write có w câm.
+road = con đường; rode = đã cưỡi | Rode là quá khứ của ride.
+sea = biển; see = nhìn thấy | See có hai mắt e.
+son = con trai; sun = mặt trời | Sun có u như up: ở trên cao.
+flour = bột mì; flower = hoa | Hai từ đọc giống nhau.
+fair = công bằng, hội chợ; fare = tiền vé | Fare là tiền đi xe, tàu.
+heal = chữa lành; heel = gót chân | Heal nằm trong health.
+idle = nhàn rỗi; idol = thần tượng; ideal = lý tưởng | Idol là người, ideal có deal.
+knight = hiệp sĩ; night = đêm | Knight có k câm.
+mail = thư; male = nam giới | Male đi với female.
+pair = một đôi; pear = quả lê; pare = gọt | Pear có ear: quả lê hình cái tai.
+pain = nỗi đau; pane = tấm kính | Window pane là ô kính.
+patience = sự kiên nhẫn; patients = các bệnh nhân | Hai từ đọc giống nhau.
+pray = cầu nguyện; prey = con mồi | Prey có e như eat.
+rain = mưa; reign = trị vì; rein = dây cương | Reign là của vua.
+scene = cảnh; seen = đã thấy | Scene là cảnh phim.
+sight = cảnh, thị lực; site = địa điểm; cite = trích dẫn | Site như website: một chỗ.
+sole = duy nhất, đế giày; soul = tâm hồn | Soul có ou như your soul.
+stair = bậc thang; stare = nhìn chằm chằm | Stair có air: đi lên cao.
+threw = đã ném; through = xuyên qua; thorough = kỹ lưỡng | Thorough có hai âm, thêm chữ o.
+though = mặc dù; thought = suy nghĩ; through = xuyên qua; tough = khó, cứng | Thought có t cuối: đã nghĩ xong.
+through = xuyên qua; thorough = kỹ lưỡng; throughout = suốt, khắp | Thorough check là kiểm tra kỹ.
+vary = thay đổi; very = rất | Vary gần với various.
+wear = mặc; where = ở đâu; ware = đồ dùng | Wear có ear: đeo bông tai.
+wood = gỗ; would = sẽ (quá khứ của will) | Hai từ đọc giống nhau.
+allowed = được phép; aloud = thành tiếng | Aloud có loud (to).
+altar = bàn thờ; alter = thay đổi | Alter gần với alternative.
+bare = trần, trống; bear = con gấu, chịu đựng | Barefoot là chân trần.
+berry = quả mọng; bury = chôn | Hai từ đọc giống nhau.
+capital = thủ đô, vốn, chữ hoa; capitol = tòa nhà quốc hội Mỹ | Capitol có o như mái vòm (dome).
+council = hội đồng; counsel = lời khuyên, luật sư | Counsel đi với counselor.
+currant = nho khô nhỏ; current = hiện tại, dòng chảy | Currant có ant: kiến thích nho.
+dairy = sữa, làm từ sữa; diary = nhật ký; daily = hằng ngày | Diary có dia như dialogue: tự nói với mình.
+decent = tử tế, ổn; descent = sự đi xuống; dissent = bất đồng | Descent gần với descend.
+dose = liều thuốc; doze = ngủ gật; does = làm | Doze có z như zzz.
+elicit = gợi ra; illicit = trái phép | Illicit gần với illegal.
+eminent = lỗi lạc; imminent = sắp xảy ra | Imminent gần với immediate.
+emigrate = rời nước đi; immigrate = nhập cư | E là exit, im là in.
+ensure = bảo đảm; insure = mua bảo hiểm; assure = cam đoan với ai | Insure đi với insurance. Assure cần có người nghe.
+envelop = bao phủ; envelope = phong bì | Envelope có e cuối, là danh từ.
+exhausted = kiệt sức; exhaustive = đầy đủ, toàn diện | Exhaustive list là danh sách đầy đủ.
+farther = xa hơn (khoảng cách); further = thêm nữa, xa hơn | Farther có far. Further dùng được cho cả hai.
+father = bố; farther = xa hơn; further = thêm nữa | Farther có far bên trong.
+former = trước đây, cái đầu; formal = trang trọng | Former boss là sếp cũ.
+gorilla = khỉ đột; guerrilla = du kích | Guerrilla gần với guerre (chiến tranh).
+hoarse = khàn giọng; horse = con ngựa | Hai từ đọc giống nhau.
+human = con người; humane = nhân đạo | Humane có e như ethical.
+later = sau đó; latter = cái sau (trong hai); letter = lá thư | Latter đi với former.
+lightening = làm sáng, nhẹ đi; lightning = tia chớp | Tia chớp nhanh nên bớt chữ e.
+medal = huy chương; metal = kim loại; meddle = xen vào | Medal có d như award.
+miner = thợ mỏ; minor = nhỏ, trẻ vị thành niên | Minor đi với major.
+model = mẫu, người mẫu; modal = động từ khuyết thiếu | Modal verb là can, must, should.
+pedal = bàn đạp; petal = cánh hoa; peddle = bán rong | Pedal của xe đạp có d.
+pole = cây cột, cực; poll = cuộc thăm dò | Poll có hai l như hai lá phiếu.
+poor = nghèo; pour = rót; pore = lỗ chân lông | Pour có our: rót cho chúng ta.
+precede = đi trước; proceed = tiếp tục | Pre là trước, pro là tiến lên.
+prescribe = kê đơn; proscribe = cấm | Pre-scribe: viết trước cho dùng.
+prosecute = truy tố; persecute = ngược đãi, bức hại | Prosecutor là công tố viên.
+respectful = lễ phép; respective = tương ứng; respectable = đáng kính | Respectively là lần lượt.
+restaurant = nhà hàng; restraint = sự kiềm chế | Restraint gần với restrain.
+safe = an toàn, két sắt; save = cứu, tiết kiệm; safety = sự an toàn | Save là động từ.
+sell = bán; cell = tế bào, ô, buồng giam | Hai từ đọc giống nhau.
+scent = mùi thơm; cent = xu; sent = đã gửi | Ba từ đọc giống nhau.
+shade = bóng râm; shadow = cái bóng | Shade để tránh nắng, shadow có hình của vật.
+straight = thẳng; strait = eo biển | Strait thường ở tên riêng.
+team = đội; teem = đầy ắp | Teem with fish là đầy cá.
+tide = thủy triều; tied = đã buộc, hòa | Tied là quá khứ của tie.
+toe = ngón chân; tow = kéo xe | Tow truck là xe kéo.
+vain = tự phụ, vô ích; vein = tĩnh mạch | In vain là uổng công.
+wander = đi lang thang; wonder = tự hỏi, kỳ quan | Wander có a như walk.
+warm = ấm; worm = con sâu, giun | Warm đọc giống storm.
+worse = tệ hơn; worst = tệ nhất | Worst có st như best.
+angel = thiên thần; angle = góc | Angle gần với triangle.
+quarter = một phần tư; quota = hạn ngạch | Quota là mức được phép.
+beside = bên cạnh; besides = ngoài ra | Thêm s là thêm ý.
+aside = sang một bên; beside = bên cạnh | Put aside là để riêng ra.
+sometime = một lúc nào đó; sometimes = thỉnh thoảng | Có s là nhiều lần.
+everyday = hằng ngày (tính từ); every = mỗi | Everyday clothes, nhưng I run every day (hai chữ).
+altogether = hoàn toàn, tổng cộng; together = cùng nhau | All together (hai chữ) là tất cả cùng nhau.
+already = đã, rồi; ready = sẵn sàng | All ready (hai chữ) là tất cả sẵn sàng.
+maybe = có lẽ; may = có thể | Maybe đứng đầu câu: Maybe he is right. He may be right.
+passed = đã qua; past = quá khứ, qua; pass = đi qua, đỗ | Passed là động từ: The bus passed.
+lay = đặt xuống; lie = nằm, nói dối | Lay cần có vật: lay the book down. Lie thì không.
+raise = nâng lên; rise = tăng lên, mọc; arise = nảy sinh | Raise cần có vật, rise thì tự lên.
+sit = ngồi; seat = chỗ ngồi; set = đặt, bộ | Take a seat, sit down.
+live = sống; leave = rời đi; life = cuộc sống | Leave đọc dài hơn live.
+fill = làm đầy; feel = cảm thấy; fell = đã ngã | Feel đọc dài hơn fill.
+ship = tàu; sheep = con cừu; cheap = rẻ | Sheep đọc dài hơn ship.
+beach = bãi biển; peach = quả đào | Beach có ea như sea.
+bed = giường; bad = tệ | Bad há miệng rộng hơn.
+bag = túi; back = lưng, trở lại | Âm cuối g và k khác nhau.
+hat = mũ; hate = ghét | Thêm e thì a đọc thành ây.
+hurt = làm đau; heart = trái tim | Heart có ear bên trong.
+walk = đi bộ; work = làm việc | Walk có l câm.
+want = muốn; won't = sẽ không | Won't là will not.
+hungry = đói; angry = tức giận | Hungry có h và u.
+chicken = gà; kitchen = nhà bếp; children = trẻ em | Kitchen có k và t.
+kitchen = nhà bếp; chicken = gà | Nấu chicken trong kitchen.
+soup = món canh; soap = xà phòng | Soap có oa như foam: tạo bọt.
+snake = con rắn; snack = đồ ăn vặt | Snack đọc ngắn.
+price = giá tiền; prize = giải thưởng; praise = khen ngợi | Prize có z như zero đồng.
+present = món quà, hiện tại; percent = phần trăm | Present nhấn đầu là danh từ, nhấn cuối là động từ.
+cost = chi phí; coast = bờ biển; cast = ném, dàn diễn viên | Coast có oa như boat.
+coat = áo khoác; court = tòa án, sân | Tennis court là sân quần vợt.
+collage = tranh cắt dán; college = trường cao đẳng, đại học | Collage có age như image.
+color = màu; collar = cổ áo; caller = người gọi | Collar gần với dollar: hai l.
+comma = dấu phẩy; coma = hôn mê | Dấu phẩy có hai m.
+content = nội dung, hài lòng; context = ngữ cảnh; contest = cuộc thi | Context gần với text.
+contract = hợp đồng; contact = liên lạc; contrast = tương phản | Contact có tact: chạm tới.
+corporation = tập đoàn; cooperation = sự hợp tác | Cooperation gần với operate cùng nhau.
+costume = trang phục (hóa trang); custom = phong tục; customer = khách hàng | Customs có s là hải quan.
+crash = đâm, sập; crush = nghiền, phải lòng; cash = tiền mặt | Car crash, nhưng có crush với ai.
+death = cái chết; dead = đã chết; deaf = điếc; die = chết (động từ) | He is dead, he died, his death.
+diet = chế độ ăn; died = đã chết | Go on a diet là ăn kiêng.
+different = khác; difficult = khó | Different đi với from.
+experience = kinh nghiệm; experiment = thí nghiệm | Experiment làm trong phòng lab.
+explore = khám phá; explode = nổ; exploit = khai thác | Explosion là vụ nổ.
+extend = kéo dài; extent = mức độ; expand = mở rộng | To some extent là ở mức nào đó.
+fake = giả; fact = sự thật | Fact là điều có thật.
+form = hình thức, mẫu đơn; from = từ; farm = nông trại | Fill in a form.
+genius = thiên tài; genuine = thật, chân thật; genus = chi (sinh học) | Genuine leather là da thật.
+globe = quả cầu, địa cầu; glove = găng tay | Glove có love: găng giữ ấm.
+grab = chộp lấy; grape = quả nho | Grape là nho, grab là nắm lấy.
+historic = có tính lịch sử, trọng đại; historical = thuộc về lịch sử | Historic moment, historical novel.
+economic = thuộc về kinh tế; economical = tiết kiệm; economics = kinh tế học | Economical car là xe ít tốn xăng.
+classic = kinh điển; classical = cổ điển | Classical music, a classic film.
+electric = chạy bằng điện; electrical = thuộc về điện; electronic = điện tử | Electric car, electronic device.
+comic = hài, truyện tranh; comical = buồn cười | Comic book là truyện tranh.
+imagine = tưởng tượng; image = hình ảnh; imaginary = tưởng tượng ra; imaginative = giàu tưởng tượng | Imaginary friend không có thật. Imaginative child thì sáng tạo.
+industrial = thuộc về công nghiệp; industrious = chăm chỉ | Industrious nói về người.
+sensible = hợp lý, biết điều; sensitive = nhạy cảm | Sensible shoes là giày thiết thực.
+considerable = đáng kể; considerate = chu đáo | Considerate nói về người.
+successful = thành công; successive = liên tiếp | Three successive days là ba ngày liền.
+continual = lặp đi lặp lại; continuous = liên tục không ngắt | Continuous như một đường liền.
+childish = trẻ con (chê); childlike = hồn nhiên (khen) | -ish thường có ý chê.
+confident = tự tin; confidential = bí mật; confidant = người tâm sự | Confidential file là hồ sơ mật.
+credible = đáng tin; incredible = khó tin, tuyệt vời; credulous = cả tin | Credulous nói về người dễ tin.
+beneficial = có lợi; beneficent = từ thiện; beneficiary = người hưởng lợi | Beneficiary là người.
+literal = theo nghĩa đen; literary = thuộc văn học; literate = biết chữ | Literally là đúng nghĩa đen.
+memorable = đáng nhớ; memorial = đài tưởng niệm | Memorable trip là chuyến đi đáng nhớ.
+negligent = cẩu thả; negligible = không đáng kể | Negligible cost là chi phí rất nhỏ.
+practical = thực tế; practicable = khả thi | Practical advice, practicable plan.
+regrettable = đáng tiếc; regretful = hối tiếc | Người thì regretful, việc thì regrettable.
+tolerable = chịu được; tolerant = khoan dung | Tolerant nói về người.
+understandable = dễ hiểu, thông cảm được; understanding = thấu hiểu | Người thì understanding.
+valuable = quý giá; invaluable = vô giá, rất quý; valueless = vô giá trị | Invaluable là khen, không phải vô giá trị.
+priceless = vô giá; worthless = vô giá trị | Priceless là khen, worthless là chê.
+wounded = bị thương (vũ khí); injured = bị thương (tai nạn) | Injured trong tai nạn, wounded trong chiến đấu.
+unique = độc nhất; antique = đồ cổ | Unique có uni là một.
+urban = thuộc thành thị; urbane = lịch thiệp | Urban đi với rural.
+appraise = định giá; apprise = báo cho biết; praise = khen | Appraise gần với price.
+approve = chấp thuận; improve = cải thiện; prove = chứng minh | Approve of là tán thành.
+attitude = thái độ; altitude = độ cao; aptitude = năng khiếu; latitude = vĩ độ | Altitude có alt như trong high.
+attribute = thuộc tính, quy cho; contribute = đóng góp; distribute = phân phát | Attribute to là do ở.
+apply = nộp đơn, áp dụng; appeal = kêu gọi, hấp dẫn; appear = xuất hiện | Apply for a job, apply to a school.
+arrange = sắp xếp; range = phạm vi | A range of là nhiều loại.
+bald = hói; bold = táo bạo, in đậm | Bold text là chữ đậm.
+bitter = đắng, cay đắng; better = tốt hơn; butter = bơ | Ba nguyên âm khác nhau.
+blew = đã thổi; blue = màu xanh dương | Hai từ đọc giống nhau.
+born = được sinh ra; borne = chịu, mang | Airborne là lan trong không khí.
+borrow = mượn (lấy về); lend = cho mượn (đưa ra); loan = khoản vay | Borrow from, lend to.
+bow = cúi chào, cây cung; bough = cành cây | Bow có hai cách đọc cho hai nghĩa.
+brows = lông mày; browse = xem lướt, duyệt web | Browser là trình duyệt.
+canvas = vải bạt, tranh; canvass = vận động lấy ý kiến | Canvass có hai s: hỏi hết nhà này sang nhà khác.
+career = sự nghiệp; carrier = hãng vận chuyển, người mang | Career nhấn ở cuối.
+carton = hộp giấy; cartoon = phim hoạt hình | Cartoon có oo như hai con mắt.
+censor = kiểm duyệt; sensor = cảm biến; censure = chỉ trích | Sensor gần với sense.
+cereal = ngũ cốc; serial = nhiều kỳ, nối tiếp | Serial gần với series.
+chose = đã chọn; choose = chọn; choice = sự lựa chọn | Chose là quá khứ, đọc như nose.
+click = bấm chuột; clique = nhóm khép kín | Double click là bấm đúp.
+command = ra lệnh, câu lệnh; comment = bình luận; commend = khen ngợi | Commend gần với recommend.
+common = phổ biến; communal = chung, cộng đồng | Common sense là lẽ thường.
+compose = sáng tác, gồm; comprise = bao gồm; compromise = thỏa hiệp | Be composed of, nhưng comprise không cần of.
+comprehensive = toàn diện; comprehensible = dễ hiểu | Comprehensive test là bài thi tổng hợp.
+conscience = lương tâm; conscious = tỉnh táo, có ý thức; conscientious = tận tâm | Conscience có science nhưng là lương tâm.
+consequent = là kết quả; subsequent = tiếp theo sau | Subsequent chỉ nói về thứ tự.
+cooperate = hợp tác; corporate = thuộc công ty; operate = vận hành | Corporate culture là văn hóa công ty.
+core = lõi; corps = đoàn, quân đoàn; corpse = xác chết | Corps có p và s câm.
+credit = tín dụng, công; debit = ghi nợ; debt = món nợ | Debt có b câm.
+criteria = các tiêu chí (số nhiều); criterion = một tiêu chí | One criterion, two criteria.
+critic = nhà phê bình; critique = bài phê bình; critical = phê phán, nghiêm trọng | Critic là người.
+cue = tín hiệu gợi; queue = hàng người chờ | Hai từ đọc giống nhau.
+curb = kiềm chế, lề đường; curve = đường cong | Curb spending là giảm chi tiêu.
+defuse = tháo ngòi, làm dịu; diffuse = lan tỏa | Defuse a bomb.
+deprecate = phản đối, ngừng khuyên dùng; depreciate = mất giá | Deprecated trong lập trình là sắp bỏ.
+desperate = tuyệt vọng; disparate = khác hẳn nhau; separate = riêng biệt | Desperate gần với despair.
+detract = làm giảm giá trị; distract = làm phân tâm; attract = thu hút | Dis-tract: kéo chú ý đi chỗ khác.
+discreet = kín đáo; discrete = rời rạc | Discrete có hai e bị t tách rời.
+disinterested = vô tư, không thiên vị; uninterested = không quan tâm | Trọng tài phải disinterested.
+draught = gió lùa; drought = hạn hán; draft = bản nháp | Drought gần với dry.
+dual = kép, đôi; duel = cuộc đấu tay đôi | Dual screen là hai màn hình.
+dye = nhuộm; die = chết, con xúc xắc | Dyeing là nhuộm, dying là đang chết.
+elder = lớn tuổi hơn (trong nhà); older = già hơn; eldest = lớn nhất | My elder sister, nhưng she is older than me.
+elusive = khó nắm bắt; illusive = hão huyền; allusive = ám chỉ | Elusive gần với elude (lẩn tránh).
+allusion = sự ám chỉ; illusion = ảo giác; delusion = ảo tưởng | Optical illusion là ảo ảnh thị giác.
+empathy = thấu cảm; sympathy = thông cảm; apathy = thờ ơ | Empathy là đặt mình vào chỗ người khác.
+entrance = lối vào; entry = sự vào, mục nhập | No entry là cấm vào.
+especially = đặc biệt là; specially = dành riêng cho | Specially made for you.
+evoke = gợi lên; invoke = viện dẫn, gọi; provoke = khiêu khích | Trong lập trình, invoke là gọi hàm.
+expense = chi phí; expanse = vùng rộng; expensive = đắt | At the expense of là phải trả giá bằng.
+exceed = vượt quá; succeed = thành công; accede = đồng ý | Exceed the limit.
+explicit = rõ ràng; implicit = ngầm; complicit = đồng lõa | Ex là ra ngoài, im là bên trong.
+faint = ngất, mờ nhạt; feint = đòn nhử | Hai từ đọc giống nhau.
+fewer = ít hơn (đếm được); less = ít hơn (không đếm được) | Fewer books, less water.
+few = ít (đếm được); little = ít (không đếm được) | A few, a little nghĩa là có một ít.
+fiancé = chồng chưa cưới; finance = tài chính | Finance là chuyện tiền.
+finally = cuối cùng; finely = nhỏ, mịn; final = cuối | Finely chopped là băm nhỏ.
+flammable = dễ cháy; inflammable = dễ cháy | Hai từ cùng nghĩa. Không cháy là non-flammable.
+flaunt = khoe khoang; flout = coi thường (luật) | Flout the rules.
+flea = bọ chét; flee = chạy trốn | Flee có hai e như speed.
+flow = chảy; flaw = khuyết điểm; floor = sàn nhà | Flawless là hoàn hảo.
+forth = tiến về phía trước; fourth = thứ tư | Fourth có four.
+foreword = lời nói đầu; forward = về phía trước | Foreword có word.
+gait = dáng đi; gate = cổng | Hai từ đọc giống nhau.
+grate = bào, nạo; great = tuyệt vời | Hai từ đọc giống nhau.
+greet = chào; great = tuyệt; grit = sự bền bỉ | Greeting là lời chào.
+guess = đoán; guest = khách | Guest có t cuối.
+hair = tóc; hare = thỏ rừng; heir = người thừa kế | Heir có h câm, đọc như air.
+hall = hội trường, sảnh; haul = kéo | Haul là kéo nặng.
+hanger = móc áo; hangar = nhà chứa máy bay; hunger = cơn đói | Hangar có a như airplane.
+heroin = ma túy heroin; heroine = nữ anh hùng | Heroine có e cuối.
+hop = nhảy lò cò; hope = hy vọng | Hoping là đang hy vọng, hopping là đang nhảy.
+imply = ngụ ý (người nói); infer = suy ra (người nghe) | Người nói imply, người nghe infer.
+impossible = không thể; improbable = khó xảy ra | Improbable vẫn có thể xảy ra.
+incidence = tỷ lệ xảy ra; incident = sự cố; accident = tai nạn | Incidence dùng trong thống kê, y tế.
+indicate = chỉ ra; dedicate = cống hiến; delicate = mỏng manh | Dedicated là tận tâm.
+ingenious = khéo léo, tài tình; ingenuous = ngây thơ | Ingenious gần với genius.
+intense = mãnh liệt; intensive = chuyên sâu, tập trung | Intensive course là khóa cấp tốc.
+interested = quan tâm; interesting = thú vị | Người thì interested in, việc thì interesting.
+bored = chán (người); boring = nhàm chán (việc) | I am bored because the film is boring.
+excited = hào hứng (người); exciting = gây hào hứng (việc) | Đuôi -ed là cảm giác, -ing là nguyên nhân.
+confused = bối rối (người); confusing = khó hiểu (việc) | Đuôi -ed là cảm giác, -ing là nguyên nhân.
+tired = mệt (người); tiring = gây mệt (việc) | Đuôi -ed là cảm giác, -ing là nguyên nhân.
+surprised = ngạc nhiên (người); surprising = gây ngạc nhiên (việc) | Đuôi -ed là cảm giác, -ing là nguyên nhân.
+judicial = thuộc tòa án; judicious = sáng suốt | Judicial gần với judge.
+lead = dẫn dắt, chì; led = đã dẫn | Lead nghĩa là chì thì đọc như led.
+lessen = làm giảm; lesson = bài học | Lessen có less.
+liable = có trách nhiệm pháp lý, dễ bị; reliable = đáng tin | Reliable gần với rely.
+lone = đơn độc; loan = khoản vay; alone = một mình; lonely = cô đơn | Alone là không có ai, lonely là thấy buồn vì thế.
+luxurious = sang trọng; luxuriant = um tùm | Luxuriant nói về cây cối, tóc.
+manner = cách thức; manor = trang viên; manners = phép lịch sự | Good manners là lịch sự.
+material = vật liệu; maternal = thuộc về mẹ | Maternal gần với maternity.
+mathematics = toán học; mechanics = cơ học | Hai từ đi với động từ số ít.
+migrate = di cư; mitigate = giảm nhẹ | Mitigate risk là giảm rủi ro.
+naval = thuộc hải quân; navel = rốn; novel = tiểu thuyết, mới lạ | Naval gần với navy.
+noble = cao quý; novel = tiểu thuyết; Nobel = giải Nobel | Nobel nhấn ở cuối.
+notable = đáng chú ý; noticeable = dễ nhận thấy; notorious = khét tiếng | Notorious là nổi tiếng vì điều xấu.
+famous = nổi tiếng; infamous = tai tiếng | Infamous không phải là không nổi tiếng.
+object = vật thể, phản đối; subject = chủ đề, môn học; objective = mục tiêu, khách quan | Object to là phản đối.
+official = chính thức, quan chức; officer = sĩ quan, nhân viên; officious = hách dịch | Police officer là cảnh sát.
+one = một; won = đã thắng | Hai từ đọc giống nhau.
+overlook = bỏ sót, nhìn ra; oversee = giám sát | Hai nghĩa gần như trái nhau.
+overtake = vượt qua; takeover = sự tiếp quản; undertake = đảm nhận | Undertake a project.
+perspective = góc nhìn; prospective = tương lai, triển vọng; prospect = triển vọng | Prospective customer là khách hàng tiềm năng.
+physician = bác sĩ; physicist = nhà vật lý; physical = thể chất | Physician là bác sĩ, không phải nhà vật lý.
+policy = chính sách; police = cảnh sát; politics = chính trị; polite = lịch sự | Police nhấn ở cuối.
+politician = chính trị gia; political = thuộc chính trị | Đuôi -ian là người.
+popular = phổ biến, được ưa thích; population = dân số | Large population, không nói many population.
+prophecy = lời tiên tri (danh từ); prophesy = tiên tri (động từ) | Chữ c là danh từ, chữ s là động từ.
+quote = trích dẫn; quota = hạn ngạch | Quotation marks là dấu ngoặc kép.
+rational = hợp lý; rationale = lý do căn bản; national = thuộc quốc gia | Rationale nhấn ở cuối.
+real = thật; reel = cuộn phim; really = thật sự | Really là trạng từ.
+receipt = biên lai; recipe = công thức nấu ăn | Receipt có p câm.
+recent = gần đây; resent = bực bội, oán giận | Recent nhấn đầu, resent nhấn cuối.
+refuse = từ chối, rác; refute = bác bỏ; deny = phủ nhận | Refuse to do, deny doing.
+remember = nhớ; remind = nhắc nhở; reminder = lời nhắc | Remind cần có người: remind me to call.
+resume = tiếp tục; résumé = sơ yếu lý lịch | Résumé đọc ba âm.
+review = xem lại, đánh giá; preview = xem trước; revise = sửa, ôn bài | Pre là trước, re là lại.
+rob = cướp (người, nơi); steal = lấy trộm (đồ) | Rob a bank, steal money.
+say = nói (điều gì); tell = kể, bảo (ai); speak = nói (ngôn ngữ); talk = trò chuyện | Tell cần có người nghe: tell me.
+look = nhìn (cố ý); see = thấy; watch = xem (theo dõi) | Watch TV, look at a photo, see a film.
+listen = lắng nghe; hear = nghe thấy | Listen to có chủ ý.
+bring = mang đến; take = mang đi; fetch = đi lấy về | Bring here, take there.
+do = làm (hoạt động); make = tạo ra | Do homework, make a cake.
+job = công việc (đếm được); work = việc làm (không đếm được); career = sự nghiệp | A job, nhưng không nói a work.
+trip = chuyến đi; travel = việc đi lại; journey = hành trình; voyage = chuyến đi biển | A trip, nhưng không nói a travel.
+house = ngôi nhà; home = nhà, tổ ấm | Go home, không có to.
+win = thắng (trận, giải); beat = đánh bại (đối thủ) | Win a match, beat a team.
+learn = học được; study = học tập; teach = dạy | Teach ai đó, không nói learn ai đó.
+hope = hy vọng; wish = ước; expect = mong đợi, cho là | Wish thường cho điều khó có thật.
+fit = vừa cỡ; suit = hợp với người; match = hợp với nhau | Size thì fit, màu và kiểu thì suit.
+big = to; large = lớn; great = vĩ đại, tuyệt | A large number of, a great deal of.
+ill = ốm; sick = ốm, buồn nôn | Feel sick là thấy buồn nôn.
+pain = nỗi đau; ache = đau âm ỉ; hurt = làm đau | Headache, stomach ache là danh từ.
+shore = bờ; sure = chắc chắn; short = ngắn | Offshore là ngoài khơi.
+sow = gieo; sew = may vá; so = vì vậy | Sew đọc như so, không như few.
+soar = bay vút, tăng vọt; sore = đau rát | Sore throat là đau họng.
+stalk = thân cây, rình theo; stock = hàng tồn, cổ phiếu | In stock là còn hàng.
+statue = bức tượng; status = tình trạng; statute = đạo luật; stature = tầm vóc | Status update là cập nhật trạng thái.
+storey = tầng nhà; story = câu chuyện; store = cửa hàng | Anh-Mỹ viết story cho cả hai.
+strip = dải, lột; stripe = sọc | Stripe là sọc trên áo.
+summary = bản tóm tắt; summery = có vẻ mùa hè | Summery có summer.
+superior = cao hơn, cấp trên; inferior = kém hơn; interior = bên trong | Superior to, không dùng than.
+suppose = cho là; support = ủng hộ, hỗ trợ; propose = đề xuất | Be supposed to là đáng lẽ phải.
+taught = đã dạy; thought = đã nghĩ; tight = chặt; tough = khó | Taught là quá khứ của teach.
+temper = tính khí; tamper = phá, can thiệp; temporary = tạm thời | Lose your temper là nổi nóng.
+tenant = người thuê nhà; tenet = nguyên lý | Landlord cho tenant thuê.
+trail = đường mòn, dấu vết; trial = phiên tòa, bản dùng thử | Free trial là dùng thử miễn phí.
+troop = binh lính; troupe = đoàn kịch | Troupe là của sân khấu.
+unity = sự thống nhất; unit = đơn vị; unite = đoàn kết | Unite là động từ.
+vacation = kỳ nghỉ; vocation = thiên hướng nghề; location = địa điểm | Vocational school là trường nghề.
+veil = mạng che mặt; vale = thung lũng | Unveil là ra mắt, công bố.
+venomous = có nọc độc (cắn); poisonous = có độc (ăn vào) | Rắn cắn thì venomous.
+vice = thói xấu, phó; voice = giọng nói | Vice president là phó chủ tịch.
+whine = than vãn; wine = rượu vang | Hai từ đọc gần giống nhau.
+wreck = xác tàu, phá hỏng; wrack = giày vò | Shipwreck là vụ đắm tàu.
+yoke = cái ách; yolk = lòng đỏ trứng | Yolk có l câm.
+abroad = ở nước ngoài; aboard = trên tàu, máy bay; board = lên tàu | Welcome aboard. Study abroad.
+absorb = hấp thụ; adsorb = hút bám bề mặt; observe = quan sát | Observe có ob như trong obvious.
+absent = vắng mặt; absence = sự vắng mặt; essence = bản chất | Absent là tính từ.
+accident = tai nạn; incident = sự cố; coincidence = sự trùng hợp | By accident là vô tình.
+actually = thật ra; currently = hiện tại; eventually = cuối cùng | Actually không có nghĩa là hiện tại.
+address = địa chỉ, bài nói; dress = váy | Address có hai d và hai s.
+ago = cách đây; before = trước khi | Two days ago đi với quá khứ đơn.
+announce = thông báo; denounce = lên án; pronounce = phát âm | Pronunciation là danh từ của pronounce.
+argue = tranh cãi; agree = đồng ý; augur = báo trước | Argue with ai, about việc gì.
+assume = cho là; consume = tiêu thụ; presume = đoán chừng; resume = tiếp tục | Consumer là người tiêu dùng.
+barely = vừa đủ, hầu như không; rarely = hiếm khi; hardly = hầu như không | Hardly không phải trạng từ của hard.
+hard = khó, chăm chỉ; hardly = hầu như không | Work hard là làm chăm. Hardly work là gần như không làm.
+late = muộn; lately = gần đây; latest = mới nhất; last = cuối cùng, trước | Latest news là tin mới nhất.
+near = gần; nearly = gần như; nearby = ở gần đây | Nearly finished là sắp xong.
+high = cao; highly = rất; height = chiều cao | Highly recommended.
+most = hầu hết; mostly = chủ yếu; almost = gần như | Almost all, không nói almost people.
+close = gần, đóng; closely = kỹ, sát sao; closet = tủ quần áo | Close (gần) đọc s, close (đóng) đọc z.
+belief = niềm tin; believe = tin; relief = sự nhẹ nhõm; relieve = làm dịu | Chữ f là danh từ, v là động từ.
+proof = bằng chứng; prove = chứng minh | Chữ f là danh từ, v là động từ.
+grief = nỗi đau buồn; grieve = đau buồn; brief = ngắn gọn | Chữ f là danh từ, v là động từ.
+choice = sự lựa chọn; choose = chọn | Make a choice.
+analysis = sự phân tích; analyze = phân tích; analyst = nhà phân tích | Số nhiều của analysis là analyses.
+success = sự thành công (danh từ); succeed = thành công (động từ) | Succeed in doing, không nói success in do.
+proceed = tiếp tục; process = quy trình, xử lý; progress = tiến độ; procedure = thủ tục | Make progress, không có a.
+product = sản phẩm; produce = sản xuất, nông sản; production = sự sản xuất | Produce nhấn đầu là nông sản.
+invent = phát minh; discover = khám phá ra; invest = đầu tư | Invent cái chưa có, discover cái đã có.
+intend = dự định; attend = tham dự; pretend = giả vờ; extend = kéo dài | Pretend không phải là dự định.
+insist = khăng khăng; assist = giúp đỡ; consist = gồm có; resist = chống lại; persist = kiên trì | Insist on, consist of.
+require = yêu cầu, cần; acquire = có được; inquire = hỏi | Requirement là yêu cầu.
+reserve = đặt trước, dự trữ; preserve = bảo tồn; deserve = xứng đáng; conserve = tiết kiệm, giữ gìn | You deserve it là bạn xứng đáng.
+relay = truyền tiếp; rely = dựa vào; reply = trả lời; replay = phát lại | Rely on, reply to.
+quality = chất lượng; quantity = số lượng; equality = sự bình đẳng | Quantity có n như number.
+status = tình trạng; state = trạng thái, bang; statement = lời tuyên bố | State cũng là động từ: nói rõ.
+sympathetic = thông cảm; pathetic = thảm hại | Sympathetic không có nghĩa là dễ thương.
+novelist = tiểu thuyết gia; novice = người mới | Novice là người mới học.
+site = địa điểm; side = bên, cạnh; size = kích cỡ | Âm cuối t, d, z khác nhau.
+sheet = tờ, ga giường; seat = chỗ ngồi | Âm đầu sh và s khác nhau.
+thing = vật, điều; think = nghĩ; thin = mỏng, gầy | Think có k cuối.
+three = ba; tree = cây; free = miễn phí | Three đưa lưỡi ra giữa răng.
+tooth = răng; truth = sự thật | Tell the truth là nói thật.
+uniform = đồng phục; inform = báo tin; reform = cải cách | Uniform có uni: một kiểu.
+usually = thường; casually = thoải mái; actually = thật ra | Casually dressed là ăn mặc thoải mái.
+variety = sự đa dạng; various = nhiều loại; vary = thay đổi | A variety of.
+version = phiên bản; vision = tầm nhìn; mission = sứ mệnh | Vision gần với visit: nhìn.
+virtual = ảo; virtue = đức tính; actual = thật | Virtual reality là thực tế ảo.

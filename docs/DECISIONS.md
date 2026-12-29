@@ -23,3 +23,4 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 29/12/2026 | Sau đợt 1: F điểm danh môn trước, H sổ dự án sau | theo đề xuất trong tổng kết |
 | 29/12/2026 | Đặt repo ở GitHub riêng tư | khỏi chuyển zip; nghĩa tiếng Việt chưa rõ giấy phép nên không để công khai |
 | 29/12/2026 | Bản cài Android dựng qua GitHub | khỏi cài bộ công cụ Android trên máy; môi trường cloud không tải được bộ này |
+| 29/12/2026 | Từ vựng: mỗi từ kèm từ dễ nhầm, và phrasal verb, collocation liên quan | người dùng yêu cầu; hay nhầm các cặp như desert, dessert |

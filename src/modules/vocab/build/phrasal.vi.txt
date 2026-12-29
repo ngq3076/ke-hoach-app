@@ -1,0 +1,200 @@
+# Phrasal verb hay gặp, soạn tay. Mỗi dòng một động từ: động từ: tiểu từ = nghĩa; tiểu từ = nghĩa
+# Phần còn lại lấy từ từ điển và WordNet khi chạy build-links.mjs. Nghĩa ở đây được ưu tiên.
+account: for = giải thích, chiếm (tỷ lệ)
+act: on = hành động theo; out = diễn lại; up = giở chứng, trục trặc
+add: up = cộng lại, hợp lý; to = làm tăng thêm; on = thêm vào
+agree: with = đồng ý với; on = thống nhất về; to = chấp thuận
+aim: at = nhắm vào; for = hướng tới
+allow: for = tính đến, chừa ra
+answer: back = cãi lại; for = chịu trách nhiệm về
+apply: for = nộp đơn xin; to = áp dụng cho
+ask: for = xin, yêu cầu; out = mời đi chơi; after = hỏi thăm; around = hỏi nhiều người
+back: up = sao lưu, ủng hộ, lùi lại; down = nhượng bộ; off = lùi lại, thôi ép; out = rút lui (khỏi thỏa thuận)
+base: on = dựa trên
+bear: with = kiên nhẫn chờ; out = xác nhận là đúng; up = giữ tinh thần
+beat: up = đánh đập
+believe: in = tin vào
+belong: to = thuộc về
+bet: on = đặt cược vào
+blow: up = nổ tung, thổi phồng, phóng to; out = thổi tắt; away = thổi bay, làm kinh ngạc; over = lắng xuống; down = thổi đổ
+boil: down to = tóm lại là; over = sôi trào
+break: down = hỏng (máy), suy sụp, chia nhỏ ra; up = chia tay, tan; out = bùng phát; into = đột nhập; in = đột nhập, ngắt lời; off = cắt đứt, dừng đột ngột; through = vượt qua, đột phá; away = tách ra, thoát khỏi; out of = trốn khỏi
+bring: up = nuôi dạy, nhắc đến; back = mang trả, gợi lại; about = gây ra; in = đưa vào, kiếm được; out = tung ra, làm nổi bật; down = làm giảm, hạ; together = gắn kết; along = mang theo; on = gây ra (bệnh); over = mang sang; round = làm tỉnh lại, thuyết phục; forward = dời lên sớm hơn
+brush: up on = ôn lại; off = phớt lờ
+build: up = tích lũy, tăng dần; on = phát triển dựa trên; into = gắn liền vào
+bump: into = tình cờ gặp, va vào
+burn: down = cháy rụi; out = kiệt sức, cháy hết; up = cháy hết
+burst: into = bật (khóc), bùng (cháy); out = bật (cười), thốt lên
+buy: into = tin theo; out = mua lại cổ phần; up = mua hết
+call: off = hủy; back = gọi lại; for = đòi hỏi, kêu gọi; on = ghé thăm, kêu gọi; out = gọi to, chỉ ra lỗi; up = gọi điện, gọi nhập ngũ; in = mời đến giúp; after = đặt tên theo
+calm: down = bình tĩnh lại
+care: for = chăm sóc, thích; about = quan tâm đến
+carry: on = tiếp tục; out = thực hiện, tiến hành; over = chuyển sang; off = làm thành công; away = làm mê mải; through = hoàn thành, vượt qua
+catch: up = đuổi kịp, trò chuyện cập nhật; up with = bắt kịp ai; on = trở nên phổ biến, hiểu ra; out = bắt lỗi
+check: in = làm thủ tục vào; out = trả phòng, xem thử; on = kiểm tra xem có ổn không; up on = kiểm tra, theo dõi; off = đánh dấu đã xong; into = nhận phòng
+cheer: up = vui lên; on = cổ vũ
+clean: up = dọn dẹp; out = dọn sạch
+clear: up = làm rõ, trời quang, khỏi bệnh; out = dọn đi, chuồn; away = dọn đi; off = biến đi
+close: down = đóng cửa hẳn; in = đến gần, bao vây; off = chặn lối
+come: up = được nhắc tới, xảy ra; up with = nghĩ ra; across = tình cờ thấy, gây ấn tượng; back = trở lại; out = ra mắt, lộ ra; in = đi vào, được dùng; from = đến từ; on = nào, bật lên; along = đi cùng, tiến triển; over = ghé qua; about = xảy ra; around = ghé qua, đổi ý, tỉnh lại; down = hạ xuống; down with = bị ốm; off = bong ra, thành công; apart = rời ra; together = họp lại, thành hình; through = vượt qua, giữ lời; forward = đứng ra; by = có được, ghé qua; into = thừa kế; upon = tình cờ thấy; after = đuổi theo; of = là kết quả của; to = tỉnh lại, tổng cộng là; under = chịu (áp lực), thuộc về; before = quan trọng hơn; between = chia rẽ; away = rời ra
+cool: down = nguội đi, dịu lại; off = dịu đi
+count: on = trông cậy vào; in = tính cả; out = không tính; down = đếm ngược; towards = được tính vào
+cover: up = che giấu; for = làm thay
+crack: down on = trấn áp; up = cười phá lên
+cross: out = gạch bỏ; off = gạch khỏi danh sách; over = băng qua
+cut: down = giảm bớt, chặt; down on = giảm bớt (ăn, dùng); off = cắt đứt, ngắt; out = cắt bỏ, thôi; back = cắt giảm; in = chen ngang; up = cắt nhỏ; into = cắt vào, làm giảm; through = đi tắt qua
+date: back to = có từ thời
+deal: with = giải quyết, đối phó; in = buôn bán
+decide: on = chọn
+depend: on = phụ thuộc vào
+die: out = tuyệt chủng, mai một; down = lắng xuống; off = chết dần; away = nhỏ dần
+dig: up = đào lên; into = tìm hiểu kỹ; out = lục ra; in = bắt đầu ăn
+do: up = sửa sang, cài khuy; without = xoay xở không có; away with = loại bỏ; over = làm lại
+drag: on = kéo dài lê thê; out = kéo dài
+draw: up = soạn thảo; on = dựa vào, tận dụng; out = kéo dài, rút ra; back = lùi lại; in = lôi cuốn; near = đến gần
+dream: of = mơ ước; up = nghĩ ra
+dress: up = ăn diện, hóa trang; down = ăn mặc giản dị
+drink: up = uống hết
+drive: off = lái đi, đuổi đi; out = xua đi; away = xua đi
+drop: in = ghé qua; off = thả xuống, giảm, ngủ gật; out = bỏ học, bỏ cuộc; by = ghé qua; out of = bỏ (trường, cuộc thi); behind = tụt lại
+dry: up = cạn khô; out = khô đi; off = lau khô
+eat: out = ăn ngoài; up = ăn hết; in = ăn ở nhà; into = ăn mòn, lấn vào
+end: up = rốt cuộc; in = kết thúc bằng; with = kết thúc với
+face: up to = dám đối mặt
+fade: away = mờ dần; out = nhỏ dần
+fall: apart = tan vỡ; down = ngã xuống; behind = tụt lại; for = phải lòng, mắc lừa; out = cãi nhau, rụng; off = rơi khỏi, giảm; through = đổ bể; back on = dựa vào khi cần; over = ngã; into = rơi vào, chia thành; in = sập xuống; back = rút lui; on = rơi vào (ngày), đổ lên
+feed: on = sống nhờ ăn; back = phản hồi
+feel: like = muốn; for = thương cảm; up to = thấy đủ sức
+fight: back = đánh trả; off = đẩy lùi; for = đấu tranh vì; over = tranh giành
+figure: out = tìm ra, hiểu ra; on = tính đến
+fill: in = điền vào, làm thay; out = điền (mẫu đơn); up = đổ đầy; in for = làm thay ai; with = đầy
+find: out = phát hiện, tìm ra
+finish: off = làm nốt, dứt điểm; up = kết thúc; with = dùng xong, cắt đứt với
+fit: in = hòa nhập, xếp được chỗ; into = vừa vào; in with = hợp với; out = trang bị
+fix: up = sửa sang, thu xếp
+focus: on = tập trung vào
+follow: up = theo dõi tiếp; through = làm đến cùng; on = tiếp theo sau
+fool: around = đùa nghịch
+freak: out = hoảng loạn
+freshen: up = rửa ráy cho tỉnh
+get: up = thức dậy; on = lên xe, tiến triển, hòa hợp; off = xuống xe, tan làm; in = vào, lên (ô tô); out = ra ngoài; over = vượt qua, khỏi (bệnh); along = hòa hợp; away = thoát, đi nghỉ; back = trở về, lấy lại; by = xoay xở sống; through = vượt qua, liên lạc được; around = đi lại, lách qua; together = tụ họp; down = làm buồn, đi xuống; into = bắt đầu thích, vào (trường); away with = thoát tội; on with = hòa hợp với, làm tiếp; out of = thoát khỏi, tránh; across = truyền đạt được; at = ám chỉ, với tới; ahead = vượt lên; behind = chậm tiến độ; round to = có thời gian làm; around to = có thời gian làm; to = đến nơi, làm bực; back to = quay lại với, trả lời sau; down to = bắt tay vào; back at = trả đũa; up to = làm trò gì; about = đi lại, lan truyền; along with = hòa hợp với
+give: up = từ bỏ, đầu hàng; back = trả lại; away = cho đi, làm lộ; in = nhượng bộ, nộp; out = phân phát, cạn; off = tỏa ra; over = dành cho; up on = hết hy vọng vào; in to = chiều theo
+go: on = tiếp tục, xảy ra; out = ra ngoài, tắt; back = quay lại; away = đi khỏi; off = nổ, reo, hỏng (đồ ăn); over = xem kỹ lại; through = trải qua, xem kỹ; up = tăng lên; down = giảm, lặn, sập; for = chọn, cố giành; into = đi vào, bàn kỹ; with = hợp với, đi cùng; without = nhịn, chịu thiếu; ahead = cứ làm đi; after = theo đuổi; along with = đồng ý theo; against = trái với; by = trôi qua, dựa theo; around = đi quanh, đủ chia; under = phá sản, chìm; in for = tham gia, ham thích; back on = nuốt (lời); out with = hẹn hò với; through with = làm đến cùng; about = bắt tay vào; along = đi cùng, tiến triển; in = đi vào; back to = có từ thời; over to = đi sang; round = đi quanh, đủ chia; together = hợp nhau; at = lao vào; towards = góp vào; up to = tiến lại gần
+grow: up = lớn lên; out of = lớn quá không vừa, hết thích; into = trở thành; on = dần được thích; apart = xa cách dần
+hand: in = nộp; out = phát ra; over = bàn giao; down = truyền lại; back = trả lại; on = chuyển tiếp
+hang: out = đi chơi; on = chờ chút, bám chặt; up = cúp máy, treo lên; around = quanh quẩn; on to = giữ chặt; back = ngần ngại; over = treo lơ lửng trên
+head: for = hướng tới; off = lên đường, chặn trước; back = quay về; up = dẫn dắt; out = lên đường
+hear: from = nhận tin từ; of = nghe nói đến; about = nghe về; out = nghe hết lời
+heat: up = làm nóng, nóng lên
+help: out = giúp một tay
+hit: on = chợt nghĩ ra, tán tỉnh; back = đáp trả
+hold: on = chờ, giữ chặt; up = làm chậm, chống đỡ, cướp; back = kìm lại; out = chìa ra, trụ được; off = trì hoãn, chặn lại; on to = giữ chặt; down = giữ (việc); together = gắn kết; against = trách ai vì
+insist: on = khăng khăng
+join: in = tham gia; up = nhập ngũ
+jump: at = chộp lấy (cơ hội); in = nhảy vào; to = vội (kết luận); on = lên án ngay
+keep: on = tiếp tục; up = duy trì; up with = theo kịp; away = tránh xa; out = không cho vào; off = tránh; from = ngăn không; to = giữ đúng; back = giữ lại, giấu; down = kìm xuống; at = kiên trì; out of = tránh dính vào
+kick: off = bắt đầu; out = đuổi ra; in = bắt đầu có tác dụng
+knock: out = đánh gục; down = đánh ngã, phá; over = làm đổ; off = nghỉ tay, giảm giá; on = gõ
+laugh: at = cười nhạo; off = cười xòa
+lay: off = cho nghỉ việc, ngừng; out = trình bày, bày ra; down = đặt ra (luật), đặt xuống; aside = để dành, gác lại
+lead: to = dẫn đến; up to = dẫn tới, trước khi; on = lừa phỉnh; into = dẫn vào
+leave: out = bỏ sót, bỏ ra; behind = để quên, bỏ lại; for = đi đến; off = dừng lại; over = còn thừa; to = giao cho
+let: down = làm thất vọng; in = cho vào; out = thả ra, thốt ra; off = tha, cho nổ; go of = buông ra; on = để lộ; up = ngớt; through = cho qua
+lie: down = nằm xuống; in = nằm ở, ngủ nướng; around = nằm ườn, để bừa; behind = ẩn sau; about = nói dối về
+lift: off = cất cánh; up = nhấc lên
+light: up = sáng lên, châm
+line: up = xếp hàng, chuẩn bị sẵn
+listen: to = lắng nghe; in = nghe lén; out for = chú ý nghe
+live: on = sống nhờ, còn mãi; up to = xứng với, đáp ứng; with = chung sống, chịu đựng; off = sống dựa vào; through = trải qua; for = sống vì; by = sống theo; down = làm người ta quên (lỗi); out = sống hết, thực hiện (ước mơ)
+lock: up = khóa cửa, nhốt; in = nhốt trong; out = nhốt bên ngoài
+log: in = đăng nhập; out = đăng xuất; on = đăng nhập; off = đăng xuất
+look: at = nhìn vào, xem xét; for = tìm; after = chăm sóc; up = tra cứu, khá lên; into = điều tra, tìm hiểu; forward to = mong chờ; out = coi chừng; out for = để ý, bảo vệ; over = xem qua; through = xem lướt, lục tìm; back = nhìn lại; back on = nhớ lại; down on = coi thường; up to = kính trọng; around = nhìn quanh, xem thử; like = trông giống; on = đứng nhìn, coi như; away = quay đi; ahead = nhìn về tương lai; to = trông vào; as if = trông như thể; upon = coi như; in = ghé thăm; down = nhìn xuống
+make: up = bịa ra, làm hòa, trang điểm, chiếm; for = đi về phía, góp phần tạo; out = nhận ra, hiểu được; of = nghĩ gì về; up for = bù lại; off = bỏ chạy; off with = ăn cắp; into = biến thành; do with = tạm dùng; over = sửa lại, sang tên; it up to = đền bù cho
+mark: down = giảm giá, trừ điểm; up = tăng giá; out = vạch ra
+meet: up = gặp nhau; with = gặp phải, họp với
+mess: up = làm hỏng, bày bừa; around = làm trò vớ vẩn; with = đụng vào, trêu
+miss: out = bỏ lỡ; out on = bỏ lỡ cơ hội
+mix: up = nhầm lẫn, trộn lẫn; in = hòa vào
+move: on = đi tiếp, sang việc khác; in = dọn vào; out = dọn đi; away = chuyển đi xa; up = thăng tiến, dịch lên; over = dịch sang; forward = tiến lên; in with = dọn đến ở với; back = lùi lại, chuyển về
+narrow: down = thu hẹp
+open: up = mở ra, cởi mở; onto = mở ra phía
+opt: out = chọn không tham gia; for = chọn; in = chọn tham gia
+own: up = thú nhận
+part: with = rời bỏ, cho đi
+pass: away = qua đời; out = ngất, phát; on = chuyển lại, truyền; by = đi ngang qua; up = bỏ lỡ; down = truyền lại; through = đi qua; for = được tưởng là; over = bỏ qua; off as = giả làm; around = chuyền tay
+pay: back = trả lại; off = trả hết, có kết quả; for = trả tiền, trả giá; up = trả đủ nợ; out = chi trả; into = nộp vào
+pick: up = nhặt, đón, học lỏm, tăng lên; out = chọn ra, nhận ra; on = bắt nạt; at = ăn nhấm nháp; up on = để ý thấy
+pile: up = chồng chất
+pin: down = xác định rõ, ép trả lời
+play: with = chơi với, nghịch; down = làm nhẹ đi; up = nhấn mạnh, trở chứng; around = đùa nghịch; out = diễn ra; back = phát lại; along = giả vờ đồng ý; off = đấu trận quyết định
+plug: in = cắm điện; into = kết nối vào
+point: out = chỉ ra; at = chỉ vào; to = cho thấy
+prepare: for = chuẩn bị cho
+print: out = in ra
+pull: over = tấp vào lề; off = làm được việc khó; out = rút lui, nhổ; up = dừng xe, kéo lên; through = qua khỏi; down = phá dỡ; apart = tách ra; together = hợp sức; in = thu hút, vào ga; back = rút lui; out of = rút khỏi; ahead = vượt lên; away = chuyển bánh, bỏ xa
+push: for = thúc đẩy đòi; back = phản đối, dời lại; on = đi tiếp; around = bắt nạt; through = cố thông qua; off = rời đi; forward = tiến tới; up = đẩy lên
+put: on = mặc vào, bật, tăng (cân); off = hoãn, làm nản; up = dựng, cho ở nhờ, tăng; up with = chịu đựng; away = cất đi; down = đặt xuống, chê bai, ghi lại; out = dập tắt, đưa ra; back = để lại chỗ cũ, dời lại; together = lắp ráp, soạn; aside = để dành, gác lại; forward = đề xuất; through = nối máy, bắt chịu; in = lắp đặt, bỏ (công sức); across = truyền đạt; in for = nộp đơn xin; down to = cho là do; into = đưa vào, đầu tư vào; forth = đưa ra; over = làm cho hiểu; by = để dành; past = cho là không dám làm; to = đặt (câu hỏi) cho
+read: out = đọc to; through = đọc hết; up on = đọc thêm về; into = suy diễn; over = đọc lại; back = đọc lại cho nghe
+rely: on = dựa vào
+ring: up = gọi điện; back = gọi lại; off = cúp máy; out = vang lên
+rip: off = chặt chém, lừa; up = xé vụn; out = xé ra
+roll: out = tung ra dần; over = lật người; up = cuộn lại, đến nơi; in = đổ về; back = giảm, quay lại bản cũ; on = mong cho mau đến
+round: up = làm tròn lên, gom lại; off = kết thúc, làm tròn; down = làm tròn xuống
+rule: out = loại trừ; over = cai trị
+run: out = hết, cạn; out of = hết (cái gì); into = tình cờ gặp, đâm vào; away = bỏ trốn; over = cán qua, xem lại; after = chạy theo; through = xem lướt, tập lại; down = chê bai, cạn dần; off = bỏ chạy, in ra; up = chất (nợ); across = tình cờ gặp; for = tranh cử; on = chạy bằng, kéo dài; by = hỏi ý kiến; around = chạy lăng xăng; up against = vấp phải; away with = bỏ trốn cùng; out on = bỏ rơi
+save: up = để dành tiền; on = tiết kiệm
+see: off = tiễn; through = nhìn thấu, làm đến cùng; to = lo liệu; about = lo việc, cân nhắc; out = tiễn ra cửa; in = thấy ở (ai)
+sell: out = bán hết, phản bội; off = bán thanh lý; up = bán hết để đi; on = thuyết phục mua
+send: out = gửi đi, phát ra; back = gửi trả; off = gửi đi, đuổi khỏi sân; for = cho gọi; in = gửi vào, nộp; away = đuổi đi; up = nhại; on = chuyển tiếp
+set: up = thiết lập, thành lập; off = lên đường, kích hoạt; out = lên đường, trình bày; aside = để dành, gạt sang; back = làm chậm, tốn; about = bắt tay vào; in = bắt đầu và kéo dài; down = đặt ra, ghi lại; apart = làm nổi bật; against = đối lập với; on = tấn công; forth = trình bày; to = bắt tay vào làm
+settle: down = ổn định cuộc sống, bình tĩnh; for = chấp nhận tạm; in = quen chỗ mới; on = quyết định chọn; up = thanh toán; into = quen với
+shake: up = cải tổ, làm sốc; off = rũ bỏ; out = giũ ra
+show: up = xuất hiện, làm bẽ mặt; off = khoe khoang; around = dẫn đi xem; in = mời vào; out = tiễn ra
+shut: down = tắt máy, đóng cửa; up = im đi; off = ngắt; out = không cho vào; in = nhốt; away = giam lại
+sign: up = đăng ký; in = ký vào, đăng nhập; out = đăng xuất; for = ký nhận; off = kết thúc thư, duyệt; on = ký hợp đồng làm; over = ký chuyển nhượng; up for = đăng ký tham gia
+sit: down = ngồi xuống; up = ngồi thẳng, thức khuya; back = ngả lưng, ngồi yên; in on = dự thính; out = không tham gia; around = ngồi không; through = ngồi hết buổi; in = dự thính; for = thi, ngồi làm mẫu
+sleep: in = ngủ nướng; over = ngủ lại; on = để mai quyết; through = ngủ say qua; off = ngủ cho hết (say)
+slow: down = chậm lại
+sort: out = giải quyết, phân loại; through = lục và xếp lại
+speak: up = nói to lên, lên tiếng; out = lên tiếng công khai; to = nói chuyện với; for = đại diện cho; of = nói về
+speed: up = tăng tốc
+spell: out = giải thích rõ, đánh vần
+split: up = chia tay, chia ra; into = chia thành
+spread: out = trải ra, tản ra; over = kéo dài trong
+stand: up = đứng dậy, cho leo cây; for = viết tắt của, ủng hộ; out = nổi bật; by = ở bên ủng hộ, sẵn sàng; up for = bảo vệ, bênh vực; up to = chống lại, chịu được; in for = làm thay; back = lùi lại; in = làm thay; down = rút lui; aside = đứng sang bên
+start: out = khởi đầu; up = khởi động, mở (công ty); over = làm lại từ đầu; off = bắt đầu; with = bắt đầu với; on = bắt đầu làm
+stay: up = thức khuya; in = ở nhà; out = ở ngoài; away = tránh xa; on = ở lại thêm; over = ngủ lại; with = ở lại với; behind = ở lại sau; out of = không dính vào; off = kiêng, tránh
+step: down = từ chức; up = tăng cường, bước lên; in = can thiệp; back = lùi lại nhìn; aside = nhường chỗ; out = ra ngoài một lát; on = giẫm lên
+stick: to = bám theo, giữ đúng; with = gắn bó với; out = lộ ra, nổi bật; up for = bênh vực; around = nán lại; together = đoàn kết; up = dựng lên; at = kiên trì; by = trung thành với
+stop: by = ghé qua; over = dừng chân; off = tạt vào; from = ngăn không cho; up = bịt lại
+sum: up = tóm tắt
+switch: on = bật; off = tắt; over = chuyển sang; to = chuyển sang
+take: off = cất cánh, cởi ra, nghỉ; up = bắt đầu (sở thích), chiếm chỗ; over = tiếp quản; out = lấy ra, đưa đi chơi, vay; on = đảm nhận, tuyển; in = tiếp thu, cho ở, lừa; back = rút lại, trả lại; down = tháo xuống, ghi lại; after = giống (cha mẹ); away = lấy đi, mua mang về; apart = tháo rời; to = bắt đầu thích; for = tưởng nhầm là; out on = trút giận lên; up on = nhận lời; aside = kéo ra nói riêng; along = mang theo; against = không ưa
+talk: about = nói về; to = nói chuyện với; over = bàn kỹ; into = thuyết phục làm; out of = thuyết phục đừng làm; back = cãi lại; down to = nói giọng coi thường; through = giải thích từng bước; around = nói vòng vo; of = nói đến; with = nói chuyện với
+tear: down = phá bỏ; up = xé vụn; apart = xé rời, chia rẽ; off = xé ra; away = giằng ra
+tell: off = mắng; apart = phân biệt; on = mách lẻo; from = phân biệt với
+think: about = nghĩ về; of = nghĩ đến, nghĩ ra; over = cân nhắc kỹ; up = nghĩ ra; through = nghĩ thấu đáo; back = nhớ lại; ahead = tính trước; out = tính kỹ
+throw: away = vứt đi; out = vứt bỏ, đuổi ra; up = nôn; in = tặng thêm; off = cởi vội, rũ bỏ; back = ném trả; on = mặc vội; together = làm vội
+tidy: up = dọn gọn; away = cất gọn
+tie: up = buộc chặt, làm bận; down = ràng buộc; in with = khớp với; back = buộc ra sau
+top: up = nạp thêm, rót thêm
+track: down = lần ra, tìm ra
+trade: in = đổi cũ lấy mới; off = đánh đổi
+try: on = mặc thử; out = dùng thử; for = cố giành; out for = thử sức vào
+tune: in = bắt sóng; up = lên dây; out = không để ý
+turn: on = bật; off = tắt, làm mất hứng; up = xuất hiện, vặn to; down = từ chối, vặn nhỏ; out = hóa ra là, tắt; into = biến thành; around = quay lại, xoay chuyển; over = lật lại, bàn giao; back = quay lại; to = nhờ đến, chuyển sang; in = nộp, đi ngủ; away = không cho vào, quay đi; against = quay ra chống; round = quay lại; aside = quay sang
+use: up = dùng hết
+wait: for = chờ; on = phục vụ; up = thức chờ; around = chờ đợi quanh quẩn
+wake: up = thức dậy; up to = nhận ra
+walk: out = bỏ ra ngoài, đình công; away = bỏ đi; out on = bỏ rơi; into = bước vào, va phải; off with = ẵm (giải), lấy mất; over = thắng dễ, đối xử tệ; through = hướng dẫn từng bước; in on = bắt gặp; around = đi loanh quanh
+warm: up = khởi động, hâm nóng; to = dần thích
+wash: up = rửa bát, dạt vào bờ; away = cuốn trôi; off = rửa sạch; out = giặt sạch
+watch: out = coi chừng; out for = đề phòng; over = trông nom; for = chờ xem
+wear: out = mòn, kiệt sức; off = hết tác dụng; down = làm mòn, làm nản; away = mòn dần
+weigh: up = cân nhắc; down = đè nặng; in = góp ý
+wind: up = kết thúc, lên dây, chọc tức; down = thư giãn, thu hẹp dần
+wipe: out = xóa sổ; off = lau sạch; up = lau sạch; down = lau qua
+work: out = tập thể dục, tính ra, ổn thỏa; on = làm, cải thiện; for = làm cho; at = cố gắng làm; up = khơi dậy; off = giải tỏa; through = giải quyết từng bước; up to = tiến dần tới; with = làm cùng; towards = hướng tới; around = tìm cách tránh
+wrap: up = kết thúc, gói lại
+write: down = ghi lại; off = xóa nợ, coi như bỏ; out = viết đầy đủ; up = viết hoàn chỉnh; back = viết trả lời; in = viết thư gửi; to = viết cho; about = viết về
+zoom: in = phóng to; out = thu nhỏ

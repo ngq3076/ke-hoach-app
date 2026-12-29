@@ -97,9 +97,41 @@ const basic = [...byWord.values()].filter((e) => e.lv === 'A1' || e.lv === 'A2')
 const noViExample = basic.filter((e) => !(e.x ?? []).some((pair) => pair[1]))
 expect(!noViExample.length, `${noViExample.length} từ cấp A thiếu ví dụ tiếng Việt: ${noViExample.slice(0, 5).map((e) => e.w)}`)
 
+// Phần liên kết: từ dễ nhầm, phrasal verb, collocation (build-links.mjs).
+const linkIndex = JSON.parse(read('links/index.json'))
+if (linkIndex.words !== index.version) fail('links dựng từ bản kho khác: chạy lại build-links.mjs')
+const linked = new Map()
+for (const item of linkIndex.files) {
+  const text = read(item.file)
+  if (hash(text) !== item.h) fail(`${item.file}: mã nội dung không khớp`)
+  if (gzipSync(text).length > 40 * 1024) fail(`${item.file}: vượt 40 KB nén`)
+  const inPack = new Set(JSON.parse(read(item.file.replace('links/', 'packs/'))).map((e) => e.w))
+  for (const [word, link] of Object.entries(JSON.parse(text))) {
+    const name = `${item.file}: ${word}`
+    if (!inPack.has(word)) fail(`${name}: không có trong gói từ`)
+    linked.set(word, link)
+    for (const [tip, list] of link.c ?? []) {
+      if (!isText(tip) || !list.length) fail(`${name}: nhóm dễ nhầm lỗi`)
+      for (const [other, gloss] of list) if (!isText(other) || !isText(gloss) || other === word) fail(`${name}: từ dễ nhầm lỗi "${other}"`)
+    }
+    for (const [kind, count] of [['p', 'pn'], ['k', 'kn']]) {
+      const list = link[kind] ?? []
+      if (list.length && !(link[count] >= 0 && link[count] <= list.length)) fail(`${name}: "${count}" sai`)
+      if (new Set(list.map(([phrase]) => phrase)).size !== list.length) fail(`${name}: cụm lặp`)
+      for (const [phrase, vi, en] of list) if (!isText(phrase) || !(isText(vi) || (vi === '' && isText(en))) || /[~=;]$/.test(phrase)) fail(`${name}: cụm lỗi "${phrase}"`)
+    }
+  }
+}
+const confusedWith = (word) => (linked.get(word)?.c ?? []).flatMap(([, list]) => list.map(([other]) => other))
+const phrasesOf = (word, kind) => (linked.get(word)?.[kind] ?? []).map(([phrase]) => phrase)
+expect(confusedWith('desert').includes('dessert') && confusedWith('dessert').includes('desert'), 'desert và dessert phải trỏ tới nhau')
+expect(confusedWith('accept').includes('except') && confusedWith('access').includes('excess'), 'accept/except, access/excess')
+for (const rest of ['after', 'for', 'up', 'forward to', 'into']) expect(phrasesOf('look', 'p').includes(`look ${rest}`), `thiếu "look ${rest}"`)
+expect(phrasesOf('decision', 'k').includes('make a decision') && phrasesOf('make', 'k').includes('make a decision'), '"make a decision" phải có ở cả decision và make')
+
 if (problems.length) {
   console.log(problems.slice(0, 40).join('\n'))
   console.log(`LỖI: ${problems.length} vấn đề`)
   process.exit(1)
 }
-console.log(`OK: ${total} từ trong ${index.packs.length} gói, phiên bản ${index.version}`)
+console.log(`OK: ${total} từ trong ${index.packs.length} gói, phiên bản ${index.version}; ${linked.size} từ có liên kết`)

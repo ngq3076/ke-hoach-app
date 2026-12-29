@@ -156,6 +156,14 @@
    "expand": "fill",
    "title": "Web · chi tiết buổi",
    "is_interactive": true
+  },
+  "VocabWord.dc.html": {
+   "x": 0,
+   "y": 5160,
+   "w": 390,
+   "h": 844,
+   "title": "Chi tiết từ · dữ liệu thật",
+   "is_interactive": true
   }
  },
  "order": [
@@ -176,7 +184,8 @@
   "WebCalendar.dc.html",
   "CalendarDay.dc.html",
   "WebToday.dc.html",
-  "WebEvent.dc.html"
+  "WebEvent.dc.html",
+  "VocabWord.dc.html"
  ],
  "notes": {
   "t1": {
@@ -212,6 +221,13 @@
    "text": "Web",
    "kind": "title1",
    "maxW": 1280
+  },
+  "t5": {
+   "x": 0,
+   "y": 4860,
+   "text": "Từ vựng",
+   "kind": "title1",
+   "maxW": 900
   }
  },
  "designSystems": []

@@ -1,0 +1,349 @@
+# Collocation hay gặp, soạn tay. Mỗi dòng một từ chính: từ: cụm = nghĩa; cụm = nghĩa
+# Dấu ~ thay cho từ chính. Cụm cũng tự hiện ở các từ khác có trong cụm (make a decision hiện ở cả decision và make).
+access: have ~ to = có quyền dùng, vào được; gain ~ to = vào được; easy ~ = dễ tới; internet ~ = truy cập mạng; deny ~ = từ chối cho vào
+accident: have an ~ = gặp tai nạn; by ~ = vô tình; car ~ = tai nạn ô tô; cause an ~ = gây tai nạn; fatal ~ = tai nạn chết người
+accept: ~ an offer = nhận lời đề nghị; ~ an invitation = nhận lời mời; ~ responsibility = nhận trách nhiệm; ~ the fact = chấp nhận sự thật; ~ an apology = nhận lời xin lỗi; ~ a job = nhận việc; widely accepted = được thừa nhận rộng rãi
+account: open an ~ = mở tài khoản; bank ~ = tài khoản ngân hàng; take into ~ = tính đến; on ~ of = vì
+action: take ~ = hành động; legal ~ = kiện; out of ~ = hỏng, không hoạt động; ~ plan = kế hoạch hành động
+advantage: take ~ of = tận dụng, lợi dụng; have an ~ = có lợi thế; big ~ = lợi thế lớn; advantages and disadvantages = ưu và nhược điểm
+advice: give ~ = khuyên; ask for ~ = xin lời khuyên; follow ~ = làm theo lời khuyên; take ~ = nghe theo lời khuyên; a piece of ~ = một lời khuyên; good ~ = lời khuyên hay
+affect: badly ~ = ảnh hưởng xấu đến; directly ~ = ảnh hưởng trực tiếp; ~ the result = ảnh hưởng kết quả
+afford: can ~ = có đủ tiền; ~ to buy = đủ tiền mua
+age: at the ~ of = ở tuổi; old ~ = tuổi già; at an early ~ = từ nhỏ; under ~ = chưa đủ tuổi
+agreement: reach an ~ = đạt thỏa thuận; sign an ~ = ký thỏa thuận; in ~ with = đồng ý với
+alarm: set an ~ = đặt báo thức; false ~ = báo động giả; ~ clock = đồng hồ báo thức; fire ~ = chuông báo cháy
+anger: control your ~ = kiềm chế cơn giận; express ~ = tỏ ra giận
+answer: ~ the phone = nghe điện thoại; ~ a question = trả lời câu hỏi; ~ the door = ra mở cửa; correct ~ = câu trả lời đúng; wrong ~ = câu trả lời sai
+apology: make an ~ = xin lỗi; owe an ~ = nợ một lời xin lỗi; accept an ~ = nhận lời xin lỗi
+appointment: make an ~ = đặt lịch hẹn; have an ~ = có hẹn; cancel an ~ = hủy hẹn; miss an ~ = lỡ hẹn; doctor's ~ = lịch khám
+argument: have an ~ = cãi nhau; win an ~ = thắng cuộc tranh luận; heated ~ = cuộc cãi vã gay gắt; strong ~ = lập luận chắc
+attention: pay ~ to = chú ý đến; attract ~ = thu hút chú ý; draw ~ to = khiến người ta chú ý đến; give ~ to = quan tâm đến; focus ~ on = dồn chú ý vào; center of ~ = tâm điểm chú ý
+attitude: positive ~ = thái độ tích cực; negative ~ = thái độ tiêu cực; change your ~ = đổi thái độ
+aware: be ~ of = biết về; become ~ of = nhận ra; well ~ = biết rõ
+balance: keep your ~ = giữ thăng bằng; lose your ~ = mất thăng bằng; work-life ~ = cân bằng công việc và cuộc sống; strike a ~ = tìm được sự cân bằng
+bath: have a ~ = tắm bồn; take a ~ = tắm bồn; run a ~ = xả nước vào bồn
+bed: go to ~ = đi ngủ; make the ~ = dọn giường; get out of ~ = ra khỏi giường; ~ and breakfast = nhà nghỉ kèm bữa sáng
+behavior: good ~ = hành vi tốt; bad ~ = hành vi xấu; change ~ = đổi hành vi
+benefit: ~ from = hưởng lợi từ; for the ~ of = vì lợi ích của; health benefits = lợi ích sức khỏe
+bill: pay the ~ = trả hóa đơn; split the ~ = chia tiền; electricity ~ = hóa đơn điện
+blame: take the ~ = nhận lỗi; put the ~ on = đổ lỗi cho; be to ~ = là người có lỗi
+bored: get ~ = thấy chán; ~ with = chán với; ~ to death = chán chết
+break: take a ~ = nghỉ giải lao; have a ~ = nghỉ giải lao; ~ a promise = thất hứa; ~ the law = phạm luật; ~ a habit = bỏ thói quen; ~ a record = phá kỷ lục; ~ the news = báo tin; ~ someone's heart = làm ai tan nát lòng; ~ the ice = phá bầu không khí ngại ngùng; ~ the rules = phạm quy; lunch ~ = giờ nghỉ trưa; ~ a leg = gãy chân
+breath: take a deep ~ = hít sâu; hold your ~ = nín thở; out of ~ = hết hơi; catch your ~ = lấy lại hơi
+bus: catch a ~ = bắt xe buýt; miss the ~ = lỡ xe buýt; get on the ~ = lên xe buýt; get off the ~ = xuống xe buýt; by ~ = bằng xe buýt; ~ stop = trạm xe buýt
+business: do ~ with = làm ăn với; run a ~ = điều hành doanh nghiệp; start a ~ = khởi nghiệp; go out of ~ = phá sản; on ~ = đi công tác; ~ trip = chuyến công tác; small ~ = doanh nghiệp nhỏ; mind your own ~ = lo việc của mình đi
+busy: ~ with = bận với; ~ schedule = lịch bận; keep ~ = giữ cho bận rộn; ~ street = phố đông đúc
+call: make a ~ = gọi điện; give someone a ~ = gọi cho ai; return a ~ = gọi lại; phone ~ = cuộc gọi; ~ a meeting = triệu tập họp; close ~ = suýt nữa thì nguy
+care: take ~ = giữ gìn nhé; take ~ of = chăm sóc; health ~ = chăm sóc sức khỏe; with ~ = cẩn thận; intensive ~ = chăm sóc đặc biệt
+career: build a ~ = gây dựng sự nghiệp; pursue a ~ = theo đuổi sự nghiệp; ~ path = con đường sự nghiệp; successful ~ = sự nghiệp thành công
+cash: pay in ~ = trả tiền mặt; ~ machine = cây rút tiền; short of ~ = thiếu tiền mặt
+catch: ~ a cold = bị cảm; ~ fire = bắt lửa; ~ a bus = bắt xe buýt; ~ a flight = kịp chuyến bay; ~ someone's eye = lọt vào mắt ai; ~ sight of = bắt gặp thấy; ~ a thief = bắt trộm
+cause: ~ problems = gây rắc rối; ~ damage = gây thiệt hại; ~ trouble = gây rắc rối; ~ an accident = gây tai nạn; root ~ = nguyên nhân gốc
+chance: take a ~ = liều thử; have a ~ to = có cơ hội; by ~ = tình cờ; last ~ = cơ hội cuối; a good ~ = khả năng cao; stand a ~ = có cơ may; second ~ = cơ hội thứ hai; miss a ~ = lỡ cơ hội
+change: make a ~ = thay đổi; ~ your mind = đổi ý; climate ~ = biến đổi khí hậu; ~ the subject = đổi chủ đề; for a ~ = đổi gió; ~ clothes = thay quần áo; keep the ~ = khỏi thối tiền; dramatic ~ = thay đổi lớn; ~ trains = đổi tàu
+charge: free of ~ = miễn phí; in ~ of = phụ trách; take ~ = nắm quyền điều hành; ~ a phone = sạc điện thoại; extra ~ = phụ phí
+choice: make a ~ = lựa chọn; have no ~ = không còn cách nào; wide ~ = nhiều lựa chọn; free ~ = tự do chọn; difficult ~ = lựa chọn khó
+class: take a ~ = học một lớp; attend ~ = đi học; miss ~ = nghỉ học; skip ~ = trốn học; first ~ = hạng nhất; in ~ = trong giờ học; teach a ~ = đứng lớp
+clear: make it ~ = nói rõ; crystal ~ = rõ như ban ngày; ~ the table = dọn bàn; keep ~ of = tránh xa; ~ your throat = hắng giọng; ~ explanation = lời giải thích rõ
+close: ~ friend = bạn thân; ~ to = gần; ~ relationship = mối quan hệ gần gũi; ~ a deal = chốt thỏa thuận; keep in ~ contact = giữ liên lạc thường xuyên
+clothes: put on ~ = mặc quần áo; wash ~ = giặt quần áo; second-hand ~ = quần áo cũ; try on ~ = thử quần áo; iron ~ = là quần áo; plain ~ = thường phục
+code: write ~ = viết mã; source ~ = mã nguồn; ~ review = xem lại mã; dress ~ = quy định trang phục; zip ~ = mã bưu chính; run ~ = chạy mã
+coffee: make ~ = pha cà phê; strong ~ = cà phê đậm; black ~ = cà phê đen; ~ break = giờ nghỉ cà phê; a cup of ~ = một tách cà phê
+cold: catch a ~ = bị cảm; have a ~ = đang cảm; bitterly ~ = lạnh buốt; ~ weather = trời lạnh; get ~ feet = chùn bước; in ~ blood = máu lạnh
+common: in ~ = có chung; ~ sense = lẽ thường; ~ mistake = lỗi hay gặp; ~ knowledge = điều ai cũng biết; ~ ground = điểm chung
+complaint: make a ~ = khiếu nại; file a ~ = nộp đơn khiếu nại; deal with a ~ = xử lý khiếu nại
+compliment: pay a ~ = khen; take it as a ~ = xem đó là lời khen; return the ~ = khen lại
+computer: ~ science = khoa học máy tính; ~ program = chương trình máy tính; use a ~ = dùng máy tính; ~ game = trò chơi máy tính; restart a ~ = khởi động lại máy
+concern: raise a ~ = nêu lo ngại; express ~ = bày tỏ lo ngại; main ~ = mối lo chính; be concerned about = lo về
+conclusion: reach a ~ = đi đến kết luận; come to a ~ = đi đến kết luận; draw a ~ = rút ra kết luận; jump to conclusions = vội kết luận; in ~ = kết luận lại
+condition: in good ~ = còn tốt; on ~ that = với điều kiện; working conditions = điều kiện làm việc; weather conditions = tình hình thời tiết; medical ~ = tình trạng bệnh; meet a ~ = đáp ứng điều kiện
+confidence: gain ~ = thêm tự tin; lose ~ = mất tự tin; have ~ in = tin tưởng vào; build ~ = tạo sự tự tin; lack of ~ = thiếu tự tin
+consequence: face the consequences = gánh hậu quả; as a ~ = kết quả là; serious consequences = hậu quả nghiêm trọng
+consideration: take into ~ = cân nhắc đến; under ~ = đang xem xét; careful ~ = cân nhắc kỹ
+contact: keep in ~ = giữ liên lạc; lose ~ = mất liên lạc; make ~ with = liên hệ với; eye ~ = giao tiếp bằng mắt; ~ details = thông tin liên hệ; get in ~ = liên lạc
+contract: sign a ~ = ký hợp đồng; break a ~ = phá hợp đồng; under ~ = theo hợp đồng
+control: take ~ = nắm quyền; lose ~ = mất kiểm soát; under ~ = trong tầm kiểm soát; out of ~ = ngoài tầm kiểm soát; remote ~ = điều khiển từ xa; self-~ = tự chủ; in ~ of = kiểm soát
+conversation: have a ~ = trò chuyện; start a ~ = bắt chuyện; hold a ~ = trò chuyện; private ~ = nói chuyện riêng; make ~ = kiếm chuyện để nói
+cost: at all costs = bằng mọi giá; cover the ~ = bù chi phí; cut costs = giảm chi phí; ~ of living = chi phí sinh hoạt; ~ a fortune = rất đắt; low ~ = giá rẻ
+courage: have the ~ to = đủ can đảm; lose ~ = mất can đảm; take ~ = lấy can đảm
+course: take a ~ = học một khóa; of ~ = tất nhiên; training ~ = khóa đào tạo; main ~ = món chính; online ~ = khóa học trực tuyến; ~ of action = cách làm; crash ~ = khóa cấp tốc
+crime: commit a ~ = phạm tội; ~ rate = tỷ lệ tội phạm; fight ~ = chống tội phạm; ~ scene = hiện trường vụ án
+damage: cause ~ = gây thiệt hại; do ~ = gây hại; serious ~ = thiệt hại nặng; brain ~ = tổn thương não; repair the ~ = khắc phục thiệt hại
+danger: in ~ = gặp nguy; out of ~ = qua cơn nguy; in ~ of = có nguy cơ; put in ~ = gây nguy hiểm cho; great ~ = mối nguy lớn
+date: go on a ~ = đi hẹn hò; set a ~ = ấn định ngày; up to ~ = cập nhật; out of ~ = lỗi thời; due ~ = ngày đến hạn; expiry ~ = hạn dùng; ~ of birth = ngày sinh
+deadline: meet a ~ = kịp hạn; miss a ~ = trễ hạn; set a ~ = đặt hạn; tight ~ = hạn gấp; extend a ~ = gia hạn; work to a ~ = làm theo hạn
+deal: make a ~ = thỏa thuận; a great ~ of = rất nhiều; big ~ = chuyện lớn; good ~ = giá hời; close a ~ = chốt thỏa thuận; it's a ~ = chốt nhé
+debt: in ~ = mắc nợ; pay off a ~ = trả hết nợ; get into ~ = lâm vào nợ nần; in someone's ~ = mang ơn ai
+decision: make a ~ = đưa ra quyết định; take a ~ = đưa ra quyết định; reach a ~ = đi đến quyết định; come to a ~ = đi đến quyết định; final ~ = quyết định cuối cùng; difficult ~ = quyết định khó; tough ~ = quyết định khó khăn; wise ~ = quyết định sáng suốt; big ~ = quyết định lớn; change a ~ = đổi quyết định; regret a ~ = hối hận về quyết định; ~ maker = người ra quyết định; snap ~ = quyết định vội
+desert: hot ~ = sa mạc nóng; ~ island = đảo hoang; in the ~ = ở sa mạc; the Sahara Desert = sa mạc Sahara; cross the ~ = băng qua sa mạc; deserted street = con phố vắng tanh
+dessert: for ~ = để tráng miệng; have ~ = ăn tráng miệng; ~ menu = thực đơn tráng miệng; order ~ = gọi món tráng miệng; ~ wine = rượu vang ngọt; serve ~ = dọn món tráng miệng
+detail: in ~ = chi tiết; go into ~ = đi vào chi tiết; attention to ~ = sự tỉ mỉ; full details = đầy đủ chi tiết; personal details = thông tin cá nhân
+diet: go on a ~ = ăn kiêng; healthy ~ = chế độ ăn lành mạnh; balanced ~ = chế độ ăn cân bằng; be on a ~ = đang ăn kiêng
+difference: make a ~ = tạo khác biệt; tell the ~ = phân biệt; big ~ = khác biệt lớn; ~ between = khác biệt giữa; make no ~ = không khác gì
+difficult: find it ~ = thấy khó; extremely ~ = cực kỳ khó; ~ situation = tình huống khó; make it ~ = làm cho khó
+difficulty: have ~ doing = gặp khó khi làm; with ~ = một cách khó khăn; run into difficulties = gặp khó khăn; financial difficulties = khó khăn tài chính
+dinner: have ~ = ăn tối; make ~ = nấu bữa tối; go out for ~ = đi ăn tối; ~ party = tiệc tối; invite to ~ = mời ăn tối
+disease: heart ~ = bệnh tim; spread a ~ = lây bệnh; cure a ~ = chữa khỏi bệnh; infectious ~ = bệnh truyền nhiễm; prevent ~ = phòng bệnh
+do: ~ homework = làm bài tập; ~ the dishes = rửa bát; ~ the shopping = đi mua sắm; ~ housework = làm việc nhà; ~ your best = cố hết sức; ~ exercise = tập thể dục; ~ business = làm ăn; ~ a favor = giúp một việc; ~ research = nghiên cứu; ~ the laundry = giặt đồ; ~ well = làm tốt; ~ harm = gây hại; ~ damage = gây thiệt hại; ~ your hair = làm tóc; ~ a course = học một khóa; ~ a test = làm bài kiểm tra
+doubt: no ~ = chắc chắn; without a ~ = không nghi ngờ gì; have doubts about = nghi ngờ về; in ~ = còn phân vân; cast ~ on = gây nghi ngờ về
+dream: have a ~ = nằm mơ, có ước mơ; ~ come true = giấc mơ thành thật; bad ~ = ác mộng; follow your ~ = theo đuổi ước mơ; ~ job = công việc mơ ước
+drink: have a ~ = uống gì đó; soft ~ = nước ngọt; ~ water = uống nước; ~ and drive = lái xe khi đã uống rượu
+driving: ~ licence = bằng lái xe; ~ test = thi bằng lái; drunk ~ = lái xe khi say
+duty: on ~ = đang trực; off ~ = hết ca trực; do your ~ = làm tròn bổn phận; heavy ~ = chịu tải nặng; sense of ~ = tinh thần trách nhiệm
+economy: global ~ = kinh tế toàn cầu; boost the ~ = thúc đẩy kinh tế; ~ class = hạng phổ thông; growing ~ = nền kinh tế đang lên
+education: higher ~ = giáo dục đại học; get an ~ = được học hành; primary ~ = giáo dục tiểu học; physical ~ = giáo dục thể chất
+effect: have an ~ on = có tác động đến; side ~ = tác dụng phụ; take ~ = có hiệu lực; cause and ~ = nguyên nhân và kết quả; come into ~ = bắt đầu có hiệu lực; greenhouse ~ = hiệu ứng nhà kính; in ~ = trên thực tế
+effort: make an ~ = cố gắng; put ~ into = bỏ công sức vào; joint ~ = nỗ lực chung; spare no ~ = không tiếc công; great ~ = nỗ lực lớn; worth the ~ = đáng công
+email: send an ~ = gửi thư điện tử; check ~ = xem thư; reply to an ~ = trả lời thư; ~ address = địa chỉ thư điện tử; by ~ = qua thư điện tử
+end: in the ~ = cuối cùng; at the ~ of = ở cuối; come to an ~ = kết thúc; put an ~ to = chấm dứt; make ends meet = xoay xở đủ sống; happy ending = kết có hậu; dead ~ = ngõ cụt
+energy: save ~ = tiết kiệm năng lượng; solar ~ = năng lượng mặt trời; renewable ~ = năng lượng tái tạo; full of ~ = tràn đầy năng lượng; waste ~ = lãng phí năng lượng
+environment: protect the ~ = bảo vệ môi trường; harm the ~ = hại môi trường; working ~ = môi trường làm việc; friendly ~ = môi trường thân thiện
+error: make an ~ = mắc lỗi; human ~ = lỗi con người; ~ message = thông báo lỗi; fix an ~ = sửa lỗi; trial and ~ = thử và sai; in ~ = do nhầm
+exam: take an ~ = thi; sit an ~ = dự thi; pass an ~ = thi đỗ; fail an ~ = thi trượt; final ~ = thi cuối kỳ; study for an ~ = ôn thi; ~ results = kết quả thi; entrance ~ = kỳ thi đầu vào; retake an ~ = thi lại
+example: for ~ = ví dụ; give an ~ = nêu ví dụ; set an ~ = làm gương; follow an ~ = noi gương; good ~ = ví dụ hay; classic ~ = ví dụ điển hình
+excuse: make an ~ = viện cớ; good ~ = lý do chính đáng; no ~ = không thể bào chữa; ~ me = xin lỗi (gọi, xin qua)
+exercise: do ~ = tập thể dục; take ~ = tập thể dục; get ~ = vận động; regular ~ = tập đều; ~ bike = xe đạp tập
+expectation: meet expectations = đáp ứng kỳ vọng; high expectations = kỳ vọng cao; exceed expectations = vượt kỳ vọng; live up to expectations = xứng với kỳ vọng
+experience: have ~ in = có kinh nghiệm về; gain ~ = tích lũy kinh nghiệm; work ~ = kinh nghiệm làm việc; from ~ = theo kinh nghiệm; learn from ~ = học từ kinh nghiệm; user ~ = trải nghiệm người dùng; valuable ~ = kinh nghiệm quý
+eye: keep an ~ on = để mắt đến; catch someone's ~ = thu hút ánh nhìn của ai; ~ contact = giao tiếp bằng mắt; turn a blind ~ = làm ngơ; see ~ to ~ = đồng quan điểm; close your eyes = nhắm mắt
+face: ~ a problem = đối mặt vấn đề; ~ to ~ = trực tiếp; ~ the truth = chấp nhận sự thật; make a ~ = nhăn mặt; lose ~ = mất mặt; ~ the music = chịu hậu quả
+fact: in ~ = thật ra; as a matter of ~ = thật ra là; ~ check = kiểm chứng; hard facts = sự thật rõ ràng; the ~ is = sự thật là
+fall: ~ asleep = ngủ thiếp đi; ~ in love = yêu; ~ ill = đổ bệnh; ~ behind = tụt lại; ~ apart = tan vỡ; ~ silent = lặng im; sharp ~ = sự giảm mạnh
+family: start a ~ = lập gia đình, sinh con; close ~ = người thân ruột thịt; extended ~ = đại gia đình; ~ member = thành viên gia đình; support a ~ = nuôi gia đình; ~ tree = cây gia phả; run in the ~ = di truyền trong nhà
+favor: do a ~ = giúp một việc; ask a ~ = nhờ một việc; in ~ of = ủng hộ; return the ~ = trả ơn
+fear: overcome your ~ = vượt qua nỗi sợ; for ~ of = vì sợ; ~ of heights = sợ độ cao; in ~ = trong sợ hãi
+feeling: hurt someone's feelings = làm ai tổn thương; have a ~ = có linh cảm; mixed feelings = cảm xúc lẫn lộn; hide your feelings = giấu cảm xúc; good ~ = cảm giác tốt
+fire: catch ~ = bắt lửa; on ~ = đang cháy; set ~ to = đốt; put out a ~ = dập lửa; start a ~ = gây cháy, nhóm lửa; ~ alarm = chuông báo cháy; open ~ = nổ súng; ~ engine = xe cứu hỏa
+flight: book a ~ = đặt vé máy bay; miss a ~ = lỡ chuyến bay; direct ~ = bay thẳng; ~ attendant = tiếp viên hàng không; domestic ~ = chuyến bay nội địa; delayed ~ = chuyến bay bị hoãn
+food: fast ~ = đồ ăn nhanh; junk ~ = đồ ăn vặt không tốt; healthy ~ = đồ ăn lành mạnh; ~ poisoning = ngộ độc thực phẩm; street ~ = món ăn đường phố; organic ~ = thực phẩm hữu cơ; frozen ~ = đồ đông lạnh; seafood restaurant = nhà hàng hải sản
+free: ~ time = thời gian rảnh; for ~ = miễn phí; set ~ = thả tự do; feel ~ to = cứ tự nhiên; ~ of charge = miễn phí; duty ~ = miễn thuế; ~ speech = tự do ngôn luận; ~ trial = dùng thử miễn phí
+friend: make friends = kết bạn; best ~ = bạn thân nhất; close ~ = bạn thân; old ~ = bạn cũ; ~ request = lời mời kết bạn; family ~ = bạn của gia đình; childhood ~ = bạn thời thơ ấu
+fun: have ~ = vui chơi; make ~ of = chế giễu; for ~ = cho vui; great ~ = rất vui
+get: ~ married = kết hôn; ~ lost = bị lạc; ~ ready = chuẩn bị; ~ a job = tìm được việc; ~ sick = bị ốm; ~ dressed = mặc quần áo; ~ home = về đến nhà; ~ permission = được phép; ~ started = bắt đầu; ~ the message = hiểu ý; ~ used to = quen với; ~ wet = bị ướt; ~ angry = nổi giận; ~ divorced = ly hôn; ~ a chance = có cơ hội; ~ in touch = liên lạc; ~ rid of = loại bỏ; ~ fired = bị đuổi việc
+give: ~ a hand = giúp một tay; ~ a speech = phát biểu; ~ advice = khuyên; ~ permission = cho phép; ~ birth = sinh con; ~ a presentation = thuyết trình; ~ an example = nêu ví dụ; ~ an opinion = nêu ý kiến; ~ someone a lift = cho ai đi nhờ xe; ~ priority to = ưu tiên; ~ a chance = cho cơ hội; ~ a reason = nêu lý do; ~ thanks = cảm tạ; ~ way = nhường đường; ~ it a try = thử xem
+glass: a ~ of water = một cốc nước; wear glasses = đeo kính; broken ~ = kính vỡ
+go: ~ shopping = đi mua sắm; ~ home = về nhà; ~ abroad = ra nước ngoài; ~ wrong = trục trặc; ~ crazy = phát điên; ~ missing = mất tích; ~ online = lên mạng; ~ bad = hỏng, thiu; ~ bankrupt = phá sản; ~ blind = bị mù; ~ for a walk = đi dạo; ~ on a trip = đi chơi xa; ~ on holiday = đi nghỉ; ~ swimming = đi bơi; ~ to sleep = đi ngủ; ~ viral = lan truyền nhanh; ~ bald = bị hói; ~ on strike = đình công; ~ well = suôn sẻ
+goal: set a ~ = đặt mục tiêu; achieve a ~ = đạt mục tiêu; reach a ~ = đạt mục tiêu; score a ~ = ghi bàn; long-term ~ = mục tiêu dài hạn; common ~ = mục tiêu chung
+good: ~ at = giỏi về; ~ for = tốt cho; for ~ = mãi mãi; ~ luck = chúc may mắn; ~ idea = ý hay; no ~ = vô ích; as ~ as new = như mới; a ~ deal = giá hời; feel ~ = thấy khỏe, vui
+habit: break a ~ = bỏ thói quen; form a ~ = tạo thói quen; bad ~ = thói quen xấu; get into the ~ of = tập thành thói quen; kick a ~ = bỏ thói quen xấu; out of ~ = do thói quen; eating habits = thói quen ăn uống
+hair: cut your ~ = cắt tóc; have a haircut = đi cắt tóc; long ~ = tóc dài; brush your ~ = chải tóc; ~ dryer = máy sấy tóc; curly ~ = tóc xoăn; dye your ~ = nhuộm tóc
+hand: shake hands = bắt tay; give a ~ = giúp một tay; on the other ~ = mặt khác; hold hands = nắm tay; by ~ = bằng tay; raise your ~ = giơ tay; second ~ = đồ cũ; first ~ = trực tiếp; at ~ = gần, sẵn; wash your hands = rửa tay
+harm: do ~ to = gây hại cho; cause ~ = gây hại; no ~ done = không sao cả
+have: ~ breakfast = ăn sáng; ~ a good time = vui vẻ; ~ a look = xem thử; ~ a problem = gặp vấn đề; ~ a rest = nghỉ ngơi; ~ a baby = sinh em bé; ~ a headache = đau đầu; ~ a party = mở tiệc; ~ a shower = tắm vòi sen; ~ a try = thử; ~ a word = nói chuyện riêng một chút; ~ lunch = ăn trưa; ~ faith in = tin vào; ~ in mind = đang nghĩ tới; ~ no idea = không biết gì; ~ a sense of humor = có khiếu hài hước; ~ trouble = gặp khó khăn; ~ a nap = chợp mắt; ~ a chat = tán gẫu
+health: in good ~ = khỏe mạnh; mental ~ = sức khỏe tinh thần; ~ insurance = bảo hiểm y tế; ~ care = chăm sóc sức khỏe; ~ problem = vấn đề sức khỏe; poor ~ = sức khỏe kém; public ~ = y tế công cộng
+heart: break someone's ~ = làm ai đau lòng; by ~ = thuộc lòng; ~ attack = cơn đau tim; ~ rate = nhịp tim; from the bottom of my ~ = từ đáy lòng; have a ~ = rộng lòng chút đi; lose ~ = nản lòng; at ~ = trong thâm tâm; ~ disease = bệnh tim
+help: ask for ~ = nhờ giúp; need ~ = cần giúp; offer ~ = ngỏ ý giúp; with the ~ of = nhờ sự giúp đỡ của; can't ~ doing = không nhịn được; ~ yourself = cứ tự nhiên lấy; seek ~ = tìm sự giúp đỡ
+holiday: go on ~ = đi nghỉ; on ~ = đang nghỉ; public ~ = ngày lễ; summer ~ = kỳ nghỉ hè; take a ~ = nghỉ phép; ~ resort = khu nghỉ dưỡng
+home: go ~ = về nhà; at ~ = ở nhà; feel at ~ = thấy thoải mái như ở nhà; leave ~ = rời nhà; ~ town = quê; work from ~ = làm việc ở nhà; get ~ = về đến nhà; make yourself at ~ = cứ tự nhiên như ở nhà
+homework: do ~ = làm bài tập; hand in ~ = nộp bài tập; ~ assignment = bài tập được giao; check ~ = kiểm tra bài tập; finish ~ = làm xong bài tập
+hope: lose ~ = mất hy vọng; give ~ = đem lại hy vọng; in the ~ of = với hy vọng; ~ for the best = mong điều tốt nhất; ~ so = mong là vậy; high hopes = nhiều hy vọng
+house: move ~ = chuyển nhà; ~ party = tiệc tại nhà; clean the ~ = dọn nhà; build a ~ = xây nhà; full ~ = kín chỗ; on the ~ = quán mời miễn phí
+idea: have an ~ = có ý tưởng; come up with an ~ = nghĩ ra ý tưởng; good ~ = ý hay; bright ~ = ý sáng; no ~ = không biết; share an ~ = chia sẻ ý; get the ~ = hiểu ý; main ~ = ý chính
+impact: have an ~ on = có tác động đến; make an ~ = gây tác động; negative ~ = tác động xấu; major ~ = tác động lớn; environmental ~ = tác động môi trường
+importance: attach ~ to = coi trọng; of great ~ = rất quan trọng; the ~ of = tầm quan trọng của
+impression: make an ~ = gây ấn tượng; first ~ = ấn tượng đầu; under the ~ that = tưởng rằng; good ~ = ấn tượng tốt; give the ~ = khiến người ta nghĩ
+improvement: make an ~ = cải thiện; room for ~ = còn chỗ để cải thiện; significant ~ = tiến bộ đáng kể
+income: earn an ~ = có thu nhập; monthly ~ = thu nhập hằng tháng; low ~ = thu nhập thấp; ~ tax = thuế thu nhập; source of ~ = nguồn thu nhập
+influence: have an ~ on = có ảnh hưởng đến; under the ~ of = dưới ảnh hưởng của; bad ~ = ảnh hưởng xấu; strong ~ = ảnh hưởng mạnh
+information: a piece of ~ = một thông tin; get ~ = lấy thông tin; provide ~ = cung cấp thông tin; personal ~ = thông tin cá nhân; share ~ = chia sẻ thông tin; further ~ = thông tin thêm; ~ technology = công nghệ thông tin; gather ~ = thu thập thông tin; useful ~ = thông tin hữu ích
+interest: have an ~ in = quan tâm đến; show ~ in = tỏ ra quan tâm; lose ~ = mất hứng; ~ rate = lãi suất; of ~ = đáng quan tâm; in your best ~ = tốt nhất cho bạn; common ~ = sở thích chung; conflict of ~ = xung đột lợi ích
+interview: have an ~ = có buổi phỏng vấn; job ~ = phỏng vấn xin việc; give an ~ = trả lời phỏng vấn; conduct an ~ = thực hiện phỏng vấn
+investment: make an ~ = đầu tư; return on ~ = lợi nhuận đầu tư; foreign ~ = đầu tư nước ngoài
+invitation: accept an ~ = nhận lời mời; send an ~ = gửi lời mời; decline an ~ = từ chối lời mời; wedding ~ = thiệp cưới
+issue: raise an ~ = nêu vấn đề; address an ~ = giải quyết vấn đề; take ~ with = phản đối; major ~ = vấn đề lớn; at ~ = đang được bàn; environmental ~ = vấn đề môi trường
+job: get a ~ = tìm được việc; lose a ~ = mất việc; apply for a ~ = xin việc; quit a ~ = nghỉ việc; part-time ~ = việc bán thời gian; full-time ~ = việc toàn thời gian; ~ interview = phỏng vấn xin việc; good ~ = làm tốt lắm; ~ offer = lời mời làm việc; do a good ~ = làm tốt; ~ market = thị trường việc làm; look for a ~ = tìm việc
+joke: tell a ~ = kể chuyện cười; make a ~ = đùa; play a ~ on = chơi khăm; get the ~ = hiểu câu đùa; practical ~ = trò chơi khăm; no ~ = không đùa đâu
+keep: ~ a secret = giữ bí mật; ~ a promise = giữ lời hứa; ~ calm = giữ bình tĩnh; ~ quiet = giữ im lặng; ~ in touch = giữ liên lạc; ~ in mind = ghi nhớ; ~ a diary = viết nhật ký; ~ fit = giữ dáng; ~ track of = theo dõi; ~ the change = khỏi thối tiền; ~ control = giữ kiểm soát; ~ your word = giữ lời; ~ an eye on = để mắt đến; ~ warm = giữ ấm; ~ going = cứ tiếp tục
+key: ~ to success = chìa khóa thành công; ~ point = điểm chính; ~ role = vai trò then chốt; press a ~ = nhấn phím; car ~ = chìa khóa xe; ~ word = từ khóa; ~ factor = yếu tố then chốt
+knowledge: gain ~ = thu nhận kiến thức; general ~ = kiến thức chung; common ~ = điều ai cũng biết; to my ~ = theo tôi biết; share ~ = chia sẻ kiến thức; lack of ~ = thiếu kiến thức
+language: foreign ~ = ngoại ngữ; learn a ~ = học một ngôn ngữ; body ~ = ngôn ngữ cơ thể; first ~ = tiếng mẹ đẻ; native ~ = tiếng mẹ đẻ; sign ~ = ngôn ngữ ký hiệu; programming ~ = ngôn ngữ lập trình; bad ~ = lời tục; official ~ = ngôn ngữ chính thức
+laugh: have a ~ = cười vui; make someone ~ = làm ai cười; ~ out loud = cười to; burst out laughing = phá lên cười
+law: break the ~ = phạm luật; obey the ~ = tuân thủ luật; against the ~ = trái luật; pass a ~ = thông qua luật; by ~ = theo luật; ~ and order = trật tự pháp luật
+leave: on sick ~ = nghỉ ốm; maternity ~ = nghỉ thai sản; ~ a message = để lại lời nhắn; ~ alone = để yên; ~ home = rời nhà; take ~ = nghỉ phép; ~ a tip = để tiền bo; ~ school = ra trường, bỏ học; ~ early = về sớm; annual ~ = phép năm
+lesson: learn a ~ = rút ra bài học; teach a ~ = dạy cho một bài học; have a ~ = có tiết học; private lessons = học kèm; piano ~ = buổi học đàn
+letter: write a ~ = viết thư; cover ~ = thư xin việc; capital ~ = chữ hoa; love ~ = thư tình; post a ~ = gửi thư; ~ of recommendation = thư giới thiệu
+level: high ~ = mức cao; sea ~ = mực nước biển; energy ~ = mức năng lượng; at the same ~ = cùng mức; noise ~ = mức ồn
+lie: tell a ~ = nói dối; ~ in bed = nằm trên giường; white ~ = lời nói dối vô hại; live a ~ = sống giả dối; ~ awake = nằm thao thức
+life: way of ~ = lối sống; save a ~ = cứu mạng; real ~ = đời thực; daily ~ = cuộc sống hằng ngày; ~ expectancy = tuổi thọ trung bình; social ~ = đời sống xã hội; quality of ~ = chất lượng sống; lose your ~ = mất mạng; for ~ = suốt đời; private ~ = đời tư; ~ insurance = bảo hiểm nhân thọ; bring to ~ = làm sống động
+light: turn on the ~ = bật đèn; turn off the ~ = tắt đèn; traffic ~ = đèn giao thông; ~ rain = mưa nhỏ; in ~ of = xét theo; bring to ~ = đưa ra ánh sáng; ~ a candle = thắp nến; natural ~ = ánh sáng tự nhiên; ~ bulb = bóng đèn; travel ~ = đi gọn nhẹ
+line: in ~ with = phù hợp với; stand in ~ = xếp hàng; cut in ~ = chen hàng; draw the ~ = đặt giới hạn; on ~ = trực tuyến; straight ~ = đường thẳng; finish ~ = vạch đích; hold the ~ = giữ máy
+list: make a ~ = lập danh sách; shopping ~ = danh sách mua sắm; to-do ~ = danh sách việc cần làm; waiting ~ = danh sách chờ; long ~ = danh sách dài; wish ~ = danh sách mong muốn
+look: take a ~ = xem thử; have a ~ = xem thử; ~ good = trông ổn; ~ tired = trông mệt; ~ great = trông tuyệt; good looking = ưa nhìn; ~ on the bright side = nhìn mặt tích cực; new ~ = diện mạo mới; ~ the other way = làm ngơ
+lose: ~ weight = giảm cân; ~ your job = mất việc; ~ your temper = nổi nóng; ~ your way = lạc đường; ~ interest = mất hứng; ~ a game = thua trận; ~ control = mất kiểm soát; ~ touch with = mất liên lạc với; ~ count = đếm không xuể; ~ hope = mất hy vọng; ~ patience = hết kiên nhẫn; ~ money = lỗ, mất tiền; ~ track of time = quên cả thời gian; ~ consciousness = bất tỉnh; ~ your balance = mất thăng bằng
+love: fall in ~ = yêu; in ~ with = đang yêu; true ~ = tình yêu đích thực; ~ story = chuyện tình; make ~ = làm tình; ~ at first sight = yêu từ cái nhìn đầu tiên; send my ~ to = gửi lời thăm
+luck: good ~ = chúc may mắn; bad ~ = xui; bring ~ = mang may mắn; out of ~ = không may; wish someone ~ = chúc ai may mắn; try your ~ = thử vận may; stroke of ~ = vận may bất ngờ
+make: ~ a mistake = mắc lỗi; ~ a decision = đưa ra quyết định; ~ money = kiếm tiền; ~ a phone call = gọi điện; ~ friends = kết bạn; ~ a plan = lập kế hoạch; ~ progress = tiến bộ; ~ sense = hợp lý, có nghĩa; ~ sure = bảo đảm; ~ an effort = cố gắng; ~ a noise = làm ồn; ~ the bed = dọn giường; ~ a suggestion = đề xuất; ~ a difference = tạo khác biệt; ~ a list = lập danh sách; ~ a promise = hứa; ~ room for = nhường chỗ cho; ~ use of = tận dụng; ~ an appointment = đặt lịch hẹn; ~ a living = kiếm sống; ~ a wish = ước; ~ fun of = chế giễu; ~ an exception = cho ngoại lệ; ~ a profit = có lãi; ~ breakfast = làm bữa sáng; ~ up your mind = quyết định; ~ a speech = phát biểu; ~ a mess = bày bừa; ~ time for = dành thời gian cho; ~ an excuse = viện cớ; ~ tea = pha trà; ~ history = làm nên lịch sử
+mark: get good marks = được điểm cao; full marks = điểm tối đa; question ~ = dấu hỏi; leave a ~ = để lại dấu ấn; exclamation ~ = dấu chấm than
+market: on the ~ = có bán trên thị trường; stock ~ = thị trường chứng khoán; ~ research = nghiên cứu thị trường; job ~ = thị trường việc làm; ~ share = thị phần; flea ~ = chợ đồ cũ
+matter: no ~ what = dù thế nào; as a ~ of fact = thật ra; it doesn't ~ = không sao; what's the ~ = có chuyện gì vậy; a ~ of time = chỉ là vấn đề thời gian; make matters worse = làm tệ hơn; personal ~ = chuyện riêng
+meal: have a ~ = ăn một bữa; cook a ~ = nấu ăn; main ~ = bữa chính; skip a ~ = bỏ bữa; three-course ~ = bữa ba món; light ~ = bữa nhẹ
+medicine: take ~ = uống thuốc; practice ~ = hành nghề y; prescribe ~ = kê thuốc; traditional ~ = y học cổ truyền
+meeting: have a ~ = họp; hold a ~ = tổ chức họp; attend a ~ = dự họp; cancel a ~ = hủy họp; arrange a ~ = sắp xếp cuộc họp; ~ room = phòng họp; call a ~ = triệu tập họp; in a ~ = đang họp
+memory: have a good ~ = trí nhớ tốt; in ~ of = để tưởng nhớ; from ~ = theo trí nhớ; bring back memories = gợi lại kỷ niệm; short-term ~ = trí nhớ ngắn hạn; childhood memories = kỷ niệm tuổi thơ; lose your ~ = mất trí nhớ
+mind: change your ~ = đổi ý; make up your ~ = quyết định; keep in ~ = ghi nhớ; bear in ~ = lưu ý; never ~ = không sao, bỏ đi; peace of ~ = sự yên tâm; out of your ~ = mất trí; open ~ = đầu óc cởi mở; have in ~ = đang nghĩ tới; come to ~ = nảy ra trong đầu; do you ~ = bạn có phiền không; cross your ~ = thoáng nghĩ đến
+mistake: make a ~ = mắc lỗi; by ~ = do nhầm; correct a ~ = sửa lỗi; learn from a ~ = học từ sai lầm; common ~ = lỗi hay gặp; serious ~ = lỗi nghiêm trọng; big ~ = sai lầm lớn; spelling ~ = lỗi chính tả; admit a ~ = thừa nhận sai lầm; repeat a ~ = lặp lại lỗi; silly ~ = lỗi ngớ ngẩn
+money: make ~ = kiếm tiền; earn ~ = kiếm tiền; save ~ = tiết kiệm tiền; spend ~ on = tiêu tiền vào; waste ~ = phí tiền; borrow ~ = mượn tiền; lend ~ = cho mượn tiền; pocket ~ = tiền tiêu vặt; raise ~ = quyên góp tiền; lose ~ = lỗ; run out of ~ = hết tiền; worth the ~ = đáng tiền; save up ~ = để dành tiền; ~ back = hoàn tiền; short of ~ = thiếu tiền
+mood: in a good ~ = đang vui; in a bad ~ = đang bực; in the ~ for = có hứng; ~ swings = tâm trạng thất thường
+music: listen to ~ = nghe nhạc; play ~ = chơi nhạc; live ~ = nhạc sống; classical ~ = nhạc cổ điển; pop ~ = nhạc pop; a piece of ~ = một bản nhạc; background ~ = nhạc nền
+name: first ~ = tên; last ~ = họ; full ~ = họ tên đầy đủ; brand ~ = tên thương hiệu; in the ~ of = nhân danh; make a ~ for yourself = tạo tên tuổi; call names = chửi rủa; user ~ = tên đăng nhập
+need: in ~ = gặp khó khăn; in ~ of = cần; meet someone's needs = đáp ứng nhu cầu của ai; no ~ to = không cần; basic needs = nhu cầu cơ bản; special needs = nhu cầu đặc biệt; urgent ~ = nhu cầu cấp bách
+news: good ~ = tin tốt; bad ~ = tin xấu; break the ~ = báo tin; the latest ~ = tin mới nhất; fake ~ = tin giả; a piece of ~ = một mẩu tin; breaking ~ = tin nóng; watch the ~ = xem thời sự; on the ~ = trên bản tin
+night: at ~ = vào ban đêm; last ~ = tối qua; good ~ = chúc ngủ ngon; stay the ~ = ở lại qua đêm; late at ~ = khuya; ~ shift = ca đêm; all ~ long = suốt đêm; have a good ~ = ngủ ngon nhé
+noise: make a ~ = làm ồn; loud ~ = tiếng ồn lớn; background ~ = tiếng ồn nền; ~ pollution = ô nhiễm tiếng ồn; strange ~ = tiếng động lạ
+note: take notes = ghi chép; make a ~ of = ghi lại; leave a ~ = để lại lời nhắn; sticky ~ = giấy nhớ; on a different ~ = sang chuyện khác
+offer: make an ~ = đưa ra đề nghị; accept an ~ = nhận đề nghị; turn down an ~ = từ chối đề nghị; special ~ = ưu đãi đặc biệt; job ~ = lời mời làm việc; on ~ = đang giảm giá; ~ help = ngỏ ý giúp; ~ advice = đưa lời khuyên
+opinion: in my ~ = theo ý tôi; have an ~ = có ý kiến; express an ~ = bày tỏ ý kiến; public ~ = dư luận; second ~ = ý kiến thứ hai; difference of ~ = bất đồng ý kiến; ask for an ~ = hỏi ý kiến; high ~ of = đánh giá cao; personal ~ = ý kiến cá nhân
+opportunity: have an ~ = có cơ hội; take the ~ = nắm cơ hội; miss an ~ = lỡ cơ hội; golden ~ = cơ hội vàng; give an ~ = cho cơ hội; job ~ = cơ hội việc làm; seize an ~ = chớp cơ hội; equal ~ = cơ hội bình đẳng
+order: in ~ to = để; out of ~ = hỏng; place an ~ = đặt hàng; in alphabetical ~ = theo thứ tự chữ cái; give an ~ = ra lệnh; take an ~ = ghi món, nhận đơn; follow orders = tuân lệnh; ~ food = gọi món; in ~ = đúng thứ tự
+pain: in ~ = đang đau; relieve ~ = giảm đau; back ~ = đau lưng; sharp ~ = đau nhói; feel ~ = thấy đau; a ~ in the neck = kẻ phiền phức; chest ~ = đau ngực; severe ~ = đau dữ dội; take pains = bỏ nhiều công
+part: take ~ in = tham gia; play a ~ in = góp phần vào; ~ of = một phần của; for the most ~ = phần lớn; spare parts = phụ tùng; ~ time = bán thời gian; in ~ = một phần
+party: have a ~ = mở tiệc; throw a ~ = mở tiệc; birthday ~ = tiệc sinh nhật; go to a ~ = đi dự tiệc; political ~ = đảng chính trị; farewell ~ = tiệc chia tay; third ~ = bên thứ ba
+password: enter a ~ = nhập mật khẩu; forget your ~ = quên mật khẩu; reset a ~ = đặt lại mật khẩu; strong ~ = mật khẩu mạnh; change a ~ = đổi mật khẩu
+patience: lose ~ = hết kiên nhẫn; have ~ = kiên nhẫn; run out of ~ = hết kiên nhẫn; try someone's ~ = thử lòng kiên nhẫn của ai
+pay: ~ attention = chú ý; ~ a visit = đến thăm; ~ by card = trả bằng thẻ; ~ in cash = trả tiền mặt; ~ the bill = trả hóa đơn; ~ a compliment = khen; ~ the price = trả giá; ~ a fine = nộp phạt; ~ rise = tăng lương; ~ respect to = tỏ lòng kính trọng; ~ interest = trả lãi; low ~ = lương thấp
+performance: give a ~ = biểu diễn; high ~ = hiệu năng cao; academic ~ = kết quả học tập; poor ~ = kết quả kém; improve ~ = cải thiện hiệu suất; live ~ = biểu diễn trực tiếp
+permission: ask for ~ = xin phép; give ~ = cho phép; without ~ = không được phép; get ~ = được phép; need ~ = cần được phép
+phone: answer the ~ = nghe máy; on the ~ = đang nói điện thoại; make a ~ call = gọi điện; ~ number = số điện thoại; hang up the ~ = cúp máy; charge a ~ = sạc điện thoại; mobile ~ = điện thoại di động; pick up the ~ = nhấc máy
+photo: take a ~ = chụp ảnh; ~ album = tập ảnh; post a ~ = đăng ảnh; group ~ = ảnh tập thể
+place: take ~ = diễn ra; in ~ of = thay cho; in the first ~ = ngay từ đầu; find a ~ = tìm chỗ; out of ~ = lạc lõng, sai chỗ; first ~ = hạng nhất; ~ an order = đặt hàng; safe ~ = nơi an toàn; ~ of birth = nơi sinh; all over the ~ = khắp nơi; in ~ = đúng chỗ, đã sẵn sàng
+plan: make a ~ = lập kế hoạch; go according to ~ = đúng kế hoạch; have plans = có hẹn, có kế hoạch; business ~ = kế hoạch kinh doanh; cancel a ~ = hủy kế hoạch; change of ~ = thay đổi kế hoạch; long-term ~ = kế hoạch dài hạn; ~ ahead = lên kế hoạch trước; stick to a ~ = theo đúng kế hoạch
+play: ~ a role = đóng vai trò; ~ the piano = chơi đàn piano; ~ football = đá bóng; ~ games = chơi trò chơi; ~ a trick on = chơi khăm; fair ~ = chơi đẹp; ~ a part = góp phần; ~ it safe = làm cho chắc
+point: ~ of view = quan điểm; get the ~ = hiểu ý chính; make a ~ = nêu ý; to the ~ = đúng trọng tâm; no ~ in = chẳng ích gì khi; up to a ~ = ở một mức nào đó; key ~ = điểm chính; starting ~ = điểm khởi đầu; turning ~ = bước ngoặt; strong ~ = điểm mạnh; weak ~ = điểm yếu; at this ~ = lúc này; beside the ~ = lạc đề
+police: call the ~ = gọi cảnh sát; ~ officer = cảnh sát viên; ~ station = đồn cảnh sát; report to the ~ = báo cảnh sát
+pollution: air ~ = ô nhiễm không khí; water ~ = ô nhiễm nước; reduce ~ = giảm ô nhiễm; noise ~ = ô nhiễm tiếng ồn; plastic ~ = ô nhiễm nhựa
+position: in a ~ to = có thể, đủ điều kiện; apply for a ~ = ứng tuyển vị trí; in ~ = vào vị trí; strong ~ = vị thế mạnh
+possible: as soon as ~ = càng sớm càng tốt; if ~ = nếu được; make it ~ = làm cho có thể; as much as ~ = nhiều nhất có thể; the best ~ = tốt nhất có thể
+power: in ~ = đang cầm quyền; ~ cut = mất điện; have the ~ to = có quyền; nuclear ~ = năng lượng hạt nhân; turn off the ~ = ngắt điện; come to ~ = lên nắm quyền; ~ station = nhà máy điện; purchasing ~ = sức mua; abuse ~ = lạm quyền
+practice: put into ~ = đưa vào thực tế; in ~ = trên thực tế; out of ~ = lâu không luyện; ~ makes perfect = có công mài sắt có ngày nên kim; best ~ = cách làm tốt nhất; need ~ = cần luyện thêm
+present: at ~ = hiện tại; give a ~ = tặng quà; birthday ~ = quà sinh nhật; wrap a ~ = gói quà; for the ~ = tạm thời lúc này; ~ a report = trình bày báo cáo
+presentation: give a ~ = thuyết trình; make a ~ = thuyết trình; prepare a ~ = chuẩn bị bài thuyết trình; ~ skills = kỹ năng thuyết trình
+pressure: under ~ = chịu áp lực; put ~ on = gây áp lực lên; blood ~ = huyết áp; peer ~ = áp lực từ bạn bè; high ~ = áp suất cao, áp lực lớn; work under ~ = làm việc dưới áp lực
+price: pay the ~ = trả giá; reasonable ~ = giá hợp lý; at any ~ = bằng mọi giá; half ~ = nửa giá; full ~ = nguyên giá; low ~ = giá thấp; high ~ = giá cao; ~ tag = nhãn giá; raise prices = tăng giá; cut prices = giảm giá
+problem: solve a ~ = giải quyết vấn đề; have a ~ with = gặp vấn đề với; cause a ~ = gây ra vấn đề; face a ~ = đối mặt vấn đề; no ~ = không sao; deal with a ~ = xử lý vấn đề; serious ~ = vấn đề nghiêm trọng; tackle a ~ = xử lý vấn đề; social ~ = vấn đề xã hội; fix a ~ = khắc phục vấn đề; common ~ = vấn đề hay gặp; ~ solving = giải quyết vấn đề
+process: in the ~ of = đang trong quá trình; learning ~ = quá trình học; ~ data = xử lý dữ liệu; slow ~ = quá trình chậm; peace ~ = tiến trình hòa bình
+profit: make a ~ = có lãi; ~ margin = biên lợi nhuận; net ~ = lãi ròng; increase profits = tăng lợi nhuận; at a ~ = có lãi
+progress: make ~ = tiến bộ; in ~ = đang tiến hành; slow ~ = tiến triển chậm; check ~ = kiểm tra tiến độ; ~ report = báo cáo tiến độ; good ~ = tiến bộ tốt; track ~ = theo dõi tiến độ
+project: work on a ~ = làm một dự án; run a ~ = điều hành dự án; ~ manager = quản lý dự án; complete a ~ = hoàn thành dự án; start a ~ = bắt đầu dự án; research ~ = đề tài nghiên cứu; group ~ = bài tập nhóm
+promise: make a ~ = hứa; keep a ~ = giữ lời hứa; break a ~ = thất hứa; empty ~ = lời hứa suông
+proposal: make a ~ = đề xuất; reject a ~ = bác đề xuất; accept a ~ = chấp nhận đề xuất; marriage ~ = lời cầu hôn
+purpose: on ~ = cố ý; for the ~ of = nhằm mục đích; serve a ~ = có ích; main ~ = mục đích chính; sense of ~ = ý thức về mục đích
+question: ask a ~ = hỏi; answer a ~ = trả lời câu hỏi; out of the ~ = không thể được; raise a ~ = nêu câu hỏi; without ~ = chắc chắn; trick ~ = câu hỏi mẹo; ~ mark = dấu hỏi; follow-up ~ = câu hỏi tiếp theo; difficult ~ = câu hỏi khó
+rain: heavy ~ = mưa to; light ~ = mưa nhỏ; in the ~ = dưới mưa; pouring ~ = mưa như trút; get caught in the ~ = mắc mưa; it looks like ~ = trời sắp mưa
+rate: at any ~ = dù sao; birth ~ = tỷ lệ sinh; exchange ~ = tỷ giá; interest ~ = lãi suất; success ~ = tỷ lệ thành công; first ~ = hạng nhất; heart ~ = nhịp tim; growth ~ = tốc độ tăng trưởng; unemployment ~ = tỷ lệ thất nghiệp
+reason: give a ~ = nêu lý do; for some ~ = vì lý do nào đó; good ~ = lý do chính đáng; the main ~ = lý do chính; for no ~ = không vì lý do gì; within ~ = trong mức hợp lý; ~ for = lý do của
+record: break a ~ = phá kỷ lục; set a ~ = lập kỷ lục; keep a ~ = ghi chép lại; world ~ = kỷ lục thế giới; criminal ~ = tiền án; for the ~ = nói cho rõ; track ~ = thành tích trước đây; medical records = hồ sơ bệnh án; off the ~ = không chính thức
+relationship: have a ~ with = có quan hệ với; build a ~ = xây dựng quan hệ; close ~ = quan hệ gần gũi; long-distance ~ = yêu xa; in a ~ = đang có người yêu; end a ~ = chấm dứt quan hệ; good ~ = quan hệ tốt
+report: write a ~ = viết báo cáo; submit a ~ = nộp báo cáo; annual ~ = báo cáo năm; weather ~ = bản tin thời tiết; news ~ = bản tin; ~ a crime = trình báo tội phạm; ~ a bug = báo lỗi phần mềm
+research: do ~ = nghiên cứu; carry out ~ = tiến hành nghiên cứu; conduct ~ = tiến hành nghiên cứu; market ~ = nghiên cứu thị trường; scientific ~ = nghiên cứu khoa học; ~ paper = bài báo khoa học; recent ~ = nghiên cứu gần đây
+respect: show ~ = tỏ lòng kính trọng; have ~ for = kính trọng; with ~ to = về vấn đề; earn ~ = giành được sự tôn trọng; in this ~ = về mặt này; mutual ~ = tôn trọng lẫn nhau; with all due ~ = nói xin lỗi
+responsibility: take ~ for = chịu trách nhiệm về; accept ~ = nhận trách nhiệm; have ~ for = có trách nhiệm về; sense of ~ = tinh thần trách nhiệm; claim ~ = nhận là mình gây ra; full ~ = toàn bộ trách nhiệm; share ~ = chia sẻ trách nhiệm
+rest: take a ~ = nghỉ ngơi; have a ~ = nghỉ ngơi; the ~ of = phần còn lại của; get some ~ = nghỉ một chút; ~ assured = cứ yên tâm; bed ~ = nằm nghỉ trên giường
+result: as a ~ = kết quả là; as a ~ of = do; get results = đạt kết quả; final ~ = kết quả cuối cùng; test results = kết quả xét nghiệm, kiểm tra; end ~ = kết quả cuối; ~ in = dẫn đến; ~ from = là do; achieve results = đạt kết quả
+right: all ~ = ổn, được; ~ now = ngay bây giờ; have the ~ to = có quyền; ~ away = ngay lập tức; human rights = nhân quyền; turn ~ = rẽ phải; in your own ~ = tự thân; equal rights = quyền bình đẳng; put ~ = sửa cho đúng
+risk: take a ~ = mạo hiểm; at ~ = có nguy cơ; run the ~ of = có nguy cơ; high ~ = rủi ro cao; reduce the ~ = giảm rủi ro; ~ your life = liều mạng; worth the ~ = đáng để liều; at your own ~ = tự chịu rủi ro; ~ factor = yếu tố rủi ro
+role: play a ~ in = đóng vai trò trong; key ~ = vai trò then chốt; ~ model = hình mẫu; leading ~ = vai chính; take on a ~ = đảm nhận vai trò; important ~ = vai trò quan trọng
+room: make ~ for = nhường chỗ cho; ~ for improvement = còn chỗ để cải thiện; living ~ = phòng khách; share a ~ = ở chung phòng; ~ temperature = nhiệt độ phòng; single ~ = phòng đơn; double ~ = phòng đôi; book a ~ = đặt phòng; changing ~ = phòng thay đồ
+rule: follow the rules = theo quy tắc; break the rules = phạm quy; as a ~ = thường thì; against the rules = trái quy định; ground rules = quy tắc cơ bản; strict rules = quy định nghiêm; ~ of thumb = quy tắc ước chừng; the golden ~ = quy tắc vàng
+run: ~ a business = điều hành doanh nghiệp; ~ a risk = có nguy cơ; go for a ~ = đi chạy bộ; in the long ~ = về lâu dài; ~ a test = chạy thử; ~ late = bị trễ; ~ a marathon = chạy marathon; ~ a program = chạy chương trình; ~ a temperature = bị sốt; ~ errands = chạy việc vặt; on the ~ = đang chạy trốn
+safe: ~ and sound = bình an vô sự; keep ~ = giữ an toàn; to be on the ~ side = cho chắc; ~ place = nơi an toàn; ~ journey = đi đường bình an; feel ~ = thấy an toàn
+sale: for ~ = để bán; on ~ = đang giảm giá, có bán; summer ~ = giảm giá hè; sales assistant = nhân viên bán hàng; garage ~ = bán đồ cũ tại nhà; make a ~ = bán được hàng; sales figures = số liệu bán hàng
+save: ~ time = tiết kiệm thời gian; ~ money = tiết kiệm tiền; ~ a life = cứu mạng; ~ a file = lưu tệp; ~ energy = tiết kiệm năng lượng; ~ face = giữ thể diện; ~ space = tiết kiệm chỗ; ~ a seat = giữ chỗ; ~ the day = cứu nguy; ~ your breath = khỏi nói cho mệt
+say: ~ hello = chào; ~ goodbye = tạm biệt; ~ sorry = xin lỗi; ~ a prayer = cầu nguyện; that is to ~ = nghĩa là; ~ yes = đồng ý; have a ~ in = có tiếng nói trong; needless to ~ = khỏi phải nói; ~ a word = nói một lời; ~ no = từ chối
+scale: on a large ~ = trên quy mô lớn; on a ~ of one to ten = trên thang từ 1 đến 10; full ~ = toàn diện; small ~ = quy mô nhỏ
+schedule: on ~ = đúng lịch; behind ~ = chậm tiến độ; ahead of ~ = sớm hơn tiến độ; busy ~ = lịch bận; tight ~ = lịch sát; ~ a meeting = lên lịch họp; class ~ = thời khóa biểu; flexible ~ = lịch linh hoạt
+school: go to ~ = đi học; leave ~ = ra trường, bỏ học; high ~ = trung học phổ thông; primary ~ = tiểu học; at ~ = ở trường; ~ uniform = đồng phục học sinh; skip ~ = trốn học; ~ bus = xe đưa đón học sinh; start ~ = bắt đầu đi học; secondary ~ = trung học
+screen: on the ~ = trên màn hình; touch ~ = màn hình cảm ứng; ~ time = thời gian dùng màn hình; ~ saver = trình bảo vệ màn hình; big ~ = màn ảnh rộng; lock ~ = màn hình khóa; computer ~ = màn hình máy tính; share your ~ = chia sẻ màn hình
+search: in ~ of = đi tìm; ~ engine = công cụ tìm kiếm; ~ for = tìm kiếm; ~ online = tìm trên mạng; ~ party = đội tìm kiếm; ~ results = kết quả tìm kiếm
+seat: take a ~ = mời ngồi; have a ~ = mời ngồi; ~ belt = dây an toàn; window ~ = ghế cạnh cửa sổ; aisle ~ = ghế cạnh lối đi; save a ~ = giữ chỗ; back ~ = ghế sau; front ~ = ghế trước; book a ~ = đặt chỗ
+secret: keep a ~ = giữ bí mật; tell a ~ = kể bí mật; in ~ = bí mật; top ~ = tuyệt mật; reveal a ~ = tiết lộ bí mật; ~ agent = điệp viên; the ~ of success = bí quyết thành công; open ~ = bí mật ai cũng biết
+sense: make ~ = hợp lý, có nghĩa; common ~ = lẽ thường; ~ of humor = khiếu hài hước; ~ of direction = khả năng định hướng; in a ~ = theo một nghĩa nào đó; make ~ of = hiểu được; ~ of smell = khứu giác; sixth ~ = giác quan thứ sáu; ~ of duty = tinh thần trách nhiệm
+service: customer ~ = dịch vụ khách hàng; provide a ~ = cung cấp dịch vụ; out of ~ = ngừng phục vụ; military ~ = nghĩa vụ quân sự; ~ charge = phí phục vụ; public ~ = dịch vụ công; at your ~ = sẵn sàng phục vụ; room ~ = phục vụ tại phòng
+shape: in good ~ = khỏe mạnh, còn tốt; out of ~ = không cân đối, xuống sức; get in ~ = tập cho khỏe; take ~ = thành hình; stay in ~ = giữ dáng; in the ~ of = có hình
+shop: go shopping = đi mua sắm; ~ assistant = nhân viên bán hàng; window shopping = đi ngắm hàng; coffee ~ = quán cà phê; ~ window = cửa kính bày hàng; online shopping = mua sắm trực tuyến; shopping centre = trung tâm mua sắm; set up ~ = mở cửa hàng
+short: in ~ = tóm lại; run ~ of = sắp hết; ~ of = thiếu; cut ~ = cắt ngắn; ~ story = truyện ngắn; ~ cut = đường tắt; for ~ = gọi tắt; ~ notice = báo gấp; ~ term = ngắn hạn; ~ of time = thiếu thời gian
+sign: ~ a contract = ký hợp đồng; ~ language = ngôn ngữ ký hiệu; warning ~ = biển cảnh báo; a ~ of = dấu hiệu của; road ~ = biển báo đường; good ~ = dấu hiệu tốt; ~ your name = ký tên; no ~ of = không có dấu hiệu
+silence: in ~ = trong im lặng; break the ~ = phá vỡ im lặng; awkward ~ = im lặng ngượng ngập; complete ~ = im lặng hoàn toàn
+situation: in a difficult ~ = trong tình huống khó; deal with a ~ = xử lý tình huống; current ~ = tình hình hiện tại; financial ~ = tình hình tài chính; win-win ~ = đôi bên cùng có lợi
+skill: learn a ~ = học một kỹ năng; communication skills = kỹ năng giao tiếp; improve a ~ = cải thiện kỹ năng; soft skills = kỹ năng mềm; basic skills = kỹ năng cơ bản; develop a ~ = phát triển kỹ năng; social skills = kỹ năng xã hội; practical ~ = kỹ năng thực hành
+sleep: go to ~ = đi ngủ; get enough ~ = ngủ đủ; fall asleep = ngủ thiếp đi; ~ well = ngủ ngon; lack of ~ = thiếu ngủ; deep ~ = ngủ sâu; lose ~ over = mất ngủ vì; a good night's ~ = một đêm ngon giấc; ~ like a log = ngủ say như chết; light sleeper = người dễ tỉnh giấc
+smile: give a ~ = mỉm cười; with a ~ = với nụ cười; big ~ = nụ cười tươi; force a ~ = gượng cười; make someone ~ = làm ai mỉm cười
+society: modern ~ = xã hội hiện đại; member of ~ = thành viên xã hội; high ~ = giới thượng lưu; civil ~ = xã hội dân sự; consumer ~ = xã hội tiêu dùng
+solution: find a ~ = tìm ra giải pháp; offer a ~ = đưa ra giải pháp; perfect ~ = giải pháp hoàn hảo; ~ to a problem = giải pháp cho vấn đề; possible ~ = giải pháp khả dĩ; come up with a ~ = nghĩ ra giải pháp; quick ~ = giải pháp nhanh
+sorry: feel ~ for = thấy thương cho; ~ about = xin lỗi về; ~ for = xin lỗi vì; say ~ = xin lỗi; ~ to hear that = rất tiếc khi nghe vậy
+speech: make a ~ = phát biểu; give a ~ = phát biểu; freedom of ~ = tự do ngôn luận; opening ~ = bài khai mạc; deliver a ~ = đọc diễn văn; public speaking = nói trước công chúng
+speed: at full ~ = hết tốc lực; ~ limit = tốc độ giới hạn; high ~ = tốc độ cao; at a ~ of = với tốc độ; pick up ~ = tăng tốc dần; reduce ~ = giảm tốc độ; internet ~ = tốc độ mạng
+spend: ~ time = dành thời gian; ~ money = tiêu tiền; ~ the night = ở qua đêm; ~ a fortune = tiêu rất nhiều tiền; ~ time doing = dành thời gian làm
+sport: play a ~ = chơi thể thao; do ~ = tập thể thao; team ~ = môn đồng đội; extreme ~ = thể thao mạo hiểm; water sports = thể thao dưới nước; sports car = xe thể thao
+stage: on ~ = trên sân khấu; at this ~ = ở giai đoạn này; early ~ = giai đoạn đầu; final ~ = giai đoạn cuối; ~ fright = sợ sân khấu; go through a ~ = trải qua một giai đoạn
+standard: ~ of living = mức sống; meet the ~ = đạt chuẩn; high ~ = tiêu chuẩn cao; set a ~ = đặt chuẩn; double standards = tiêu chuẩn kép; up to ~ = đạt yêu cầu
+start: get started = bắt đầu; ~ from scratch = bắt đầu từ con số không; make a ~ = bắt tay vào; a fresh ~ = khởi đầu mới; ~ a family = lập gia đình; ~ a business = khởi nghiệp; ~ work = bắt đầu làm; from ~ to finish = từ đầu đến cuối; head ~ = lợi thế xuất phát; for a ~ = trước hết; ~ an engine = nổ máy
+state: ~ of mind = tâm trạng; ~ of emergency = tình trạng khẩn cấp; solid ~ = thể rắn; current ~ = trạng thái hiện tại; ~ the obvious = nói điều hiển nhiên; head of ~ = nguyên thủ quốc gia; ~ school = trường công
+step: take a ~ = thực hiện một bước; ~ by ~ = từng bước; first ~ = bước đầu; watch your ~ = đi cẩn thận; take steps to = có biện pháp để; next ~ = bước tiếp theo; one ~ at a time = từng bước một; a ~ in the right direction = một bước đúng hướng
+story: tell a ~ = kể chuyện; short ~ = truyện ngắn; true ~ = chuyện có thật; long ~ short = nói tóm lại; bedtime ~ = truyện kể trước khi ngủ; love ~ = chuyện tình; success ~ = câu chuyện thành công; user ~ = câu chuyện người dùng
+stress: under ~ = bị căng thẳng; reduce ~ = giảm căng thẳng; cope with ~ = đối phó căng thẳng; ~ level = mức căng thẳng; ~ the importance = nhấn mạnh tầm quan trọng; stressed out = căng thẳng quá mức; relieve ~ = giải tỏa căng thẳng
+strong: ~ coffee = cà phê đậm; ~ wind = gió mạnh; ~ accent = giọng nặng; ~ smell = mùi nồng; ~ point = điểm mạnh; ~ feelings = cảm xúc mạnh; ~ possibility = khả năng cao; physically ~ = khỏe về thể chất; ~ evidence = bằng chứng chắc
+study: ~ hard = học chăm; ~ abroad = du học; ~ for an exam = ôn thi; case ~ = nghiên cứu tình huống; ~ group = nhóm học; field of ~ = ngành học; recent ~ = nghiên cứu gần đây; ~ a subject = học một môn
+subject: change the ~ = đổi chủ đề; favorite ~ = môn yêu thích; ~ to = chịu, tùy theo; school ~ = môn học; on the ~ of = về chủ đề; ~ matter = nội dung
+success: achieve ~ = đạt thành công; key to ~ = chìa khóa thành công; great ~ = thành công lớn; ~ story = câu chuyện thành công; make a ~ of = làm thành công; without ~ = không thành công; chance of ~ = khả năng thành công
+suggestion: make a ~ = đề xuất; open to suggestions = sẵn sàng nghe góp ý; at someone's ~ = theo gợi ý của ai; helpful ~ = gợi ý hữu ích; follow a ~ = làm theo gợi ý
+sun: in the ~ = dưới nắng; ~ rises = mặt trời mọc; ~ sets = mặt trời lặn; sunbathe on the beach = tắm nắng trên biển; bright ~ = nắng chói; under the ~ = trên đời
+support: give ~ = hỗ trợ; ~ a family = nuôi gia đình; technical ~ = hỗ trợ kỹ thuật; financial ~ = hỗ trợ tài chính; ~ a team = cổ vũ đội; strong ~ = sự ủng hộ mạnh; emotional ~ = chỗ dựa tinh thần; in ~ of = ủng hộ; life ~ = duy trì sự sống
+sure: make ~ = bảo đảm; for ~ = chắc chắn; ~ of = chắc về; not ~ = không chắc; be ~ to = nhớ; ~ enough = đúng như dự đoán; pretty ~ = khá chắc
+surprise: by ~ = bất ngờ; in ~ = ngạc nhiên; ~ party = tiệc bất ngờ; take by ~ = làm bất ngờ; come as a ~ = là điều bất ngờ; to my ~ = làm tôi ngạc nhiên; pleasant ~ = bất ngờ thú vị; get a ~ = bị bất ngờ
+sweet: ~ tooth = người hảo ngọt; ~ dreams = chúc mơ đẹp; ~ potato = khoai lang; taste ~ = có vị ngọt; short and ~ = ngắn gọn mà hay
+table: set the ~ = bày bàn ăn; clear the ~ = dọn bàn ăn; book a ~ = đặt bàn; at the ~ = ở bàn ăn; coffee ~ = bàn trà; ~ tennis = bóng bàn; ~ of contents = mục lục; lay the ~ = bày bàn ăn; turn the tables = lật ngược tình thế
+take: ~ a photo = chụp ảnh; ~ a bus = đi xe buýt; ~ a break = nghỉ giải lao; ~ a shower = tắm vòi sen; ~ notes = ghi chép; ~ time = tốn thời gian; ~ a seat = mời ngồi; ~ care = giữ gìn nhé; ~ medicine = uống thuốc; ~ a risk = mạo hiểm; ~ part in = tham gia; ~ place = diễn ra; ~ responsibility = chịu trách nhiệm; ~ a test = làm bài kiểm tra; ~ your time = cứ từ từ; ~ turns = lần lượt; ~ advantage of = tận dụng, lợi dụng; ~ for granted = coi là đương nhiên; ~ a nap = chợp mắt; ~ it easy = thư giãn đi; ~ action = hành động; ~ a look = xem thử; ~ into account = tính đến; ~ a taxi = đi taxi; ~ someone's temperature = đo nhiệt độ cho ai; ~ sides = bênh một bên; ~ pride in = tự hào về; ~ the lead = dẫn đầu; ~ a deep breath = hít sâu; ~ a walk = đi dạo; ~ drugs = dùng ma túy
+talk: ~ business = bàn chuyện làm ăn; have a ~ = nói chuyện; give a ~ = nói chuyện chuyên đề; small ~ = chuyện phiếm; ~ to yourself = tự nói một mình; peace talks = đàm phán hòa bình; ~ show = chương trình trò chuyện; ~ nonsense = nói vớ vẩn; ~ sense = nói có lý
+task: complete a ~ = hoàn thành nhiệm vụ; carry out a ~ = thực hiện nhiệm vụ; difficult ~ = nhiệm vụ khó; set a ~ = giao việc; daily ~ = việc hằng ngày; ~ force = đội đặc nhiệm; ~ list = danh sách việc
+taste: good ~ = gu tốt; have a ~ = nếm thử; ~ good = ngon; in bad ~ = kém tế nhị; a matter of ~ = tùy sở thích; ~ like = có vị như; sense of ~ = vị giác; ~ bitter = có vị đắng
+tax: pay ~ = nộp thuế; income ~ = thuế thu nhập; ~ free = miễn thuế; raise taxes = tăng thuế; cut taxes = giảm thuế; ~ evasion = trốn thuế
+tea: make ~ = pha trà; a cup of ~ = một tách trà; green ~ = trà xanh; iced ~ = trà đá; not my cup of ~ = không hợp gu tôi; milk ~ = trà sữa
+team: ~ work = làm việc nhóm; join a ~ = gia nhập đội; football ~ = đội bóng; ~ leader = trưởng nhóm; ~ spirit = tinh thần đồng đội; work as a ~ = làm việc như một đội; ~ member = thành viên nhóm; national ~ = đội tuyển quốc gia
+tear: burst into tears = bật khóc; in tears = đang khóc; wear and ~ = hao mòn; tears of joy = nước mắt hạnh phúc; close to tears = sắp khóc; shed tears = rơi lệ
+technology: modern ~ = công nghệ hiện đại; new ~ = công nghệ mới; information ~ = công nghệ thông tin; advanced ~ = công nghệ tiên tiến; use ~ = dùng công nghệ
+tell: ~ the truth = nói thật; ~ a lie = nói dối; ~ a story = kể chuyện; ~ a joke = kể chuyện cười; ~ the time = xem giờ, cho biết giờ; ~ the difference = phân biệt; ~ the future = đoán tương lai; ~ a secret = kể bí mật; to ~ the truth = nói thật thì
+temperature: take someone's ~ = đo nhiệt độ cho ai; have a ~ = bị sốt; room ~ = nhiệt độ phòng; high ~ = nhiệt độ cao; low ~ = nhiệt độ thấp; run a ~ = bị sốt; body ~ = thân nhiệt
+test: take a ~ = làm bài kiểm tra; pass a ~ = đỗ kiểm tra; fail a ~ = trượt kiểm tra; blood ~ = xét nghiệm máu; put to the ~ = thử thách; driving ~ = thi bằng lái; ~ results = kết quả xét nghiệm, kiểm tra; ~ a theory = kiểm chứng lý thuyết; run a ~ = chạy thử; stand the ~ of time = trường tồn
+text: send a ~ = gửi tin nhắn; ~ message = tin nhắn; plain ~ = văn bản thuần
+thank: ~ you = cảm ơn; ~ goodness = ơn trời; thanks to = nhờ có; ~ you letter = thư cảm ơn; ~ you for = cảm ơn vì
+thing: the first ~ = điều đầu tiên; the main ~ = điều chính; the same ~ = điều giống nhau; for one ~ = trước hết là; living things = sinh vật; no such ~ = không có chuyện đó; do things = làm việc này việc kia
+thought: on second thoughts = nghĩ lại thì; lost in ~ = mải suy nghĩ; at the ~ of = khi nghĩ đến; give it some ~ = suy nghĩ thêm; deep in ~ = trầm ngâm; ~ provoking = gợi suy nghĩ
+threat: pose a ~ to = đe dọa; death ~ = lời dọa giết; under ~ = bị đe dọa; serious ~ = mối đe dọa nghiêm trọng; make a ~ = đe dọa
+ticket: buy a ~ = mua vé; book a ~ = đặt vé; return ~ = vé khứ hồi; one-way ~ = vé một chiều; ~ office = quầy vé; parking ~ = giấy phạt đỗ xe; speeding ~ = giấy phạt tốc độ; train ~ = vé tàu
+time: on ~ = đúng giờ; in ~ = kịp lúc; spend ~ = dành thời gian; waste ~ = phí thời gian; save ~ = tiết kiệm thời gian; have a good ~ = vui vẻ; at the same ~ = cùng lúc; all the ~ = luôn luôn; from ~ to ~ = thỉnh thoảng; free ~ = thời gian rảnh; run out of ~ = hết giờ; kill ~ = giết thời gian; take your ~ = cứ từ từ; for the first ~ = lần đầu tiên; in no ~ = rất nhanh; ~ flies = thời gian trôi nhanh; it's about ~ = đã đến lúc; find ~ = thu xếp thời gian; at times = đôi khi; ~ zone = múi giờ; ~ limit = giới hạn thời gian; ahead of ~ = sớm hơn dự kiến; ~ management = quản lý thời gian; make ~ for = dành thời gian cho; full ~ = toàn thời gian; behind the times = lạc hậu
+top: on ~ of = ở trên, thêm vào đó; at the ~ = ở trên cùng; ~ priority = ưu tiên hàng đầu; from ~ to bottom = từ trên xuống dưới; ~ secret = tuyệt mật; ~ speed = tốc độ tối đa; over the ~ = quá lố
+touch: keep in ~ = giữ liên lạc; get in ~ = liên lạc; lose ~ = mất liên lạc; out of ~ = không nắm tình hình; finishing touches = những chỉnh sửa cuối; ~ screen = màn hình cảm ứng; a ~ of = một chút; soft to the ~ = sờ thấy mềm
+town: in ~ = ở trong phố; out of ~ = đi xa; home ~ = quê; go into ~ = vào phố; ~ hall = tòa thị chính; small ~ = thị trấn nhỏ; ~ centre = trung tâm thị trấn
+traffic: heavy ~ = giao thông đông đúc; ~ jam = kẹt xe; stuck in ~ = bị kẹt xe; ~ lights = đèn giao thông; ~ accident = tai nạn giao thông; ~ rules = luật giao thông; light ~ = đường thoáng; rush hour ~ = giao thông giờ cao điểm
+train: catch a ~ = bắt tàu; miss the ~ = lỡ tàu; by ~ = bằng tàu hỏa; ~ station = ga tàu; ~ of thought = mạch suy nghĩ; get on the ~ = lên tàu; ~ hard = tập luyện chăm; ~ ticket = vé tàu; high-speed ~ = tàu cao tốc
+travel: ~ abroad = đi nước ngoài; ~ agency = công ty du lịch; ~ by train = đi bằng tàu; ~ the world = đi khắp thế giới; ~ light = đi gọn nhẹ; ~ expenses = chi phí đi lại; air ~ = đi máy bay; space ~ = du hành vũ trụ; ~ insurance = bảo hiểm du lịch
+treatment: receive ~ = được điều trị; medical ~ = điều trị y tế; special ~ = đối xử đặc biệt; respond to ~ = có tiến triển khi điều trị; equal ~ = đối xử bình đẳng
+trip: go on a ~ = đi chơi xa; business ~ = chuyến công tác; school ~ = chuyến đi của trường; day ~ = chuyến đi trong ngày; take a ~ = đi một chuyến; plan a ~ = lên kế hoạch chuyến đi; round ~ = khứ hồi; have a good ~ = chúc đi vui vẻ; field ~ = đi thực tế
+trouble: in ~ = gặp rắc rối; get into ~ = vướng rắc rối; cause ~ = gây rắc rối; have ~ doing = khó khăn khi làm; take the ~ to = chịu khó; ask for ~ = chuốc rắc rối; stay out of ~ = tránh rắc rối; the ~ is = khổ nỗi là; ~ maker = kẻ gây rối; heart ~ = bệnh tim
+trust: ~ someone = tin ai; build ~ = tạo lòng tin; lose ~ = mất lòng tin; earn ~ = giành lòng tin; ~ your instincts = tin vào trực giác; ~ me = tin tôi đi; breach of ~ = sự phản bội lòng tin
+truth: tell the ~ = nói thật; the ~ is = sự thật là; face the ~ = chấp nhận sự thật; in ~ = thật ra; the whole ~ = toàn bộ sự thật; hide the ~ = giấu sự thật; moment of ~ = thời khắc quyết định; learn the ~ = biết sự thật
+turn: take turns = lần lượt; ~ left = rẽ trái; ~ the page = lật trang; your ~ = đến lượt bạn; in ~ = lần lượt, đến lượt mình; ~ a corner = qua góc phố, qua giai đoạn khó; ~ red = chuyển đỏ; wait your ~ = chờ đến lượt; ~ of the century = bước sang thế kỷ; take a ~ for the worse = trở nên tệ hơn
+use: make ~ of = tận dụng; in ~ = đang dùng; no ~ = vô ích; out of ~ = không còn dùng; ~ a computer = dùng máy tính; easy to ~ = dễ dùng; put to good ~ = dùng có ích; for personal ~ = dùng cho cá nhân; it's no ~ = vô ích thôi; daily ~ = dùng hằng ngày
+view: point of ~ = quan điểm; in ~ of = xét vì; in my ~ = theo tôi; have a ~ of = nhìn ra; sea ~ = nhìn ra biển; with a ~ to = nhằm; on ~ = đang trưng bày; bird's-eye ~ = nhìn từ trên cao; express a ~ = nêu quan điểm; breathtaking ~ = cảnh đẹp ngỡ ngàng
+visit: pay a ~ = đến thăm; ~ a friend = thăm bạn; on a ~ to = trong chuyến thăm; ~ a website = vào trang web; first ~ = lần thăm đầu; worth a ~ = đáng ghé thăm; official ~ = thăm chính thức; flying ~ = ghé thăm chớp nhoáng
+voice: in a low ~ = giọng nhỏ; lose your ~ = mất giọng; raise your ~ = lớn tiếng; ~ message = tin nhắn thoại; have a ~ in = có tiếng nói trong; deep ~ = giọng trầm; ~ an opinion = nêu ý kiến; at the top of your ~ = gào to hết cỡ; keep your ~ down = nói nhỏ thôi; soft ~ = giọng nhẹ
+wait: ~ a minute = chờ chút; can't ~ = nóng lòng; ~ in line = xếp hàng chờ; ~ and see = chờ xem; ~ your turn = chờ đến lượt; waiting room = phòng chờ; keep someone waiting = để ai chờ; ~ patiently = kiên nhẫn chờ; waiting list = danh sách chờ
+walk: go for a ~ = đi dạo; take a ~ = đi dạo; ~ the dog = dắt chó đi dạo; walking distance = đi bộ được; ~ home = đi bộ về; a long ~ = quãng đi bộ dài; ~ away = bỏ đi; ~ of life = tầng lớp, nghề nghiệp
+war: at ~ = đang có chiến tranh; declare ~ = tuyên chiến; civil ~ = nội chiến; world ~ = chiến tranh thế giới; go to ~ = tham chiến; ~ crime = tội ác chiến tranh; prisoner of ~ = tù binh; cold ~ = chiến tranh lạnh
+waste: ~ time = phí thời gian; ~ money = phí tiền; a ~ of time = phí thời gian; food ~ = lãng phí thức ăn; plastic ~ = rác thải nhựa; ~ your breath = phí lời; go to ~ = bị bỏ phí; household ~ = rác sinh hoạt
+water: drink ~ = uống nước; running ~ = nước máy, nước chảy; hot ~ = nước nóng; drinking ~ = nước uống; fresh ~ = nước ngọt; ~ the plants = tưới cây; boiling ~ = nước sôi; tap ~ = nước máy; in deep ~ = gặp rắc rối; ~ supply = nguồn cấp nước; mineral ~ = nước khoáng; salt ~ = nước mặn
+way: by the ~ = nhân tiện; on the ~ = đang trên đường; in the ~ = vướng đường; lose your ~ = lạc đường; find your ~ = tìm được đường; no ~ = không đời nào; in a ~ = theo một cách nào đó; make ~ for = nhường đường cho; the right ~ = cách đúng; ~ of life = lối sống; by ~ of = bằng cách, đi qua; out of the ~ = không vướng, hẻo lánh; ~ out = lối ra; go out of your ~ = cố hết sức giúp; a long ~ = một quãng xa; get your ~ = được như ý; under ~ = đang tiến hành; give ~ = nhường đường; the other ~ around = ngược lại
+wear: ~ glasses = đeo kính; ~ a uniform = mặc đồng phục; ~ a smile = nở nụ cười; ~ makeup = trang điểm; ~ a mask = đeo khẩu trang; ~ perfume = xức nước hoa; ~ a hat = đội mũ; ~ shoes = đi giày; ~ a seat belt = thắt dây an toàn; sports ~ = đồ thể thao
+weather: bad ~ = thời tiết xấu; ~ forecast = dự báo thời tiết; fine ~ = trời đẹp; hot ~ = trời nóng; ~ permitting = nếu thời tiết cho phép; under the ~ = không khỏe; extreme ~ = thời tiết cực đoan; severe ~ = thời tiết khắc nghiệt; ~ report = bản tin thời tiết; wet ~ = trời mưa ẩm
+weekend: at the ~ = vào cuối tuần; last ~ = cuối tuần trước; have a nice ~ = cuối tuần vui vẻ; long ~ = kỳ nghỉ cuối tuần dài; spend the ~ = trải qua cuối tuần; next ~ = cuối tuần sau
+weight: lose ~ = giảm cân; gain ~ = tăng cân; put on ~ = tăng cân; lift weights = tập tạ; body ~ = cân nặng cơ thể; carry ~ = có sức nặng, có ảnh hưởng; watch your ~ = giữ cân
+well: as ~ = cũng; as ~ as = cũng như; ~ done = làm tốt lắm, chín kỹ; do ~ = làm tốt; ~ known = nổi tiếng; feel ~ = thấy khỏe; get ~ soon = mau khỏe nhé; may as ~ = cũng nên; ~ aware = biết rõ; ~ paid = lương cao; ~ dressed = ăn mặc đẹp
+wind: strong ~ = gió mạnh; ~ power = năng lượng gió; ~ turbine = tua-bin gió; cold ~ = gió lạnh; get ~ of = nghe phong thanh; gust of ~ = cơn gió giật; ~ blows = gió thổi
+window: open the ~ = mở cửa sổ; ~ seat = ghế cạnh cửa sổ; shop ~ = cửa kính bày hàng; ~ shopping = đi ngắm hàng; look out of the ~ = nhìn ra cửa sổ; close the ~ = đóng cửa sổ; ~ sill = bậu cửa sổ; browser ~ = cửa sổ trình duyệt
+wish: make a ~ = ước; best wishes = lời chúc tốt đẹp; ~ someone luck = chúc ai may mắn; grant a ~ = ban điều ước; against someone's wishes = trái ý ai; last ~ = nguyện vọng cuối; ~ you were here = ước gì bạn ở đây
+word: in other words = nói cách khác; keep your ~ = giữ lời; have a ~ with = nói riêng với; in a ~ = nói gọn; give your ~ = hứa; ~ by ~ = từng chữ; spread the ~ = loan tin; key ~ = từ khóa; swear ~ = từ chửi thề; break your ~ = nuốt lời; lost for words = không nói nên lời; ~ of mouth = truyền miệng; last ~ = lời cuối; new ~ = từ mới; look up a ~ = tra từ
+work: go to ~ = đi làm; hard ~ = công việc vất vả; at ~ = đang ở chỗ làm; out of ~ = thất nghiệp; ~ hard = làm việc chăm; ~ overtime = làm thêm giờ; ~ from home = làm việc ở nhà; ~ of art = tác phẩm nghệ thuật; get to ~ = đến chỗ làm, bắt tay vào; finish ~ = tan làm; ~ experience = kinh nghiệm làm việc; ~ part-time = làm bán thời gian; team ~ = làm việc nhóm; ~ properly = hoạt động tốt; ~ together = làm việc cùng nhau; voluntary ~ = việc tình nguyện; start ~ = bắt đầu làm; ~ permit = giấy phép lao động; ~ life balance = cân bằng công việc và cuộc sống; paper ~ = giấy tờ
+world: all over the ~ = khắp thế giới; around the ~ = khắp thế giới; in the ~ = trên thế giới; the real ~ = đời thực; ~ record = kỷ lục thế giới; out of this ~ = tuyệt vời; mean the ~ to = rất quan trọng với; developing ~ = các nước đang phát triển; ~ famous = nổi tiếng thế giới; ~ heritage = di sản thế giới; travel the ~ = đi khắp thế giới
+worry: don't ~ = đừng lo; ~ about = lo về; no worries = không sao; worried sick = lo phát ốm; stop worrying = thôi lo; nothing to ~ about = không có gì phải lo
+worth: ~ doing = đáng làm; ~ it = đáng; ~ the money = đáng tiền; ~ a visit = đáng ghé thăm; ~ the wait = đáng chờ; ~ a try = đáng thử; net ~ = giá trị tài sản ròng; ~ reading = đáng đọc
+wrong: go ~ = trục trặc; what's ~ = có chuyện gì; ~ with = có vấn đề ở; get it ~ = hiểu sai; prove ~ = chứng minh là sai; ~ number = nhầm số; ~ way = sai đường, sai cách; do something ~ = làm điều sai; the ~ answer = câu trả lời sai

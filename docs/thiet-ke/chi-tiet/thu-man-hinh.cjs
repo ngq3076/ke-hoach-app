@@ -92,4 +92,10 @@ ok('lịch theo ngày', load('Main.dc.html', { start: 'day' }).v().dayMode && lo
 ;({ c, v } = load('WebCalendar.dc.html'))
 ok('web mở ở Lịch, có báo trùng', v().web.calendar && v().gridClash); v().gridDays[1].blocks[1].open(); ok('web mở chi tiết bên phải', v().isSub && v().web.calendar && v().ev.remind.includes('Điện thoại đã nhận'))
 v().closePanel(); v().openCapture(); v().setCap(ev('mai 7h trả sách')); v().saveCap(); const nt = v().allTasks.find((t) => t.title === 'Trả sách'); nt.open(); ok('web: mục mới chờ điện thoại nhận', v().tk.status.includes('chưa thấy'))
+// 7. Từ vựng: màn chi tiết từ
+holes('VocabWord.dc.html', '')
+;({ c, v } = load('VocabWord.dc.html'))
+ok('desert nhắc dessert', v().c[0].words[0].w === 'dessert'); v().c[0].words[0].open(); ok('bấm từ dễ nhầm thì mở từ đó', v().w === 'dessert')
+v().tabs.find((t) => t.w === 'look').pick(); const few = v().p.rows.length; v().p.toggle(); ok('xem tất cả phrasal verb của look', few === 8 && v().p.rows.length > 25 && v().p.label === 'Thu gọn')
+v().tabs[0].pick(); ok('từ không có phrasal verb thì ẩn mục', !v().p.has && v().k.has)
 console.log(`${pass} đạt, ${fail} trượt`); process.exit(fail ? 1 : 0)

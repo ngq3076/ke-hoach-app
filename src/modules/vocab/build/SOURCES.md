@@ -13,7 +13,9 @@ Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) `en_50k` | Xếp từ hay gặp lên trước | CC BY-SA 4.0 |
 | [nmt-en-vi](https://github.com/stefan-it/nmt-en-vi) (IWSLT'15, bài nói TED) | **Chỉ đếm** để xếp nghĩa hay dùng lên trước; không chép câu nào vào kho | README không ghi; nội dung TED thường là CC BY-NC-ND |
 
-Tệp soạn tay (của dự án): `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).
+Phần liên kết (`../data/links/`, dựng bằng `build-links.mjs`) dùng lại từ điển Anh - Việt, WordNet, CMUdict, FrequencyWords. Phụ đề TED vẫn chỉ để đếm: cụm từ điển nào không ai dùng thì bỏ.
+
+Tệp soạn tay (của dự án): `confusables.vi.txt` (từ dễ nhầm), `phrasal.vi.txt` (phrasal verb), `collocations.vi.txt` (collocation), `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).
 
 ## Việc phải làm trước khi phát hành công khai
 

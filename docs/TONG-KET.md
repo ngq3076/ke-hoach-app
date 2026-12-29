@@ -8,9 +8,9 @@ Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.m
 | Khung sườn 22 màn (web, Android, Từ vựng) | `thiet-ke/man-hinh/` |
 | Bộ quy tắc, cấu trúc module, script kiểm tra | `../CLAUDE.md`, `WORKFLOW.md`, `../scripts/` |
 | Đặc tả đợt 1 theo từng phần | `../src/core/`, `../src/modules/` |
-| Kho từ 8.140 từ, 64 gói; đặc tả Từ vựng | `../src/modules/vocab/` |
+| Kho từ 8.140 từ, 64 gói; từ dễ nhầm, phrasal verb, collocation cho 2.486 từ; đặc tả Từ vựng | `../src/modules/vocab/` |
 | PRD, lộ trình, kế hoạch đợt 1 | `PRD-dot-1.md`, `ROADMAP.md`, `KE-HOACH-DOT-1.md` |
-| Giao diện chi tiết đợt 1, 18 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
+| Giao diện chi tiết đợt 1, 19 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
 
 Chưa có dòng mã app nào.
 
@@ -44,7 +44,6 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 | Quản lý chi tiêu, theo dõi thói quen | dễ loãng app | mình khuyên |
 | Widget màn khóa | chỉ Android mới, tùy hãng máy | đề xuất trong đặc tả |
 | Skill xem chỉ số, báo cáo bên liên quan, tổng hợp nghiên cứu | chưa có số liệu, nhóm hay dữ liệu phỏng vấn | mình chọn |
-| Đẩy lên GitHub | chưa tạo repo | đã duyệt, cần bạn tạo |
 
 ## Chưa kiểm chứng
 - Chưa thử gì trên điện thoại thật (nhắc hẹn, thông báo, phát âm, tải gói).
