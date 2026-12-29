@@ -1,24 +1,24 @@
 # Lộ trình
-Cập nhật: 27/12/2026. Dạng Now / Next / Later, không đặt ngày vì chưa biết quỹ thời gian.
+Cập nhật: 29/12/2026. Dạng Now / Next / Later, không đặt ngày vì chưa biết quỹ thời gian.
 
 ## Now
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
-| Chốt phạm vi đợt 1 (`PRD-dot-1.md`) | chờ duyệt | câu hỏi chặn trong PRD |
-| Thiết kế chi tiết đợt 1 | chưa bắt đầu | phạm vi đã chốt |
+| Chốt phạm vi đợt 1 (`PRD-dot-1.md`) | xong 29/12 | |
+| Thiết kế chi tiết đợt 1 | đã vẽ, chờ duyệt | phạm vi đã chốt |
 | Code đợt 1 | chưa bắt đầu | thiết kế được duyệt |
 
 ## Next
 | Mục | Phụ thuộc |
 |---|---|
 | Dùng thật đợt 1 trong 2 tuần | đợt 1 đạt tiêu chí nghiệm thu |
-| Từ vựng hôm nay (đặc tả chờ duyệt; vị trí trong lộ trình là đề xuất) | nhắc hẹn chạy được |
+| Từ vựng hôm nay (đã duyệt đặc tả, tính năng 1 đến 4) | nhắc hẹn chạy được |
 | Đợt 2: đọc thời khóa biểu từ ảnh, thông báo, tự xếp lịch | xong 2 tuần dùng thật |
-| Điểm danh môn (đề xuất) | lịch tuần; danh sách môn |
+| Điểm danh môn | lịch tuần; danh sách môn |
 
 ## Later
 - Đợt 3: lộ trình học, AI.
-- Tính điểm, sổ dự án (đề xuất).
+- Sổ dự án. Tính điểm: chưa làm, cần quyết định thay thế.
 - Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.
 
 ## Rủi ro
@@ -30,3 +30,4 @@ Cập nhật: 27/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 
 ## Thay đổi
 - 27/12/2026: tạo mới.
+- 29/12/2026: chốt phạm vi, đã vẽ chi tiết đợt 1.

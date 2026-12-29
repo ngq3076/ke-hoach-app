@@ -4,7 +4,7 @@
 Bật tắt tiện ích, chỉnh cài đặt, kiểm tra quyền thông báo.
 
 ## Màn hình
-Một màn. Còn thiếu: các màn cài đặt con (quyền thông báo, giờ rảnh, tài khoản).
+Một màn, có quyền và nhắc thử, nhắc tối, mẫu checklist, tài khoản. Giờ rảnh để đợt 2, khi có xếp lịch.
 
 ## Dữ liệu
 Không có bảng riêng. Cài đặt lưu ở `profiles`.
@@ -19,3 +19,4 @@ Tắt một tiện ích rồi mở các màn khác; quyền bị tắt; đăng x
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
+- 29/12/2026: vẽ bản chi tiết.

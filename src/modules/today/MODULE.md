@@ -4,7 +4,7 @@
 Mở app là biết hôm nay có gì và mốc nào sắp tới.
 
 ## Màn hình
-Một màn trên điện thoại, một trên web. Còn thiếu: màn chi tiết việc.
+Một màn trên điện thoại, một trên web. Chi tiết việc (mở từ một việc).
 
 ## Dữ liệu
 Không có bảng riêng. Đọc sự kiện, việc, mốc từ `data`.
@@ -19,3 +19,4 @@ Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc 
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
+- 29/12/2026: vẽ bản chi tiết.

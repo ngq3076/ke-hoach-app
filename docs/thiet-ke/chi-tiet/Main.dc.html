@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>App kế hoạch, bản bấm thử</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #f4f6fb; color: #131a2e; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; line-height: 1.4">
+
+  <sc-if value="{{ offline }}" hint-placeholder-val="{{ false }}">
+    <div role="status" style="background: #131a2e; color: #ffffff; font-size: 13px; padding: 10px 20px">Đang ngoại tuyến. Thay đổi lưu trên máy, có mạng sẽ đồng bộ.</div>
+  </sc-if>
+
+  <!-- Đăng nhập -->
+  <sc-if value="{{ is.login }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 32px 24px 40px; gap: 20px; background: #1d4ed8; color: #ffffff">
+      <h1 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Lịch, hạn và ghi chú ở một chỗ.</h1>
+      <p style="margin: 0; font-size: 16px; color: #e3eaff">Mốc nào cũng có sẵn các bước chuẩn bị. Điện thoại nhắc bạn đúng lúc.</p>
+      <button type="button" onClick="{{ login }}" style="min-height: 54px; border: 0; border-radius: 14px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Tiếp tục với Google</button>
+      <p style="margin: 0; font-size: 13px; color: #e3eaff">Dùng cùng tài khoản này trên web để thấy chung một lịch.</p>
+    </div>
+  </sc-if>
+
+  <!-- Quyền nhắc hẹn -->
+  <sc-if value="{{ is.perms }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 28px 20px 24px; gap: 16px">
+      <h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Ba quyền để nhắc đúng giờ</h1>
+      <p style="margin: 0; color: #515b73">Thiếu quyền nào thì máy có thể chặn hoặc làm trễ lời nhắc.</p>
+      <div style="background: #ffffff; border-radius: 14px; padding: 4px 16px; display: flex; flex-direction: column">
+        <sc-for list="{{ permRows }}" as="p" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: {{ p.line }}">
+            <div style="flex: 1; min-width: 0"><div style="font-weight: 600">{{ p.name }}</div><div style="font-size: 13px; color: #515b73">{{ p.why }}</div></div>
+            <button type="button" onClick="{{ p.toggle }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid {{ p.bd }}; background: {{ p.bg }}; color: {{ p.fg }}; font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer">{{ p.label }}</button>
+          </div>
+        </sc-for>
+      </div>
+      <div style="background: #dfe8ff; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Thử một lần cho chắc</h2>
+        <p style="margin: 0; font-size: 14px; color: #2b3757">{{ testText }}</p>
+        <button type="button" onClick="{{ sendTest }}" style="min-height: 46px; border-radius: 12px; border: 1px solid #1d4ed8; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">{{ testLabel }}</button>
+        <sc-if value="{{ testSent }}" hint-placeholder-val="{{ false }}">
+          <button type="button" onClick="{{ seeLock }}" style="min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer">Xem nhắc trên màn hình khóa</button>
+        </sc-if>
+      </div>
+      <div style="flex: 1"></div>
+      <button type="button" onClick="{{ enter }}" style="min-height: 52px; flex-shrink: 0; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ enterLabel }}</button>
+    </div>
+  </sc-if>
+
+  <!-- Màn hình khóa -->
+  <sc-if value="{{ is.lock }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 64px 16px 28px; gap: 14px; background: #131a2e; color: #ffffff">
+      <div style="text-align: center; padding-bottom: 20px"><div style="font-size: 68px; line-height: 1; font-weight: 600; letter-spacing: -0.03em">{{ lockTime }}</div><div style="padding-top: 8px; color: #c5cde2">Thứ Ba, 29 tháng 12</div></div>
+      <sc-if value="{{ lockDay }}" hint-placeholder-val="{{ true }}">
+        <section style="background: #ffffff; color: #131a2e; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+          <div style="font-size: 13px; color: #515b73">Kế hoạch · bây giờ</div>
+          <h1 style="margin: 0; font-size: 17px; font-weight: 600">Soạn 5 câu quiz cho tối nay</h1>
+          <div style="font-size: 14px; color: #515b73">Buổi trợ giảng Web FE bắt đầu lúc 18:00.</div>
+          <sc-if value="{{ lockOpen }}" hint-placeholder-val="{{ true }}">
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-top: 8px">
+              <button type="button" onClick="{{ lockDone }}" style="min-height: 46px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Xong</button>
+              <button type="button" onClick="{{ lockSnooze }}" style="min-height: 46px; border: 0; border-radius: 12px; background: #dfe8ff; color: #1e3a8a; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Hoãn 15 phút</button>
+              <button type="button" onClick="{{ lockMove }}" style="min-height: 46px; border: 0; border-radius: 12px; background: #dfe8ff; color: #1e3a8a; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Dời lịch</button>
+            </div>
+          </sc-if>
+          <sc-if value="{{ lockMoving }}" hint-placeholder-val="{{ false }}">
+            <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 8px">
+              <div style="font-size: 14px; font-weight: 600">Dời sang lúc nào?</div>
+              <sc-for list="{{ moveOpts }}" as="o" hint-placeholder-count="3">
+                <button type="button" onClick="{{ o.pick }}" style="min-height: 46px; padding: 0 14px; text-align: left; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 500; cursor: pointer">{{ o.label }}</button>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ lockResult }}" hint-placeholder-val="{{ false }}">
+            <div role="status" style="margin-top: 8px; padding: 12px 14px; border-radius: 12px; background: #d6f0e3; color: #0e4d33; font-weight: 600; font-size: 14px">{{ lockMsg }}</div>
+          </sc-if>
+        </section>
+      </sc-if>
+      <sc-if value="{{ lockNight }}" hint-placeholder-val="{{ false }}">
+        <section style="background: #ffffff; color: #131a2e; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+          <div style="font-size: 13px; color: #515b73">Kế hoạch · bây giờ</div>
+          <h1 style="margin: 0; font-size: 17px; font-weight: 600">Mai có gì: {{ nightCount }}</h1>
+          <sc-for list="{{ nightRows }}" as="n" hint-placeholder-count="2"><div style="font-size: 14px">{{ n.text }}</div></sc-for>
+        </section>
+        <sc-if value="{{ nightMissed }}" hint-placeholder-val="{{ true }}">
+          <section style="background: #ffffff; color: #131a2e; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
+            <div style="font-size: 13px; color: #515b73">Kế hoạch · hôm nay còn lỡ</div>
+            <h2 style="margin: 0; font-size: 17px; font-weight: 600">Gửi slide cho lớp</h2>
+            <div style="font-size: 14px; color: #515b73">Hạn hôm qua, chưa đánh dấu xong.</div>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding-top: 8px">
+              <button type="button" onClick="{{ missDone }}" style="min-height: 46px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Đã làm rồi</button>
+              <button type="button" onClick="{{ missMove }}" style="min-height: 46px; border: 0; border-radius: 12px; background: #dfe8ff; color: #1e3a8a; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Dời sang mai</button>
+            </div>
+          </section>
+        </sc-if>
+      </sc-if>
+      <div style="flex: 1"></div>
+      <button type="button" onClick="{{ openApp }}" style="min-height: 50px; border: 1px solid #7f8bab; border-radius: 14px; background: transparent; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Mở app</button>
+    </div>
+  </sc-if>
+
+  <!-- Thanh trên của màn con -->
+  <sc-if value="{{ isSub }}" hint-placeholder-val="{{ false }}">
+    <div style="display: flex; align-items: center; gap: 4px; padding: 14px 20px 6px 8px">
+      <button type="button" onClick="{{ back }}" aria-label="Quay lại" style="width: 44px; height: 44px; border: 0; background: transparent; color: #131a2e; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h1 style="margin: 0; font-size: 19px; font-weight: 600">{{ subTitle }}</h1>
+    </div>
+  </sc-if>
+
+  <!-- Hôm nay -->
+  <sc-if value="{{ is.today }}" hint-placeholder-val="{{ true }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 22px 20px 96px; display: flex; flex-direction: column; gap: 22px">
+      <header style="display: flex; align-items: flex-start; justify-content: space-between">
+        <div><h1 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Thứ Ba, 29/12</h1><div style="color: #515b73; padding-top: 4px">{{ todaySum }}</div></div>
+        <button type="button" onClick="{{ goSearch }}" aria-label="Tìm" style="width: 44px; height: 44px; border: 0; border-radius: 12px; background: #ffffff; color: #131a2e; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      </header>
+      <sc-if value="{{ warn }}" hint-placeholder-val="{{ false }}">
+        <button type="button" onClick="{{ goPerms }}" style="text-align: left; border: 0; border-radius: 14px; padding: 14px 16px; background: {{ warnBg }}; color: {{ warnFg }}; font: inherit; cursor: pointer"><span style="display: block; font-weight: 600">{{ warnTitle }}</span><span style="display: block; font-size: 14px">{{ warnText }}</span></button>
+      </sc-if>
+      <section style="display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Sắp đến hạn</h2>
+        <sc-for list="{{ due }}" as="m" hint-placeholder-count="2">
+          <button type="button" onClick="{{ m.open }}" style="display: flex; align-items: center; gap: 14px; text-align: left; border: 0; border-radius: 16px; padding: 14px 16px; background: {{ m.bg }}; color: {{ m.fg }}; font: inherit; cursor: pointer">
+            <span style="min-width: 48px; text-align: center"><span style="display: block; font-size: {{ m.numSize }}; line-height: 1.05; font-weight: 700; letter-spacing: -0.03em">{{ m.num }}</span><span style="display: block; font-size: 12px">{{ m.unit }}</span></span>
+            <span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 600">{{ m.title }}</span><span style="display: block; font-size: 13px; color: {{ m.sub }}">{{ m.when }}</span><span style="display: block; font-size: 13px; color: {{ m.sub }}">{{ m.next }}</span></span>
+          </button>
+        </sc-for>
+        <sc-if value="{{ noDue }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Chưa có mốc nào trong 14 ngày tới.</p></sc-if>
+      </section>
+      <section style="display: flex; flex-direction: column">
+        <h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">Cần làm</h2>
+        <sc-for list="{{ todo }}" as="t" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; gap: 6px; min-height: 54px; border-bottom: 1px solid #d9deea">
+            <label style="width: 40px; height: 44px; display: flex; align-items: center; cursor: pointer"><input type="checkbox" aria-label="{{ t.aria }}" checked="{{ t.done }}" onChange="{{ t.toggle }}" style="width: 22px; height: 22px; margin: 0; accent-color: #1d4ed8"></label>
+            <button type="button" onClick="{{ t.open }}" style="flex: 1; min-width: 0; min-height: 44px; text-align: left; border: 0; background: transparent; padding: 6px 0; color: {{ t.fg }}; font: inherit; text-decoration: {{ t.deco }}; cursor: pointer"><span style="display: block; font-weight: 500">{{ t.title }}</span><span style="display: block; font-size: 13px; color: {{ t.subFg }}">{{ t.sub }}</span></button>
+          </div>
+        </sc-for>
+        <sc-if value="{{ noTodo }}" hint-placeholder-val="{{ false }}"><p style="margin: 6px 0; color: #515b73">Hôm nay không còn việc nào.</p></sc-if>
+      </section>
+      <section style="display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Lịch trong ngày</h2>
+        <sc-for list="{{ dayRows }}" as="e" hint-placeholder-count="2">
+          <button type="button" onClick="{{ e.open }}" style="display: flex; gap: 14px; text-align: left; border: 0; border-radius: 14px; padding: 12px 16px; background: {{ e.bg }}; color: {{ e.fg }}; font: inherit; cursor: pointer"><span style="width: 46px; font-weight: 600">{{ e.start }}</span><span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 600">{{ e.title }}</span><span style="display: block; font-size: 13px">{{ e.meta }}</span></span></button>
+        </sc-for>
+        <sc-if value="{{ noDay }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Hôm nay không có buổi nào.</p></sc-if>
+      </section>
+    </div>
+  </sc-if>
+
+  <!-- Lịch -->
+  <sc-if value="{{ is.calendar }}" hint-placeholder-val="{{ false }}">
+    <header style="padding: 22px 20px 12px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Lịch</h1>
+        <div role="group" aria-label="Kiểu xem" style="display: flex; background: #e4e9f5; border-radius: 12px; padding: 3px">
+          <sc-for list="{{ modes }}" as="m" hint-placeholder-count="2"><button type="button" aria-pressed="{{ m.on }}" onClick="{{ m.pick }}" style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: {{ m.bg }}; color: #131a2e; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">{{ m.label }}</button></sc-for>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between">
+        <button type="button" onClick="{{ prevWeek }}" aria-label="Tuần trước" style="width: 44px; height: 44px; border: 0; background: transparent; color: #131a2e; font: inherit; font-size: 22px; cursor: pointer">‹</button>
+        <button type="button" onClick="{{ thisWeek }}" style="min-height: 44px; border: 0; background: transparent; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">{{ weekLabel }}</button>
+        <button type="button" onClick="{{ nextWeek }}" aria-label="Tuần sau" style="width: 44px; height: 44px; border: 0; background: transparent; color: #131a2e; font: inherit; font-size: 22px; cursor: pointer">›</button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px">
+        <sc-for list="{{ strip }}" as="d" hint-placeholder-count="7"><button type="button" aria-label="{{ d.aria }}" onClick="{{ d.pick }}" style="min-height: 58px; border: 0; border-radius: 12px; background: {{ d.bg }}; color: {{ d.fg }}; font: inherit; cursor: pointer"><span style="display: block; font-size: 12px">{{ d.dow }}</span><span style="display: block; font-size: 17px; font-weight: 600">{{ d.num }}</span></button></sc-for>
+      </div>
+    </header>
+    <sc-if value="{{ weekMode }}" hint-placeholder-val="{{ true }}">
+      <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 96px; display: flex; flex-direction: column; gap: 16px">
+        <sc-for list="{{ weekDays }}" as="d" hint-placeholder-count="4">
+          <section style="display: flex; flex-direction: column; gap: 6px">
+            <h2 style="margin: 0; font-size: 14px; font-weight: 600; color: {{ d.fg }}">{{ d.name }}</h2>
+            <sc-for list="{{ d.rows }}" as="e" hint-placeholder-count="2">
+              <button type="button" onClick="{{ e.open }}" style="display: flex; gap: 14px; text-align: left; border: 0; border-radius: 14px; padding: 12px 16px; background: {{ e.bg }}; color: {{ e.fg }}; font: inherit; cursor: pointer"><span style="width: 46px; font-weight: 600">{{ e.start }}</span><span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 600">{{ e.title }}</span><span style="display: block; font-size: 13px">{{ e.meta }}</span><span style="display: block; font-size: 13px; font-weight: 600">{{ e.clash }}</span></span></button>
+            </sc-for>
+          </section>
+        </sc-for>
+        <sc-if value="{{ noWeek }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Tuần này chưa có buổi nào.</p></sc-if>
+        <button type="button" onClick="{{ newEvent }}" style="min-height: 48px; flex-shrink: 0; border: 1px solid #1d4ed8; border-radius: 14px; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">Thêm buổi học, buổi dạy</button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ dayMode }}" hint-placeholder-val="{{ false }}">
+      <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 0 20px 96px">
+        <div style="position: relative; height: 850px; margin-top: 10px">
+          <sc-for list="{{ hours }}" as="h" hint-placeholder-count="17"><div style="position: absolute; left: 0; right: 0; top: {{ h.top }}; border-top: 1px solid #d9deea"><span style="position: absolute; top: -9px; left: 0; font-size: 12px; background: #f4f6fb; padding-right: 8px; color: #515b73">{{ h.label }}</span></div></sc-for>
+          <sc-for list="{{ blocks }}" as="b" hint-placeholder-count="2"><button type="button" onClick="{{ b.open }}" style="position: absolute; top: {{ b.top }}; height: {{ b.height }}; left: {{ b.left }}; width: {{ b.width }}; box-sizing: border-box; overflow: hidden; text-align: left; vertical-align: top; border: 1px solid #ffffff; border-radius: 12px; padding: 8px 12px; background: {{ b.bg }}; color: {{ b.fg }}; font: inherit; display: flex; flex-direction: column; justify-content: flex-start; cursor: pointer"><span style="font-weight: 600; font-size: 14px">{{ b.title }}</span><span style="font-size: 13px">{{ b.meta }}</span></button></sc-for>
+        </div>
+      </div>
+    </sc-if>
+  </sc-if>
+
+  <!-- Chi tiết buổi -->
+  <sc-if value="{{ is.event }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 16px">
+      <div style="border-radius: 18px; padding: 20px; background: {{ ev.bg }}; color: {{ ev.fg }}"><div style="font-size: 24px; line-height: 1.2; font-weight: 700">{{ ev.title }}</div><div style="padding-top: 6px; font-size: 16px">{{ ev.when }}</div><div>{{ ev.place }}</div></div>
+      <sc-if value="{{ ev.hasClash }}" hint-placeholder-val="{{ false }}"><div role="status" style="border-radius: 14px; padding: 12px 16px; background: #fde2e2; color: #7f1d1d; font-weight: 500">{{ ev.clash }}</div></sc-if>
+      <dl style="margin: 0; background: #ffffff; border-radius: 14px; padding: 14px 16px; display: grid; grid-template-columns: 84px minmax(0, 1fr); row-gap: 10px"><dt style="color: #515b73">Lặp</dt><dd style="margin: 0">{{ ev.repeat }}</dd><dt style="color: #515b73">Nhắc</dt><dd style="margin: 0">{{ ev.remind }}</dd></dl>
+      <sc-if value="{{ ev.series }}" hint-placeholder-val="{{ true }}">
+        <h2 style="margin: 4px 0 0; font-size: 16px; font-weight: 600">Chỉ buổi {{ ev.short }}</h2>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+          <button type="button" onClick="{{ evOnly }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">Đổi giờ, phòng</button>
+          <button type="button" onClick="{{ evOff }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">Nghỉ buổi này</button>
+          <button type="button" onClick="{{ evMakeup }}" style="min-height: 50px; grid-column: span 2; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">Thêm một buổi bù</button>
+        </div>
+      </sc-if>
+      <h2 style="margin: 4px 0 0; font-size: 16px; font-weight: 600">{{ ev.allLabel }}</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <button type="button" onClick="{{ evEdit }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">Sửa</button>
+        <button type="button" onClick="{{ evDelete }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">Xóa</button>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- Thêm, sửa buổi -->
+  <sc-if value="{{ is.eventForm }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Tên<input type="text" value="{{ f.title }}" onChange="{{ set.title }}" placeholder="Ví dụ: Môn A" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div role="group" aria-label="Vai" style="display: flex; gap: 8px"><sc-for list="{{ roleChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <sc-if value="{{ f.isTeach }}" hint-placeholder-val="{{ false }}"><div role="group" aria-label="Vai trong buổi dạy" style="display: flex; gap: 8px"><sc-for list="{{ teachChips }}" as="c" hint-placeholder-count="2"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div></sc-if>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ f.date }}" onChange="{{ set.date }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Bắt đầu<input type="time" value="{{ f.start }}" onChange="{{ set.start }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Kết thúc<input type="time" value="{{ f.end }}" onChange="{{ set.end }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      </div>
+      <sc-if value="{{ formClash }}" hint-placeholder-val="{{ false }}"><div role="status" style="border-radius: 12px; padding: 12px 14px; background: #ffe3c7; color: #6b2f00; font-size: 14px">{{ clashText }}</div></sc-if>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Phòng<input type="text" value="{{ f.room }}" onChange="{{ set.room }}" placeholder="Có thể để trống" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <sc-if value="{{ f.canRepeat }}" hint-placeholder-val="{{ true }}">
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Lặp lại<select value="{{ f.repeat }}" onChange="{{ set.repeat }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="none">Không lặp</option><option value="week">Hằng tuần</option><option value="month">Hằng tháng</option><option value="year">Hằng năm</option></select></label>
+          <sc-if value="{{ f.repeats }}" hint-placeholder-val="{{ true }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Đến ngày<input type="date" value="{{ f.until }}" onChange="{{ set.until }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label></sc-if>
+        </div>
+        <sc-if value="{{ shortMonth }}" hint-placeholder-val="{{ false }}"><div style="font-size: 14px; color: #515b73">Tháng nào thiếu ngày này thì lấy ngày cuối tháng.</div></sc-if>
+      </sc-if>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Nhắc trên điện thoại<select value="{{ f.remind }}" onChange="{{ set.remind }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="0">Không nhắc</option><option value="15">Trước 15 phút</option><option value="30">Trước 30 phút</option><option value="60">Trước 1 giờ</option></select></label>
+    </div>
+    <div style="padding: 12px 20px 20px; background: #ffffff; border-top: 1px solid #d9deea; display: flex; flex-direction: column; gap: 8px">
+      <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="color: #a11616; font-size: 14px; font-weight: 600">{{ err }}</div></sc-if>
+      <button type="button" onClick="{{ saveEvent }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ saveEventLabel }}</button>
+    </div>
+  </sc-if>
+
+  <!-- Kế hoạch -->
+  <sc-if value="{{ is.plan }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 22px 20px 96px; display: flex; flex-direction: column; gap: 22px">
+      <header style="display: flex; align-items: center; justify-content: space-between"><h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Kế hoạch</h1><button type="button" onClick="{{ newMs }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Tạo mốc</button></header>
+      <section style="display: flex; flex-direction: column; gap: 10px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Mốc</h2>
+        <sc-for list="{{ msList }}" as="m" hint-placeholder-count="2">
+          <button type="button" onClick="{{ m.open }}" style="text-align: left; border: 0; border-radius: 16px; padding: 16px; background: #ffffff; color: #131a2e; font: inherit; display: flex; flex-direction: column; gap: 10px; cursor: pointer">
+            <span style="display: flex; justify-content: space-between; gap: 12px"><span style="font-weight: 600">{{ m.title }}</span><span style="font-weight: 600; color: #1d4ed8; white-space: nowrap">{{ m.left }}</span></span>
+            <span style="font-size: 13px; color: #515b73">{{ m.when }}</span>
+            <span aria-hidden="true" style="display: flex; gap: 4px"><sc-for list="{{ m.steps }}" as="s" hint-placeholder-count="5"><span style="flex: 1; height: 6px; border-radius: 3px; background: {{ s.bar }}"></span></sc-for></span>
+            <span style="font-size: 13px; color: #515b73">{{ m.next }}</span>
+          </button>
+        </sc-for>
+        <sc-if value="{{ noMs }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Chưa có mốc nào. Tạo mốc cho bài nộp, kỳ thi hoặc buổi dạy.</p></sc-if>
+      </section>
+      <section style="display: flex; flex-direction: column">
+        <h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">Việc lẻ</h2>
+        <sc-for list="{{ allTasks }}" as="t" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; gap: 6px; min-height: 54px; border-bottom: 1px solid #d9deea">
+            <label style="width: 40px; height: 44px; display: flex; align-items: center; cursor: pointer"><input type="checkbox" aria-label="{{ t.aria }}" checked="{{ t.done }}" onChange="{{ t.toggle }}" style="width: 22px; height: 22px; margin: 0; accent-color: #1d4ed8"></label>
+            <button type="button" onClick="{{ t.open }}" style="flex: 1; min-width: 0; min-height: 44px; text-align: left; border: 0; background: transparent; padding: 6px 0; color: {{ t.fg }}; font: inherit; text-decoration: {{ t.deco }}; cursor: pointer"><span style="display: block; font-weight: 500">{{ t.title }}</span><span style="display: block; font-size: 13px; color: {{ t.subFg }}">{{ t.sub }}</span></button>
+          </div>
+        </sc-for>
+      </section>
+    </div>
+  </sc-if>
+
+  <!-- Chi tiết mốc -->
+  <sc-if value="{{ is.milestone }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 18px">
+      <div style="border-radius: 18px; padding: 20px; background: #1d4ed8; color: #ffffff; display: flex; flex-direction: column; gap: 16px">
+        <div><div style="font-size: 24px; line-height: 1.2; font-weight: 700">{{ ms.title }}</div><div style="padding-top: 6px; color: #e3eaff">{{ ms.when }}</div><div style="font-weight: 600">{{ ms.left }}</div></div>
+        <div aria-hidden="true" style="display: flex">
+          <sc-for list="{{ ms.steps }}" as="s" hint-placeholder-count="5"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="width: 100%; height: 14px; display: flex; align-items: center; justify-content: center; background: linear-gradient(#7d9bf0, #7d9bf0) center / 100% 2px no-repeat"><div style="width: 14px; height: 14px; box-sizing: border-box; border-radius: 7px; border: 2px solid #ffffff; background: {{ s.dot }}"></div></div><div style="font-size: 12px">{{ s.dm }}</div></div></sc-for>
+        </div>
+      </div>
+      <section style="display: flex; flex-direction: column">
+        <h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">{{ ms.progress }}</h2>
+        <sc-for list="{{ ms.steps }}" as="s" hint-placeholder-count="5">
+          <label style="display: flex; align-items: center; gap: 14px; min-height: 58px; border-bottom: 1px solid #d9deea; cursor: pointer"><input type="checkbox" checked="{{ s.done }}" onChange="{{ s.toggle }}" style="width: 22px; height: 22px; margin: 0; accent-color: #1d4ed8"><span style="flex: 1; color: {{ s.fg }}"><span style="display: block; font-weight: 500; text-decoration: {{ s.deco }}">{{ s.t }}</span><span style="display: block; font-size: 13px; color: {{ s.subFg }}">{{ s.when }}</span></span></label>
+        </sc-for>
+      </section>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <button type="button" onClick="{{ msEdit }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; cursor: pointer">Sửa, dời mốc</button>
+        <button type="button" onClick="{{ msDelete }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">Xóa</button>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- Tạo, sửa mốc -->
+  <sc-if value="{{ is.msForm }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Tên mốc<input type="text" value="{{ g.title }}" onChange="{{ gset.title }}" placeholder="Ví dụ: Nộp báo cáo" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div role="group" aria-label="Mẫu checklist" style="display: flex; gap: 8px"><sc-for list="{{ typeChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ g.date }}" onChange="{{ gset.date }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Giờ<input type="time" value="{{ g.time }}" onChange="{{ gset.time }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      </div>
+      <section style="display: flex; flex-direction: column">
+        <h2 style="margin: 4px 0; font-size: 16px; font-weight: 600">Các bước chuẩn bị</h2>
+        <sc-if value="{{ squeezed }}" hint-placeholder-val="{{ false }}"><div style="border-radius: 12px; padding: 12px 14px; background: #ffe3c7; color: #6b2f00; font-size: 14px">Mốc khá gần, nên các bước đầu dồn vào hôm nay.</div></sc-if>
+        <sc-for list="{{ gsteps }}" as="s" hint-placeholder-count="5">
+          <div style="display: flex; align-items: center; gap: 10px; min-height: 56px; border-bottom: 1px solid #d9deea"><span style="width: 78px; font-size: 13px; color: #515b73">{{ s.when }}</span><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.edit }}" style="flex: 1; min-width: 0; height: 44px; border: 0; background: transparent; color: #131a2e; font: inherit; font-weight: 500"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #515b73; font: inherit; font-size: 20px; cursor: pointer">×</button></div>
+        </sc-for>
+      </section>
+    </div>
+    <div style="padding: 12px 20px 20px; background: #ffffff; border-top: 1px solid #d9deea; display: flex; flex-direction: column; gap: 8px">
+      <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="color: #a11616; font-size: 14px; font-weight: 600">{{ err }}</div></sc-if>
+      <button type="button" onClick="{{ saveMs }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Lưu mốc và đặt nhắc</button>
+    </div>
+  </sc-if>
+
+  <!-- Chi tiết việc -->
+  <sc-if value="{{ is.task }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Việc<input type="text" value="{{ tk.title }}" onChange="{{ tk.setTitle }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Hạn<input type="date" value="{{ tk.due }}" onChange="{{ tk.setDue }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Nhắc lúc<input type="time" value="{{ tk.time }}" onChange="{{ tk.setTime }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      </div>
+      <div style="font-size: 14px; color: #515b73">{{ tk.status }}</div>
+      <button type="button" onClick="{{ tk.toggle }}" style="min-height: 50px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">{{ tk.doneLabel }}</button>
+      <button type="button" onClick="{{ tk.del }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 14px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">Xóa việc</button>
+    </div>
+  </sc-if>
+
+  <!-- Ghi chú -->
+  <sc-if value="{{ is.notes }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 22px 20px 96px; display: flex; flex-direction: column; gap: 14px">
+      <header style="display: flex; align-items: center; justify-content: space-between"><h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Ghi chú</h1><button type="button" onClick="{{ newNote }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Viết</button></header>
+      <input type="search" aria-label="Tìm trong ghi chú" placeholder="Tìm, gõ không dấu cũng được" value="{{ nq }}" onChange="{{ setNq }}" style="height: 48px; flex-shrink: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px">
+      <div role="group" aria-label="Lọc theo vai" style="display: flex; gap: 8px"><sc-for list="{{ noteChips }}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; padding: 0 4px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; white-space: nowrap; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <sc-for list="{{ noteList }}" as="n" hint-placeholder-count="2"><button type="button" onClick="{{ n.open }}" style="text-align: left; border: 0; border-radius: 16px; padding: 16px; background: #ffffff; color: #131a2e; font: inherit; cursor: pointer"><span style="display: block; font-weight: 600">{{ n.title }}</span><span style="display: block; font-size: 14px; color: #515b73">{{ n.preview }}</span><span style="display: block; padding-top: 8px; font-size: 13px; font-weight: 500; color: {{ n.tagFg }}">{{ n.meta }}</span></button></sc-for>
+      <sc-if value="{{ noNotes }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Không có ghi chú nào khớp.</p></sc-if>
+      <h2 style="margin: 10px 0 0; font-size: 16px; font-weight: 600">Hộp ý tưởng</h2>
+      <sc-for list="{{ ideaList }}" as="i" hint-placeholder-count="2"><div style="display: flex; align-items: center; gap: 10px; min-height: 52px; border-bottom: 1px solid #d9deea"><span style="flex: 1; min-width: 0">{{ i.t }}</span><button type="button" onClick="{{ i.make }}" style="min-height: 44px; padding: 0 12px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #1d4ed8; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Thành việc</button></div></sc-for>
+      <div style="display: flex; gap: 8px"><input type="text" aria-label="Ý mới" placeholder="Thêm một ý" value="{{ idea }}" onChange="{{ setIdea }}" style="flex: 1; min-width: 0; height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><button type="button" onClick="{{ addIdea }}" style="min-width: 72px; min-height: 48px; border: 1px solid #1d4ed8; border-radius: 12px; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">Thêm</button></div>
+    </div>
+  </sc-if>
+
+  <!-- Soạn ghi chú -->
+  <sc-if value="{{ is.note }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; padding: 8px 20px 16px; display: flex; flex-direction: column; gap: 12px">
+      <input type="text" aria-label="Tiêu đề" placeholder="Tiêu đề" value="{{ nt.title }}" onChange="{{ nt.setTitle }}" style="height: 48px; border: 0; background: transparent; color: #131a2e; font: inherit; font-size: 22px; font-weight: 700">
+      <textarea aria-label="Nội dung" placeholder="Viết ở đây" value="{{ nt.body }}" onChange="{{ nt.setBody }}" style="flex: 1; min-height: 0; resize: none; box-sizing: border-box; border: 0; border-radius: 16px; padding: 16px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; line-height: 1.55"></textarea>
+      <div role="group" aria-label="Vai" style="display: flex; gap: 8px"><sc-for list="{{ nt.chips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Gắn với mốc<select value="{{ nt.ms }}" onChange="{{ nt.setMs }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="">Không gắn</option><sc-for list="{{ nt.opts }}" as="o" hint-placeholder-count="2"><option value="{{ o.id }}">{{ o.title }}</option></sc-for></select></label>
+      <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 10px">
+        <button type="button" onClick="{{ nt.del }}" style="min-height: 52px; border: 1px solid #c5cde2; border-radius: 14px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">{{ nt.delLabel }}</button>
+        <button type="button" onClick="{{ nt.save }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Lưu ghi chú</button>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- Tìm kiếm -->
+  <sc-if value="{{ is.search }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 12px">
+      <input type="search" aria-label="Tìm trong lịch, việc, mốc, ghi chú" placeholder="Lịch, việc, mốc, ghi chú" value="{{ q }}" onChange="{{ setQ }}" style="height: 50px; flex-shrink: 0; box-sizing: border-box; border: 2px solid #1d4ed8; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px">
+      <sc-for list="{{ found }}" as="r" hint-placeholder-count="3"><button type="button" onClick="{{ r.open }}" style="text-align: left; min-height: 56px; border: 0; border-bottom: 1px solid #d9deea; background: transparent; padding: 8px 0; color: #131a2e; font: inherit; cursor: pointer"><span style="display: block; font-weight: 600">{{ r.title }}</span><span style="display: block; font-size: 13px; color: #515b73">{{ r.sub }}</span></button></sc-for>
+      <p style="margin: 0; color: #515b73">{{ foundText }}</p>
+    </div>
+  </sc-if>
+
+  <!-- Tiện ích -->
+  <sc-if value="{{ is.tools }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 22px 20px 96px; display: flex; flex-direction: column; gap: 18px">
+      <h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Tiện ích</h1>
+      <section style="display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Nhắc hẹn</h2>
+        <div style="background: #ffffff; border-radius: 16px; padding: 4px 16px">
+          <button type="button" onClick="{{ goPerms }}" style="width: 100%; min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; border: 0; background: transparent; padding: 0; color: #131a2e; font: inherit; cursor: pointer"><span><span style="display: block; font-weight: 500">Quyền và nhắc thử</span><span style="display: block; font-size: 13px; color: {{ permFg }}">{{ permText }}</span></span><span aria-hidden="true">›</span></button>
+          <div style="border-top: 1px solid #d9deea; padding: 12px 0; display: flex; flex-direction: column; gap: 10px">
+            <label style="display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; cursor: pointer"><span><span style="display: block; font-weight: 500">Nhắc tối “Mai có gì”</span><span style="display: block; font-size: 13px; color: #515b73">Gộp lịch, việc và mốc của ngày mai</span></span><input type="checkbox" checked="{{ night }}" onChange="{{ toggleNight }}" style="width: 24px; height: 24px; margin: 0; accent-color: #1d4ed8"></label>
+            <sc-if value="{{ night }}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 10px"><input type="time" aria-label="Giờ nhắc tối" value="{{ nightTime }}" onChange="{{ setNight }}" style="flex: 1; min-width: 0; height: 46px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit"><button type="button" onClick="{{ seeNight }}" style="min-height: 46px; padding: 0 16px; border: 1px solid #c5cde2; border-radius: 12px; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">Xem thử</button></div></sc-if>
+          </div>
+        </div>
+      </section>
+      <section style="display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Cài đặt</h2>
+        <div style="background: #ffffff; border-radius: 16px; padding: 4px 16px">
+          <button type="button" onClick="{{ goTemplates }}" style="width: 100%; min-height: 56px; display: flex; align-items: center; justify-content: space-between; text-align: left; border: 0; background: transparent; padding: 0; color: #131a2e; font: inherit; font-weight: 500; cursor: pointer">Mẫu checklist<span aria-hidden="true">›</span></button>
+          <div style="border-top: 1px solid #d9deea; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 12px"><span><span style="display: block; font-weight: 500">Tài khoản Google</span><span style="display: block; font-size: 13px; color: #515b73">{{ syncText }}</span></span><button type="button" onClick="{{ logout }}" style="min-height: 44px; border: 0; background: transparent; color: #a11616; font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer">Đăng xuất</button></div>
+        </div>
+      </section>
+      <section style="display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Tiện ích thêm</h2>
+        <p style="margin: 0; color: #515b73">Chưa có tiện ích nào. Từ vựng hôm nay sẽ vào đây sau khi nhắc hẹn chạy ổn.</p>
+      </section>
+    </div>
+  </sc-if>
+
+  <!-- Mẫu checklist -->
+  <sc-if value="{{ is.templates }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+      <div role="group" aria-label="Mẫu" style="display: flex; gap: 8px"><sc-for list="{{ tplChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <p style="margin: 0; font-size: 14px; color: #515b73">Số bên trái là số ngày trước mốc. Mốc đã tạo không đổi theo.</p>
+      <sc-for list="{{ tplSteps }}" as="s" hint-placeholder-count="5"><div style="display: flex; align-items: center; gap: 10px"><input type="number" min="0" max="60" aria-label="{{ s.ariaOff }}" value="{{ s.off }}" onChange="{{ s.setOff }}" style="width: 64px; height: 46px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit"><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.setT }}" style="flex: 1; min-width: 0; height: 46px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 12px; background: #ffffff; color: #131a2e; font: inherit"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #515b73; font: inherit; font-size: 20px; cursor: pointer">×</button></div></sc-for>
+      <button type="button" onClick="{{ addTpl }}" style="min-height: 48px; border: 1px solid #1d4ed8; border-radius: 12px; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">Thêm bước</button>
+    </div>
+  </sc-if>
+
+  <!-- Nút ghi nhanh và 5 mục chính -->
+  <sc-if value="{{ isTab }}" hint-placeholder-val="{{ true }}">
+    <button type="button" onClick="{{ openCapture }}" aria-label="Ghi nhanh" style="position: absolute; right: 20px; bottom: 88px; width: 58px; height: 58px; border: 0; border-radius: 18px; background: #1d4ed8; color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(19, 26, 46, 0.28); cursor: pointer"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    <nav aria-label="Mục chính" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: 72px; flex-shrink: 0; background: #ffffff; border-top: 1px solid #d9deea">
+      <sc-for list="{{ nav }}" as="n" hint-placeholder-count="5"><button type="button" aria-current="{{ n.cur }}" onClick="{{ n.go }}" style="border: 0; background: transparent; color: {{ n.fg }}; font: inherit; font-size: 12px; font-weight: {{ n.fw }}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 0; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ n.d }}"/></svg>{{ n.label }}</button></sc-for>
+    </nav>
+  </sc-if>
+
+  <!-- Ghi nhanh -->
+  <sc-if value="{{ capOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; inset: 0; background: rgba(19, 26, 46, 0.55); display: flex; flex-direction: column">
+      <button type="button" onClick="{{ closeCapture }}" aria-label="Đóng ghi nhanh" style="flex: 1; border: 0; background: transparent; cursor: pointer"></button>
+      <section aria-label="Ghi nhanh" style="background: #ffffff; border-radius: 22px 22px 0 0; padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 14px">
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 18px; font-weight: 700">Ghi nhanh<input type="text" value="{{ capText }}" onChange="{{ setCap }}" placeholder="thứ 5 tuần sau 14h nộp báo cáo" style="height: 52px; box-sizing: border-box; border: 2px solid #1d4ed8; border-radius: 14px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; font-weight: 400"></label>
+        <sc-if value="{{ capHas }}" hint-placeholder-val="{{ true }}">
+          <div role="group" aria-label="Loại" style="display: flex; gap: 8px"><sc-for list="{{ capChips }}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; padding: 0 4px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; white-space: nowrap; cursor: pointer">{{ c.label }}</button></sc-for></div>
+          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">App hiểu là<input type="text" value="{{ cap.title }}" onChange="{{ capSet.title }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; font-weight: 600"></label>
+          <sc-if value="{{ capDated }}" hint-placeholder-val="{{ true }}">
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ cap.date }}" onChange="{{ capSet.date }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
+              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Giờ<input type="time" value="{{ cap.time }}" onChange="{{ capSet.time }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+            </div>
+          </sc-if>
+          <div role="status" style="font-size: 14px; color: #515b73">{{ capHint }}</div>
+          <button type="button" onClick="{{ saveCap }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ capSave }}</button>
+        </sc-if>
+      </section>
+    </div>
+  </sc-if>
+
+  <!-- Báo đã làm gì, kèm Hoàn tác -->
+  <sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
+    <div role="status" style="position: absolute; left: 16px; right: 16px; bottom: {{ toastBottom }}; background: #131a2e; color: #ffffff; border-radius: 14px; padding: 6px 6px 6px 16px; min-height: 44px; display: flex; align-items: center; gap: 8px"><span style="flex: 1; font-size: 14px">{{ toastText }}</span><sc-if value="{{ canUndo }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ undo }}" style="min-height: 44px; padding: 0 10px; border: 0; background: transparent; color: #b9cbff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Hoàn tác</button></sc-if><button type="button" onClick="{{ closeToast }}" aria-label="Đóng thông báo" style="width: 44px; height: 44px; border: 0; background: transparent; color: #ffffff; font: inherit; font-size: 20px; cursor: pointer">×</button></div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"start":{"editor":"enum","default":"today","options":["login","perms","today","calendar","day","event","eventForm","plan","milestone","msForm","notes","note","search","tools","templates","lock","night","capture"],"section":"Bấm thử"},"quyen":{"editor":"enum","default":"du","options":["du","thieu-bao-thuc","chan-thong-bao"],"section":"Tình huống"},"ngoaiTuyen":{"editor":"boolean","default":false,"section":"Tình huống"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  state = {
+    data: {
+      events: [
+        { id: 'e1', title: 'Môn A', role: 'hoc', date: '2026-12-21', start: '07:00', end: '09:30', room: 'Phòng X', repeat: 'week', until: '2027-01-17', remind: '30' },
+        { id: 'e2', title: 'Môn B', role: 'hoc', date: '2026-12-22', start: '12:30', end: '15:00', room: 'Phòng Y', repeat: 'week', until: '2027-01-17', remind: '30' },
+        { id: 'e3', title: 'Web FE', role: 'day', kind: 'tro', date: '2026-12-22', start: '18:00', end: '20:30', room: 'Lớp Web FE', repeat: 'week', until: '2027-01-17', remind: '60' },
+        { id: 'e4', title: 'Môn C', role: 'hoc', date: '2026-12-23', start: '09:30', end: '11:30', room: 'Phòng X', repeat: 'week', until: '2027-01-17', remind: '30' },
+        { id: 'e5', title: 'Môn E', role: 'hoc', date: '2026-12-25', start: '07:00', end: '09:30', room: 'Phòng Z', repeat: 'week', until: '2027-01-17', remind: '30' },
+        { id: 'e6', title: 'Môn D', role: 'hoc', date: '2026-12-26', start: '07:00', end: '11:00', room: 'Phòng Y', repeat: 'week', until: '2027-01-17', remind: '30' },
+        { id: 'e7', title: 'Web FE', role: 'day', kind: 'chinh', date: '2027-01-02', start: '10:00', end: '12:00', room: 'Lớp Web FE', repeat: 'none', until: '', remind: '60' }
+      ],
+      ms: [
+        { id: 'm1', title: 'Nộp báo cáo đồ án', type: 'nop', date: '2026-12-31', time: '14:00', steps: [{ t: 'Chốt dàn ý', off: 6, done: true }, { t: 'Viết bản nháp', off: 4, done: true }, { t: 'Rà soát, chạy thử', off: 2, done: false }, { t: 'Đóng gói, nộp thử', off: 1, done: false }, { t: 'Nộp', off: 0, done: false }] },
+        { id: 'm2', title: 'Đứng chính buổi Web FE', type: 'day', date: '2027-01-02', time: '10:00', steps: [{ t: 'Soạn nội dung', off: 3, done: false }, { t: 'Soạn code demo', off: 2, done: false }, { t: 'Chạy thử', off: 1, done: false }, { t: 'Đứng lớp', off: 0, done: false }] }
+      ],
+      tasks: [
+        { id: 't1', title: 'Soạn 5 câu quiz cho tối nay', due: '2026-12-29', time: '17:00', done: false },
+        { id: 't2', title: 'Gửi slide cho lớp', due: '2026-12-28', time: '20:00', done: false },
+        { id: 't3', title: 'Trả sách thư viện', due: '2027-01-04', time: '08:00', done: false, web: true }
+      ],
+      notes: [
+        { id: 'n1', title: 'Ý cho bài live-code buổi tới', body: 'Bắt đầu từ form trống, thêm kiểm lỗi từng ô.\nĐể 10 phút cuối cho câu hỏi.', role: 'day', ms: 'm2' },
+        { id: 'n2', title: 'Dàn ý báo cáo đồ án', body: 'Vấn đề, cách làm, kết quả, việc còn thiếu.', role: 'hoc', ms: 'm1' }
+      ],
+      ideas: [{ id: 'i1', t: 'Nhắc đóng học phí' }, { id: 'i2', t: 'Đếm giờ tập trung' }],
+      tpl: {
+        nop: [{ t: 'Chốt dàn ý', off: 6 }, { t: 'Viết bản nháp', off: 4 }, { t: 'Rà soát, chạy thử', off: 2 }, { t: 'Đóng gói, nộp thử', off: 1 }, { t: 'Nộp', off: 0 }],
+        thi: [{ t: 'Gom đề cương', off: 6 }, { t: 'Ôn phần đầu', off: 4 }, { t: 'Ôn phần còn lại', off: 2 }, { t: 'Làm đề thử', off: 1 }, { t: 'Đi thi', off: 0 }],
+        day: [{ t: 'Soạn nội dung', off: 3 }, { t: 'Soạn code demo', off: 2 }, { t: 'Chạy thử', off: 1 }, { t: 'Đứng lớp', off: 0 }]
+      }
+    },
+    hist: [], mode: null, day: '2026-12-29', evId: 'e3', evDate: '2026-12-29', msId: 'm1', taskId: 't1',
+    noteForm: null, form: null, mform: null, capText: null, capOv: {}, nq: '', nrole: 'all', q: '', idea: '', tplType: 'nop',
+    night: true, nightTime: '21:00', lockStep: 'open', lockMsg: '', testSent: false, err: '', toast: null, seq: 1
+  };
+
+  // Ngày, giờ
+  TODAY = '2026-12-29'; NOW = '16:20';
+  DOW = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
+  ROLE = { hoc: { n: 'Học', bg: '#dfe8ff', fg: '#1e3a8a' }, day: { n: 'Dạy', bg: '#ffd9b0', fg: '#6b2f00' }, duan: { n: 'Dự án', bg: '#cdeedd', fg: '#0e4d33' } };
+  TYPE = { nop: 'Nộp bài', thi: 'Thi', day: 'Buổi dạy' };
+  ok(iso) { return /^\d{4}-\d{2}-\d{2}$/.test(iso || '') && !isNaN(new Date(iso + 'T00:00:00Z')); }
+  d(iso) { return new Date(iso + 'T00:00:00Z'); }
+  add(iso, n) { const x = this.d(iso); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  diff(a, b) { return Math.round((this.d(b) - this.d(a)) / 864e5); }
+  dow(iso) { return (this.d(iso).getUTCDay() + 6) % 7; }
+  dm(iso) { return iso.slice(8) + '/' + iso.slice(5, 7); }
+  full(iso) { return `${this.DOW[this.dow(iso)]} ${this.dm(iso)}` + (iso.slice(0, 4) === '2026' ? '' : '/' + iso.slice(0, 4)); }
+  min(t) { const [h, m] = t.split(':').map(Number); return h * 60 + m; }
+  hm(n) { n = Math.max(0, Math.min(1439, n)); return String(Math.floor(n / 60)).padStart(2, '0') + ':' + String(n % 60).padStart(2, '0'); }
+  left(iso) { const n = this.diff(this.TODAY, iso); return n === 0 ? 'hôm nay' : n < 0 ? `quá ${-n} ngày` : `còn ${n} ngày`; }
+  fold(s) { return [...(s || '').normalize('NFC')].map((c) => { const f = c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace('đ', 'd'); return f.length === 1 ? f : ' '; }).join(''); }
+
+  // Buổi học, buổi dạy
+  hits(e, date) {
+    if (date < e.date || (e.repeat !== 'none' && e.until && date > e.until)) return false;
+    if (e.repeat === 'week') return this.diff(e.date, date) % 7 === 0;
+    if (e.repeat === 'none') return date === e.date;
+    const last = this.d(this.add(date.slice(0, 8) + '01', 31).slice(0, 8) + '01'); last.setUTCDate(0);
+    const day = Math.min(+e.date.slice(8), last.getUTCDate());
+    return +date.slice(8) === day && (e.repeat === 'month' || date.slice(5, 7) === e.date.slice(5, 7));
+  }
+  occ(date, events = this.state.data.events) {
+    const list = events.filter((e) => this.hits(e, date)).map((e) => ({ ...e, ...((e.ex || {})[date] || {}), on: date })).filter((e) => !e.off).sort((a, b) => a.start.localeCompare(b.start));
+    return list.map((e) => ({ ...e, clash: list.find((o) => o.id !== e.id && o.start < e.end && e.start < o.end) }));
+  }
+  evName(e) { return e.title + (e.role === 'day' ? (e.kind === 'chinh' ? ' · đứng chính' : ' · trợ giảng') : ''); }
+  evRow(e) {
+    const r = this.ROLE[e.role];
+    return { start: e.start, title: this.evName(e), meta: `${r.n} · đến ${e.end}${e.room ? ' · ' + e.room : ''}`, clash: e.clash ? `Trùng giờ với ${this.evName(e.clash)}` : '', bg: r.bg, fg: r.fg, open: () => this.go('event', { evId: e.id, evDate: e.on }) };
+  }
+
+  // Mốc
+  stepDate(m, s) { const x = this.add(m.date, -s.off); return x < this.TODAY && !s.done && m.date >= this.TODAY ? this.TODAY : x; }
+  msView(m) {
+    const steps = [...m.steps].map((s, i) => ({ ...s, i })).sort((a, b) => b.off - a.off).map((s) => {
+      const on = this.stepDate(m, s), late = !s.done && on < this.TODAY;
+      return { ...s, on, dm: this.dm(on), bar: s.done ? '#1d4ed8' : '#d3daea', dot: s.done ? '#ffffff' : '#1d4ed8', deco: s.done ? 'line-through' : 'none', fg: s.done ? '#515b73' : '#131a2e', subFg: late ? '#a11616' : '#515b73',
+        when: (s.off ? `${s.off} ngày trước · ` : 'Đúng ngày · ') + this.full(on) + (on === this.TODAY ? ' · hôm nay' : ''), toggle: () => this.put('ms', m.id, { steps: m.steps.map((x, k) => k === s.i ? { ...x, done: !x.done } : x) }) };
+    });
+    const n = steps.filter((s) => s.done).length, nx = steps.find((s) => !s.done);
+    return { id: m.id, title: m.title, when: `${this.full(m.date)}${m.time ? ' · ' + m.time : ''}`, left: this.left(m.date), steps, progress: `Đã xong ${n}/${steps.length} bước`, next: nx ? `Tiếp theo: ${nx.t}` : 'Đã xong hết các bước', open: () => this.go('milestone', { msId: m.id }) };
+  }
+
+  // Đổi dữ liệu và điều hướng
+  screen() { const s = this.state.screen ?? this.props.start ?? 'today'; return { night: 'lock', capture: 'plan', day: 'calendar' }[s] || s; }
+  go(screen, more = {}) { this.setState({ hist: [...this.state.hist, this.screen()].slice(-20), screen, err: '', toast: null, ...more }); }
+  tab(screen) { this.setState({ screen, hist: [], err: '', toast: null }); }
+  back() { const h = [...this.state.hist]; const s = h.pop() || 'today'; this.setState({ screen: s, hist: h, err: '', form: null, mform: null, noteForm: null }); }
+  put(key, id, patch) { this.setState({ data: { ...this.state.data, [key]: this.state.data[key].map((x) => x.id === id ? { ...x, ...patch } : x) } }); }
+  change(key, list, text, more = {}) { this.setState({ data: { ...this.state.data, [key]: list }, toast: { text, prev: this.state.data }, err: '', ...more }); }
+  id(p) { return p + '-' + this.state.data[{ e: 'events', m: 'ms', t: 'tasks', n: 'notes', i: 'ideas' }[p]].length + '-' + Math.random().toString(36).slice(2, 7); }
+
+  chips(items, cur, pick, tint) {
+    return items.map(([k, label]) => { const on = k === cur, c = tint && this.ROLE[k]; return { label, on, bg: on ? (c ? c.bg : '#1d4ed8') : '#ffffff', fg: on ? (c ? c.fg : '#ffffff') : '#131a2e', bd: on ? (c ? c.fg : '#1d4ed8') : '#c5cde2', pick: () => pick(k) }; });
+  }
+
+  // Đọc một câu gõ nhanh. Không chắc thì để trống.
+  parse(input) {
+    const raw = (input || '').normalize('NFC'), s = this.fold(raw), cuts = [], T = this.TODAY;
+    let date = '', time = '', sure = true, m;
+    const cut = (x) => cuts.push([x.index, x.index + x[0].length]);
+    const word = (x, w) => raw.slice(x.index, x.index + x[0].length).toLowerCase().includes(w);
+    if ((m = s.match(/\b(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?\b/))) {
+      const mk = (y) => `${y}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+      let x = mk(m[3] || '2026');
+      if (this.ok(x) && this.d(x).toISOString().slice(0, 10) === x) { if (!m[3] && x < T) x = mk('2027'); date = x; cut(m); }
+    }
+    let part = '';
+    if ((m = s.match(/\b(sang|trua|chieu|toi)\s+(nay|mai)\b/)) && !word(m, 'tôi') && !word(m, 'tới')) { part = m[1]; if (!date) date = m[2] === 'nay' ? T : this.add(T, 1); cut(m); }
+    if (!date && (m = s.match(/\bhom nay\b/))) { date = T; cut(m); }
+    if (!date && (m = s.match(/\b(ngay kia|ngay mot)\b/)) && !word(m, 'một')) { date = this.add(T, 2); cut(m); }
+    if (!date && (m = s.match(/\b(ngay mai|mai)\b/)) && !(m.index > 0 && raw.slice(m.index, m.index + 3) === 'Mai')) { date = this.add(T, 1); cut(m); }
+    if (!date && (m = s.match(/\b(?:thu\s*([2-7]|hai|ba|tu|nam|sau|bay)|t([2-7])|(chu nhat|cn))(?:\s+tuan\s+(nay|sau|toi))?\b/))) {
+      const w = m[1] || m[2], i = m[3] ? 6 : ({ hai: 0, ba: 1, tu: 2, nam: 3, sau: 4, bay: 5 }[w] ?? +w - 2), mon = this.add(T, -this.dow(T));
+      date = m[4] === 'sau' || m[4] === 'toi' ? this.add(mon, 7 + i) : m[4] === 'nay' ? this.add(mon, i) : this.add(T, (i - this.dow(T) + 7) % 7); cut(m);
+    }
+    if (!date && (m = s.match(/\bcuoi tuan(\s+(nay|sau))?\b/))) { date = this.add(T, 5 - this.dow(T) + (m[2] === 'sau' ? 7 : 0)); sure = false; cut(m); }
+    if ((m = s.match(/\b(\d{1,2})\s*(?:h|:|gio\b)\s*(\d{2}\b|ruoi\b)?(?:\s*(sang|trua|chieu|toi)\b)?/)) && +m[1] < 24 && !(+m[2] > 59)) {
+      let h = +m[1], end = m[0].length;
+      if (m[3]) { const seg = raw.slice(m.index, m.index + end).toLowerCase(); if (/(tôi|tới)$/.test(seg)) end -= 3; else part = m[3]; }
+      if ((part === 'chieu' || part === 'toi') && h < 12) h += 12;
+      time = this.hm(h * 60 + (m[2] === 'ruoi' ? 30 : +(m[2] || 0))); cuts.push([m.index, m.index + end]);
+    }
+    let title = [...raw].filter((_, i) => !cuts.some(([a, b]) => i >= a && i < b)).join('').replace(/\s+/g, ' ').trim().replace(/^(lúc|vào|ngày)\s+/i, '').replace(/\s+(lúc|vào|ngày|trước)$/i, '').trim();
+    title = title ? title[0].toUpperCase() + title.slice(1) : '';
+    const has = (re) => re.test(s);
+    let type = has(/^(y tuong|ghi chu|note)\b/) ? 'note' : (has(/\b(nop|deadline|bao ve|kiem tra)\b/) || (has(/\bthi\b/) && !/thì/i.test(raw)) || /\bhạn\b/i.test(raw)) ? 'ms' : (time && has(/\b(hop|hoc|day|gap|buoi)\b/)) ? 'event' : 'task';
+    if (type === 'note') title = title.replace(/^(ý tưởng|ghi chú|note|y tuong|ghi chu)\s*:?\s*/i, '').replace(/^./, (c) => c.toUpperCase());
+    return { title, date, time, type, sure };
+  }
+
+  mkForm(x = {}) { return { title: '', role: 'hoc', kind: 'tro', date: this.state.day, start: '07:00', end: '09:00', room: '', repeat: 'none', until: this.add(this.state.day, 98), remind: '30', mode: 'new', ...x }; }
+  mkMs(x = {}) { const type = x.type || 'nop'; return { title: '', type, date: this.add(this.TODAY, 7), time: '', steps: this.state.data.tpl[type].map((s) => ({ ...s, done: false })), ...x }; }
+
+  saveEvent(f) {
+    const D = this.state.data;
+    if (!f.title.trim()) return this.setState({ err: 'Chưa có tên.' });
+    if (!this.ok(f.date) || !f.start || !f.end) return this.setState({ err: 'Chọn ngày và giờ đã nhé.' });
+    if (f.end <= f.start) return this.setState({ err: 'Giờ kết thúc phải sau giờ bắt đầu.' });
+    if (f.mode !== 'only' && f.repeat !== 'none' && f.until && f.until < f.date) return this.setState({ err: 'Ngày kết thúc lặp phải sau ngày bắt đầu.' });
+    const { mode, from, ...e } = f; e.title = e.title.trim();
+    const done = { screen: 'calendar', hist: [], form: null, day: f.date };
+    if (mode === 'only' && f.date === from) return this.change('events', D.events.map((x) => x.id === f.id ? { ...x, ex: { ...(x.ex || {}), [from]: { start: f.start, end: f.end, room: f.room } } } : x), `Đã đổi riêng buổi ${this.dm(from)}.`, done);
+    if (mode === 'only') return this.change('events', [...D.events.map((x) => x.id === f.id ? { ...x, ex: { ...(x.ex || {}), [from]: { off: true } } } : x), { ...e, ex: undefined, id: this.id('e'), repeat: 'none' }], `Đã dời buổi ${this.dm(from)} sang ${this.dm(f.date)}.`, done);
+    if (mode === 'edit') return this.change('events', D.events.map((x) => x.id === f.id ? { ...x, ...e } : x), 'Đã lưu thay đổi.', done);
+    this.change('events', [...D.events, { ...e, ex: undefined, id: this.id('e') }], mode === 'makeup' ? 'Đã thêm buổi bù.' : 'Đã thêm vào lịch.', done);
+  }
+  saveMs(g) {
+    const D = this.state.data;
+    if (!g.title.trim()) return this.setState({ err: 'Chưa có tên mốc.' });
+    if (!this.ok(g.date)) return this.setState({ err: 'Chọn ngày của mốc đã nhé.' });
+    if (g.date < this.TODAY) return this.setState({ err: 'Ngày này đã qua. Chọn từ hôm nay trở đi.' });
+    const steps = g.steps.filter((s) => s.t.trim()), id = g.id || this.id('m'), item = { ...g, id, title: g.title.trim(), steps };
+    this.change('ms', g.id ? D.ms.map((x) => x.id === id ? item : x) : [...D.ms, item], g.id ? 'Đã lưu. Bước chưa xong đã dời theo.' : `Đã lưu mốc, ${steps.length} bước.`, { screen: 'milestone', msId: id, mform: null, hist: ['plan'] });
+  }
+
+  renderVals() {
+    const S = this.state, D = S.data, scr = this.screen(), T = this.TODAY, raw0 = S.screen ?? this.props.start, mode = S.mode ?? (this.props.start === 'day' ? 'day' : 'week');
+    const names = ['login', 'perms', 'lock', 'today', 'calendar', 'event', 'eventForm', 'plan', 'milestone', 'msForm', 'task', 'notes', 'note', 'search', 'tools', 'templates'];
+    const is = Object.fromEntries(names.map((n) => [n, n === scr]));
+    const tabs = ['today', 'calendar', 'plan', 'notes', 'tools'], isTab = tabs.includes(scr);
+    const evt = (fn) => (e) => fn(e.target.value);
+    const offline = this.props.ngoaiTuyen === true;
+
+    // Quyền
+    const q0 = this.props.quyen ?? 'du';
+    const perms = S.perms ?? { noti: q0 !== 'chan-thong-bao', exact: q0 !== 'thieu-bao-thuc', pin: true };
+    const P = [['noti', 'Thông báo', 'Để lời nhắc hiện ra'], ['exact', 'Báo thức chính xác', 'Android 14 thường tắt sẵn'], ['pin', 'Không giới hạn pin', 'Để máy không tắt app chạy nền']];
+    const nOk = P.filter(([k]) => perms[k]).length;
+
+    // Hôm nay
+    const taskRow = (t) => {
+      const late = !t.done && t.due && t.due < T;
+      return { title: t.title, done: t.done, aria: 'Xong: ' + t.title, fg: t.done ? '#515b73' : '#131a2e', deco: t.done ? 'line-through' : 'none', subFg: late ? '#a11616' : '#515b73',
+        sub: (late ? `Quá hạn từ ${this.dm(t.due)}` : t.due ? (t.due === T ? 'Hôm nay' : this.full(t.due)) : 'Chưa đặt hạn') + (t.time && !late ? ` · nhắc ${t.time}` : '') + (t.web ? ' · thêm từ web' : ''),
+        toggle: () => this.put('tasks', t.id, { done: !t.done }), open: () => this.go('task', { taskId: t.id }) };
+    };
+    const msv = [...D.ms].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).map((m) => this.msView(m));
+    const dueSoon = msv.filter((m) => { const n = this.diff(T, D.ms.find((x) => x.id === m.id).date); return n >= 0 && n <= 14; });
+    const due = dueSoon.map((m, i) => { const n = this.diff(T, D.ms.find((x) => x.id === m.id).date); return { ...m, num: n === 0 ? 'Nay' : String(n), numSize: n === 0 ? '24px' : '38px', unit: n === 0 ? '' : 'ngày nữa', bg: i ? '#ffffff' : '#1d4ed8', fg: i ? '#131a2e' : '#ffffff', sub: i ? '#515b73' : '#e3eaff' }; });
+    const stepTodo = msv.flatMap((m) => m.steps.filter((s) => s.on === T && (!s.done || s.off === this.diff(T, D.ms.find((x) => x.id === m.id).date))).map((s) => ({ title: s.t, done: s.done, aria: 'Xong: ' + s.t, sub: m.title, subFg: '#515b73', fg: s.fg, deco: s.deco, toggle: s.toggle, open: m.open })));
+    const tasks = [...D.tasks].sort((a, b) => ((a.due || '9') + a.time).localeCompare((b.due || '9') + b.time));
+    const todo = [...tasks.filter((t) => t.due && t.due <= T).map(taskRow), ...stepTodo];
+    const nowOcc = this.occ(T), dayRows = nowOcc.map((e) => { const r = this.evRow(e); return e.end <= this.NOW ? { ...r, bg: '#e8ebf3', fg: '#515b73', meta: 'Đã qua · ' + r.meta } : r; });
+    const nLeft = nowOcc.filter((e) => e.end > this.NOW).length, nTodo = todo.filter((t) => !t.done).length;
+
+    // Lịch
+    const mon = this.add(S.day, -this.dow(S.day)), week = [0, 1, 2, 3, 4, 5, 6].map((i) => this.add(mon, i));
+    const weekDays = week.map((x) => ({ name: this.full(x) + (x === T ? ' · hôm nay' : ''), fg: x === T ? '#1d4ed8' : '#515b73', rows: this.occ(x).map((e) => this.evRow(e)) })).filter((x) => x.rows.length);
+    const dayOcc = this.occ(S.day), H = 50;
+    const blocks = dayOcc.map((e) => { const second = e.clash && (e.clash.start < e.start || (e.clash.start === e.start && e.clash.id < e.id)); return { ...this.evRow(e), title: this.evName(e), meta: `${e.start}–${e.end}${e.clash ? ' · trùng giờ' : ''}`, top: `${(this.min(e.start) - 360) / 60 * H}px`, height: `${Math.max(44, (this.min(e.end) - this.min(e.start)) / 60 * H)}px`, left: second ? '204px' : '56px', width: e.clash ? '146px' : '294px' }; });
+
+    // Chi tiết buổi
+    const src = D.events.find((e) => e.id === S.evId) || D.events[0] || { id: '', title: '', role: 'hoc', start: '00:00', end: '00:00', date: T, repeat: 'none', remind: '0' };
+    const one = this.occ(S.evDate).find((e) => e.id === src.id) || { ...src, on: S.evDate };
+    const rep = { none: 'Không lặp', week: 'Hằng tuần', month: 'Hằng tháng', year: 'Hằng năm' };
+    const rmText = (e) => +e.remind ? `${this.hm(this.min(e.start) - +e.remind)}, trước ${+e.remind === 60 ? '1 giờ' : e.remind + ' phút'}` : 'Không nhắc';
+    const ev = { title: this.evName(one), when: `${this.full(one.on)} · ${one.start}–${one.end}`, place: one.room || 'Chưa ghi phòng', bg: this.ROLE[one.role].bg, fg: this.ROLE[one.role].fg, repeat: rep[src.repeat] + (src.repeat !== 'none' && src.until ? `, đến ${this.full(src.until)}` : ''), remind: rmText(one), series: src.repeat !== 'none', short: this.dm(one.on), allLabel: src.repeat !== 'none' ? 'Cả chuỗi' : 'Buổi này', hasClash: !!one.clash, clash: one.clash ? `Trùng giờ với ${this.evName(one.clash)}, ${one.clash.start}–${one.clash.end}.` : '' };
+
+    // Form buổi
+    const f0 = S.form ?? this.mkForm(), setF = (k) => evt((v) => this.setState({ form: { ...f0, [k]: v }, err: '' }));
+    const f = { ...f0, isTeach: f0.role === 'day', canRepeat: ['new', 'edit'].includes(f0.mode), repeats: f0.repeat !== 'none' };
+    const hit = this.ok(f0.date) && f0.start && f0.end > f0.start ? this.occ(f0.date).find((o) => o.id !== f0.id && o.start < f0.end && f0.start < o.end) : null;
+
+    // Form mốc
+    const g = S.mform ?? this.mkMs(), setG = (k) => evt((v) => this.setState({ mform: { ...g, [k]: v }, err: '' }));
+    const gOk = this.ok(g.date);
+    const gsteps = g.steps.map((s, i) => ({ ...s, aria: `Bước ${i + 1}`, rm: `Bỏ bước ${s.t}`, when: gOk ? this.DOW[this.dow(this.stepDate(g, s))].replace('Thứ ', 'T.').replace('Chủ nhật', 'CN') + ' ' + this.dm(this.stepDate(g, s)) : '', edit: evt((v) => this.setState({ mform: { ...g, steps: g.steps.map((x, k) => k === i ? { ...x, t: v } : x) } })), remove: () => this.setState({ mform: { ...g, steps: g.steps.filter((_, k) => k !== i) } }) }));
+
+    // Việc
+    const t = D.tasks.find((x) => x.id === S.taskId) || { title: '', due: '', time: '' };
+    const tk = { ...t, setTitle: evt((v) => this.put('tasks', t.id, { title: v })), setDue: evt((v) => this.put('tasks', t.id, { due: v })), setTime: evt((v) => this.put('tasks', t.id, { time: v })),
+      status: t.done ? 'Việc đã xong, không nhắc nữa.' : !t.time || !t.due ? 'Có đủ ngày và giờ thì app mới nhắc.' : !perms.noti ? 'Máy đang chặn thông báo nên sẽ không nhắc được.' : t.web ? 'Thêm từ web. Máy này đã nhận và đặt nhắc.' : 'Máy này đã đặt nhắc.',
+      doneLabel: t.done ? 'Đánh dấu chưa xong' : 'Đánh dấu đã xong', toggle: () => this.put('tasks', t.id, { done: !t.done }), del: () => this.change('tasks', D.tasks.filter((x) => x.id !== t.id), 'Đã xóa việc.', { screen: 'plan', hist: [] }) };
+
+    // Ghi chú
+    const RC = [['hoc', 'Học'], ['day', 'Dạy'], ['duan', 'Dự án']], nf = this.fold(S.nq).trim();
+    const noteList = D.notes.filter((n) => (S.nrole === 'all' || n.role === S.nrole) && (!nf || this.fold(n.title + ' ' + n.body).includes(nf))).map((n) => { const m = D.ms.find((x) => x.id === n.ms), b = n.body.split('\n')[0]; return { title: n.title || 'Chưa có tiêu đề', preview: b.length > 62 ? b.slice(0, 60) + '…' : b, meta: this.ROLE[n.role].n + (m ? ' · ' + m.title : ''), tagFg: this.ROLE[n.role].fg, open: () => this.go('note', { noteForm: { ...n } }) }; });
+    const nt0 = S.noteForm ?? { title: '', body: '', role: 'hoc', ms: '' }, setN = (k) => evt((v) => this.setState({ noteForm: { ...nt0, [k]: v } }));
+    const nt = { ...nt0, setTitle: setN('title'), setBody: setN('body'), setMs: setN('ms'), chips: this.chips(RC, nt0.role, (k) => this.setState({ noteForm: { ...nt0, role: k } }), true), opts: D.ms, delLabel: nt0.id ? 'Xóa' : 'Bỏ',
+      del: () => nt0.id ? this.change('notes', D.notes.filter((n) => n.id !== nt0.id), 'Đã xóa ghi chú.', { screen: 'notes', hist: [], noteForm: null }) : this.setState({ screen: 'notes', hist: [], noteForm: null }),
+      save: () => !nt0.title.trim() && !nt0.body.trim() ? this.setState({ toast: { text: 'Ghi chú còn trống.' } }) : this.change('notes', nt0.id ? D.notes.map((n) => n.id === nt0.id ? nt0 : n) : [{ ...nt0, id: this.id('n') }, ...D.notes], 'Đã lưu ghi chú.', { screen: 'notes', hist: [], noteForm: null, nrole: 'all', nq: '' }) };
+
+    // Tìm
+    const qf = this.fold(S.q).trim(), match = (s) => qf && this.fold(s).includes(qf);
+    const found = [...D.events.filter((e) => match(this.evName(e) + ' ' + e.room)).map((e) => { let x = e.date; for (let i = 0; i < 370; i++) { const c = this.add(T, i); if (this.occ(c).some((o) => o.id === e.id)) { x = c; break; } } return { title: this.evName(e), sub: `Lịch · ${this.full(x)} · ${e.start}`, open: () => this.go('event', { evId: e.id, evDate: x }) }; }),
+      ...msv.filter((m) => match(m.title + ' ' + m.steps.map((s) => s.t).join(' '))).map((m) => ({ title: m.title, sub: `Mốc · ${m.when}`, open: m.open })),
+      ...D.tasks.filter((x) => match(x.title)).map((x) => ({ title: x.title, sub: 'Việc · ' + taskRow(x).sub, open: () => this.go('task', { taskId: x.id }) })),
+      ...D.notes.filter((n) => match(n.title + ' ' + n.body)).map((n) => ({ title: n.title, sub: 'Ghi chú · ' + this.ROLE[n.role].n, open: () => this.go('note', { noteForm: { ...n } }) }))];
+
+    // Mẫu
+    const tpl = D.tpl[S.tplType], setTpl = (list) => this.setState({ data: { ...D, tpl: { ...D.tpl, [S.tplType]: list } } });
+    const tplSteps = tpl.map((s, i) => ({ ...s, off: String(s.off), aria: `Tên bước ${i + 1}`, ariaOff: `Bước ${i + 1}, số ngày trước mốc`, rm: `Bỏ bước ${s.t}`, setT: evt((v) => setTpl(tpl.map((x, k) => k === i ? { ...x, t: v } : x))), setOff: evt((v) => setTpl(tpl.map((x, k) => k === i ? { ...x, off: Math.max(0, Math.min(60, parseInt(v, 10) || 0)) } : x))), remove: () => setTpl(tpl.filter((_, k) => k !== i)) }));
+
+    // Ghi nhanh
+    const capText = S.capText ?? (raw0 === 'capture' ? 'thứ 5 tuần sau 14h nộp báo cáo' : ''), capOpen = S.capOpen ?? raw0 === 'capture';
+    const cp = this.parse(capText), cap = { ...cp, ...S.capOv }, setC = (k) => evt((v) => this.setState({ capOv: { ...S.capOv, [k]: v } }));
+    const capClosed = { capOpen: false, capText: null, capOv: {}, screen: scr };
+    const saveCap = () => {
+      if (cap.type === 'ms') return this.setState({ ...capClosed, hist: [...S.hist, scr], screen: 'msForm', toast: null, err: '', mform: this.mkMs({ title: cap.title, date: cap.date || this.add(T, 7), time: cap.time, ...(/\bthi\b/.test(this.fold(cap.title)) ? { type: 'thi' } : {}) }) });
+      if (cap.type === 'event') return this.setState({ ...capClosed, hist: [...S.hist, scr], screen: 'eventForm', toast: null, err: '', form: this.mkForm({ title: cap.title, role: /\bday\b/.test(this.fold(cap.title)) ? 'day' : 'hoc', date: cap.date || T, start: cap.time || '07:00', end: this.hm(this.min(cap.time || '07:00') + 60) }) });
+      if (!cap.title.trim()) return this.setState({ capOv: { ...S.capOv, title: '' } });
+      if (cap.type === 'note') return this.change('notes', [{ id: this.id('n'), title: cap.title, body: '', role: 'hoc', ms: '' }, ...D.notes], 'Đã lưu vào Ghi chú.', capClosed);
+      this.change('tasks', [...D.tasks, { id: this.id('t'), title: cap.title, due: cap.date, time: cap.time, done: false }], cap.date ? `Đã lưu việc, ${this.full(cap.date)}.` : 'Đã lưu vào Việc lẻ.', capClosed);
+    };
+    const capHint = !cap.title.trim() ? 'Chưa thấy tên việc.' : cap.type === 'note' ? 'Lưu vào Ghi chú, không nhắc.' : !cap.date && !cap.time ? 'Chưa thấy ngày giờ. Chọn thêm hoặc để trống.' : !cp.sure && !S.capOv.date ? `Mình đoán là ${this.full(cap.date)}. Kiểm tra lại nhé.` : !this.ok(cap.date) ? 'Chưa rõ ngày nào.' : !cap.time ? `${this.full(cap.date)}. Chưa rõ giờ, bạn chọn hoặc để trống.` : `${this.full(cap.date)}, ${cap.time}.`;
+
+    // Màn khóa
+    const nightScr = raw0 === 'night' || S.lockNight === true, T1 = this.add(T, 1);
+    const nightRows = [...this.occ(T1).map((e) => ({ text: `${e.start} ${this.evName(e)}` })), ...msv.flatMap((m) => m.steps.filter((s) => s.on === T1 && !s.done).map((s) => ({ text: `Bước: ${s.t}, ${m.title}` }))), ...D.tasks.filter((x) => x.due === T1 && !x.done).map((x) => ({ text: `Việc: ${x.title}` }))];
+    const setT1 = (patch, msg) => this.setState({ data: { ...D, tasks: D.tasks.map((x) => x.id === 't1' ? { ...x, ...patch } : x) }, lockStep: 'result', lockMsg: msg });
+    const ico = { today: 'M12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5', calendar: 'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M3 10h18M8 3v4M16 3v4', plan: 'M5 21V4h13l-3 4.5 3 4.5H5', notes: 'M6 3h9l4 4v14H6zM9 12h7M9 16h7', tools: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' };
+    const label = { today: 'Hôm nay', calendar: 'Lịch', plan: 'Kế hoạch', notes: 'Ghi chú', tools: 'Tiện ích' };
+    const formTitle = { new: 'Thêm vào lịch', edit: src.repeat !== 'none' ? 'Sửa cả chuỗi' : 'Sửa buổi', only: 'Đổi riêng một buổi', makeup: 'Thêm buổi bù' };
+    const sub = { event: 'Chi tiết buổi', eventForm: formTitle[f0.mode], milestone: 'Mốc', msForm: g.id ? 'Sửa mốc' : 'Tạo mốc', task: 'Chi tiết việc', note: nt0.id ? 'Sửa ghi chú' : 'Ghi chú mới', search: 'Tìm', templates: 'Mẫu checklist' };
+
+    return {
+      is, isTab, isSub: scr in sub, subTitle: sub[scr] || '', offline, back: () => this.back(),
+      login: () => this.setState({ screen: 'perms', onboard: true, hist: [], perms: { noti: false, exact: false, pin: false }, testSent: false }),
+      permRows: P.map(([k, name, why], i) => ({ name, why, line: i ? '1px solid #d9deea' : '0', label: perms[k] ? 'Đã cấp' : 'Cấp quyền', bg: perms[k] ? '#d6f0e3' : '#1d4ed8', fg: perms[k] ? '#0e4d33' : '#ffffff', bd: perms[k] ? '#d6f0e3' : '#1d4ed8', toggle: () => this.setState({ perms: { ...perms, [k]: !perms[k] }, testSent: false }) })),
+      testText: !S.testSent ? 'Bấm nút rồi tắt màn hình. Một phút sau máy phải báo.' : perms.noti ? 'Đã đặt lúc 16:21. Tắt màn hình và đợi máy báo.' : 'Máy đang chặn thông báo, nên lời nhắc này sẽ không hiện. Cấp quyền Thông báo rồi thử lại.',
+      testLabel: S.testSent ? 'Gửi lại' : 'Gửi nhắc thử sau 1 phút', testSent: S.testSent && perms.noti, sendTest: () => this.setState({ testSent: true }), seeLock: () => this.go('lock', { lockStep: 'open', lockNight: false }),
+      enter: () => S.onboard ? this.setState({ screen: 'today', onboard: false, hist: [] }) : this.back(), enterLabel: S.onboard ? (nOk === 3 ? 'Vào app' : 'Để sau, vào app') : 'Xong',
+      warn: nOk < 3, warnBg: perms.noti ? '#ffe3c7' : '#fde2e2', warnFg: perms.noti ? '#6b2f00' : '#7f1d1d', warnTitle: perms.noti ? 'Nhắc có thể trễ' : 'Máy đang chặn thông báo', warnText: perms.noti ? 'Còn thiếu quyền. Bấm để bật.' : 'Lời nhắc sẽ không hiện. Bấm để bật lại.',
+      goPerms: () => this.go('perms', { onboard: false }), permText: nOk === 3 ? 'Đủ 3 quyền' : `Thiếu ${3 - nOk} quyền`, permFg: nOk === 3 ? '#0e4d33' : '#a11616',
+      lockTime: nightScr ? S.nightTime : '17:00', lockDay: !nightScr, lockNight: nightScr, lockOpen: S.lockStep === 'open', lockMoving: S.lockStep === 'move', lockResult: S.lockStep === 'result', lockMsg: S.lockMsg,
+      lockDone: () => setT1({ done: true }, 'Đã xong. Không nhắc nữa.'), lockSnooze: () => setT1({ time: '17:15' }, 'Sẽ nhắc lại lúc 17:15.'), lockMove: () => this.setState({ lockStep: 'move' }),
+      moveOpts: [{ label: 'Tối nay, 21:00', pick: () => setT1({ time: '21:00' }, 'Đã dời sang 21:00 tối nay.') }, { label: 'Sáng mai, 07:00', pick: () => setT1({ due: T1, time: '07:00' }, 'Đã dời sang 07:00 sáng mai.') }, { label: 'Chọn giờ khác trong app', pick: () => this.setState({ screen: 'task', taskId: 't1', hist: ['today'] }) }],
+      nightRows, nightCount: nightRows.length ? `${nightRows.length} mục` : 'không có gì', nightMissed: D.tasks.some((x) => x.id === 't2' && !x.done && x.due < T), missDone: () => this.put('tasks', 't2', { done: true }), missMove: () => this.put('tasks', 't2', { due: T1 }),
+      openApp: () => this.setState({ screen: 'today', hist: [], lockNight: false, lockStep: 'open' }),
+      todaySum: `${nLeft ? `Còn ${nLeft} buổi` : 'Không còn buổi nào'}, ${nTodo ? `${nTodo} việc cần làm` : 'xong hết việc'}`, goSearch: () => this.go('search'), due, noDue: !due.length, todo, noTodo: !todo.length, dayRows, noDay: !dayRows.length,
+      modes: [['week', 'Tuần'], ['day', 'Ngày']].map(([k, l]) => ({ label: l, on: mode === k, bg: mode === k ? '#ffffff' : 'transparent', pick: () => this.setState({ mode: k }) })), weekMode: mode === 'week', dayMode: mode === 'day',
+      prevWeek: () => this.setState({ day: this.add(S.day, -7) }), nextWeek: () => this.setState({ day: this.add(S.day, 7) }), thisWeek: () => this.setState({ day: T }), weekLabel: `${this.dm(week[0])} – ${this.dm(week[6])}/${week[6].slice(0, 4)}`,
+      strip: week.map((x, i) => ({ dow: i < 6 ? 'T' + (i + 2) : 'CN', num: String(+x.slice(8)), aria: this.full(x), bg: x === S.day ? '#1d4ed8' : x === T ? '#dfe8ff' : 'transparent', fg: x === S.day ? '#ffffff' : '#131a2e', pick: () => this.setState({ day: x, mode: 'day' }) })), weekDays, noWeek: !weekDays.length,
+      hours: Array.from({ length: 17 }, (_, i) => ({ top: `${i * H}px`, label: String(i + 6).padStart(2, '0') + ':00' })), blocks, newEvent: () => this.go('eventForm', { form: this.mkForm({ repeat: 'week' }) }),
+      ev, evOnly: () => this.go('eventForm', { form: this.mkForm({ ...one, mode: 'only', from: one.on, date: one.on }) }), evMakeup: () => this.go('eventForm', { form: this.mkForm({ ...one, id: undefined, ex: undefined, mode: 'makeup', repeat: 'none', title: src.title + ' (bù)', date: this.add(one.on, 1) }) }), evEdit: () => this.go('eventForm', { form: this.mkForm({ ...src, mode: 'edit' }) }),
+      evOff: () => this.change('events', D.events.map((e) => e.id === src.id ? { ...e, ex: { ...(e.ex || {}), [one.on]: { off: true } } } : e), `Đã cho nghỉ buổi ${this.dm(one.on)}. Các buổi khác giữ nguyên.`, { screen: 'calendar', hist: [], day: one.on }),
+      evDelete: () => this.change('events', D.events.filter((e) => e.id !== src.id), src.repeat !== 'none' ? 'Đã xóa cả chuỗi.' : 'Đã xóa buổi.', { screen: 'calendar', hist: [], day: one.on }),
+      f, set: { title: setF('title'), date: setF('date'), start: setF('start'), end: setF('end'), room: setF('room'), repeat: setF('repeat'), until: setF('until'), remind: setF('remind') }, roleChips: this.chips(RC, f0.role, (k) => this.setState({ form: { ...f0, role: k } }), true), teachChips: this.chips([['chinh', 'Đứng chính'], ['tro', 'Trợ giảng']], f0.kind, (k) => this.setState({ form: { ...f0, kind: k } })),
+      formClash: !!hit, clashText: hit ? `Trùng giờ với ${this.evName(hit)}, ${hit.start}–${hit.end}. Vẫn lưu được.` : '', shortMonth: f0.repeat === 'month' && +(f0.date || '').slice(8) > 28, hasErr: !!S.err, err: S.err, saveEvent: () => this.saveEvent(f0), saveEventLabel: f0.mode === 'only' ? 'Lưu riêng buổi này' : f0.mode === 'makeup' ? 'Thêm buổi bù' : f0.mode === 'edit' ? 'Lưu thay đổi' : 'Thêm vào lịch',
+      msList: msv, noMs: !msv.length, allTasks: tasks.map(taskRow), newMs: () => this.go('msForm', { mform: this.mkMs() }), ms: msv.find((m) => m.id === S.msId) || msv[0] || { steps: [] }, msEdit: () => this.go('msForm', { mform: { ...(D.ms.find((m) => m.id === S.msId) || D.ms[0]) } }), msDelete: () => this.change('ms', D.ms.filter((m) => m.id !== S.msId), 'Đã xóa mốc và các bước.', { screen: 'plan', hist: [] }),
+      g, gset: { title: setG('title'), date: setG('date'), time: setG('time') }, typeChips: this.chips(Object.entries(this.TYPE), g.type, (k) => this.setState({ mform: { ...g, type: k, steps: D.tpl[k].map((s) => ({ ...s, done: false })) } })), gsteps, squeezed: gOk && g.date >= T && g.steps.some((s) => !s.done && this.add(g.date, -s.off) < T), saveMs: () => this.saveMs(g),
+      tk, nq: S.nq, setNq: evt((v) => this.setState({ nq: v })), noteChips: this.chips([['all', 'Tất cả'], ...RC], S.nrole, (k) => this.setState({ nrole: k })), noteList, noNotes: !noteList.length, newNote: () => this.go('note', { noteForm: null }), nt,
+      ideaList: D.ideas.map((i) => ({ t: i.t, make: () => this.setState({ data: { ...D, ideas: D.ideas.filter((x) => x.id !== i.id), tasks: [...D.tasks, { id: this.id('t'), title: i.t, due: '', time: '', done: false }] }, toast: { text: 'Đã chuyển sang Việc lẻ.', prev: D } }) })), idea: S.idea, setIdea: evt((v) => this.setState({ idea: v })), addIdea: () => S.idea.trim() && this.setState({ data: { ...D, ideas: [...D.ideas, { id: this.id('i'), t: S.idea.trim() }] }, idea: '' }),
+      q: S.q, setQ: evt((v) => this.setState({ q: v })), found, foundText: !qf ? 'Gõ không dấu cũng ra, ví dụ “bao cao”.' : found.length ? '' : 'Không thấy gì khớp.',
+      night: S.night, toggleNight: () => this.setState({ night: !S.night }), nightTime: S.nightTime, setNight: evt((v) => this.setState({ nightTime: v || '21:00' })), seeNight: () => this.go('lock', { lockNight: true }), goTemplates: () => this.go('templates'), syncText: offline ? 'Chờ có mạng để đồng bộ' : 'Đã đồng bộ', logout: () => this.setState({ screen: 'login', hist: [], toast: null }),
+      tplChips: this.chips(Object.entries(this.TYPE), S.tplType, (k) => this.setState({ tplType: k })), tplSteps, addTpl: () => setTpl([...tpl, { t: 'Bước mới', off: 0 }]),
+      nav: tabs.map((k) => ({ label: label[k], d: ico[k], fg: k === scr ? '#1d4ed8' : '#515b73', fw: k === scr ? '700' : '500', cur: k === scr ? 'page' : undefined, go: () => this.tab(k) })),
+      openCapture: () => this.setState({ capOpen: true, capText: '', capOv: {}, toast: null }), closeCapture: () => this.setState(capClosed), capOpen, capText, setCap: evt((v) => this.setState({ capText: v, capOv: S.capOv.type ? { type: S.capOv.type } : {} })), capHas: !!capText.trim(), cap, capSet: { title: setC('title'), date: setC('date'), time: setC('time') }, capChips: this.chips([['ms', 'Mốc'], ['task', 'Việc'], ['event', 'Lịch'], ['note', 'Ghi chú']], cap.type, (k) => this.setState({ capOv: { ...S.capOv, type: k } })), capDated: cap.type !== 'note', capHint, saveCap, capSave: cap.type === 'ms' ? 'Tiếp: xem checklist' : cap.type === 'event' ? 'Tiếp: xem giờ học, dạy' : cap.type === 'note' ? 'Lưu ghi chú' : 'Lưu việc',
+      hasToast: !!S.toast && scr !== 'lock', toastText: S.toast ? S.toast.text : '', canUndo: !!(S.toast && S.toast.prev), undo: () => this.setState({ data: S.toast.prev, toast: null, screen: { milestone: 'plan', task: 'plan', event: 'calendar' }[scr] || scr }), closeToast: () => this.setState({ toast: null }), toastBottom: isTab ? '84px' : '90px'
+    };
+  }
+}
+</script>
+</body>
+</html>

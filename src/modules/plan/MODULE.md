@@ -4,7 +4,7 @@
 Mốc quan trọng được chia sẵn thành việc chuẩn bị và nhắc từng bước.
 
 ## Màn hình
-Danh sách mốc và việc, chi tiết một mốc. Còn thiếu: màn tạo mốc từ mẫu, màn sửa mẫu checklist.
+Danh sách mốc và việc, chi tiết một mốc. Tạo mốc từ mẫu, sửa mẫu checklist.
 
 ## Dữ liệu
 Bảng riêng: mẫu checklist (`plan_templates`). Mốc và việc nằm ở `data`.
@@ -21,3 +21,4 @@ Mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn vi
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
+- 29/12/2026: vẽ bản chi tiết.

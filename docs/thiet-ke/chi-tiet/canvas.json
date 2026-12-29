@@ -1,0 +1,218 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T06:30:00Z"
+ },
+ "title": "Giao diện chi tiết đợt 1",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Bấm thử từ đây · Hôm nay",
+   "is_interactive": true
+  },
+  "Onboarding.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Đăng nhập, cấp quyền",
+   "is_interactive": true
+  },
+  "QuickCapture.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Việc 1 · Ghi nhanh",
+   "is_interactive": true
+  },
+  "MilestoneForm.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Việc 3 · Tạo mốc",
+   "is_interactive": true
+  },
+  "Milestone.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Mốc và checklist",
+   "is_interactive": true
+  },
+  "Calendar.dc.html": {
+   "x": 0,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Việc 2 · Lịch tuần",
+   "is_interactive": true
+  },
+  "Event.dc.html": {
+   "x": 470,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Chi tiết buổi",
+   "is_interactive": true
+  },
+  "EventForm.dc.html": {
+   "x": 940,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Thêm, sửa buổi",
+   "is_interactive": true
+  },
+  "Reminder.dc.html": {
+   "x": 1410,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Việc 4 · Nhắc hẹn",
+   "is_interactive": true
+  },
+  "Evening.dc.html": {
+   "x": 1880,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Nhắc tối, mai có gì",
+   "is_interactive": true
+  },
+  "Plan.dc.html": {
+   "x": 0,
+   "y": 2480,
+   "w": 390,
+   "h": 844,
+   "title": "Kế hoạch",
+   "is_interactive": true
+  },
+  "Notes.dc.html": {
+   "x": 470,
+   "y": 2480,
+   "w": 390,
+   "h": 844,
+   "title": "Việc 5 · Ghi chú",
+   "is_interactive": true
+  },
+  "Tools.dc.html": {
+   "x": 940,
+   "y": 2480,
+   "w": 390,
+   "h": 844,
+   "title": "Tiện ích",
+   "is_interactive": true
+  },
+  "Templates.dc.html": {
+   "x": 1410,
+   "y": 2480,
+   "w": 390,
+   "h": 844,
+   "title": "Mẫu checklist",
+   "is_interactive": true
+  },
+  "WebCalendar.dc.html": {
+   "x": 0,
+   "y": 3720,
+   "w": 1280,
+   "h": 960,
+   "expand": "fill",
+   "title": "Web · cùng dữ liệu, 5 mục chính",
+   "is_interactive": true
+  },
+  "CalendarDay.dc.html": {
+   "x": 2350,
+   "y": 1240,
+   "w": 390,
+   "h": 844,
+   "title": "Lịch theo ngày",
+   "is_interactive": true
+  },
+  "WebToday.dc.html": {
+   "x": 1360,
+   "y": 3720,
+   "w": 1280,
+   "h": 960,
+   "expand": "fill",
+   "title": "Web · Hôm nay",
+   "is_interactive": true
+  },
+  "WebEvent.dc.html": {
+   "x": 2720,
+   "y": 3720,
+   "w": 1280,
+   "h": 960,
+   "expand": "fill",
+   "title": "Web · chi tiết buổi",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Onboarding.dc.html",
+  "QuickCapture.dc.html",
+  "MilestoneForm.dc.html",
+  "Milestone.dc.html",
+  "Calendar.dc.html",
+  "Event.dc.html",
+  "EventForm.dc.html",
+  "Reminder.dc.html",
+  "Evening.dc.html",
+  "Plan.dc.html",
+  "Notes.dc.html",
+  "Tools.dc.html",
+  "Templates.dc.html",
+  "WebCalendar.dc.html",
+  "CalendarDay.dc.html",
+  "WebToday.dc.html",
+  "WebEvent.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Điện thoại · bấm Play để đi thử",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "s1": {
+   "x": -440,
+   "y": 0,
+   "w": 360,
+   "text": "5 việc bấm thử\n\n1. Ghi một hạn: bấm +, gõ một câu, lưu.\n2. Xem lịch dạy: mở Lịch.\n3. Lập checklist: Kế hoạch, Tạo mốc.\n4. Hoãn một nhắc: khung Nhắc hẹn ở hàng dưới.\n5. Thêm ghi chú: Ghi chú, Viết.\n\nMôn học, giờ và phòng chỉ là ví dụ. Hôm nay trong bản thử là thứ Ba 29/12/2026, 16:20.\n\nMỗi khung là một lượt thử riêng, dữ liệu không chuyền sang khung khác."
+  },
+  "t2": {
+   "x": 0,
+   "y": 940,
+   "text": "Lịch và nhắc hẹn",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "t3": {
+   "x": 0,
+   "y": 2180,
+   "text": "Kế hoạch, ghi chú, cài đặt",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "t4": {
+   "x": 0,
+   "y": 3420,
+   "text": "Web",
+   "kind": "title1",
+   "maxW": 1280
+  }
+ },
+ "designSystems": []
+}

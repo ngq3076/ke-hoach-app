@@ -1,5 +1,5 @@
 # Kế hoạch làm đợt 1
-Nháp, chờ duyệt. Chia theo chặng, chưa gắn ngày: chưa biết mỗi tuần bạn dành được bao nhiêu giờ để duyệt và thử.
+Đã duyệt 29/12/2026. Chia theo chặng, chưa gắn ngày: chưa biết mỗi tuần bạn dành được bao nhiêu giờ để duyệt và thử.
 
 **Người làm:** mình viết thiết kế và mã; bạn duyệt và thử trên điện thoại thật.
 
@@ -14,8 +14,12 @@ Nháp, chờ duyệt. Chia theo chặng, chưa gắn ngày: chưa biết mỗi t
 
 Chặng 1 đi trước vì nhắc hẹn là rủi ro lớn nhất.
 
+Chờ duyệt (đề xuất 29/12): tách chặng 1 làm hai và cho làm 1a trước khi duyệt hết giao diện.
+- 1a: bản tối giản, một màn, đặt giờ, tắt app, xem có báo không. Không đăng nhập, không máy chủ.
+- 1b: đường gửi thử tối thiểu từ web sang điện thoại. Đồng bộ đầy đủ đến chặng 2 mới có, nên thiếu 1b thì chưa thử được nhắc cho mục thêm trên web.
+
 ## Cắt gì nếu chậm
-Bỏ P1 trước (E, D, C). A và B phải quyết trước chặng 2 vì đổi cách lưu dữ liệu.
+Bỏ D, C trước. A và B giữ vì đổi cách lưu dữ liệu.
 
 ## Xong một chặng
 `node scripts/check.mjs` qua; test qua và chạy lại vẫn qua; ghi "Lịch sử"; commit; bạn thử phần chạm được.

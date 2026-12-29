@@ -12,7 +12,9 @@
   ],
   "screens": [
     "Plan.dc.html",
-    "Milestone.dc.html"
+    "Milestone.dc.html",
+    "MilestoneForm.dc.html",
+    "Templates.dc.html"
   ],
   "provides": {
     "settings": true

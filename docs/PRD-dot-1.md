@@ -1,5 +1,5 @@
 # PRD đợt 1: lịch, mốc, ghi chú, nhắc hẹn
-Trạng thái: nháp, chờ duyệt. Ngày: 27/12/2026. Phần đã duyệt nằm ở `DECISIONS.md`; chỗ ghi (đề xuất) thì chưa.
+Trạng thái: đã duyệt 29/12/2026, trừ mục E. Quyết định nằm ở `DECISIONS.md`.
 
 ## Vấn đề
 Lịch học, lịch dạy và việc cần chuẩn bị cần nằm một chỗ và được nhắc đúng lúc, để không lỡ mốc.
@@ -8,10 +8,10 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 ## Mục tiêu (đo trong 2 tuần dùng thật)
 | Mục tiêu | Đạt khi |
 |---|---|
-| Nhắc đúng giờ lúc app đã đóng | không lỡ lần nhắc nào; lệch không quá 1 phút khi đã cấp quyền báo thức chính xác (đề xuất) |
+| Nhắc đúng giờ lúc app đã đóng | không lỡ lần nhắc nào; lệch không quá 1 phút khi đã cấp quyền báo thức chính xác |
 | Web và điện thoại khớp nhau | sửa trên web thì điện thoại thấy |
-| Dùng hằng ngày | mở app ít nhất 10 trên 14 ngày (đề xuất) |
-| Ghi nhanh được | thêm một việc hoặc hạn dưới 15 giây (đề xuất) |
+| Dùng hằng ngày | mở app ít nhất 10 trên 14 ngày |
+| Ghi nhanh được | thêm một việc hoặc hạn dưới 15 giây |
 
 ## Không làm ở đợt 1
 - Đọc thời khóa biểu, thông báo từ ảnh và tự xếp lịch: đợt 2.
@@ -38,14 +38,14 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 | Ghi nhanh | gõ một câu, xem lại rồi mới lưu |
 | Ghi chú | thẻ vai, gắn mốc, hộp ý tưởng |
 | Màn Hôm nay | lịch trong ngày, cần làm, sắp đến hạn kèm số ngày còn lại |
-| Đặt nhắc cho mục thêm trên web (đề xuất) | thêm trên web, không mở app điện thoại, điện thoại vẫn nhắc. Độ trễ cho phép: chưa chốt |
+| Đặt nhắc cho mục thêm trên web | thêm trên web, không mở app điện thoại, điện thoại vẫn nhắc. Độ trễ cho phép: chốt sau khi thử ở chặng 1 |
 
-### P1, thêm nếu được duyệt (đề xuất)
+### P1, thuộc đợt 1; chậm thì cắt D, C trước
 - A. Học bù, đổi giờ hoặc phòng riêng một buổi.
 - B. Việc lặp theo tháng, năm.
 - C. Báo trùng giờ.
 - D. Nhắc buổi tối "mai có gì".
-- E. Mẫu ghi chú sau buổi dạy.
+- E. Mẫu ghi chú sau buổi dạy (chưa duyệt).
 
 ### P2, chưa làm nhưng chừa đường
 Tiện ích cắm qua `provides` (xem `src/core/CONTRACT.md`): Từ vựng, điểm danh, tính điểm, sổ dự án.
@@ -53,8 +53,5 @@ Tiện ích cắm qua `provides` (xem `src/core/CONTRACT.md`): Từ vựng, đi�
 ## Câu hỏi còn mở
 | Câu hỏi | Ai trả lời | Chặn việc code? |
 |---|---|---|
-| Có đưa đặt nhắc cho mục thêm trên web vào P0 không? | bạn | có |
 | Làm bằng đồng bộ nền hay thông báo đẩy, độ trễ bao nhiêu? | kỹ thuật (mình thử) | có |
-| A, B có vào đợt 1 không? Cả hai đổi cách lưu dữ liệu | bạn | có |
-| Đăng nhập Google hay email? | bạn | có |
-| Xem theo tháng? | bạn | không |
+| Mục E có vào đợt 1 không? | bạn | không |

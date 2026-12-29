@@ -10,7 +10,11 @@
   "tables": [],
   "screens": [
     "Calendar.dc.html",
-    "WebCalendar.dc.html"
+    "WebCalendar.dc.html",
+    "CalendarDay.dc.html",
+    "Event.dc.html",
+    "EventForm.dc.html",
+    "WebEvent.dc.html"
   ],
   "provides": {}
 }

@@ -13,3 +13,13 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 25/12/2026 | App tự đọc hay tự đề xuất gì thì cho xem lại rồi mới lưu | tránh lưu sai |
 | 25/12/2026 | Đợt 1 đạt khi nhắc nổ đúng giờ lúc app đã đóng, và sửa trên web thì điện thoại thấy | tiêu chí nghiệm thu |
 | 25/12/2026 | Dùng thật đợt 1 trong 2 tuần rồi mới làm đợt 2 | tránh ôm nhiều rồi bỏ dở |
+| 29/12/2026 | Mục thêm trên web phải nhắc được trên điện thoại dù chưa mở app; nằm trong đợt 1. Nhắc vẫn chỉ nổ trên điện thoại | web là nơi hay thêm lịch; cách làm và độ trễ phải thử trên máy thật |
+| 29/12/2026 | Vào đợt 1: A học bù, đổi một buổi; B lặp theo tháng, năm; C báo trùng giờ; D nhắc tối "mai có gì" | A, B đổi cách lưu dữ liệu nên chốt trước khi viết mã; chậm thì cắt D, C trước |
+| 29/12/2026 | Đăng nhập bằng Google | đỡ nhớ mật khẩu |
+| 29/12/2026 | Lịch chỉ xem theo tuần và ngày | chưa cần xem theo tháng |
+| 29/12/2026 | Sửa cùng một mục trên 2 máy thì giữ bản sửa sau | đơn giản, một người dùng |
+| 29/12/2026 | Duyệt PRD, lộ trình, kế hoạch đợt 1 và bộ quy tắc | làm nền cho bước vẽ và viết mã |
+| 29/12/2026 | Từ vựng: duyệt đặc tả, lấy tính năng 1 đến 4, tải theo gói, làm sau khi nhắc hẹn chạy được | dùng chung phần nhắc hẹn |
+| 29/12/2026 | Sau đợt 1: F điểm danh môn trước, H sổ dự án sau | theo đề xuất trong tổng kết |
+| 29/12/2026 | Đặt repo ở GitHub riêng tư | khỏi chuyển zip; nghĩa tiếng Việt chưa rõ giấy phép nên không để công khai |
+| 29/12/2026 | Bản cài Android dựng qua GitHub | khỏi cài bộ công cụ Android trên máy; môi trường cloud không tải được bộ này |

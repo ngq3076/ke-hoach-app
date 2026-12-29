@@ -4,7 +4,7 @@
 Ghi lại và tìm lại nhanh; ý chưa làm nằm ở hộp ý tưởng.
 
 ## Màn hình
-Danh sách và hộp ý tưởng. Còn thiếu: màn soạn ghi chú.
+Danh sách và hộp ý tưởng. Soạn ghi chú (mở từ nút Viết).
 
 ## Dữ liệu
 Bảng riêng: ghi chú (`notes_items`), ý tưởng (`notes_ideas`).
@@ -19,3 +19,4 @@ Ghi chú trống; ghi chú rất dài; tìm không dấu; mốc gắn kèm bị 
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
+- 29/12/2026: vẽ bản chi tiết.
