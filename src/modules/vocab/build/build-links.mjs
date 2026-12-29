@@ -84,11 +84,16 @@ for (const line of lines('phrasal.vi.txt')) {
 }
 const LIGHT = new Set('be not all more most other same such own very too just now then here there up down out off on in over away back'.split(' '))
 const cross = []
-for (const line of lines('collocations.vi.txt')) {
-  const [word, body] = [line.slice(0, line.indexOf(':')).trim(), line.slice(line.indexOf(':') + 1)]
+// Cụm nằm ở ba tệp collocations*.vi.txt và ở ô "k:" cuối dòng của các tệp soạn nghĩa.
+const inline = ['core-b1.vi.txt'].flatMap((file) => lines(file)).flatMap((line) => {
+  const cells = line.split('|'), k = cells.find((c) => c.startsWith('k:'))
+  return k ? [`${cells[0]}: ${k.slice(2)}`] : []
+})
+for (const line of [...lines('collocations.vi.txt'), ...lines('collocations-a.vi.txt'), ...lines('collocations-b1.vi.txt'), ...inline]) {
+  const [word, body] = [line.slice(0, line.indexOf(':')).trim().toLowerCase(), line.slice(line.indexOf(':') + 1)]
   if (!byWord.has(word)) outside.add(word)
   for (const [pattern, vi] of pairs(body, `collocations ${word}`)) {
-    const phrase = pattern.replaceAll('~', word)
+    const phrase = pattern.replaceAll('~', byWord.get(word)?.w ?? word)
     if (byWord.has(word)) addPhrase(word, 'k', phrase, vi)
     cross.push([word, phrase, vi])
   }

@@ -15,7 +15,7 @@ Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng
 
 Phần liên kết (`../data/links/`, dựng bằng `build-links.mjs`) dùng lại từ điển Anh - Việt, WordNet, CMUdict, FrequencyWords. Phụ đề TED vẫn chỉ để đếm: cụm từ điển nào không ai dùng thì bỏ.
 
-Tệp soạn tay (của dự án): `confusables.vi.txt` (từ dễ nhầm), `phrasal.vi.txt` (phrasal verb), `collocations.vi.txt` (collocation), `grammar.vi.txt` (mẫu câu, bất quy tắc, lỗi hay mắc), `core-b.vi.txt` (từ cấp B soạn lại), `extra.vi.txt` (từ thêm ngoài danh sách nguồn), `homographs.json` (phiên âm theo từ loại), `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).
+Tệp soạn tay (của dự án): `confusables.vi.txt` (từ dễ nhầm), `phrasal.vi.txt` (phrasal verb), `collocations.vi.txt` (collocation), `grammar.vi.txt` (mẫu câu, bất quy tắc, lỗi hay mắc), `core-b.vi.txt`, `core-b1.vi.txt` (từ cấp B soạn lại), `collocations-a.vi.txt`, `collocations-b1.vi.txt`, `ipa-extra.json` (phiên âm), `da-xet.json` (từ đã xét), `extra.vi.txt` (từ thêm ngoài danh sách nguồn), `homographs.json` (phiên âm theo từ loại), `core.vi.txt` (nghĩa và ví dụ), `notes.vi.json` (lưu ý), `families.json` (họ từ), `topics.seed.json` (chủ đề).
 
 ## Việc phải làm trước khi phát hành công khai
 

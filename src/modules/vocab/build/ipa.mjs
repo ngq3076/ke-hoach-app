@@ -41,7 +41,7 @@ export const fromArpabet = (arpabet) => {
 const broken = (word, ipa) => !ipa || ipa.toLowerCase() === word.toLowerCase() || /[cqxy(),]/.test(ipa) || (!word.includes(' ') && /\s/.test(ipa))
 
 export const createPronouncer = (cmu) => (word, ipa) => {
-  if (!broken(word, ipa)) return ipa.replace(/:/g, 'ː').replace(/'/g, 'ˈ')
+  if (!broken(word, ipa)) return ipa.replace(/:/g, 'ː').replace(/'/g, 'ˈ').replace(/ɳ/g, 'ŋ')
   const parts = word.toLowerCase().split(/[ -]/).map((part) => cmu[part])
   return parts.every(Boolean) ? parts.map(fromArpabet).join(' ') : ''
 }

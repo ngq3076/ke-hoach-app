@@ -26,7 +26,6 @@ const curated = (file) => JSON.parse(readFileSync(join(HERE, file), 'utf8'))
 const source = (...parts) => join(SRC, ...parts)
 
 const TOPICS = {
-  general: 'Từ thông dụng',
   people: 'Con người & gia đình',
   home: 'Nhà cửa & đồ vật',
   food: 'Ăn uống',
@@ -41,6 +40,12 @@ const TOPICS = {
   society: 'Xã hội & truyền thông',
   money: 'Tiền & kinh doanh',
   feelings: 'Cảm xúc & tính cách',
+  mind: 'Suy nghĩ & giao tiếp',
+  action: 'Hành động & di chuyển',
+  change: 'Sự việc & thay đổi',
+  quality: 'Tính chất & miêu tả',
+  manner: 'Cách thức & mức độ',
+  time: 'Thời gian & số lượng',
 }
 const BAND = { A1: 'A', A2: 'A', B1: 'B', B2: 'B', C1: 'C', C2: 'C' }
 const LEVELS = Object.keys(BAND)
@@ -175,20 +180,21 @@ const cut = (text, max) => {
 const overrides = new Map()
 // extra.vi.txt thêm từ mà danh sách nguồn không có, nên có thêm cấp và chủ đề ngay sau từ.
 const extraTopic = new Map()
-const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'extra.vi.txt'].flatMap((file) => readFileSync(join(HERE, file), 'utf8').split('\n').map((line) => [file, line]))
+const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'core-b1.vi.txt', 'extra.vi.txt'].flatMap((file) => readFileSync(join(HERE, file), 'utf8').split('\n').map((line) => [file, line]))
 for (const [file, line] of curatedLines) {
   if (!line.trim() || line.startsWith('#')) continue
   const [word, ...fields] = line.split('|').map((field) => field.trim())
   if (file === 'extra.vi.txt') {
     const [level, topic] = fields.splice(0, 2)
-    if (!LEVELS.includes(level) || !TOPICS[topic]) throw new Error(`extra.vi.txt: "${word}" sai cấp hoặc chủ đề`)
+    if (!LEVELS.includes(level) || (topic !== 'general' && !TOPICS[topic])) throw new Error(`extra.vi.txt: "${word}" sai cấp hoặc chủ đề`)
     const pos = new Set(fields.flatMap((f) => /^([vnar])=/.exec(f)?.[1] ?? []))
     words.set(word.toLowerCase(), { variants: [word], pos, posLevel: {}, other: new Set(), level, labels: [], added: true })
-    extraTopic.set(word.toLowerCase(), topic)
+    if (topic !== 'general') extraTopic.set(word.toLowerCase(), topic) // general: để máy chia theo nhóm nghĩa
   }
   const key = word.toLowerCase(), senses = {}, texts = []
   if (overrides.has(key)) throw new Error(`core.vi.txt: "${word}" bị lặp`)
   for (const field of fields) {
+    if (field.startsWith('k:')) continue // cụm hay đi kèm: build-links.mjs đọc
     const match = /^([vnar])=(.*)$/.exec(field)
     if (match) senses[match[1]] = match[2].split(';').map((sense) => sense.trim()).filter(Boolean)
     else texts.push(field)
@@ -460,7 +466,22 @@ const LABEL_TOPIC = {
   'Health and body care': 'health', Weather: 'nature', 'Adjectives: personality, description, feelings': 'feelings',
 }
 const LEX_TOPIC = { 5: 'nature', 8: 'health', 12: 'feelings', 13: 'food', 18: 'people', 20: 'nature', 21: 'money' }
-const topicOf = (word, item) => {
+// Từ chung chung trước đây dồn vào "Từ thông dụng" (64% kho). Nay chia theo nhóm nghĩa của nghĩa đầu tiên trong WordNet.
+const WIDE_TOPIC = {
+  n: { 3: 'mind', 4: 'action', 5: 'nature', 6: 'home', 7: 'quality', 8: 'health', 9: 'mind', 10: 'mind', 11: 'change', 12: 'feelings', 13: 'food', 14: 'society', 15: 'travel', 16: 'feelings', 17: 'nature', 18: 'people', 19: 'nature', 20: 'nature', 21: 'money', 22: 'change', 23: 'time', 24: 'quality', 25: 'quality', 26: 'change', 27: 'nature', 28: 'time' },
+  v: { 29: 'health', 30: 'change', 31: 'mind', 32: 'mind', 33: 'leisure', 34: 'food', 35: 'action', 36: 'action', 37: 'feelings', 38: 'action', 39: 'mind', 40: 'action', 41: 'society', 42: 'change', 43: 'nature' },
+}
+const TIME_WORD = /^(always|usually|often|sometimes|sometime|never|ever|seldom|rarely|occasionally|frequently|regularly|constantly|continually|continuously|already|still|yet|soon|now|nowadays|today|tonight|tomorrow|yesterday|later|late|early|recently|lately|before|after|ago|since|until|during|while|then|again|once|twice|immediately|suddenly|finally|eventually|currently|previously|previous|former|formerly|forever|daily|weekly|monthly|yearly|annual|annually|overnight|afterwards|afterward|meanwhile|briefly|shortly|temporary|temporarily|permanent|permanently|first|last|next|final|initial|initially|half|double|single|several|many|much|few|more|most|less|least|enough|numerous|countless|total|approximately|roughly|nearly|almost|about|instantly|simultaneously|someday|anymore|eternal|endless|current|recent|ancient|modern|contemporary|subsequent|subsequently|occasional|frequent|constant|continual|continuous|timely)$/
+const wideTopic = (word, pos) => {
+  const key = word.toLowerCase()
+  if (TIME_WORD.test(key)) return 'time'
+  const synset = synsets.get(senseIndex.get(`${pos}:${key.replaceAll(' ', '_')}`)?.[0])
+  if (pos === 'n' || pos === 'v') return WIDE_TOPIC[pos][synset?.lex] ?? (pos === 'v' ? 'action' : 'mind')
+  // Tính từ, trạng từ: theo danh từ cùng gốc nếu đó là cảm xúc.
+  const roots = [key, ...(derived.get(key) ?? [])]
+  return roots.some((w) => synsets.get(senseIndex.get(`n:${w}`)?.[0])?.lex === 12) ? 'feelings' : pos === 'r' ? 'manner' : 'quality'
+}
+const topicOf = (word, item, firstPos) => {
   if (extraTopic.has(word.toLowerCase())) return extraTopic.get(word.toLowerCase())
   const seeded = seedTopic.get(word) ?? seedTopic.get(word.toLowerCase())
   if (seeded) return seeded
@@ -470,7 +491,7 @@ const topicOf = (word, item) => {
     const first = senseIndex.get(`n:${word.toLowerCase()}`)?.[0]
     if (first && LEX_TOPIC[synsets.get(first).lex]) return LEX_TOPIC[synsets.get(first).lex]
   }
-  return 'general'
+  return wideTopic(word, firstPos)
 }
 
 // ---------- Lưu ý và chỉnh tay ----------
@@ -480,6 +501,25 @@ for (const [keys, text] of Object.entries(curated('notes.vi.json'))) {
 }
 
 const homographs = curated('homographs.json')
+const ipaExtra = curated('ipa-extra.json')
+// Từ phái sinh mà hai nguồn đều thiếu: ghép từ phiên âm của từ gốc với đuôi, tiền tố hoặc từ thứ hai.
+const known = (w) => (homographs[w] ? Object.values(homographs[w])[0] : pronounce(w, lookup(w)?.ipa ?? ''))
+const derivedIpa = (word) => {
+  const tries = [
+    [/^(.+)ically$/, (b) => known(`${b}ic`) && `${known(`${b}ic`)}li`],
+    [/^(.+[ai]b)ly$/, (b) => known(`${b}le`) && `${known(`${b}le`).replace(/ə?l$/, '')}li`],
+    [/^(.+)ily$/, (b) => known(`${b}y`) && `${known(`${b}y`).replace(/[iɪ]$/, 'ɪ')}li`],
+    [/^(.+)ly$/, (b) => known(b) && `${known(b)}li`.replace(/lli$/, 'li')],
+    [/^(.+)ness$/, (b) => known(b) && `${known(b)}nəs`],
+    [/^(un|pre|anti)(.{4,})$/, (p, b) => (known(b) || derivedIpa(b)) && { un: 'ʌn', pre: 'ˌpriː', anti: 'ˌænti' }[p] + (known(b) || derivedIpa(b))],
+  ]
+  for (const [pattern, make] of tries) {
+    const hit = pattern.exec(word)
+    const made = hit && make(...hit.slice(1))
+    if (made) return made
+  }
+  return ''
+}
 // Nghĩa có nhãn cổ, lóng, chuyên ngành hẹp: bỏ khi từ đó còn nghĩa thường.
 const NARROW = /^\((từ cổ|từ hiếm|từ lóng|thơ ca|hàng hải|quân sự|kỹ thuật|ngành|tôn giáo|pháp lý|sử học|săn bắn|đánh bài|âm nhạc|thể dục|thực vật|động vật|giải phẫu|điện học|hoá học|vật lý|toán học|nghĩa bóng|Ê-cốt|văn học|thông tục|sinh vật|địa lý|y học|ngôn ngữ|kiến trúc|thương nghiệp|rađiô|nông nghiệp|khoáng|triết học)/i
 const plainSenses = (list) => {
@@ -536,14 +576,14 @@ for (const [key, item] of words) {
   const other = item.variants.filter((v) => v !== word)
   if (other.length) record.alt = other
   seenWords.set(word, (record.alt ??= []))
-  const ipa = pronounce(word, entry.ipa)
+  const ipa = pronounce(word, entry.ipa) || ipaExtra[word.toLowerCase()] || derivedIpa(word.toLowerCase())
   // Từ đọc khác nhau theo từ loại: phiên âm chính theo nghĩa đứng đầu, kèm cách đọc của từng từ loại.
   const readings = homographs[word.toLowerCase()]
   if (readings?.[posList[0]] ?? ipa) record.ipa = readings?.[posList[0]] ?? ipa
   const byPos = posList.filter((pos) => readings?.[pos]).map((pos) => [pos, readings[pos]])
   if (new Set(byPos.map(([, r]) => r)).size > 1) record.ip = byPos
   record.lv = item.level
-  record.t = topicOf(word, item)
+  record.t = topicOf(word, item, posList[0])
   record.m = meanings
   const members = family(word)
   if (members.length) record.f = members

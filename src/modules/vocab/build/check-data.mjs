@@ -136,6 +136,28 @@ expect(linked.get('go')?.v?.[0] === 'went' && linked.get('advice')?.u === 1, 'go
 expect(linked.get('enjoy')?.g?.[0][0].includes('V-ing') && linked.get('discuss')?.e?.length, 'enjoy + V-ing, lỗi discuss about')
 expect(!familyOf('let').includes('letter') && !familyOf('take').includes('mistake'), 'họ từ không được có cặp sai nghĩa')
 expect(byWord.get('barely')?.m[0][1][0].includes('hầu như không'), '"barely" phải là "vừa đủ, hầu như không"')
+// Tiêu chí bắt buộc của người dùng. Cấp nằm trong DONE phải đủ mọi mục; chưa đủ thì không được coi là xong.
+const DONE = ['A1', 'A2', 'B1']
+const seenNone = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'da-xet.json'), 'utf8'))
+const none = Object.fromEntries(['k', 'p', 'f'].map((key) => [key, new Set(seenNone[key].split('|'))]))
+const RULES = {
+  'nghĩa soạn tay': (e) => !e.d,
+  'ví dụ có dịch': (e) => (e.x ?? []).some((pair) => pair[1]),
+  'phiên âm': (e) => isText(e.ipa),
+  'chủ đề': (e) => index.topics[e.t] && e.t !== 'general',
+  'họ từ': (e) => e.f?.length || none.f.has(e.w),
+  collocation: (e) => linked.get(e.w)?.k?.length || none.k.has(e.w),
+  'phrasal verb': (e) => !e.m.some(([pos]) => pos === 'v') || linked.get(e.w)?.p?.length || none.p.has(e.w),
+}
+const table = []
+for (const [name, ok] of Object.entries(RULES)) {
+  table.push(`${name}: ${LEVELS.map((lv) => {
+    const list = [...byWord.values()].filter((e) => e.lv === lv)
+    const bad = list.filter((e) => !ok(e))
+    if (DONE.includes(lv)) for (const e of bad) fail(`"${e.w}" (${lv}) thiếu ${name}`)
+    return `${lv} ${list.length - bad.length}/${list.length}`
+  }).join(' · ')}`)
+}
 const confusedWith = (word) => (linked.get(word)?.c ?? []).flatMap(([, list]) => list.map(([other]) => other))
 const phrasesOf = (word, kind) => (linked.get(word)?.[kind] ?? []).map(([phrase]) => phrase)
 expect(confusedWith('desert').includes('dessert') && confusedWith('dessert').includes('desert'), 'desert và dessert phải trỏ tới nhau')
@@ -148,4 +170,5 @@ if (problems.length) {
   console.log(`LỖI: ${problems.length} vấn đề`)
   process.exit(1)
 }
+console.log(table.join('\n'))
 console.log(`OK: ${total} từ trong ${index.packs.length} gói, phiên bản ${index.version}; ${linked.size} từ có liên kết`)

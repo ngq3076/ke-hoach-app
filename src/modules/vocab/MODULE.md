@@ -25,18 +25,18 @@ Bảng riêng, đồng bộ qua Supabase:
 | `vocab_days` | ngày và danh sách từ của ngày đó |
 | `vocab_words` | từ đã gặp: đang học, đã biết, đã lưu, báo sai |
 
-**Kho từ** không nằm trong cơ sở dữ liệu. Đó là các tệp JSON trong `data/`: 8.230 từ, 15 chủ đề, 3 nhóm cấp (A, B, C). Trường `d` đánh dấu từ còn lấy nghĩa từ từ điển cũ.
+**Kho từ** không nằm trong cơ sở dữ liệu. Đó là các tệp JSON trong `data/`: 8.230 từ, 20 chủ đề, 3 nhóm cấp (A, B, C). Trường `d` đánh dấu từ còn lấy nghĩa từ từ điển cũ.
 
 **Phần liên kết** nằm riêng ở `data/links/`, mỗi tệp đi cùng một gói từ, tải khi mở chi tiết từ:
 
 | Khóa | Là gì | Số lượng |
 |---|---|---|
-| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.010 từ |
+| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.120 từ |
 | `v`, `s`, `u` | động từ bất quy tắc, số nhiều bất quy tắc, danh từ không đếm được | 120, 30, 82 từ |
 | `g`, `e` | mẫu câu và giới từ đi kèm; lỗi người Việt hay mắc | 164, 69 mục |
 | `o` | từ trái nghĩa | 663 từ |
-| `p`, `pn` | phrasal verb; `pn` cụm đầu là hay gặp | 764 động từ, 2.320 cụm |
-| `k`, `kn` | collocation; `kn` cụm đầu là hay gặp | 1.630 từ |
+| `p`, `pn` | phrasal verb; `pn` cụm đầu là hay gặp | 924 động từ |
+| `k`, `kn` | collocation; `kn` cụm đầu là hay gặp | 4.193 từ |
 
 **Giữ app nhẹ** (số đo trên bản kho hiện tại):
 
@@ -44,8 +44,8 @@ Bảng riêng, đồng bộ qua Supabase:
 |---|---|
 | Đi kèm app: 120 từ khởi đầu và mục lục | khoảng 16 KB |
 | Một gói tải thêm (tối đa 200 từ) | khoảng 13 KB, lớn nhất 30 KB |
-| Nếu tải hết 65 gói | khoảng 0,8 MB (2,5 MB trên máy) |
-| Phần liên kết | khoảng 0,2 MB cho cả kho, tệp lớn nhất 35 KB |
+| Nếu tải hết 75 gói | khoảng 0,8 MB (2,5 MB trên máy) |
+| Phần liên kết | khoảng 0,4 MB cho cả kho, tệp lớn nhất 23 KB |
 
 - Gói để ở Supabase Storage (bucket công khai `vocab`, tạo trong file migration). Chỉ tải gói sắp dùng, giữ lại trên máy, xóa được trong cài đặt.
 - Mục lục có mã nội dung từng gói: kho được sửa thì app chỉ tải lại gói đã đổi, không phải cài lại.
@@ -58,10 +58,11 @@ Không đọc bảng nào của tiện ích khác.
 **Chọn từ**
 - Mặc định: 5 từ một ngày (chỉnh 1 đến 30), cấp B, chủ đề ngẫu nhiên.
 - "Ngẫu nhiên": mỗi ngày lấy một chủ đề. "Tự chọn": chia đều số từ cho các chủ đề đã chọn.
-- Trong chủ đề: từ dễ trước; cùng cấp thì từ đã soạn tay trước, từ có dấu `d` sau cùng, rồi mới xét độ hay gặp. Không lặp từ đã đưa ra hoặc đã bấm "Đã biết".
+- Trong chủ đề: từ dễ trước; cùng cấp thì xét độ hay gặp. Không lặp từ đã đưa ra hoặc đã bấm "Đã biết".
 - Chọn sẵn 30 ngày và lưu trên máy, để thông báo có chữ cả khi mất mạng hay lâu không mở app. Đổi cài đặt thì chọn lại từ ngày mai.
 - Sau ngày cuối đã chọn, có một lời nhắc "mở app để nhận từ mới", không im lặng.
 - "Đã biết" đổi ngay một từ khác cùng chủ đề.
+- Từ mang dấu `d` không được đưa vào "từ mỗi ngày", chỉ tra được, cho tới khi soạn xong.
 - Hết từ ở chủ đề hoặc cấp đã chọn: báo và gợi ý cấp kế tiếp, không tự đổi.
 
 **Hiện từ**
@@ -81,17 +82,31 @@ Không đọc bảng nào của tiện ích khác.
 
 **Cần ở lõi:** `reminders` đặt được thông báo lặp theo ngày với nội dung dài nhiều dòng, và mở đúng màn khi chạm. Lõi chưa viết, nên đưa luôn vào khi viết.
 
+## Tiêu chí bắt buộc của kho từ
+Người dùng yêu cầu ngày 29/12/2026: từ nào cũng phải đủ. `build/check-data.mjs` in số đo từng cấp và báo lỗi nếu cấp đã xong (hằng `DONE`) còn thiếu.
+
+| Tiêu chí | Cách tính là đủ |
+|---|---|
+| Nghĩa đang dùng, soạn tay | không có dấu `d` |
+| Câu ví dụ trọn vẹn có dịch | mọi từ |
+| Phiên âm, chủ đề cụ thể | mọi từ |
+| Họ từ, collocation, phrasal verb (động từ) | có dữ liệu, hoặc từ nằm trong `build/da-xet.json` (đã xét, không ghi) |
+| Từ dễ nhầm, lưu ý, lỗi hay mắc | rà theo nhóm; từ nào có thì ghi, chưa đánh dấu từng từ |
+
+Đã xong: A1, A2, B1 (4.215 từ). Còn lại: B2 thiếu nghĩa soạn tay 1.260 từ, C1 529, C2 417; collocation cấp B2, C mới có 333 từ. Làm xong cấp nào thì thêm cấp đó vào `DONE`.
+
+`da-xet.json` lập bằng cách xem lướt danh sách từ còn trống, chưa tra từng từ trong từ điển collocation.
+
 ## Chất lượng kho từ
-- Đã soạn tay 5.100 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A, khoảng 1.180 từ B1, 1.070 từ B2, 735 từ C. Tính theo độ hay gặp trong tiếng Anh nói, phần này phủ 96,9% (trước ngày 29/12 là 89,6%).
-- Còn khoảng 3.120 từ (dấu `d`) dùng nghĩa từ điển cũ: ví dụ thường là mảnh câu, văn phong cổ. Soạn tiếp ở `build/core-b.vi.txt`, B1 trước (khoảng 910 từ).
-- Từ nào cũng có ví dụ; 84% có kèm câu dịch tiếng Việt.
+- Đã soạn tay 6.024 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.074 từ B2, 735 từ C.
+- Còn 2.206 từ (dấu `d`) dùng nghĩa từ điển cũ: ví dụ thường là mảnh câu, văn phong cổ. Soạn tiếp B2 trước, theo mẫu `build/core-b1.vi.txt`.
+- Từ nào cũng có ví dụ; 89% có kèm câu dịch tiếng Việt.
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: đã chặn hơn 180 cặp trông giống nhưng khác nghĩa (let/letter, take/mistake) ở `families.json`; 59% số từ có (số còn lại dữ liệu không nối được từ nào). Lưu ý riêng: 366 từ, phần lớn là cặp dễ nhầm.
 - Từ đọc khác nhau theo từ loại (desert, record, close...): 48 từ có phiên âm soạn tay trong `build/homographs.json`; trường `ip` giữ cách đọc từng từ loại.
-- Phiên âm: 98% số từ. Phần từ điển nguồn ghi sai hoặc thiếu lấy từ CMUdict (giọng Mỹ), nên có chỗ kiểu Anh, có chỗ kiểu Mỹ.
-- Liên kết: 391 nhóm dễ nhầm, 925 phrasal verb và 2.430 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (643 phrasal verb, 2.456 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 732 phrasal verb chỉ có nghĩa tiếng Anh.
+- Phiên âm: 100% số từ (56 từ soạn tay ở `build/ipa-extra.json`, một số ghép từ từ gốc). Phần từ điển nguồn ghi sai hoặc thiếu lấy từ CMUdict (giọng Mỹ), nên có chỗ kiểu Anh, có chỗ kiểu Mỹ.
+- Liên kết: 464 nhóm dễ nhầm, khoảng 1.190 phrasal verb và 8.159 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (640 phrasal verb, 2.289 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 732 phrasal verb chỉ có nghĩa tiếng Anh.
 - Không có danh sách nào là "đủ hết": từ chưa có collocation nghĩa là chưa có dữ liệu, không phải là không có.
-- `do`, `have` không có mục riêng (kho bỏ trợ động từ); cụm của chúng hiện ở từ đi kèm, ví dụ `homework`.
 - Nghĩa tiếng Việt lấy một phần từ từ điển chưa rõ giấy phép: dùng riêng thì được, phát hành công khai phải thay. Chi tiết ở `build/SOURCES.md`.
 
 ## Đề xuất thêm (chờ bạn chọn)
@@ -113,7 +128,7 @@ Không nên làm: bảng xếp hạng, chuỗi ngày bắt buộc, AI sinh ví d
 **Vì sao ôn lại đứng đầu:** tổng hợp 48 thí nghiệm (Kim và Webb, 2022, tạp chí Language Learning) cho thấy học giãn cách giúp học ngoại ngữ ở mức trung bình đến lớn; giãn dài hơn thì nhớ lâu hơn. Chỉ đưa từ mới mỗi ngày mà không ôn là thiếu phần này.
 
 ## Kiểm thử
-Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Thêm từ dễ nhầm hay cụm mới: sửa ba tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
+Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Thêm từ dễ nhầm hay cụm mới: sửa các tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
 
 Khi có mã, thử trên điện thoại thật:
 - bình thường; chưa chọn chủ đề; chọn 1 từ và 30 từ;
@@ -129,3 +144,4 @@ Khi có mã, thử trên điện thoại thật:
 - 27/12/2026: bổ sung ví dụ cho mọi từ, thêm lưu ý, nới lịch thông báo thành 30 ngày, thêm mục đề xuất và 3 màn minh hoạ.
 - 29/12/2026: thêm từ dễ nhầm, phrasal verb, collocation (`data/links/`); vẽ lại màn chi tiết từ; sửa phiên âm các từ có hai cách đọc.
 - 29/12/2026: duyệt kho theo góc nhìn dạy học: soạn lại từ cấp B hay gặp, thêm 90 từ thiếu, thêm mục Cách dùng, bỏ nghĩa cổ, ví dụ lỗi thời và họ từ sai.
+- 29/12/2026: soạn đủ cấp B1 (914 từ), thêm collocation cho cấp A và B1, 73 nhóm dễ nhầm, phrasal verb, phiên âm còn thiếu; chia chủ đề "Từ thông dụng" thành 6 nhóm; đặt tiêu chí bắt buộc trong `check-data.mjs`. Khung `VocabSettings` ở `docs/thiet-ke/man-hinh/` còn ghi 15 chủ đề.

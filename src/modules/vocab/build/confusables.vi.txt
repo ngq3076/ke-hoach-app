@@ -393,3 +393,78 @@ usually = thường; casually = thoải mái; actually = thật ra | Casually dr
 variety = sự đa dạng; various = nhiều loại; vary = thay đổi | A variety of.
 version = phiên bản; vision = tầm nhìn; mission = sứ mệnh | Vision gần với visit: nhìn.
 virtual = ảo; virtue = đức tính; actual = thật | Virtual reality là thực tế ảo.
+
+## Thêm khi duyệt từng cấp, 29/12/2026
+afraid = sợ; frightened = hoảng sợ | Afraid không đứng trước danh từ: a frightened child, không nói an afraid child.
+alone = một mình; lonely = cô đơn | Alone là không có ai bên cạnh, lonely là buồn vì thiếu người.
+big = to; huge = khổng lồ | Huge đã mạnh sẵn: nói absolutely huge, không nói very huge.
+high = cao (độ cao, giá); tall = cao (người, cây, nhà) | Người thì tall, giá và núi thì high.
+small = nhỏ; little = nhỏ xinh, ít | Little thường kèm cảm xúc: a sweet little cat.
+begin = bắt đầu; start = bắt đầu, khởi động | Máy móc thì start: start the car.
+close = đóng (cửa, sách); turn off = tắt (đèn, máy) | Đèn và máy không dùng close.
+open = mở (cửa, sách); turn on = bật (đèn, máy) | Đèn và máy không dùng open.
+clever = lanh lợi; wise = khôn ngoan, từng trải | Trẻ con có thể clever, wise cần thời gian.
+cook = nấu, đầu bếp; cooker = bếp (đồ dùng) | Người nấu là a cook, a cooker là cái bếp.
+stove = bếp nấu; oven = lò nướng | Nấu trên stove, nướng trong oven.
+dinner = bữa tối (bữa chính); supper = bữa ăn nhẹ buổi tối | Dinner là bữa chính trong ngày.
+fun = vui, niềm vui; funny = buồn cười | Bữa tiệc fun, câu chuyện cười funny.
+holiday = ngày nghỉ, kỳ nghỉ; weekend = cuối tuần | Holiday là dịp nghỉ, weekend chỉ thứ Bảy và Chủ nhật.
+hungry = đói; thirsty = khát | Đói cần ăn, khát cần uống.
+library = thư viện; bookshop = hiệu sách | Library cho mượn, bookshop bán.
+lunch = bữa trưa; launch = ra mắt, phóng | Launch có a trước u, đọc /lɔːntʃ/.
+marry = cưới; merry = vui vẻ | Merry Christmas có e.
+money = tiền; monkey = con khỉ | Monkey có k.
+road = đường (nối các nơi); street = phố (có nhà hai bên) | Street nằm trong thành phố.
+desk = bàn học, bàn làm việc; table = bàn ăn, bàn chung | Ngồi học ở desk, ngồi ăn ở table.
+cup = tách (uống trà, cà phê); glass = ly thủy tinh | Đồ nóng dùng cup, đồ lạnh dùng glass.
+shop = cửa hàng; shopping = việc mua sắm | Đi mua sắm là go shopping, không nói go shop.
+teach = dạy; learn = học | Giáo viên teach, học sinh learn.
+photo = ảnh chụp; picture = tranh, ảnh nói chung | Photo luôn do máy chụp.
+photographer = thợ chụp ảnh; photograph = tấm ảnh | Photographer là người: a photograph không phải là thợ ảnh.
+cheap = rẻ; inexpensive = giá phải chăng | Cheap có khi mang ý kém chất lượng.
+foreign = nước ngoài; strange = lạ | Người nước ngoài là foreigner, người lạ là stranger.
+foreigner = người nước ngoài; stranger = người lạ | Người cùng nước vẫn có thể là stranger.
+journey = chuyến đi; tour = chuyến tham quan | Tour ghé nhiều nơi rồi quay về.
+forget = quên; leave = để quên ở đâu | Có nơi chốn thì dùng leave: I left my bag on the bus.
+rent = thuê dài hạn; hire = thuê ngắn hạn, thuê người | Nhà thì rent, người thì hire.
+wage = lương theo giờ, tuần; salary = lương tháng | Nhân viên văn phòng thường nhận salary.
+customer = khách mua hàng; client = khách dùng dịch vụ | Cửa hàng có customers, luật sư có clients.
+guest = khách mời; visitor = khách tham quan | Guest được mời, visitor tự đến.
+thief = kẻ trộm; robber = kẻ cướp; burglar = kẻ đột nhập | Thief lén lút, robber dùng vũ lực, burglar vào nhà.
+injury = chấn thương; illness = bệnh | Injury do tai nạn, illness do cơ thể ốm.
+cure = chữa khỏi; treat = điều trị; heal = lành lại | Treat là đang chữa, cure là đã khỏi, heal nói về vết thương.
+problem = vấn đề; trouble = rắc rối | Problem đếm được, trouble thường không đếm được.
+possibility = khả năng xảy ra; opportunity = cơ hội | Opportunity là dịp tốt để làm gì.
+chance = cơ hội, khả năng; change = thay đổi | Lệch nhau chữ c và g.
+floor = sàn, tầng; ground = mặt đất | Floor trong nhà, ground ngoài trời.
+sky = bầu trời; space = vũ trụ | Mây ở trên sky, hành tinh ở trong space.
+wake up = thức giấc; get up = ra khỏi giường | Thức rồi vẫn có thể chưa get up.
+delicious = ngon; tasty = ngon (thân mật) | Delicious đã mạnh sẵn, không nói very delicious.
+polite = lịch sự; gentle = dịu dàng, nhẹ nhàng | Polite là cách cư xử, gentle là tính cách, động tác.
+nervous = hồi hộp; worried = lo lắng | Trước khi thi thì nervous, có chuyện xấu thì worried.
+jealous = ghen; envious = ghen tị | Jealous sợ mất cái mình có, envious muốn cái người khác có.
+injured = bị thương (tai nạn); damaged = bị hư hỏng | Người injured, đồ vật damaged.
+garbage = rác (Mỹ); rubbish = rác (Anh) | Cùng nghĩa, khác vùng.
+elevator = thang máy (Mỹ); lift = thang máy (Anh) | Cùng nghĩa, khác vùng.
+apartment = căn hộ (Mỹ); flat = căn hộ (Anh) | Cùng nghĩa, khác vùng.
+subway = tàu điện ngầm (Mỹ); underground = tàu điện ngầm (Anh) | Ở Anh, subway là hầm đi bộ.
+persuade = thuyết phục làm; convince = làm cho tin | Persuade dẫn tới hành động, convince dẫn tới niềm tin.
+refuse = từ chối (thẳng); decline = từ chối (lịch sự); reject = bác bỏ | Decline an invitation nghe nhẹ nhàng nhất.
+gesture = cử chỉ; guess = đoán | Gesture đọc /ˈdʒestʃər/.
+glance = liếc nhanh; glimpse = thoáng thấy; stare = nhìn chằm chằm | Glance là cố ý, glimpse là tình cờ.
+sticky = dính; stinky = hôi | Lệch chữ n.
+quantity = số lượng; quality = chất lượng | Quantity trả lời câu hỏi bao nhiêu.
+retain = giữ lại; obtain = có được; contain = chứa; maintain = duy trì | Cùng đuôi -tain, phần đầu quyết định nghĩa.
+emerge = xuất hiện; merge = sáp nhập | E- là ra ngoài.
+conclude = kết luận; include = bao gồm; exclude = loại trừ | Con- khép lại, in- đưa vào, ex- đưa ra.
+reduce = giảm; produce = sản xuất; introduce = giới thiệu | Cùng đuôi -duce, phần đầu quyết định nghĩa.
+construct = xây dựng; instruct = hướng dẫn; destruct = phá hủy | Con- là dựng, in- là chỉ dẫn.
+moreover = hơn nữa; however = tuy nhiên | Moreover thêm ý, however đổi ý.
+announcement = thông báo; advertisement = quảng cáo | Advertisement nhằm bán hàng.
+delay = trì hoãn; cancel = hủy | Delay thì vẫn diễn ra, muộn hơn.
+arrive = đến (at, in); reach = đến (không giới từ) | Arrive at the station, reach the station.
+exam = kỳ thi; test = bài kiểm tra | Exam lớn và chính thức hơn.
+degree = bằng đại học; certificate = chứng chỉ | Khóa ngắn cấp certificate.
+upload = tải lên; download = tải xuống | Up là lên máy chủ, down là về máy mình.
+delete = xóa; remove = gỡ, lấy ra | Delete là mất hẳn, remove là đưa ra khỏi chỗ đó.
+import = nhập khẩu; export = xuất khẩu | Im- vào, ex- ra.

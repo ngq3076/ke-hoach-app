@@ -1,0 +1,946 @@
+# Collocation cho từ cấp A còn thiếu, soạn 29/12/2026. Cùng định dạng với collocations.vi.txt; thêm lại từ đã có ở tệp đó thì gộp vào.
+pants: a pair of ~ = một cái quần; put on your ~ = mặc quần vào
+size: what ~ = cỡ nào; the right ~ = đúng cỡ; shoe ~ = cỡ giày
+shirt: white ~ = áo sơ mi trắng; ~ and tie = sơ mi cà vạt; iron a ~ = ủi áo sơ mi
+expensive: very ~ = rất đắt; too ~ = đắt quá; ~ clothes = quần áo đắt tiền
+jacket: leather ~ = áo khoác da; life ~ = áo phao
+button: press the ~ = bấm nút; do up your buttons = cài cúc áo; push a ~ = nhấn nút
+dollar: US ~ = đô la Mỹ; a five-dollar bill = tờ năm đô
+cap: baseball ~ = mũ lưỡi trai; bottle ~ = nắp chai; wear a ~ = đội mũ lưỡi trai
+jewelry: gold ~ = trang sức vàng; a piece of ~ = một món trang sức; wear ~ = đeo trang sức
+skirt: short ~ = váy ngắn; long ~ = váy dài
+jeans: a pair of ~ = một cái quần bò; blue ~ = quần bò xanh
+trousers: a pair of ~ = một cái quần dài; trouser pocket = túi quần
+T-shirt: wear a ~ = mặc áo phông; cotton ~ = áo phông cotton
+supermarket: go to the ~ = đi siêu thị; local ~ = siêu thị gần nhà
+bookstore: online ~ = hiệu sách trên mạng
+credit card: pay by ~ = trả bằng thẻ tín dụng; ~ number = số thẻ tín dụng
+suit: wear a ~ = mặc com lê; ~ and tie = com lê cà vạt; swim ~ = đồ bơi
+tape: sticky ~ = băng dính; ~ measure = thước dây; a roll of ~ = một cuộn băng dính
+tie: wear a ~ = đeo cà vạt; ~ a knot = thắt nút; ~ your shoelaces = buộc dây giày
+style: hair ~ = kiểu tóc; in ~ = hợp mốt; ~ of music = phong cách nhạc
+wallet: leather ~ = ví da; lose your ~ = mất ví
+sample: free ~ = hàng dùng thử; blood ~ = mẫu máu
+mall: shopping ~ = trung tâm mua sắm
+leather: ~ shoes = giày da; ~ bag = túi da; made of ~ = làm bằng da
+display: on ~ = được trưng bày; window ~ = hàng bày tủ kính
+bargain: a real ~ = món hời thật sự; ~ price = giá hời; bargain with the seller = mặc cả với người bán
+sweater: wool ~ = áo len
+receipt: keep the ~ = giữ hóa đơn; ask for a ~ = xin hóa đơn
+scarf: wear a ~ = quàng khăn; wool ~ = khăn len
+sock: a pair of socks = một đôi tất
+comb: ~ your hair = chải tóc
+toothbrush: electric ~ = bàn chải điện
+wool: made of ~ = làm bằng len; a ball of ~ = cuộn len
+sunglasses: a pair of ~ = một cặp kính râm; wear ~ = đeo kính râm
+handbag: leather ~ = túi xách da
+earring: a pair of earrings = một đôi bông tai; wear earrings = đeo bông tai
+afraid: ~ of = sợ; I'm ~ that = tôi e rằng; ~ to = sợ không dám; don't be ~ = đừng sợ
+funny: ~ story = chuyện buồn cười; ~ joke = chuyện cười hay; look ~ = trông buồn cười
+interesting: ~ book = sách hay; find something ~ = thấy cái gì thú vị; ~ idea = ý tưởng hay
+interested: ~ in = quan tâm đến; get ~ in = bắt đầu thích
+excited: ~ about = hào hứng về; get ~ = phấn khích; so ~ = rất háo hức
+boring: ~ job = việc nhàm chán; ~ film = phim chán; get ~ = trở nên chán
+clever: ~ idea = ý tưởng thông minh; ~ at = giỏi về
+rude: ~ to = thô lỗ với; it is ~ to = làm vậy là bất lịch sự
+shy: ~ with strangers = rụt rè với người lạ; too ~ to = ngại không dám
+lazy: too ~ to = lười không muốn; ~ day = ngày thảnh thơi
+hate: I ~ to = tôi ghét phải; ~ doing something = ghét làm gì
+upset: ~ about = buồn vì; get ~ = buồn bực; upset stomach = đau bụng khó tiêu
+nervous: ~ about = hồi hộp về; feel ~ = thấy hồi hộp; get ~ before an exam = hồi hộp trước khi thi
+surprised: ~ at = ngạc nhiên về; ~ to see = ngạc nhiên khi thấy; look ~ = trông ngạc nhiên
+happiness: find ~ = tìm thấy hạnh phúc; true ~ = hạnh phúc thật sự
+brave: ~ enough to = đủ can đảm để; be ~ = can đảm lên
+pleased: ~ with = hài lòng với; ~ to meet you = rất vui được gặp bạn
+pity: what a ~ = tiếc quá; it's a ~ that = tiếc là; feel ~ for = thương hại
+grateful: ~ for = biết ơn vì; ~ to somebody = biết ơn ai
+disappointed: ~ with = thất vọng về; ~ in somebody = thất vọng về ai
+frightened: ~ of = sợ; look ~ = trông hoảng sợ
+confident: ~ about = tự tin về; feel ~ = thấy tự tin; ~ that = tin chắc rằng
+personality: strong ~ = cá tính mạnh; split ~ = đa nhân cách
+intelligent: highly ~ = rất thông minh; ~ question = câu hỏi thông minh
+anxious: ~ about = lo lắng về; feel ~ = thấy lo
+creative: ~ thinking = tư duy sáng tạo; ~ writing = viết sáng tác; ~ ideas = ý tưởng sáng tạo
+horror: ~ film = phim kinh dị; ~ story = truyện kinh dị; in ~ = kinh hoàng
+polite: ~ to = lịch sự với; ~ way = cách lịch sự
+envy: green with ~ = ghen tị ra mặt; ~ somebody for = ghen tị với ai vì
+relaxed: feel ~ = thấy thư thái; ~ atmosphere = không khí thoải mái
+ambition: achieve your ~ = đạt được hoài bão; my ~ is to = hoài bão của tôi là
+impatient: ~ with = thiếu kiên nhẫn với; get ~ = mất kiên nhẫn
+annoy: it annoys me when = tôi bực khi
+hungry: feel ~ = thấy đói; get ~ = đói bụng; go ~ = nhịn đói
+chicken: fried ~ = gà rán; roast ~ = gà quay; ~ soup = súp gà
+bottle: a ~ of water = một chai nước; plastic ~ = chai nhựa; empty ~ = chai rỗng
+meat: red ~ = thịt đỏ; cook ~ = nấu thịt; fresh ~ = thịt tươi
+feed: ~ the baby = cho em bé ăn; ~ the dog = cho chó ăn; ~ on = ăn (loài vật)
+cream: whipped ~ = kem tươi đánh bông; sun ~ = kem chống nắng
+sugar: brown ~ = đường nâu; blood ~ = đường huyết; add ~ = thêm đường
+cheese: a slice of ~ = một lát phô mai; ~ sandwich = bánh mì kẹp phô mai
+delicious: smell ~ = thơm ngon; ~ meal = bữa ăn ngon
+pizza: a slice of ~ = một miếng pizza; order a ~ = gọi pizza
+chocolate: a bar of ~ = một thanh sô-cô-la; hot ~ = sô-cô-la nóng; dark ~ = sô-cô-la đen; ~ cake = bánh sô-cô-la
+soup: a bowl of ~ = một bát súp; vegetable ~ = súp rau
+candy: ~ bar = thanh kẹo; cotton ~ = kẹo bông
+rice: a bowl of ~ = một bát cơm; fried ~ = cơm rang; cook ~ = nấu cơm; brown ~ = gạo lứt
+juice: orange ~ = nước cam; a glass of ~ = một ly nước ép; fruit ~ = nước trái cây
+fruit: fresh ~ = trái cây tươi; ~ and vegetables = rau quả; ~ salad = trái cây trộn; dried ~ = trái cây sấy
+apple: ~ pie = bánh táo; ~ juice = nước táo; ~ tree = cây táo
+sandwich: make a ~ = làm bánh mì kẹp; ham ~ = bánh mì kẹp giăm bông
+orange: peel an ~ = bóc cam; ~ tree = cây cam
+butter: bread and ~ = bánh mì bơ; peanut ~ = bơ đậu phộng; melted ~ = bơ đun chảy
+turkey: roast ~ = gà tây quay
+beef: roast ~ = thịt bò nướng; ~ noodle soup = phở bò
+salad: make a ~ = làm món trộn; green ~ = rau trộn; ~ dressing = nước xốt rau trộn
+corn: sweet ~ = ngô ngọt; ~ on the cob = bắp ngô luộc, nướng
+waiter: ask the ~ = hỏi người phục vụ; call the ~ = gọi phục vụ
+cookie: chocolate chip ~ = bánh quy sô-cô-la; bake cookies = nướng bánh quy
+burger: ~ and chips = bánh burger và khoai chiên
+banana: a bunch of bananas = một nải chuối; ~ skin = vỏ chuối
+picnic: have a ~ = đi dã ngoại; go on a ~ = đi dã ngoại; ~ basket = giỏ dã ngoại
+cafe: internet ~ = quán net; meet at a ~ = gặp ở quán cà phê
+tomato: ~ sauce = xốt cà chua; ~ soup = súp cà chua
+yogurt: plain ~ = sữa chua không đường; frozen ~ = kem sữa chua
+biscuit: a packet of biscuits = một gói bánh quy; ~ tin = hộp bánh quy
+grape: a bunch of grapes = một chùm nho; ~ juice = nước nho
+ice cream: chocolate ~ = kem sô-cô-la; ~ cone = kem ốc quế
+honey: a jar of ~ = một lọ mật ong; tea with ~ = trà mật ong
+beer: a can of ~ = một lon bia; cold ~ = bia lạnh; have a ~ = uống bia
+oil: cooking ~ = dầu ăn; ~ price = giá dầu; crude ~ = dầu thô
+bite: have a ~ = ăn một miếng; mosquito ~ = vết muỗi đốt; ~ your nails = cắn móng tay; have a ~ to eat = ăn chút gì đó
+chef: head ~ = bếp trưởng; pastry ~ = thợ làm bánh ngọt
+champagne: a glass of ~ = một ly sâm panh; open a bottle of ~ = mở chai sâm panh
+toast: a slice of ~ = một lát bánh mì nướng; make a ~ = nâng ly chúc mừng
+supper: have ~ = ăn tối; cook ~ = nấu bữa tối
+thirsty: feel ~ = thấy khát; ~ for = khao khát
+lemon: ~ juice = nước cốt chanh; a slice of ~ = một lát chanh; ~ tea = trà chanh
+raw: ~ fish = cá sống; ~ meat = thịt sống; ~ materials = nguyên liệu thô; ~ data = dữ liệu thô
+steak: a rare ~ = bít tết tái; a well-done ~ = bít tết chín kỹ
+swallow: ~ a pill = nuốt viên thuốc; hard to ~ = khó nuốt, khó tin
+ham: a slice of ~ = một lát giăm bông; ~ and eggs = trứng và giăm bông
+pepper: salt and ~ = muối tiêu; black ~ = tiêu đen; red ~ = ớt chuông đỏ
+fry: ~ an egg = rán trứng; French fries = khoai tây chiên; deep ~ = chiên ngập dầu
+sausage: grilled ~ = xúc xích nướng; ~ roll = bánh cuộn xúc xích
+roast: ~ potatoes = khoai tây nướng; ~ duck = vịt quay
+snack: have a ~ = ăn vặt; healthy ~ = đồ ăn vặt lành mạnh; ~ bar = quán ăn nhanh
+pasta: cook ~ = nấu mì Ý; ~ sauce = xốt mì Ý
+jelly: ~ beans = kẹo dẻo hình hạt đậu; royal ~ = sữa ong chúa
+bake: ~ a cake = nướng bánh; ~ bread = nướng bánh mì; freshly baked = mới ra lò
+spaghetti: ~ sauce = xốt mì Ý; a plate of ~ = một đĩa mì Ý
+curry: chicken ~ = cà ri gà; ~ powder = bột cà ri
+boil: ~ water = đun nước; ~ an egg = luộc trứng; bring to the ~ = đun sôi
+garlic: a clove of ~ = một tép tỏi; ~ bread = bánh mì bơ tỏi
+onion: chop an ~ = thái hành; fried onions = hành phi; spring ~ = hành lá
+flour: wheat ~ = bột mì; rice ~ = bột gạo
+cereal: a bowl of ~ = một bát ngũ cốc; breakfast ~ = ngũ cốc ăn sáng
+cafeteria: school ~ = nhà ăn trường học
+carrot: ~ juice = nước cà rốt; grated ~ = cà rốt bào
+mushroom: wild ~ = nấm dại; ~ soup = súp nấm
+crisp: a packet of crisps = một gói khoai tây lát; ~ apple = táo giòn
+lunchtime: at ~ = vào giờ ăn trưa
+pea: ~ soup = súp đậu; frozen peas = đậu đông lạnh
+chilli: ~ sauce = tương ớt; ~ powder = ớt bột
+fast food: ~ restaurant = nhà hàng đồ ăn nhanh; ~ chain = chuỗi đồ ăn nhanh
+mineral water: a bottle of ~ = một chai nước khoáng; sparkling ~ = nước khoáng có ga
+be: ~ able to = có thể; ~ going to = sắp, định; ~ about to = sắp sửa; ~ used to = quen với; ~ born = được sinh ra
+how: ~ much = bao nhiêu (không đếm được); ~ many = bao nhiêu (đếm được); ~ long = bao lâu; ~ often = bao lâu một lần; ~ far = bao xa; ~ about = còn thì sao
+let: ~ me know = báo cho tôi biết; ~ go of = buông ra; ~ somebody do = để ai làm; let's go = đi thôi
+really: ~ good = rất tốt; not ~ = không hẳn; ~ want to = rất muốn
+maybe: ~ not = có lẽ không; ~ later = để sau nhé; ~ next time = có lẽ lần sau
+today: ~ is = hôm nay là; from ~ = từ hôm nay; later ~ = lát nữa trong hôm nay; until ~ = cho đến hôm nay
+remember: ~ to do = nhớ phải làm; ~ doing = nhớ đã làm; as far as I ~ = theo tôi nhớ
+else: anything ~ = còn gì nữa không; someone ~ = người khác; or ~ = nếu không thì; what ~ = còn gì nữa
+already: have ~ done = đã làm rồi; ~ know = đã biết rồi
+also: not only but ~ = không chỉ mà còn; can ~ = cũng có thể
+tonight: ~ at eight = tám giờ tối nay; see you ~ = hẹn gặp tối nay
+later: see you ~ = hẹn gặp lại; two days ~ = hai ngày sau; sooner or ~ = sớm muộn gì
+beautiful: ~ girl = cô gái đẹp; ~ view = cảnh đẹp; ~ day = ngày đẹp trời
+week: last ~ = tuần trước; next ~ = tuần sau; once a ~ = mỗi tuần một lần; during the ~ = trong tuần; every ~ = hằng tuần
+almost: ~ always = gần như luôn luôn; ~ never = hầu như không bao giờ; ~ finished = gần xong; ~ every day = gần như mỗi ngày
+welcome: you're ~ = không có gì (đáp lời cảm ơn); ~ to = chào mừng đến với; warm ~ = sự chào đón nồng nhiệt
+bye: say ~ = chào tạm biệt; ~ for now = tạm biệt nhé
+glad: ~ to hear = vui khi nghe; ~ to meet you = rất vui được gặp; ~ that = mừng là
+evening: in the ~ = vào buổi tối; good ~ = chào buổi tối; this ~ = tối nay; ~ meal = bữa tối
+lucky: ~ number = số may mắn; get ~ = gặp may; ~ enough to = đủ may mắn để
+wonderful: ~ time = khoảng thời gian tuyệt vời; that's ~ = tuyệt quá
+yesterday: ~ morning = sáng hôm qua; the day before ~ = hôm kia
+imagine: can you ~ = bạn có tưởng tượng được không; hard to ~ = khó hình dung; ~ that = tưởng tượng rằng
+month: last ~ = tháng trước; next ~ = tháng sau; once a ~ = mỗi tháng một lần; at the end of the ~ = cuối tháng
+terrible: ~ mistake = sai lầm tai hại; feel ~ = thấy rất tệ; ~ weather = thời tiết tồi tệ
+lovely: ~ day = ngày đẹp trời; look ~ = trông thật xinh; have a ~ time = vui vẻ
+quickly: as ~ as possible = càng nhanh càng tốt; run ~ = chạy nhanh; ~ become = nhanh chóng trở nên
+afternoon: in the ~ = vào buổi chiều; good ~ = chào buổi chiều; tomorrow ~ = chiều mai
+often: how ~ = bao lâu một lần; quite ~ = khá thường xuyên; more ~ than not = thường là
+cute: ~ baby = em bé dễ thương; look ~ = trông dễ thương
+usually: ~ get up = thường dậy
+fat: get ~ = béo lên; low ~ = ít béo; body ~ = mỡ cơ thể
+everywhere: look ~ = tìm khắp nơi; ~ I go = đi đâu cũng
+type: ~ of = loại; what ~ of = loại nào; ~ a letter = đánh máy lá thư; blood ~ = nhóm máu
+begin: ~ to = bắt đầu làm; ~ with = bắt đầu bằng; to ~ with = trước hết
+closed: ~ door = cửa đóng; ~ on Sundays = đóng cửa Chủ nhật
+excellent: ~ idea = ý tưởng tuyệt vời; ~ student = học sinh xuất sắc; ~ service = dịch vụ tuyệt vời
+pardon: I beg your ~ = xin lỗi (tôi chưa nghe rõ); ~ me = xin lỗi
+super: ~ easy = siêu dễ
+color: what ~ = màu gì; bright ~ = màu sáng; favorite ~ = màu yêu thích
+Sunday: on ~ = vào Chủ nhật; ~ morning = sáng Chủ nhật; every ~ = mỗi Chủ nhật
+ugly: ~ building = tòa nhà xấu; ~ duckling = vịt con xấu xí
+Friday: on ~ = vào thứ Sáu; ~ night = tối thứ Sáu; Black ~ = ngày thứ Sáu giảm giá
+Saturday: on ~ = vào thứ Bảy; ~ afternoon = chiều thứ Bảy
+add: ~ to = thêm vào; ~ salt = thêm muối; ~ a comment = thêm bình luận
+exciting: ~ news = tin thú vị; ~ game = trận đấu hấp dẫn
+period: a ~ of time = một khoảng thời gian; short ~ = thời gian ngắn; trial ~ = thời gian dùng thử
+carefully: listen ~ = nghe kỹ; read ~ = đọc kỹ; think ~ = suy nghĩ kỹ; drive ~ = lái xe cẩn thận
+tall: ~ building = tòa nhà cao; how ~ = cao bao nhiêu; ~ and thin = cao gầy
+yellow: bright ~ = vàng tươi; turn ~ = ngả vàng
+Monday: on ~ = vào thứ Hai; next ~ = thứ Hai tới; ~ morning = sáng thứ Hai
+March: in ~ = vào tháng Ba
+April: in ~ = vào tháng Tư; ~ Fool's Day = ngày Cá tháng Tư
+section: sports ~ = mục thể thao; this ~ of = phần này của
+merry: Merry Christmas = Giáng sinh vui vẻ
+pink: ~ dress = váy hồng; pale ~ = hồng nhạt
+Thursday: on ~ = vào thứ Năm; ~ evening = tối thứ Năm
+June: in ~ = vào tháng Sáu
+Tuesday: on ~ = vào thứ Ba; ~ morning = sáng thứ Ba
+flag: national ~ = quốc kỳ; raise the ~ = kéo cờ
+describe: ~ something to somebody = tả cái gì cho ai; ~ in detail = mô tả chi tiết; hard to ~ = khó tả
+contest: beauty ~ = cuộc thi sắc đẹp; enter a ~ = dự thi; win a ~ = thắng cuộc thi
+everyday: ~ life = cuộc sống hằng ngày; ~ English = tiếng Anh thông dụng; ~ clothes = quần áo thường ngày
+thick: ~ book = quyển sách dày; ~ fog = sương mù dày; ~ hair = tóc dày
+gray: ~ hair = tóc bạc; ~ sky = bầu trời xám
+Wednesday: on ~ = vào thứ Tư; ~ afternoon = chiều thứ Tư
+August: in ~ = vào tháng Tám
+July: in ~ = vào tháng Bảy
+tube: a ~ of toothpaste = một tuýp kem đánh răng; test ~ = ống nghiệm; by ~ = bằng tàu điện ngầm (Luân Đôn)
+September: in ~ = vào tháng Chín
+October: in ~ = vào tháng Mười
+November: in ~ = vào tháng Mười một
+December: in ~ = vào tháng Mười hai
+January: in ~ = vào tháng Giêng
+February: in ~ = vào tháng Hai
+ideal: ~ place = nơi lý tưởng; ~ for = lý tưởng cho; ~ solution = giải pháp lý tưởng
+purple: dark ~ = tím đậm
+greet: ~ somebody with = chào ai bằng; ~ the guests = chào khách
+topic: ~ of conversation = đề tài trò chuyện; main ~ = chủ đề chính; change the ~ = đổi chủ đề; hot ~ = chủ đề nóng
+survey: do a ~ = làm khảo sát; carry out a ~ = tiến hành khảo sát; online ~ = khảo sát trực tuyến
+ribbon: tie a ~ = thắt ruy băng
+underline: ~ the words = gạch chân các từ
+all right: that's ~ = không sao; feel ~ = thấy ổn; is it ~ if = liệu có được không nếu
+o'clock: at nine ~ = lúc chín giờ
+actually: ~ happen = thực sự xảy ra; what ~ happened = chuyện thực sự đã xảy ra
+since: ~ then = từ đó đến nay; ~ last year = từ năm ngoái; ever ~ = kể từ đó
+until: ~ now = cho đến nay; not ~ = mãi đến khi; wait ~ = đợi đến khi
+probably: ~ not = chắc là không; will ~ = có lẽ sẽ
+exactly: not ~ = không hẳn; ~ the same = giống hệt; ~ what = chính xác những gì; know ~ = biết chính xác
+anyway: thanks ~ = dù sao cũng cảm ơn; do it ~ = cứ làm
+anymore: not ~ = không còn nữa
+gun: fire a ~ = nổ súng; machine ~ = súng máy; water ~ = súng nước
+perhaps: ~ not = có lẽ không; or ~ = hoặc có lẽ
+shoot: ~ at = bắn vào; ~ a film = quay phim; ~ dead = bắn chết
+finally: ~ arrive = cuối cùng cũng đến; and ~ = và cuối cùng
+rather: would ~ = thà, thích hơn; ~ than = hơn là; ~ cold = khá lạnh
+somewhere: ~ else = nơi nào khác; ~ near here = đâu đó gần đây
+fault: it's my ~ = lỗi của tôi; find ~ with = bắt lỗi; at ~ = có lỗi
+during: ~ the day = trong ngày; ~ the lesson = trong giờ học; ~ the summer = trong mùa hè
+certainly: ~ not = dĩ nhiên là không; almost ~ = gần như chắc chắn
+expect: ~ to = mong đợi sẽ; ~ somebody to = trông đợi ai làm; as expected = đúng như dự kiến; be expecting a baby = đang mang thai
+seriously: take something ~ = coi trọng việc gì; ~ ill = ốm nặng; ~ injured = bị thương nặng
+forever: last ~ = kéo dài mãi mãi; take ~ = lâu ơi là lâu
+frank: to be ~ = nói thẳng ra; ~ discussion = thảo luận thẳng thắn
+except: ~ for = ngoại trừ; every day ~ Sunday = mọi ngày trừ Chủ nhật
+handle: ~ a problem = xử lý vấn đề; door ~ = tay nắm cửa; ~ with care = xin nhẹ tay
+dangerous: ~ driver = người lái xe nguy hiểm; it's ~ to = thật nguy hiểm khi; highly ~ = rất nguy hiểm
+simple: ~ question = câu hỏi đơn giản; keep it ~ = giữ cho đơn giản; ~ past = thì quá khứ đơn
+normal: ~ life = cuộc sống bình thường; back to ~ = trở lại bình thường; it's ~ to = là chuyện bình thường
+honor: in ~ of = để vinh danh; it's an ~ to = thật vinh dự khi
+relax: sit back and ~ = ngồi thư giãn; help you ~ = giúp bạn thư giãn; ~ your muscles = thả lỏng cơ
+realize: ~ that = nhận ra rằng; suddenly ~ = chợt nhận ra; ~ a dream = thực hiện ước mơ
+especially: ~ for you = dành riêng cho bạn; ~ when = nhất là khi
+sake: for the ~ of = vì lợi ích của; for God's ~ = lạy Chúa (tỏ ý bực)
+continue: ~ to do = tiếp tục làm; ~ with = tiếp tục với; to be continued = còn tiếp
+appreciate: I ~ your help = tôi rất cảm kích sự giúp đỡ của bạn; I would ~ it if = tôi sẽ rất biết ơn nếu
+magic: ~ trick = trò ảo thuật; black ~ = ma thuật đen; like ~ = như có phép
+worst: the ~ thing = điều tệ nhất; at ~ = tệ nhất thì; ~ case = trường hợp xấu nhất
+bother: don't ~ = khỏi bận tâm; sorry to ~ you = xin lỗi đã làm phiền; can't be bothered to = chẳng buồn làm
+steal: ~ from = ăn cắp của; ~ money = ăn cắp tiền
+twice: ~ a day = hai lần một ngày; think ~ = nghĩ kỹ lại; ~ as big = to gấp đôi
+gas: ~ station = trạm xăng (Mỹ); natural ~ = khí thiên nhiên; tear ~ = hơi cay; greenhouse ~ = khí nhà kính
+mention: don't ~ it = không có gì đâu; not to ~ = chưa kể đến; as mentioned above = như đã nói ở trên
+burn: ~ down = cháy rụi; ~ calories = đốt calo; ~ your hand = bỏng tay
+simply: ~ because = đơn giản là vì; put ~ = nói đơn giản
+awful: smell ~ = mùi kinh khủng; an ~ lot of = rất nhiều; ~ weather = thời tiết tồi tệ
+grace: with ~ = duyên dáng, nhã nhặn; say ~ = đọc kinh trước bữa ăn
+beg: ~ for money = xin tiền; ~ somebody to = van xin ai
+necessary: if ~ = nếu cần; it is ~ to = cần phải; absolutely ~ = tuyệt đối cần thiết
+although: ~ it was raining = mặc dù trời mưa
+clearly: speak ~ = nói rõ ràng; see ~ = nhìn rõ; think ~ = suy nghĩ sáng suốt
+apologize: ~ for = xin lỗi về; ~ to somebody = xin lỗi ai
+possibly: can't ~ = không thể nào; could you ~ = bạn có thể vui lòng
+powerful: ~ engine = động cơ mạnh; ~ country = cường quốc; rich and ~ = giàu có và quyền thế
+plus: ~ sign = dấu cộng; two ~ two = hai cộng hai
+challenge: face a ~ = đối mặt thử thách; big ~ = thử thách lớn; accept a ~ = nhận lời thách; rise to the ~ = vượt lên thử thách
+strength: physical ~ = sức mạnh thể chất; strengths and weaknesses = điểm mạnh và điểm yếu; inner ~ = nội lực
+nearly: ~ finished = gần xong; not ~ = còn lâu mới; ~ everyone = gần như mọi người
+fantastic: ~ job = làm tuyệt lắm; look ~ = trông tuyệt vời
+truly: yours ~ = trân trọng (cuối thư); ~ sorry = thành thật xin lỗi
+target: ~ audience = đối tượng hướng tới; reach a ~ = đạt chỉ tiêu; ~ language = ngôn ngữ đích
+belong: ~ to = thuộc về; ~ together = thuộc về nhau
+perfectly: ~ clear = hoàn toàn rõ ràng; fit ~ = vừa khít; ~ normal = hoàn toàn bình thường
+remain: ~ silent = giữ im lặng; ~ the same = vẫn như cũ; ~ calm = giữ bình tĩnh
+original: ~ version = bản gốc; ~ idea = ý tưởng độc đáo; ~ price = giá gốc
+unfortunately: ~ for him = không may cho anh ấy
+exist: still ~ = vẫn tồn tại; no longer ~ = không còn tồn tại
+suggest: ~ doing something = gợi ý làm gì; ~ that = đề nghị rằng; ~ an idea = đưa ra ý kiến
+unit: ~ price = đơn giá; unit of time = đơn vị thời gian; ~ test = kiểm thử đơn vị, bài kiểm tra một bài
+recently: until ~ = cho đến gần đây; only ~ = mới gần đây; more ~ = gần đây hơn
+slowly: speak ~ = nói chậm; walk ~ = đi chậm; ~ but surely = chậm mà chắc
+easily: ~ understand = dễ dàng hiểu; get tired ~ = dễ mệt; ~ the best = rõ ràng là nhất
+loose: ~ clothes = quần áo rộng; ~ tooth = răng lung lay; ~ change = tiền lẻ; on the ~ = đang sổng, đang lẩn trốn
+remind: ~ somebody to = nhắc ai làm; ~ somebody of = làm ai nhớ tới; that reminds me = à, nhắc mới nhớ
+fancy: ~ restaurant = nhà hàng sang trọng; ~ a drink = muốn uống gì đó không; ~ dress party = tiệc hóa trang
+likely: ~ to = có khả năng sẽ; most ~ = nhiều khả năng nhất; more than ~ = rất có thể
+professional: ~ player = cầu thủ chuyên nghiệp; ~ help = sự trợ giúp chuyên môn; ~ skills = kỹ năng chuyên môn
+silver: ~ medal = huy chương bạc; ~ ring = nhẫn bạc; ~ wedding = đám cưới bạc
+royal: ~ family = hoàng gia; ~ palace = cung điện hoàng gia
+romantic: ~ comedy = phim hài lãng mạn; ~ dinner = bữa tối lãng mạn; ~ relationship = quan hệ tình cảm
+avoid: ~ doing something = tránh làm gì; ~ eye contact = tránh nhìn vào mắt; ~ a mistake = tránh lỗi
+familiar: ~ with = quen thuộc với; sound ~ = nghe quen; ~ face = gương mặt quen
+proper: ~ job = công việc đàng hoàng; ~ use = cách dùng đúng; ~ name = tên riêng
+confused: get ~ = bị rối; ~ about = bối rối về; look ~ = trông bối rối
+appear: ~ to be = có vẻ là; suddenly ~ = đột nhiên xuất hiện; ~ on television = xuất hiện trên tivi
+trap: set a ~ = đặt bẫy; fall into a ~ = rơi vào bẫy; be trapped in = bị kẹt trong
+mystery: solve a ~ = giải bí ẩn; remain a ~ = vẫn là bí ẩn; ~ novel = truyện trinh thám
+midnight: at ~ = lúc nửa đêm; after ~ = sau nửa đêm
+license: driver's ~ = bằng lái xe; apply for a ~ = xin giấy phép; under ~ = theo giấy phép
+cooking: do the ~ = nấu ăn; ~ class = lớp nấu ăn; home ~ = cơm nhà
+rob: ~ a bank = cướp ngân hàng; ~ somebody of = cướp của ai cái gì
+metal: precious ~ = kim loại quý; scrap ~ = sắt vụn; heavy ~ = nhạc rock nặng, kim loại nặng
+disappear: ~ from = biến mất khỏi; ~ without trace = biến mất không dấu vết
+deeply: breathe ~ = thở sâu; ~ sorry = vô cùng xin lỗi; ~ in love = yêu say đắm
+scream: ~ for help = la hét cầu cứu; ~ in pain = hét lên vì đau
+mostly: ~ because = chủ yếu vì; ~ women = chủ yếu là phụ nữ
+junior: ~ high school = trường cấp hai; ~ developer = lập trình viên mới vào nghề
+unusual: ~ name = cái tên lạ; it's ~ for = hiếm khi; nothing ~ = không có gì lạ
+senior: ~ high school = trường cấp ba; ~ citizen = người cao tuổi; ~ manager = quản lý cấp cao
+freeze: ~ to death = chết cóng; ~ food = đông lạnh thực phẩm; ~ up = đứng hình
+shadow: cast a ~ = đổ bóng; in the ~ of = dưới cái bóng của
+similar: ~ to = giống với; very ~ = rất giống; ~ in size = giống nhau về cỡ
+fully: ~ understand = hiểu rõ; ~ charged = sạc đầy; ~ booked = kín chỗ
+hug: give somebody a ~ = ôm ai; big ~ = cái ôm thật chặt
+ability: ~ to = khả năng làm; to the best of my ~ = hết khả năng của tôi; natural ~ = khả năng bẩm sinh
+embarrassing: ~ moment = khoảnh khắc xấu hổ; ~ question = câu hỏi khó xử
+heavily: rain ~ = mưa to; ~ armed = trang bị vũ khí mạnh; depend ~ on = phụ thuộc nhiều vào
+crown: wear a ~ = đội vương miện; ~ prince = thái tử
+committee: organizing ~ = ban tổ chức; ~ member = ủy viên
+quietly: speak ~ = nói khẽ; sit ~ = ngồi im
+bury: ~ treasure = chôn kho báu; ~ the dead = chôn cất người chết; ~ your face in = vùi mặt vào
+tone: ~ of voice = giọng điệu; skin ~ = tông da; friendly ~ = giọng thân thiện
+unknown: ~ number = số lạ; ~ to = không được ai biết; ~ cause = nguyên nhân chưa rõ
+shine: ~ brightly = tỏa sáng rực rỡ; the sun shines = mặt trời chiếu sáng; ~ your shoes = đánh giày
+shout: ~ at = quát ai; ~ for help = kêu cứu
+specific: ~ example = ví dụ cụ thể; to be more ~ = nói cụ thể hơn; ~ to = chỉ có ở
+mysterious: ~ stranger = người lạ bí ẩn; ~ disappearance = vụ mất tích bí ẩn
+imagination: use your ~ = dùng trí tưởng tượng; lively ~ = trí tưởng tượng phong phú
+script: film ~ = kịch bản phim; run a ~ = chạy đoạn mã
+attractive: ~ offer = lời đề nghị hấp dẫn; ~ woman = người phụ nữ quyến rũ; find somebody ~ = thấy ai cuốn hút
+gentle: ~ breeze = gió nhẹ; ~ with = nhẹ nhàng với; ~ exercise = tập nhẹ nhàng
+response: in ~ to = để đáp lại; quick ~ = phản hồi nhanh; get a ~ = nhận được phản hồi
+replace: ~ with = thay bằng; ~ a battery = thay pin
+unhappy: ~ with = không hài lòng với; ~ marriage = hôn nhân không hạnh phúc
+developed: ~ country = nước phát triển; highly ~ = phát triển cao
+downtown: go ~ = vào trung tâm; ~ area = khu trung tâm
+annoying: ~ habit = thói quen khó chịu; find something ~ = thấy khó chịu
+complain: ~ about = than phiền về; ~ to somebody = phàn nàn với ai
+smooth: ~ skin = da mịn; ~ surface = bề mặt nhẵn; go ~ = diễn ra êm xuôi
+noon: at ~ = lúc giữa trưa; before ~ = trước trưa
+kit: first aid ~ = bộ sơ cứu; tool ~ = bộ dụng cụ
+softly: speak ~ = nói nhẹ nhàng
+succeed: ~ in = thành công trong việc; ~ in doing something = làm được việc gì
+shell: egg ~ = vỏ trứng; sea ~ = vỏ sò
+fascinating: ~ story = câu chuyện cuốn hút; find something ~ = thấy rất cuốn hút
+romance: holiday ~ = mối tình ngày nghỉ; ~ novel = tiểu thuyết tình cảm
+sandy: ~ beach = bãi biển đầy cát
+peaceful: ~ place = nơi yên bình; ~ protest = biểu tình ôn hòa
+bend: ~ your knees = gập gối; ~ down = cúi xuống; ~ the rules = lách luật
+disturb: sorry to ~ you = xin lỗi làm phiền bạn; do not ~ = xin đừng làm phiền
+enormous: ~ amount of = lượng khổng lồ; ~ success = thành công vang dội
+happily: ~ married = hôn nhân hạnh phúc; live ~ ever after = sống hạnh phúc mãi mãi
+blonde: ~ hair = tóc vàng
+appropriate: ~ for = phù hợp với; ~ time = lúc thích hợp; ~ clothes = quần áo phù hợp
+symbol: ~ of = biểu tượng của; status ~ = biểu tượng địa vị
+expression: facial ~ = nét mặt; common ~ = cách nói thông dụng; freedom of ~ = tự do ngôn luận
+musical: ~ instrument = nhạc cụ; ~ talent = năng khiếu âm nhạc
+slide: ~ down = trượt xuống; ~ show = trình chiếu; water ~ = cầu trượt nước
+structure: sentence ~ = cấu trúc câu; social ~ = cấu trúc xã hội; data ~ = cấu trúc dữ liệu
+admire: ~ somebody for = ngưỡng mộ ai vì; ~ the view = ngắm cảnh
+function: main ~ = chức năng chính; call a ~ = gọi hàm; ~ key = phím chức năng
+retired: ~ teacher = giáo viên về hưu; be ~ = đã nghỉ hưu
+unfair: ~ to = không công bằng với; ~ treatment = đối xử bất công; it's ~ that = thật bất công là
+organized: well ~ = được tổ chức tốt; get ~ = sắp xếp cho ngăn nắp; ~ crime = tội phạm có tổ chức
+impress: ~ somebody with = gây ấn tượng với ai bằng; be impressed by = ấn tượng bởi
+advise: ~ somebody to = khuyên ai nên; ~ against = khuyên không nên; ~ somebody on = tư vấn cho ai về
+include: the price includes = giá đã gồm; ~ in = đưa vào
+elsewhere: look ~ = tìm chỗ khác; go ~ = đi nơi khác
+commitment: make a ~ = cam kết; ~ to = sự cam kết với; family ~ = ràng buộc gia đình
+communicate: ~ with = giao tiếp với; ~ in English = giao tiếp bằng tiếng Anh; ~ effectively = giao tiếp hiệu quả
+compare: ~ with = so sánh với; ~ to = so với; ~ prices = so sánh giá; compared to = so với
+surprising: ~ result = kết quả bất ngờ; it's not ~ that = không lạ gì khi
+teenage: ~ girl = thiếu nữ; ~ years = tuổi thiếu niên
+rumor: spread a ~ = tung tin đồn; ~ has it that = nghe đồn rằng
+gallery: art ~ = phòng tranh; photo ~ = thư viện ảnh
+kindly: ~ help = tử tế giúp; ~ note that = xin lưu ý rằng
+forbid: ~ somebody to = cấm ai làm; strictly forbidden = nghiêm cấm
+pacific: Pacific Ocean = Thái Bình Dương; Asia Pacific = châu Á Thái Bình Dương
+inspiration: source of ~ = nguồn cảm hứng; ~ for = cảm hứng cho
+balloon: blow up a ~ = thổi bóng bay; hot-air ~ = khinh khí cầu
+loudly: laugh ~ = cười to; speak ~ = nói to
+daylight: in broad ~ = giữa ban ngày; ~ saving time = giờ mùa hè
+convenient: ~ for = thuận tiện cho; ~ time = lúc thuận tiện; ~ location = vị trí thuận tiện
+spill: ~ coffee = làm đổ cà phê; oil ~ = tràn dầu; ~ the beans = lỡ tiết lộ bí mật
+sleepy: feel ~ = thấy buồn ngủ; ~ town = thị trấn yên ả
+column: newspaper ~ = chuyên mục báo; left-hand ~ = cột bên trái
+establish: ~ a company = thành lập công ty; ~ a relationship = thiết lập quan hệ
+wooden: ~ table = bàn gỗ; ~ house = nhà gỗ
+greedy: ~ for = tham lam muốn; ~ for money = tham tiền
+harvest: ~ time = mùa gặt; good ~ = vụ mùa bội thu; rice ~ = vụ gặt lúa
+correctly: answer ~ = trả lời đúng; if I remember ~ = nếu tôi nhớ không nhầm; pronounce ~ = phát âm đúng
+logical: ~ thinking = tư duy logic; ~ conclusion = kết luận hợp lý
+independence: Independence Day = ngày Quốc khánh; gain ~ = giành độc lập; ~ from = độc lập khỏi
+indicate: ~ that = cho thấy rằng; clearly ~ = chỉ rõ
+reunion: family ~ = đoàn tụ gia đình; class ~ = họp lớp
+crowded: ~ with = đông nghịt; ~ bus = xe buýt đông; ~ street = phố đông
+sadly: ~ missed = được thương nhớ; smile ~ = cười buồn
+importantly: more ~ = quan trọng hơn
+suitable: ~ for = phù hợp cho; ~ time = thời điểm phù hợp
+strongly: ~ agree = hoàn toàn đồng ý; ~ recommend = rất khuyên dùng; ~ believe = tin tưởng mạnh mẽ
+unpleasant: ~ smell = mùi khó chịu; ~ experience = trải nghiệm khó chịu
+bloom: in full ~ = nở rộ; in ~ = đang nở hoa
+landscape: beautiful ~ = phong cảnh đẹp; ~ painting = tranh phong cảnh
+mainly: ~ because = chủ yếu vì
+weigh: ~ yourself = tự cân; how much does it ~ = nó nặng bao nhiêu; ~ up the options = cân nhắc các lựa chọn
+slim: stay ~ = giữ dáng; ~ chance = cơ hội mong manh
+encourage: ~ somebody to = khuyến khích ai làm; strongly ~ = hết sức khuyến khích
+harmony: in ~ with = hài hòa với; live in ~ = sống hòa thuận
+feature: main ~ = đặc điểm chính; new ~ = tính năng mới; key ~ = tính năng chính; facial features = nét mặt
+unnecessary: ~ expense = khoản chi không cần thiết; ~ noise = tiếng ồn không cần thiết
+underwater: ~ camera = máy ảnh dưới nước; swim ~ = bơi dưới nước
+divide: ~ into = chia thành; ~ by = chia cho; ~ between = chia giữa
+globe: around the ~ = khắp địa cầu; all over the ~ = khắp thế giới
+additional: ~ information = thông tin thêm; ~ cost = chi phí thêm
+frightening: ~ experience = trải nghiệm đáng sợ
+adjust: ~ to = thích nghi với; ~ the volume = chỉnh âm lượng; ~ the settings = chỉnh cài đặt
+artificial: ~ intelligence = trí tuệ nhân tạo; ~ flowers = hoa giả; ~ light = ánh sáng nhân tạo
+meter: square ~ = mét vuông; parking ~ = đồng hồ tính tiền đỗ xe
+satisfy: ~ a need = đáp ứng nhu cầu; ~ your hunger = làm dịu cơn đói
+frighten: ~ away = dọa cho chạy mất; ~ somebody to death = làm ai sợ chết khiếp
+noisy: ~ neighbours = hàng xóm ồn ào; ~ street = phố ồn ào
+sunlight: direct ~ = ánh nắng trực tiếp; bright ~ = nắng chói
+predict: ~ the future = tiên đoán tương lai; hard to ~ = khó đoán; ~ that = dự đoán rằng
+lively: ~ discussion = thảo luận sôi nổi; ~ town = thị trấn nhộn nhịp
+acceptable: ~ to = chấp nhận được với; socially ~ = được xã hội chấp nhận
+pronounce: ~ a word = phát âm một từ; hard to ~ = khó phát âm
+aged: middle ~ = trung niên; ~ care = chăm sóc người già
+greatly: ~ improve = cải thiện nhiều; ~ appreciate = rất cảm kích
+audio: ~ book = sách nói; ~ file = tệp âm thanh; ~ recording = bản ghi âm
+regularly: exercise ~ = tập thể dục đều đặn; meet ~ = gặp nhau thường xuyên
+weep: ~ with joy = khóc vì vui; ~ for = khóc thương
+gradually: ~ improve = dần tốt lên; ~ become = dần trở nên
+successfully: ~ complete = hoàn thành thành công
+splash: ~ water on = tạt nước lên; make a ~ = gây chú ý lớn
+Olympic: ~ Games = Thế vận hội; ~ champion = nhà vô địch Olympic
+weekly: ~ meeting = họp hằng tuần; ~ magazine = tuần báo; twice ~ = hai lần mỗi tuần
+roughly: ~ speaking = nói đại khái; ~ the same = gần như nhau; ~ half = khoảng một nửa
+automatically: open ~ = tự động mở; save ~ = tự động lưu
+sew: ~ a button on = đơm cúc; sewing machine = máy khâu
+worldwide: famous ~ = nổi tiếng khắp thế giới; ~ web = mạng toàn cầu
+confuse: ~ somebody with = nhầm ai với; ~ A with B = nhầm A với B
+disappointing: ~ result = kết quả đáng thất vọng
+partly: ~ because = một phần vì; ~ cloudy = có mây rải rác
+convenience: ~ store = cửa hàng tiện lợi; at your ~ = khi nào bạn tiện
+boiled: ~ egg = trứng luộc; ~ water = nước đun sôi; ~ rice = cơm trắng
+well-known: ~ for = nổi tiếng vì; ~ author = tác giả nổi tiếng; ~ fact = điều ai cũng biết
+smoothly: run ~ = vận hành trơn tru; go ~ = diễn ra suôn sẻ
+scenery: beautiful ~ = phong cảnh đẹp; mountain ~ = cảnh núi non
+clone: ~ a repository = sao chép kho mã
+invade: ~ a country = xâm lược một nước; ~ your privacy = xâm phạm đời tư
+oppose: ~ a plan = phản đối kế hoạch; be opposed to = phản đối; as opposed to = trái với
+educational: ~ system = hệ thống giáo dục; ~ game = trò chơi giáo dục
+napkin: paper ~ = khăn giấy ăn
+uncertain: ~ about = không chắc về; ~ future = tương lai bất định
+uneasy: feel ~ = thấy bất an; ~ about = lo ngại về
+contrast: in ~ to = trái ngược với; by ~ = ngược lại; sharp ~ = tương phản rõ rệt
+silently: pray ~ = cầu nguyện thầm
+hiking: go ~ = đi bộ đường dài; ~ boots = giày leo núi
+creativity: develop ~ = phát triển sáng tạo; encourage ~ = khuyến khích sáng tạo
+dishonest: ~ person = người không trung thực; it is ~ to = làm vậy là không trung thực
+criticize: ~ somebody for = chỉ trích ai vì; be heavily criticized = bị chỉ trích nặng nề
+progressive: ~ ideas = tư tưởng tiến bộ; past ~ = thì quá khứ tiếp diễn
+gram: a hundred grams of = một trăm gam
+rating: five-star ~ = đánh giá năm sao; high ~ = điểm đánh giá cao
+playful: ~ puppy = chú chó con ham chơi
+energetic: feel ~ = thấy tràn đầy năng lượng; young and ~ = trẻ trung năng động
+harmful: ~ to = có hại cho; ~ effects = tác hại
+unforgettable: ~ experience = trải nghiệm khó quên; ~ trip = chuyến đi khó quên
+prediction: make a ~ = đưa ra dự đoán; ~ about = dự đoán về
+unhealthy: ~ food = đồ ăn không tốt cho sức khỏe; ~ lifestyle = lối sống không lành mạnh
+unimportant: ~ detail = chi tiết không quan trọng
+colourful: ~ clothes = quần áo sặc sỡ
+indoor: ~ swimming pool = bể bơi trong nhà; ~ games = trò chơi trong nhà
+angrily: shout ~ = giận dữ quát
+liter: a ~ of milk = một lít sữa
+lyric: song lyrics = lời bài hát; write lyrics = viết lời
+injure: ~ yourself = tự làm mình bị thương; badly injured = bị thương nặng
+kilometer: kilometers per hour = ki-lô-mét một giờ; ten kilometers away = cách mười cây số
+brainstorm: ~ ideas = cùng nghĩ ý tưởng
+consist: ~ of = gồm có
+terrify: be terrified of = rất sợ
+inexpensive: ~ hotel = khách sạn giá phải chăng
+comparative: ~ adjective = tính từ so sánh hơn; ~ study = nghiên cứu so sánh
+weekday: on weekdays = vào ngày thường
+half-price: ~ ticket = vé nửa giá; get in ~ = vào cửa nửa giá
+washing-up: do the ~ = rửa bát; ~ liquid = nước rửa bát
+classical music: listen to ~ = nghe nhạc cổ điển
+high school: ~ student = học sinh cấp ba; finish ~ = học xong cấp ba
+main course: for the ~ = cho món chính
+police station: at the ~ = ở đồn cảnh sát
+post office: go to the ~ = ra bưu điện
+superlative: ~ adjective = tính từ so sánh nhất
+tablespoon: a ~ of sugar = một thìa canh đường
+doctor: see a ~ = đi khám bác sĩ; go to the ~ = đi khám; family ~ = bác sĩ gia đình; call a ~ = gọi bác sĩ
+hospital: go to ~ = nhập viện; in ~ = đang nằm viện; leave ~ = xuất viện; ~ bed = giường bệnh
+smoke: ~ a cigarette = hút thuốc; cigarette ~ = khói thuốc lá; ~ alarm = báo khói; give up smoking = bỏ thuốc
+nurse: head ~ = y tá trưởng; school ~ = y tá trường
+fever: have a ~ = bị sốt; high ~ = sốt cao; dengue ~ = sốt xuất huyết; hay ~ = dị ứng phấn hoa
+patient: treat a ~ = điều trị bệnh nhân; ~ with = kiên nhẫn với; be ~ = kiên nhẫn nào
+survive: ~ an accident = sống sót sau tai nạn; ~ on = sống nhờ
+stomach: on an empty ~ = khi bụng đói; ~ pain = đau bụng
+sweat: ~ a lot = đổ nhiều mồ hôi; cold ~ = mồ hôi lạnh
+belly: ~ button = rốn; beer ~ = bụng bia
+chin: double ~ = nọng cằm; ~ up = vui lên nào
+pill: take a ~ = uống thuốc; sleeping ~ = thuốc ngủ
+dentist: go to the ~ = đi nha sĩ; ~ appointment = lịch hẹn nha sĩ
+dizzy: feel ~ = thấy chóng mặt
+cheek: kiss somebody on the ~ = hôn má ai; rosy cheeks = má hồng
+ankle: twist your ~ = trẹo mắt cá chân; broken ~ = gãy mắt cá chân
+overweight: slightly ~ = hơi thừa cân; become ~ = bị thừa cân
+toothache: have a ~ = bị đau răng
+stomachache: have a ~ = bị đau bụng
+building: office ~ = tòa nhà văn phòng; old ~ = tòa nhà cũ; ~ site = công trường
+gift: birthday ~ = quà sinh nhật; ~ shop = cửa hàng quà tặng; ~ for = năng khiếu về; wrap a ~ = gói quà
+kitchen: in the ~ = trong bếp; ~ table = bàn bếp; ~ knife = dao nhà bếp
+bathroom: go to the ~ = đi vệ sinh; ~ door = cửa phòng tắm
+knife: sharp ~ = dao sắc; ~ and fork = dao nĩa; pocket ~ = dao bỏ túi
+desk: sit at your ~ = ngồi ở bàn làm việc; front ~ = quầy lễ tân; ~ lamp = đèn bàn
+fan: football ~ = người hâm mộ bóng đá; electric ~ = quạt điện; big ~ of = rất hâm mộ
+flat: ~ tyre = lốp xẹp; rent a ~ = thuê căn hộ; ~ surface = bề mặt phẳng; block of flats = chung cư
+bedroom: ~ door = cửa phòng ngủ; spare ~ = phòng ngủ cho khách
+telephone: ~ number = số điện thoại; answer the ~ = nghe điện thoại; on the ~ = đang gọi điện
+mail: junk ~ = thư rác; send by ~ = gửi qua bưu điện; check your ~ = kiểm tra thư
+tower: clock ~ = tháp đồng hồ; Eiffel Tower = tháp Eiffel; ~ block = tòa nhà cao tầng
+yard: back ~ = sân sau; front ~ = sân trước
+garbage: take out the ~ = đổ rác; ~ can = thùng rác; ~ truck = xe rác
+couch: sit on the ~ = ngồi trên ghế dài; ~ potato = người lười chỉ xem tivi
+bowl: a ~ of = một bát; mixing ~ = tô trộn; ~ of noodles = tô mì
+toy: soft ~ = thú nhồi bông; ~ car = ô tô đồ chơi; ~ shop = cửa hàng đồ chơi
+bucket: a ~ of water = một xô nước; ~ list = những việc muốn làm trong đời
+item: ~ of clothing = món quần áo; ~ on the list = mục trong danh sách
+towel: bath ~ = khăn tắm; paper ~ = khăn giấy; dry with a ~ = lau khô bằng khăn
+cloth: a piece of ~ = một mảnh vải; table ~ = khăn trải bàn
+umbrella: open an ~ = mở ô; take an ~ = mang ô
+sofa: sit on the ~ = ngồi trên ghế sofa; ~ bed = ghế giường
+shelf: top ~ = kệ trên cùng; on the ~ = trên kệ
+vase: a ~ of flowers = một bình hoa
+apron: wear an ~ = đeo tạp dề
+mobile phone: ~ number = số di động; use a ~ = dùng điện thoại di động
+apartment: rent an ~ = thuê căn hộ; ~ building = tòa chung cư; two-bedroom ~ = căn hộ hai phòng ngủ
+upstairs: go ~ = lên lầu; ~ bedroom = phòng ngủ trên lầu
+pack: ~ your bags = xếp hành lý; ~ of cards = bộ bài; battery ~ = bộ pin
+gate: main ~ = cổng chính; school ~ = cổng trường; boarding ~ = cửa lên máy bay
+castle: sand ~ = lâu đài cát; ancient ~ = lâu đài cổ
+ruin: in ruins = đổ nát; ~ your life = hủy hoại cuộc đời; ~ the surprise = làm hỏng bất ngờ
+plate: a ~ of = một đĩa; paper ~ = đĩa giấy; number ~ = biển số xe
+mirror: look in the ~ = soi gương; rear-view ~ = gương chiếu hậu
+dust: covered in ~ = phủ đầy bụi; ~ the furniture = phủi bụi đồ đạc
+elevator: take the ~ = đi thang máy; ~ button = nút thang máy
+rope: a piece of ~ = một đoạn dây thừng; jump ~ = nhảy dây; skipping ~ = dây nhảy
+bay: Ha Long Bay = vịnh Hạ Long; keep at ~ = giữ cho tránh xa
+diamond: ~ ring = nhẫn kim cương; ~ necklace = dây chuyền kim cương
+frame: picture ~ = khung tranh; door ~ = khung cửa; time ~ = khung thời gian
+furniture: a piece of ~ = một món đồ nội thất; office ~ = nội thất văn phòng; wooden ~ = đồ gỗ
+drill: electric ~ = khoan điện; fire ~ = diễn tập chữa cháy
+soap: a bar of ~ = một bánh xà phòng; ~ and water = xà phòng và nước
+pan: frying ~ = chảo rán; pots and pans = nồi niêu xoong chảo
+fridge: in the ~ = trong tủ lạnh; ~ door = cửa tủ lạnh
+blanket: electric ~ = chăn điện; warm ~ = chăn ấm; wrapped in a ~ = quấn trong chăn
+drawer: top ~ = ngăn kéo trên cùng; open a ~ = mở ngăn kéo; desk ~ = ngăn kéo bàn
+basket: shopping ~ = giỏ mua hàng; a ~ of fruit = một giỏ trái cây; laundry ~ = giỏ đồ giặt
+envelope: sealed ~ = phong bì dán kín; open an ~ = mở phong bì; red ~ = bao lì xì
+oven: microwave ~ = lò vi sóng; hot ~ = lò nóng; in the ~ = trong lò
+cleaner: vacuum ~ = máy hút bụi; dry cleaner's = tiệm giặt khô
+spoon: wooden ~ = thìa gỗ; soup ~ = thìa súp
+calendar: check your ~ = xem lịch; lunar ~ = âm lịch; ~ month = tháng dương lịch
+balcony: on the ~ = trên ban công
+scissors: a pair of ~ = một cái kéo; cut with ~ = cắt bằng kéo
+mug: a ~ of coffee = một cốc cà phê
+fork: ~ in the road = ngã rẽ; plastic ~ = nĩa nhựa
+stove: gas ~ = bếp ga; on the ~ = trên bếp
+tidy: keep your room ~ = giữ phòng gọn gàng; neat and ~ = ngăn nắp gọn gàng; ~ up = dọn dẹp
+container: plastic ~ = hộp nhựa; food ~ = hộp đựng thức ăn; ~ ship = tàu công-ten-nơ
+cupboard: kitchen ~ = tủ bếp; in the ~ = trong tủ
+playground: school ~ = sân chơi trường học
+heating: central ~ = hệ thống sưởi trung tâm; turn on the ~ = bật sưởi
+stair: climb the stairs = leo cầu thang; fall down the stairs = ngã cầu thang; at the top of the stairs = ở đầu cầu thang
+headphone: a pair of headphones = một cặp tai nghe; wear headphones = đeo tai nghe
+club: join a ~ = vào câu lạc bộ; book ~ = câu lạc bộ sách; night ~ = hộp đêm; golf ~ = gậy đánh gôn
+enjoy: ~ yourself = tận hưởng, chơi vui; ~ doing something = thích làm gì; ~ your meal = chúc ngon miệng
+band: rock ~ = ban nhạc rock; ~ member = thành viên ban nhạc; rubber ~ = dây thun
+dancing: go ~ = đi nhảy; ~ lesson = lớp học nhảy
+character: main ~ = nhân vật chính; Chinese ~ = chữ Hán; in ~ = đúng tính cách
+pool: swimming ~ = bể bơi; play ~ = chơi bi-a
+paint: ~ a picture = vẽ tranh; ~ the wall = sơn tường; wet ~ = sơn còn ướt
+painting: oil ~ = tranh sơn dầu; a ~ by = tranh do ai vẽ
+player: football ~ = cầu thủ bóng đá; key ~ = nhân tố chủ chốt; record ~ = máy hát đĩa
+celebrate: ~ a birthday = mừng sinh nhật; ~ Christmas = đón Giáng sinh; ~ the New Year = đón năm mới
+smoking: no ~ = cấm hút thuốc; stop ~ = bỏ thuốc; ~ area = khu vực hút thuốc
+magazine: fashion ~ = tạp chí thời trang; read a ~ = đọc tạp chí; ~ article = bài tạp chí
+actor: famous ~ = diễn viên nổi tiếng; leading ~ = nam diễn viên chính
+fishing: go ~ = đi câu cá; ~ boat = thuyền đánh cá; ~ rod = cần câu
+collect: ~ stamps = sưu tầm tem; ~ data = thu thập dữ liệu; ~ money for = quyên tiền cho; ~ somebody from = đón ai từ
+design: web ~ = thiết kế web; interior ~ = thiết kế nội thất; designed for = được thiết kế cho; by ~ = có chủ ý
+climb: ~ a mountain = leo núi; ~ a tree = trèo cây; ~ over = trèo qua
+theater: movie ~ = rạp chiếu phim; go to the ~ = đi xem kịch
+doll: play with dolls = chơi búp bê
+guitar: play the ~ = chơi ghi-ta; electric ~ = ghi-ta điện
+drama: ~ series = phim truyền hình; Korean ~ = phim Hàn; ~ club = câu lạc bộ kịch
+baseball: play ~ = chơi bóng chày; ~ bat = gậy bóng chày; ~ game = trận bóng chày
+collection: art ~ = bộ sưu tập nghệ thuật; ~ of stories = tuyển tập truyện; stamp ~ = bộ sưu tập tem
+concert: go to a ~ = đi xem hòa nhạc; ~ ticket = vé hòa nhạc; ~ hall = phòng hòa nhạc; live ~ = buổi diễn trực tiếp
+singer: pop ~ = ca sĩ nhạc pop; lead ~ = ca sĩ chính
+fairy: ~ tale = truyện cổ tích
+opera: ~ house = nhà hát opera; ~ singer = ca sĩ opera
+basketball: play ~ = chơi bóng rổ; ~ player = cầu thủ bóng rổ; ~ court = sân bóng rổ
+cinema: go to the ~ = đi xem phim; ~ ticket = vé xem phim
+poem: write a ~ = làm thơ; learn a ~ by heart = học thuộc bài thơ; love ~ = thơ tình
+zoo: go to the ~ = đi sở thú; ~ animals = thú trong sở thú
+soccer: play ~ = đá bóng; ~ team = đội bóng đá; ~ ball = quả bóng đá
+celebration: birthday ~ = tiệc mừng sinh nhật; in ~ of = để kỷ niệm; New Year ~ = lễ đón năm mới
+drum: play the drums = chơi trống; beat a ~ = đánh trống
+hobby: my favorite ~ = sở thích của tôi; take up a ~ = bắt đầu một sở thích
+poster: film ~ = áp phích phim; put up a ~ = dán áp phích
+surf: ~ the internet = lướt mạng; ~ the web = lướt web; go surfing = đi lướt sóng
+cartoon: watch cartoons = xem hoạt hình; ~ character = nhân vật hoạt hình
+reader: keen ~ = người ham đọc; card ~ = đầu đọc thẻ; graded ~ = sách đọc theo cấp độ
+volleyball: play ~ = chơi bóng chuyền; beach ~ = bóng chuyền bãi biển
+film: watch a ~ = xem phim; make a ~ = làm phim; ~ star = ngôi sao điện ảnh; action ~ = phim hành động; ~ festival = liên hoan phim
+beauty: natural ~ = vẻ đẹp tự nhiên; ~ salon = thẩm mỹ viện; ~ sleep = giấc ngủ dưỡng nhan
+angel: guardian ~ = thiên thần hộ mệnh
+cigarette: light a ~ = châm thuốc; a packet of cigarettes = một bao thuốc
+curse: under a ~ = bị nguyền rủa
+episode: first ~ = tập đầu; watch an ~ = xem một tập
+perform: ~ a song = biểu diễn bài hát; ~ well = làm tốt; ~ an operation = thực hiện ca mổ; ~ a task = thực hiện nhiệm vụ
+title: ~ of the book = tên sách; job ~ = chức danh; win the ~ = giành danh hiệu
+golf: play ~ = chơi gôn; ~ course = sân gôn; ~ ball = bóng gôn
+drawing: ~ of = bức vẽ; do a ~ = vẽ tranh
+tune: in ~ = đúng tông; out of ~ = lạc tông; catchy ~ = giai điệu bắt tai
+photograph: take a ~ = chụp ảnh; black and white ~ = ảnh đen trắng; wedding ~ = ảnh cưới
+dancer: ballet ~ = vũ công ba lê; good ~ = người nhảy giỏi
+entertainment: live ~ = biểu diễn trực tiếp; ~ industry = ngành giải trí
+medal: gold ~ = huy chương vàng; win a ~ = giành huy chương; Olympic ~ = huy chương Olympic
+rap: ~ music = nhạc rap; ~ on the door = gõ cửa
+climbing: rock ~ = leo vách đá; go ~ = đi leo núi; mountain ~ = môn leo núi
+chess: play ~ = chơi cờ vua; a game of ~ = một ván cờ; ~ player = người chơi cờ
+rhythm: heart ~ = nhịp tim; ~ of life = nhịp sống
+hockey: play ~ = chơi khúc côn cầu
+author: ~ of = tác giả của; best-selling ~ = tác giả ăn khách
+instrument: play an ~ = chơi nhạc cụ
+championship: world ~ = giải vô địch thế giới; win the ~ = giành chức vô địch
+portrait: family ~ = ảnh chân dung gia đình; paint a ~ = vẽ chân dung
+sailing: go ~ = đi thuyền buồm; ~ boat = thuyền buồm
+fiction: ~ book = sách hư cấu; pulp ~ = truyện rẻ tiền
+barbecue: have a ~ = làm tiệc nướng; ~ sauce = xốt nướng
+photography: digital ~ = nhiếp ảnh kỹ thuật số; nature ~ = nhiếp ảnh thiên nhiên
+stadium: football ~ = sân vận động bóng đá; national ~ = sân vận động quốc gia
+ski: go skiing = đi trượt tuyết; ~ resort = khu trượt tuyết
+violin: play the ~ = chơi vĩ cầm; ~ lesson = lớp học vĩ cầm
+racket: tennis ~ = vợt quần vợt; badminton ~ = vợt cầu lông
+athlete: professional ~ = vận động viên chuyên nghiệp; Olympic ~ = vận động viên Olympic
+architecture: modern ~ = kiến trúc hiện đại; software ~ = kiến trúc phần mềm
+skate: go skating = đi trượt băng, trượt patin; a pair of skates = một đôi giày trượt
+amusement: ~ park = công viên giải trí
+leisure: ~ time = thời gian rảnh; ~ activities = hoạt động giải trí; at your ~ = lúc thong thả
+selfie: take a ~ = chụp ảnh tự sướng; ~ stick = gậy tự sướng
+cycling: ~ helmet = mũ bảo hiểm xe đạp
+badminton: play ~ = chơi cầu lông; ~ court = sân cầu lông
+table tennis: play ~ = chơi bóng bàn; ~ table = bàn bóng bàn
+video game: play video games = chơi trò chơi điện tử
+web page: open a ~ = mở trang web
+rich: ~ in = giàu, có nhiều; get ~ = trở nên giàu; the ~ and the poor = người giàu và người nghèo
+sum: a large ~ of money = khoản tiền lớn; do a ~ = làm phép tính; the ~ of = tổng của
+rent: pay the ~ = trả tiền thuê nhà; for ~ = cho thuê; ~ a house = thuê nhà; ~ a car = thuê xe
+wealth: ~ of information = kho thông tin; great ~ = của cải lớn
+budget: on a tight ~ = với ngân sách eo hẹp; within ~ = trong ngân sách; low ~ = kinh phí thấp; family ~ = ngân sách gia đình
+coin: gold ~ = đồng tiền vàng; flip a ~ = tung đồng xu; two sides of the same ~ = hai mặt của một vấn đề
+fee: school fees = học phí; pay a ~ = trả phí; monthly ~ = phí hằng tháng
+cheque: pay by ~ = trả bằng séc; write a ~ = viết séc
+cool: ~ drink = đồ uống mát; keep ~ = giữ bình tĩnh; ~ weather = thời tiết mát
+cat: black ~ = mèo đen; ~ food = thức ăn cho mèo; rain cats and dogs = mưa như trút
+rose: red ~ = hoa hồng đỏ; a bunch of roses = một bó hồng
+mountain: ~ bike = xe đạp địa hình; high ~ = núi cao; ~ range = dãy núi; in the mountains = trên vùng núi
+pig: ~ farm = trại lợn; guinea ~ = chuột lang, vật thí nghiệm
+snow: heavy ~ = tuyết dày; ~ falls = tuyết rơi; white as ~ = trắng như tuyết
+hill: top of the ~ = đỉnh đồi; up the ~ = lên đồi
+farm: on a ~ = ở nông trại; ~ animals = vật nuôi; ~ worker = người làm nông
+rat: ~ race = cuộc đua cơm áo; ~ poison = thuốc chuột
+monkey: ~ business = trò mờ ám
+flower: pick flowers = hái hoa; a bunch of flowers = một bó hoa; ~ garden = vườn hoa; wild ~ = hoa dại
+snake: poisonous ~ = rắn độc; ~ bite = vết rắn cắn
+lily: water ~ = hoa súng
+grass: cut the ~ = cắt cỏ; on the ~ = trên cỏ; green ~ = cỏ xanh
+sheep: count ~ = đếm cừu cho dễ ngủ; black ~ = kẻ khác người trong nhà
+rabbit: pet ~ = thỏ cảnh
+pet: ~ shop = cửa hàng thú cưng; ~ food = thức ăn thú cưng; keep a ~ = nuôi thú cưng; ~ dog = chó cảnh
+bee: busy ~ = người bận rộn chăm chỉ; ~ sting = vết ong đốt; honey ~ = ong mật
+sunshine: bright ~ = nắng rực rỡ; in the ~ = dưới nắng
+sunny: ~ day = ngày nắng; ~ side = mặt có nắng, mặt tươi sáng
+autumn: in ~ = vào mùa thu; ~ leaves = lá mùa thu
+leaf: autumn leaves = lá mùa thu; turn over a new ~ = bắt đầu lại từ đầu; tea leaves = lá trà
+rainy: ~ day = ngày mưa; ~ season = mùa mưa
+cloudy: ~ day = ngày nhiều mây; ~ sky = trời nhiều mây
+rock: ~ music = nhạc rock; hard as a ~ = cứng như đá; ~ star = ngôi sao nhạc rock
+planet: save the ~ = cứu hành tinh; on the ~ = trên hành tinh
+destroy: ~ the environment = hủy hoại môi trường; completely ~ = phá hủy hoàn toàn; ~ a building = phá hủy tòa nhà
+nature: human ~ = bản chất con người; ~ lover = người yêu thiên nhiên; by ~ = về bản tính; Mother Nature = mẹ thiên nhiên
+lake: by the ~ = bên hồ; ~ house = nhà ven hồ
+storm: heavy ~ = bão lớn; the ~ hits = bão đổ bộ; ~ damage = thiệt hại do bão
+forest: rain ~ = rừng mưa; ~ fire = cháy rừng; pine ~ = rừng thông; protect the forests = bảo vệ rừng
+coast: on the ~ = trên bờ biển; east ~ = bờ biển phía đông; along the ~ = dọc bờ biển
+valley: river ~ = thung lũng sông; in the ~ = trong thung lũng
+elephant: baby ~ = voi con; the ~ in the room = vấn đề ai cũng thấy mà né
+shore: on the ~ = trên bờ; swim to ~ = bơi vào bờ
+branch: ~ of a tree = cành cây; ~ office = văn phòng chi nhánh; ~ manager = giám đốc chi nhánh
+breeze: sea ~ = gió biển; cool ~ = gió mát
+fog: in the ~ = trong sương mù; dense ~ = sương mù dày đặc
+earthquake: strong ~ = động đất mạnh; an ~ hits = động đất xảy ra
+oak: ~ tree = cây sồi; ~ table = bàn gỗ sồi
+countryside: in the ~ = ở nông thôn; quiet ~ = miền quê yên tĩnh
+feather: light as a ~ = nhẹ như lông hồng
+insect: ~ bite = vết côn trùng đốt; flying ~ = côn trùng bay
+windy: ~ day = ngày nhiều gió; cold and ~ = lạnh và nhiều gió
+endangered: critically ~ = cực kỳ nguy cấp; ~ animal = động vật có nguy cơ tuyệt chủng
+recycle: ~ paper = tái chế giấy; ~ plastic bottles = tái chế chai nhựa; recycling bin = thùng rác tái chế
+pollute: ~ the river = làm ô nhiễm sông; ~ the air = làm ô nhiễm không khí
+father: ~ of two = bố của hai con; like ~ like son = cha nào con nấy; Father's Day = Ngày của Cha
+girl: little ~ = cô bé; young ~ = cô gái trẻ
+dad: mom and ~ = bố mẹ; my ~ = bố tôi
+mother: ~ tongue = tiếng mẹ đẻ; working ~ = người mẹ đi làm; Mother's Day = Ngày của Mẹ; single ~ = mẹ đơn thân
+son: eldest ~ = con trai cả; only ~ = con trai một; youngest ~ = con trai út
+boy: little ~ = cậu bé; good ~ = bé ngoan
+brother: older ~ = anh trai; younger ~ = em trai; brothers and sisters = anh chị em
+wife: husband and ~ = vợ chồng; ex ~ = vợ cũ; his ~ = vợ anh ấy
+kid: just a ~ = chỉ là đứa trẻ; I'm just kidding = tôi đùa thôi; no kidding = thật á
+daughter: eldest ~ = con gái cả; only ~ = con gái một
+sister: older ~ = chị gái; younger ~ = em gái; twin ~ = chị em sinh đôi
+child: only ~ = con một; bring up a ~ = nuôi dạy con; ~ care = trông trẻ; unborn ~ = thai nhi
+uncle: ~ and aunt = cô chú, bác
+girlfriend: have a ~ = có bạn gái; ex ~ = bạn gái cũ
+boyfriend: have a ~ = có bạn trai; ex ~ = bạn trai cũ
+guest: wedding ~ = khách dự cưới; ~ house = nhà khách; be my ~ = cứ tự nhiên; ~ room = phòng cho khách
+spy: ~ on = do thám; ~ film = phim gián điệp
+neighbor: next-door ~ = hàng xóm sát vách; good ~ = hàng xóm tốt
+parent: single ~ = bố hoặc mẹ đơn thân; live with your parents = sống cùng bố mẹ; parents' meeting = họp phụ huynh
+marry: get married = kết hôn; ~ young = cưới sớm; be married to = là vợ, chồng của; will you ~ me = em đồng ý lấy anh nhé
+queen: Queen of England = Nữ hoàng Anh; king and ~ = vua và hoàng hậu
+hero: national ~ = anh hùng dân tộc; war ~ = anh hùng chiến tranh; superhero = siêu anh hùng
+lover: music ~ = người yêu nhạc; animal ~ = người yêu động vật; food ~ = người mê ăn uống
+winner: Nobel Prize ~ = người đoạt giải Nobel; ~ of the competition = người thắng cuộc thi
+treasure: ~ hunt = trò tìm kho báu; ~ island = đảo kho báu; national ~ = quốc bảo
+bride: ~ and groom = cô dâu chú rể
+friendship: close ~ = tình bạn thân; make a ~ = kết bạn; ~ between = tình bạn giữa
+stranger: talk to strangers = nói chuyện với người lạ; complete ~ = người hoàn toàn xa lạ
+youth: ~ club = câu lạc bộ thanh niên; in my ~ = thời trẻ của tôi; ~ hostel = nhà trọ thanh niên
+adult: young ~ = thanh niên; ~ education = giáo dục người lớn; ~ life = cuộc sống trưởng thành
+generation: younger ~ = thế hệ trẻ; next ~ = thế hệ sau; from ~ to ~ = từ đời này sang đời khác; older ~ = thế hệ trước
+anniversary: wedding ~ = kỷ niệm ngày cưới; tenth ~ = kỷ niệm mười năm
+host: ~ family = gia đình bản xứ cho ở; ~ country = nước chủ nhà; ~ a party = tổ chức tiệc; TV ~ = người dẫn chương trình
+clown: circus ~ = chú hề rạp xiếc; class ~ = cây hài của lớp
+pro: pros and cons = ưu và nhược điểm
+visitor: ~ to = khách đến; have visitors = có khách; ~ centre = trung tâm du khách
+speaker: native ~ = người bản xứ; guest ~ = diễn giả khách mời; public ~ = diễn giả
+association: football ~ = liên đoàn bóng đá; in ~ with = phối hợp với
+lifestyle: healthy ~ = lối sống lành mạnh; change your ~ = thay đổi lối sống; busy ~ = lối sống bận rộn
+runner: marathon ~ = vận động viên ma-ra-tông; fast ~ = người chạy nhanh
+elderly: ~ people = người cao tuổi; care for the ~ = chăm sóc người già
+dislike: likes and dislikes = điều thích và không thích; ~ doing something = không thích làm gì
+gender: ~ equality = bình đẳng giới; ~ gap = khoảng cách giới
+ancestor: ~ worship = thờ cúng tổ tiên; common ~ = tổ tiên chung
+beginner: ~ level = trình độ mới bắt đầu; complete ~ = người mới hoàn toàn; ~'s luck = may mắn của người mới
+police officer: become a ~ = trở thành cảnh sát
+college: go to ~ = học cao đẳng, đại học; ~ student = sinh viên; ~ degree = bằng cao đẳng, đại học
+teacher: English ~ = giáo viên tiếng Anh; ~ training = đào tạo giáo viên; Teachers' Day = ngày Nhà giáo
+student: university ~ = sinh viên đại học; ~ card = thẻ sinh viên; international ~ = du học sinh; ~ loan = khoản vay sinh viên
+pen: ~ and paper = giấy bút; ballpoint ~ = bút bi
+library: school ~ = thư viện trường; ~ card = thẻ thư viện; ~ book = sách thư viện; public ~ = thư viện công cộng
+math: ~ test = bài kiểm tra toán; ~ teacher = giáo viên toán; ~ problem = bài toán
+pencil: ~ case = hộp bút; sharpen a ~ = gọt bút chì; in ~ = bằng bút chì
+notebook: write in your ~ = viết vào vở
+classroom: in the ~ = trong lớp học; ~ activities = hoạt động trên lớp
+dictionary: look up in a ~ = tra từ điển; use a ~ = dùng từ điển; English-Vietnamese ~ = từ điển Anh Việt
+paragraph: write a ~ = viết đoạn văn; opening ~ = đoạn mở đầu; first ~ = đoạn đầu
+grammar: English ~ = ngữ pháp tiếng Anh; ~ mistake = lỗi ngữ pháp; ~ rule = quy tắc ngữ pháp; ~ book = sách ngữ pháp
+understand: ~ the meaning = hiểu nghĩa; easy to ~ = dễ hiểu; make yourself understood = làm cho người khác hiểu mình; fully ~ = hiểu trọn vẹn
+explain: ~ to somebody = giải thích cho ai; ~ how to = giải thích cách; ~ why = giải thích vì sao
+writing: in ~ = bằng văn bản; ~ skills = kỹ năng viết; academic ~ = viết học thuật
+plenty: ~ of = nhiều; ~ of time = nhiều thời gian; ~ more = còn nhiều
+university: go to ~ = học đại học; at ~ = ở đại học; ~ degree = bằng đại học; ~ lecturer = giảng viên đại học
+intelligence: emotional ~ = trí tuệ cảm xúc; ~ test = bài kiểm tra trí thông minh; high ~ = trí thông minh cao
+creature: living ~ = sinh vật sống; sea ~ = sinh vật biển; ~ of habit = người sống theo thói quen
+principal: ~ reason = lý do chính; school ~ = hiệu trưởng
+concentrate: ~ on = tập trung vào; hard to ~ = khó tập trung
+strategy: marketing ~ = chiến lược tiếp thị; learning ~ = chiến lược học; develop a ~ = xây dựng chiến lược
+chapter: first ~ = chương đầu; read a ~ = đọc một chương; new ~ in your life = chương mới trong đời
+wisdom: ~ tooth = răng khôn; words of ~ = lời khuyên khôn ngoan; conventional ~ = quan niệm phổ biến
+campus: on ~ = trong khuôn viên trường; university ~ = khuôn viên đại học
+graduate: ~ from = tốt nghiệp trường; ~ in = tốt nghiệp ngành; university ~ = người tốt nghiệp đại học; ~ student = học viên cao học
+passage: reading ~ = bài đọc; a ~ from the book = đoạn trích trong sách
+dam: build a ~ = xây đập
+chart: bar ~ = biểu đồ cột; pie ~ = biểu đồ tròn; ~ shows = biểu đồ cho thấy
+continent: the African ~ = lục địa châu Phi; across the ~ = khắp lục địa
+semester: this ~ = học kỳ này; end of the ~ = cuối học kỳ
+batch: a ~ of = một mẻ, một lô; ~ size = kích thước lô
+essay: write an ~ = viết bài luận; ~ question = câu hỏi tự luận; ~ about = bài luận về
+quiz: take a ~ = làm bài đố; ~ show = trò chơi đố trên truyền hình; pop ~ = kiểm tra đột xuất
+textbook: school ~ = sách giáo khoa; ~ example = ví dụ điển hình
+vocabulary: build your ~ = xây vốn từ; learn ~ = học từ vựng; wide ~ = vốn từ rộng; ~ list = danh sách từ
+summary: write a ~ = viết tóm tắt; in ~ = tóm lại; brief ~ = tóm tắt ngắn
+singular: ~ noun = danh từ số ít; ~ form = dạng số ít
+plural: ~ form = dạng số nhiều; ~ noun = danh từ số nhiều
+timetable: school ~ = thời khóa biểu; train ~ = lịch tàu chạy; busy ~ = lịch kín
+learner: language ~ = người học ngôn ngữ; slow ~ = người học chậm; ~ driver = người đang tập lái
+verb: main ~ = động từ chính; irregular ~ = động từ bất quy tắc; ~ tense = thì của động từ
+pronunciation: correct ~ = phát âm đúng; improve your ~ = cải thiện phát âm; ~ practice = luyện phát âm
+adjective: ~ before a noun = tính từ đứng trước danh từ
+noun: ~ phrase = cụm danh từ; countable ~ = danh từ đếm được; uncountable ~ = danh từ không đếm được; proper ~ = danh từ riêng
+punctuation: ~ mark = dấu câu
+capital letter: start with a ~ = viết hoa chữ đầu
+text message: send a ~ = gửi tin nhắn
+mine: friend of ~ = một người bạn của tôi; gold ~ = mỏ vàng; coal ~ = mỏ than
+radio: on the ~ = trên đài; listen to the ~ = nghe đài; ~ station = đài phát thanh; ~ programme = chương trình phát thanh
+judge: ~ by appearances = đánh giá qua vẻ ngoài; ~ a competition = làm giám khảo cuộc thi; ~ somebody = phán xét ai
+discuss: ~ a problem = bàn về vấn đề; ~ with = thảo luận với
+event: special ~ = sự kiện đặc biệt; sporting ~ = sự kiện thể thao; in the ~ of = trong trường hợp; current events = thời sự
+temple: ancient ~ = ngôi đền cổ; visit a ~ = đi đền chùa
+newspaper: daily ~ = nhật báo; ~ article = bài báo; read the ~ = đọc báo; in the ~ = trên báo
+culture: Vietnamese ~ = văn hóa Việt Nam; ~ shock = sốc văn hóa; popular ~ = văn hóa đại chúng; ~ and tradition = văn hóa và truyền thống
+murder: commit ~ = phạm tội giết người; ~ victim = nạn nhân vụ giết người; ~ case = vụ án mạng
+killer: serial ~ = kẻ giết người hàng loạt; pain ~ = thuốc giảm đau
+lawyer: hire a ~ = thuê luật sư; divorce ~ = luật sư ly hôn
+ray: ray of light = tia sáng; ~ of hope = tia hy vọng; X-ray = tia X
+statement: make a ~ = đưa ra tuyên bố; bank ~ = sao kê ngân hàng; official ~ = tuyên bố chính thức; false ~ = lời khai sai
+nation: developing ~ = quốc gia đang phát triển; across the ~ = khắp cả nước
+illegal: ~ drugs = ma túy; ~ to = làm vậy là phạm pháp; ~ immigrant = người nhập cư trái phép
+international: ~ airport = sân bay quốc tế; ~ trade = thương mại quốc tế; ~ company = công ty quốc tế
+robbery: bank ~ = vụ cướp ngân hàng; armed ~ = cướp có vũ khí
+panic: don't ~ = đừng hoảng; in a ~ = trong cơn hoảng loạn; ~ attack = cơn hoảng loạn
+slave: ~ trade = buôn bán nô lệ; free the slaves = giải phóng nô lệ
+print: ~ a document = in tài liệu; small ~ = phần chữ nhỏ trong hợp đồng; out of ~ = không còn xuất bản; ~ out = in ra
+tradition: family ~ = truyền thống gia đình; by ~ = theo truyền thống; follow a ~ = theo truyền thống; long ~ = truyền thống lâu đời
+terrorist: ~ attack = vụ tấn công khủng bố; ~ group = nhóm khủng bố
+award: win an ~ = đoạt giải; ~ ceremony = lễ trao giải; ~ for = giải thưởng về
+web: ~ browser = trình duyệt web; ~ developer = lập trình viên web; spider's ~ = mạng nhện
+discussion: group ~ = thảo luận nhóm; have a ~ = thảo luận; under ~ = đang được bàn; class ~ = thảo luận trên lớp
+debate: heated ~ = tranh luận nảy lửa; ~ about = tranh luận về; ~ club = câu lạc bộ tranh biện
+advertising: ~ agency = công ty quảng cáo; ~ campaign = chiến dịch quảng cáo; online ~ = quảng cáo trực tuyến
+custom: local ~ = phong tục địa phương; old ~ = tục lệ cũ; ancient ~ = phong tục cổ
+publish: ~ a book = xuất bản sách; ~ an article = đăng bài; first published in = xuất bản lần đầu năm
+advertisement: job ~ = tin tuyển dụng; ~ for = quảng cáo cho; put an ~ in = đăng quảng cáo trên
+video: ~ call = gọi video; watch a ~ = xem video; make a ~ = làm video
+copy: ~ and paste = sao chép và dán; make a ~ = sao một bản; ~ from = chép từ; hard ~ = bản in
+mouse: ~ pad = bàn di chuột; quiet as a ~ = im như thóc; computer ~ = chuột máy tính
+cloud: dark ~ = mây đen; ~ computing = điện toán đám mây; ~ of smoke = đám khói
+scientist: computer ~ = nhà khoa học máy tính; scientists believe = các nhà khoa học cho rằng
+discover: ~ that = phát hiện rằng; ~ a new = khám phá ra cái mới; ~ the truth = phát hiện sự thật
+battery: ~ life = thời lượng pin; charge the ~ = sạc pin; low ~ = pin yếu; dead ~ = hết pin
+chemical: ~ reaction = phản ứng hóa học; ~ weapon = vũ khí hóa học; toxic ~ = hóa chất độc
+method: teaching ~ = phương pháp giảng dạy; ~ of payment = phương thức thanh toán; traditional ~ = phương pháp truyền thống
+click: ~ on = nhấp vào; double ~ = nhấp đúp; ~ the link = nhấp vào liên kết; right ~ = nhấp chuột phải
+software: computer ~ = phần mềm máy tính; free ~ = phần mềm miễn phí; ~ developer = lập trình viên phần mềm
+invention: new ~ = phát minh mới; the ~ of = sự phát minh ra
+automatic: ~ door = cửa tự động; ~ update = cập nhật tự động; fully ~ = hoàn toàn tự động
+invent: ~ a machine = phát minh ra máy; ~ a story = bịa chuyện; ~ an excuse = bịa cớ
+app: mobile ~ = ứng dụng di động; download an ~ = tải ứng dụng; ~ store = kho ứng dụng; open the ~ = mở ứng dụng
+download: ~ a file = tải tệp; free ~ = tải miễn phí; ~ music = tải nhạc
+printer: laser ~ = máy in laser; ~ paper = giấy in
+folder: create a ~ = tạo thư mục; open a ~ = mở thư mục
+charger: phone ~ = sạc điện thoại; battery ~ = bộ sạc pin
+smartphone: ~ user = người dùng điện thoại thông minh; ~ addiction = nghiện điện thoại
+wifi: ~ password = mật khẩu wifi; free ~ = wifi miễn phí; connect to ~ = kết nối wifi
+sir: yes ~ = vâng, thưa ông; Dear Sir or Madam = Kính gửi ông/bà
+king: ~ of = vua của; become ~ = lên ngôi vua
+ship: cargo ~ = tàu chở hàng; by ~ = bằng tàu thủy; cruise ~ = du thuyền; ~ goods = vận chuyển hàng
+hotel: stay at a ~ = ở khách sạn; book a ~ = đặt khách sạn; five-star ~ = khách sạn năm sao; ~ room = phòng khách sạn; ~ manager = quản lý khách sạn
+park: national ~ = vườn quốc gia; car ~ = bãi đỗ xe; ~ the car = đỗ xe; walk in the ~ = đi dạo công viên, việc dễ ợt; no parking = cấm đỗ xe; parking space = chỗ đỗ xe
+plane: by ~ = bằng máy bay; ~ ticket = vé máy bay; catch a ~ = kịp chuyến bay; ~ crash = tai nạn máy bay
+truck: ~ driver = tài xế xe tải; pickup ~ = xe bán tải; fire ~ = xe cứu hỏa
+camp: summer ~ = trại hè; ~ site = khu cắm trại; refugee ~ = trại tị nạn; set up ~ = dựng trại
+coach: football ~ = huấn luyện viên bóng đá; by ~ = bằng xe khách; ~ station = bến xe khách; head ~ = huấn luyện viên trưởng
+airport: at the ~ = ở sân bay; ~ security = an ninh sân bay
+arrive: ~ at = đến (địa điểm); ~ in = đến (thành phố, nước); ~ home = về đến nhà; ~ late = đến muộn; ~ on time = đến đúng giờ
+jet: ~ lag = mệt do lệch múi giờ; private ~ = máy bay riêng; ~ engine = động cơ phản lực
+subway: ~ station = ga tàu điện ngầm; take the ~ = đi tàu điện ngầm
+bicycle: ride a ~ = đi xe đạp; by ~ = bằng xe đạp
+nationality: what ~ = quốc tịch nào; dual ~ = hai quốc tịch
+area: rural ~ = vùng nông thôn; urban ~ = vùng đô thị; local ~ = khu vực địa phương; ~ of expertise = lĩnh vực chuyên môn
+village: small ~ = ngôi làng nhỏ; fishing ~ = làng chài; ~ life = cuộc sống ở làng; mountain ~ = làng miền núi
+west: in the ~ = ở phía tây; ~ of = phía tây của; the Wild West = miền Tây hoang dã; ~ coast = bờ tây
+crowd: large ~ = đám đông lớn; a ~ of people = một đám đông; ~ around = xúm quanh; follow the ~ = chạy theo số đông
+tour: ~ guide = hướng dẫn viên; guided ~ = chuyến tham quan có hướng dẫn; package ~ = du lịch trọn gói; on ~ = đang lưu diễn; go on a ~ = đi tham quan
+cab: call a ~ = gọi taxi; ~ driver = tài xế taxi
+pilot: airline ~ = phi công hàng không; ~ study = nghiên cứu thí điểm
+kingdom: United Kingdom = Vương quốc Anh; animal ~ = giới động vật
+museum: visit a ~ = thăm bảo tàng; history ~ = bảo tàng lịch sử; war ~ = bảo tàng chiến tranh
+lane: change lanes = chuyển làn; fast ~ = làn nhanh; bus ~ = làn xe buýt; country ~ = đường làng
+adventure: ~ story = truyện phiêu lưu; have an ~ = có chuyến phiêu lưu; sense of ~ = máu phiêu lưu
+bush: beat about the ~ = nói vòng vo; ~ fire = cháy rừng bụi
+highway: on the ~ = trên quốc lộ; ~ code = luật đi đường
+suitcase: pack a ~ = xếp va li; carry a ~ = xách va li
+cruise: go on a ~ = đi du thuyền; ~ missile = tên lửa hành trình
+passenger: ~ seat = ghế cạnh tài xế; airline ~ = hành khách máy bay; ~ train = tàu khách
+explore: ~ the city = khám phá thành phố; ~ the possibility = xem xét khả năng
+float: ~ on water = nổi trên nước; ~ away = trôi đi
+camping: go ~ = đi cắm trại; ~ trip = chuyến cắm trại; ~ equipment = đồ cắm trại
+wheelchair: in a ~ = ngồi xe lăn; push a ~ = đẩy xe lăn
+tourist: ~ guide = hướng dẫn viên du lịch; ~ season = mùa du lịch; foreign ~ = khách nước ngoài; ~ information centre = trung tâm thông tin du lịch
+fare: bus ~ = tiền vé xe buýt; air ~ = giá vé máy bay; full ~ = vé nguyên giá
+overseas: study ~ = du học; ~ Vietnamese = Việt kiều; go ~ = ra nước ngoài; ~ student = du học sinh
+hike: go on a ~ = đi bộ đường dài; long ~ = chuyến đi bộ dài; price ~ = sự tăng giá
+petrol: run out of ~ = hết xăng; ~ price = giá xăng
+banking: online ~ = ngân hàng trực tuyến; mobile ~ = ngân hàng di động
+traveler: ~'s cheque = séc du lịch; frequent ~ = người hay đi lại
+seaside: at the ~ = ở vùng ven biển; ~ town = thị trấn ven biển
+sightseeing: go ~ = đi ngắm cảnh; ~ tour = chuyến tham quan
+motorway: on the ~ = trên đường cao tốc
+bus stop: wait at the ~ = đợi ở trạm xe buýt
+traffic light: stop at the traffic lights = dừng ở đèn giao thông
+driver: bus ~ = tài xế xe buýt; drunk ~ = người lái xe say rượu; careful ~ = người lái cẩn thận
+owner: shop ~ = chủ cửa hàng; home ~ = chủ nhà; ~ of = chủ của; dog ~ = người nuôi chó
+factory: ~ worker = công nhân nhà máy; car ~ = nhà máy ô tô; work in a ~ = làm ở nhà máy
+writer: famous ~ = nhà văn nổi tiếng; ~ of = tác giả của
+worker: office ~ = nhân viên văn phòng; social ~ = nhân viên công tác xã hội; hard ~ = người chăm chỉ
+engineer: software ~ = kỹ sư phần mềm; civil ~ = kỹ sư xây dựng; chief ~ = kỹ sư trưởng
+farmer: rice ~ = nông dân trồng lúa; poor ~ = nông dân nghèo
+captain: team ~ = đội trưởng; ship's ~ = thuyền trưởng
+boss: my ~ = sếp tôi; ~ around = sai khiến
+manage: ~ to do = xoay xở làm được; ~ a team = quản lý nhóm; ~ your time = quản lý thời gian
+affair: love ~ = chuyện tình; have an ~ = ngoại tình; foreign affairs = đối ngoại; current affairs = thời sự
+expert: ~ in = chuyên gia về; ~ advice = lời khuyên chuyên gia; ~ on = chuyên gia về
+hunter: job ~ = người săn việc; bargain ~ = người săn hàng rẻ
+production: ~ line = dây chuyền sản xuất; food ~ = sản xuất lương thực; mass ~ = sản xuất hàng loạt; ~ cost = chi phí sản xuất
+fighter: ~ jet = máy bay chiến đấu; freedom ~ = chiến sĩ đấu tranh vì tự do
+labor: ~ market = thị trường lao động; Labor Day = ngày Lao động; manual ~ = lao động chân tay; child ~ = lao động trẻ em
+editor: newspaper ~ = biên tập viên báo; ~ in chief = tổng biên tập; text ~ = trình soạn thảo văn bản
+photographer: wedding ~ = thợ chụp ảnh cưới
+retire: ~ from = nghỉ hưu khỏi; ~ early = về hưu sớm
+clerk: bank ~ = nhân viên ngân hàng; office ~ = nhân viên văn phòng
+bonus: annual ~ = thưởng cuối năm; ~ point = điểm cộng; get a ~ = được thưởng
+painter: landscape ~ = họa sĩ phong cảnh; house ~ = thợ sơn nhà
+businessman: successful ~ = doanh nhân thành đạt
+organize: ~ an event = tổ chức sự kiện; ~ a party = tổ chức tiệc; ~ your time = sắp xếp thời gian
+occupation: what is your ~ = nghề của bạn là gì; military ~ = sự chiếm đóng quân sự

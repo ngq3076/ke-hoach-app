@@ -12,7 +12,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Bản cài Android dựng qua GitHub.
 
 ## Mới làm
-- Từ vựng: 8.230 từ, 5.110 từ đã soạn tay; có từ dễ nhầm, phrasal verb, collocation, mục Cách dùng (ngữ pháp, lỗi hay mắc). Còn khoảng 3.120 từ mang dấu `d` cần soạn lại, B1 trước. Cách thêm từ: `MODULE.md`, mục Kiểm thử. Chưa viết mã app.
+- Từ vựng: người dùng bắt buộc kho phải đủ mọi tiêu chí (`src/modules/vocab/MODULE.md`, mục Tiêu chí bắt buộc). Cấp A và B1 đã đủ (4.215 từ). Còn 2.206 từ B2, C chưa soạn: làm B2 trước, theo mẫu `build/core-b1.vi.txt`. Chưa viết mã app.
 - Giao diện chi tiết đợt 1: `docs/thiet-ke/chi-tiet/`, 19 khung, chờ duyệt. Bảng bấm thử: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư).
 - Chỉ sửa `Main.dc.html`, rồi chạy `dung-khung.mjs` để dựng lại các khung khác và bản web.
 
@@ -24,7 +24,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 ## Chạy và kiểm tra
 - `node scripts/check.mjs`: đạt, 6 tiện ích (29/12).
 - `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`: đạt (29/12). Thử logic bản mẫu, không phải app.
-- `node src/modules/vocab/build/check-data.mjs`: đạt, 8230 từ, 65 gói, 2970 từ có liên kết (29/12).
+- `node src/modules/vocab/build/check-data.mjs`: đạt, 8230 từ, 75 gói, 4746 từ có liên kết; A1, A2, B1 đủ tiêu chí (29/12).
 - Chưa có mã app nên chưa có lệnh chạy hay test app.
 
 ## Chưa kiểm chứng

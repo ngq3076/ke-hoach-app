@@ -14,7 +14,7 @@ base: on = dựa trên
 bear: with = kiên nhẫn chờ; out = xác nhận là đúng; up = giữ tinh thần
 beat: up = đánh đập
 believe: in = tin vào
-belong: to = thuộc về
+belong: to = thuộc về; with = thuộc về cùng nhau
 bet: on = đặt cược vào
 blow: up = nổ tung, thổi phồng, phóng to; out = thổi tắt; away = thổi bay, làm kinh ngạc; over = lắng xuống; down = thổi đổ
 boil: down to = tóm lại là; over = sôi trào
@@ -22,7 +22,7 @@ break: down = hỏng (máy), suy sụp, chia nhỏ ra; up = chia tay, tan; out =
 bring: up = nuôi dạy, nhắc đến; back = mang trả, gợi lại; about = gây ra; in = đưa vào, kiếm được; out = tung ra, làm nổi bật; down = làm giảm, hạ; together = gắn kết; along = mang theo; on = gây ra (bệnh); over = mang sang; round = làm tỉnh lại, thuyết phục; forward = dời lên sớm hơn
 brush: up on = ôn lại; off = phớt lờ
 build: up = tích lũy, tăng dần; on = phát triển dựa trên; into = gắn liền vào
-bump: into = tình cờ gặp, va vào
+bump: into = tình cờ gặp, va vào; up = nâng lên
 burn: down = cháy rụi; out = kiệt sức, cháy hết; up = cháy hết
 burst: into = bật (khóc), bùng (cháy); out = bật (cười), thốt lên
 buy: into = tin theo; out = mua lại cổ phần; up = mua hết
@@ -52,7 +52,7 @@ dig: up = đào lên; into = tìm hiểu kỹ; out = lục ra; in = bắt đầu
 do: up = sửa sang, cài khuy; without = xoay xở không có; away with = loại bỏ; over = làm lại
 drag: on = kéo dài lê thê; out = kéo dài
 draw: up = soạn thảo; on = dựa vào, tận dụng; out = kéo dài, rút ra; back = lùi lại; in = lôi cuốn; near = đến gần
-dream: of = mơ ước; up = nghĩ ra
+dream: of = mơ ước; up = nghĩ ra; about = mơ thấy
 dress: up = ăn diện, hóa trang; down = ăn mặc giản dị
 drink: up = uống hết
 drive: off = lái đi, đuổi đi; out = xua đi; away = xua đi
@@ -198,3 +198,186 @@ work: out = tập thể dục, tính ra, ổn thỏa; on = làm, cải thiện; 
 wrap: up = kết thúc, gói lại
 write: down = ghi lại; off = xóa nợ, coi như bỏ; out = viết đầy đủ; up = viết hoàn chỉnh; back = viết trả lời; in = viết thư gửi; to = viết cho; about = viết về
 zoom: in = phóng to; out = thu nhỏ
+
+# Thêm khi duyệt từng cấp, 29/12/2026. Gồm cả động từ luôn đi với một giới từ.
+store: up = tích trữ; away = cất đi
+mind: out = coi chừng
+free: up = giải phóng (thời gian, chỗ trống)
+type: in = gõ vào; up = đánh máy lại; out = gõ ra
+pray: for = cầu nguyện cho
+post: up = dán lên
+repeat: after = nhắc lại theo
+awake: to = nhận ra
+result: from = do, bắt nguồn từ; in = dẫn đến
+seem: like = có vẻ như
+joke: around = đùa giỡn; about = đùa về
+note: down = ghi lại
+empty: out = đổ hết ra
+view: as = xem như
+test: out = thử nghiệm; for = kiểm tra xem có
+provide: for = chu cấp cho; with = cung cấp cái gì cho ai
+argue: with = cãi nhau với; about = cãi về; for = lập luận ủng hộ; against = lập luận phản đối
+succeed: in = thành công trong việc
+bend: down = cúi xuống; over = cúi gập người
+divide: up = chia ra; into = chia thành
+adjust: to = thích nghi với
+refer: to = nhắc đến, tham khảo; back to = xem lại
+reflect: on = suy ngẫm về
+confuse: with = nhầm với
+consist: of = gồm có; in = cốt ở
+suffer: from = bị (bệnh), chịu đựng
+warn: off = cảnh báo tránh xa; against = khuyên đừng
+dump: on = trút lên
+object: to = phản đối
+commit: to = cam kết với
+arrange: for = thu xếp cho
+bond: with = gắn bó với
+proceed: with = tiến hành; to = chuyển sang
+limit: to = giới hạn ở
+yell: at = quát vào mặt; out = la lên
+respond: to = trả lời, phản ứng với
+tend: to = có xu hướng, chăm sóc
+connect: to = kết nối với; up = nối lại; with = kết nối, đồng cảm với
+appeal: to = hấp dẫn, kêu gọi; for = kêu gọi quyên góp; against = kháng cáo
+pump: up = bơm căng, làm phấn khích; out = bơm ra, sản xuất hàng loạt
+mash: up = nghiền nát, trộn lẫn
+shave: off = cạo sạch
+react: to = phản ứng với; against = chống lại
+dial: in = gọi vào (cuộc họp); up = quay số
+bore: into = khoan vào
+engage: in = tham gia vào; with = quan tâm, tương tác với
+accuse: of = buộc tội về
+participate: in = tham gia vào
+bark: at = sủa; out = quát ra lệnh
+relate: to = liên quan đến, đồng cảm với
+substitute: for = thay cho
+adapt: to = thích nghi với; from = chuyển thể từ
+contribute: to = đóng góp cho
+arise: from = nảy sinh từ
+stem: from = bắt nguồn từ
+combine: with = kết hợp với
+limp: along = ì ạch tiến triển
+emerge: from = xuất hiện từ; as = nổi lên như
+mourn: for = thương tiếc
+dedicate: to = cống hiến cho, dành tặng
+qualify: for = đủ điều kiện cho; as = lấy bằng để làm
+conclude: with = kết thúc bằng
+scatter: around = rải khắp
+differ: from = khác với
+stumble: across = tình cờ thấy; over = vấp phải; upon = tình cờ gặp
+distinguish: between = phân biệt giữa; from = phân biệt với
+interact: with = tương tác với
+specialize: in = chuyên về
+accustom: to = làm cho quen với
+hint: at = ám chỉ
+treat: to = đãi ai cái gì; as = đối xử như
+recover: from = hồi phục sau
+saw: off = cưa đứt
+exit: from = ra khỏi
+dust: off = phủi bụi, lôi ra dùng lại; down = phủi sạch
+shelter: from = trú, tránh
+dance: around = né tránh vấn đề
+collect: up = gom lại
+lose: out = chịu thiệt; to = thua ai
+compete: with = cạnh tranh với; for = tranh giành; against = thi đấu với
+spend: on = tiêu vào
+borrow: from = mượn của
+owe: to = nợ ai, có được nhờ
+amount: to = lên tới, chẳng khác nào
+invest: in = đầu tư vào
+waste: on = phí vào; away = gầy mòn
+name: after = đặt tên theo
+spy: on = do thám
+marry: into = cưới vào gia đình; off = gả đi
+forget: about = quên, bỏ qua
+learn: about = tìm hiểu về; from = học từ; of = hay tin
+graduate: from = tốt nghiệp trường; in = tốt nghiệp ngành
+revise: for = ôn thi
+register: for = đăng ký; with = đăng ký tại
+judge: by = đánh giá qua
+arrest: for = bắt vì tội
+protest: against = biểu tình phản đối
+gossip: about = buôn chuyện về
+volunteer: for = tình nguyện tham gia
+advertise: for = đăng tin tìm
+plan: ahead = tính trước; on = dự định; out = lên kế hoạch chi tiết; for = chuẩn bị cho
+ship: out = gửi hàng đi; off = gửi đi
+crash: into = đâm vào; out = ngủ lăn ra
+resort: to = phải dùng đến
+depart: from = khởi hành từ; for = lên đường tới
+guard: against = đề phòng
+manage: with = xoay xở với; without = xoay xở khi không có
+complain: about = phàn nàn về; of = than bị (đau); to = phàn nàn với
+apologize: for = xin lỗi về; to = xin lỗi ai
+hope: for = hy vọng có
+compare: to = so với; with = so sánh với
+suit: up = mặc đồ bảo hộ, đồ thi đấu
+congratulate: on = chúc mừng về
+subscribe: to = đăng ký theo dõi
+concentrate: on = tập trung vào
+escape: from = trốn khỏi
+beg: for = van xin
+search: for = tìm kiếm
+quit: on = bỏ rơi giữa chừng
+smile: at = mỉm cười với
+shout: at = quát; out = hét lên; down = la át
+stare: at = nhìn chằm chằm; down = nhìn cho đối phương phải cụp mắt
+glance: at = liếc nhìn; over = lướt qua
+nod: off = ngủ gật; at = gật đầu với
+swell: up = sưng lên
+lean: on = dựa vào; against = tựa vào; over = cúi qua; towards = nghiêng về
+drown: out = át tiếng; in = ngập trong
+choke: on = hóc; up = nghẹn ngào; back = kìm nén
+fold: up = gấp gọn
+tick: off = đánh dấu xong, mắng; over = chạy cầm chừng
+sweep: away = cuốn trôi; up = quét dọn
+climb: up = trèo lên; over = trèo qua; down = trèo xuống
+thank: for = cảm ơn vì
+blame: for = đổ lỗi về; on = đổ lỗi cho
+forgive: for = tha thứ vì
+prevent: from = ngăn không cho
+protect: from = bảo vệ khỏi; against = bảo vệ trước
+trust: in = đặt lòng tin vào; with = tin mà giao cho
+supply: with = cung cấp cái gì cho
+inform: of = báo cho biết về
+remind: of = làm nhớ tới; about = nhắc về
+introduce: to = giới thiệu với
+describe: as = mô tả là
+regard: as = coi là
+associate: with = liên tưởng, gắn với
+expose: to = cho tiếp xúc với
+assign: to = phân cho
+transfer: to = chuyển sang
+translate: into = dịch sang; from = dịch từ
+transform: into = biến thành
+derive: from = bắt nguồn từ
+benefit: from = hưởng lợi từ
+experiment: with = thử nghiệm với; on = thí nghiệm trên
+negotiate: with = đàm phán với
+remove: from = lấy ra khỏi
+convince: of = làm cho tin
+punish: for = phạt vì
+reply: to = trả lời
+assist: with = hỗ trợ việc; in = giúp trong việc
+inject: into = tiêm vào
+struggle: with = vật lộn với; for = đấu tranh vì; through = chật vật vượt qua
+replace: with = thay bằng
+exchange: for = đổi lấy
+praise: for = khen vì
+criticize: for = chỉ trích vì
+suspect: of = nghi ai làm
+rob: of = cướp của ai cái gì
+deprive: of = tước đi
+approve: of = tán thành
+hide: from = trốn khỏi; away = giấu kỹ, ẩn mình
+increase: by = tăng thêm (bao nhiêu); to = tăng lên tới
+reduce: by = giảm đi (bao nhiêu); to = giảm xuống còn
+rescue: from = cứu khỏi
+separate: from = tách khỏi
+survive: on = sống nhờ vào
+vary: from = khác nhau từ
+excuse: for = bỏ qua cho; from = miễn cho
+attach: to = gắn vào
+restrict: to = giới hạn ở
+surround: with = bao quanh bằng
+retire: from = nghỉ hưu khỏi

@@ -1,0 +1,915 @@
+# Cấp B1 còn lại, soạn 29/12/2026. Như core.vi.txt, thêm ô cuối "k:" là cụm hay đi kèm: cụm = nghĩa; cụm = nghĩa
+cotton|n=vải bông, vải cotton; bông|This shirt is made of cotton.|Áo này làm bằng vải cotton.|k:cotton shirt = áo cotton; pure cotton = cotton nguyên chất
+silk|n=lụa, tơ tằm|She wore a silk scarf.|Cô ấy quàng khăn lụa.|k:silk scarf = khăn lụa; pure silk = lụa nguyên chất
+collar|n=cổ áo; vòng cổ (chó, mèo)|The collar of his shirt was dirty.|Cổ áo sơ mi của anh ấy bị bẩn.|k:shirt collar = cổ áo sơ mi; dog collar = vòng cổ chó
+fur|n=lông thú; áo lông thú|The cat has soft white fur.|Con mèo có bộ lông trắng mềm.|k:thick fur = lông dày; fur coat = áo khoác lông thú
+discount|n=giảm giá, chiết khấu|Students get a 10% discount.|Sinh viên được giảm giá 10%.|k:get a discount = được giảm giá; student discount = giảm giá cho sinh viên; at a discount = với giá giảm
+gown|n=váy dài dự tiệc; áo choàng (bác sĩ, lễ tốt nghiệp)|She wore a long evening gown.|Cô ấy mặc váy dạ hội dài.|k:wedding gown = váy cưới; evening gown = váy dạ hội; hospital gown = áo bệnh nhân
+sleeve|n=tay áo|He rolled up his sleeves.|Anh ấy xắn tay áo lên.|k:long sleeves = tay dài; roll up your sleeves = xắn tay áo
+undress|v=cởi quần áo|The child can undress himself.|Đứa bé tự cởi quần áo được.|k:get undressed = cởi quần áo
+queue|n=hàng người chờ|v=xếp hàng|We stood in a queue for an hour.|Chúng tôi đứng xếp hàng một tiếng.|k:join the queue = vào xếp hàng; jump the queue = chen ngang; queue up = xếp hàng
+jumper|n=áo len chui đầu|Put on a jumper, it's cold.|Mặc áo len vào, trời lạnh đấy.|k:woolly jumper = áo len dày
+garment|n=quần áo, món đồ may mặc|The factory makes sports garments.|Nhà máy may quần áo thể thao.|k:garment factory = nhà máy may; garment industry = ngành may mặc
+excitement|n=sự hào hứng, phấn khích|The children screamed with excitement.|Bọn trẻ hét lên vì phấn khích.|k:great excitement = sự phấn khích lớn; feel the excitement = cảm nhận sự hào hứng
+sorrow|n=nỗi buồn sâu sắc|He felt deep sorrow at her death.|Anh ấy đau buồn sâu sắc trước cái chết của cô ấy.|k:deep sorrow = nỗi buồn sâu sắc; express sorrow = bày tỏ nỗi buồn
+kindness|n=lòng tốt, sự tử tế|Thank you for your kindness.|Cảm ơn lòng tốt của bạn.|k:show kindness = tỏ ra tử tế; an act of kindness = một việc làm tử tế
+affection|n=tình cảm, sự yêu mến|She has great affection for her students.|Cô ấy rất yêu mến học trò.|k:show affection = thể hiện tình cảm; affection for somebody = tình cảm dành cho ai
+sympathy|n=sự thông cảm; lời chia buồn|I have a lot of sympathy for him.|Tôi rất thông cảm cho anh ấy.|k:feel sympathy for = thông cảm với; express sympathy = chia buồn; deepest sympathy = lời chia buồn sâu sắc
+gratitude|n=lòng biết ơn|I want to express my gratitude to my teachers.|Tôi muốn bày tỏ lòng biết ơn với thầy cô.|k:express gratitude = bày tỏ lòng biết ơn; deep gratitude = lòng biết ơn sâu sắc
+reliable|a=đáng tin cậy|This is a reliable source of information.|Đây là nguồn thông tin đáng tin cậy.|k:reliable source = nguồn đáng tin; reliable information = thông tin đáng tin
+anxiety|n=sự lo lắng, lo âu|Exams can cause a lot of anxiety.|Thi cử có thể gây nhiều lo âu.|k:cause anxiety = gây lo âu; anxiety about = lo lắng về; high level of anxiety = mức lo âu cao
+sadness|n=nỗi buồn|There was sadness in her eyes.|Có nỗi buồn trong mắt cô ấy.|k:great sadness = nỗi buồn lớn; a feeling of sadness = cảm giác buồn
+satisfaction|n=sự hài lòng, thỏa mãn|He gets a lot of satisfaction from teaching.|Anh ấy thấy rất thỏa mãn khi dạy học.|k:job satisfaction = sự hài lòng với công việc; customer satisfaction = sự hài lòng của khách hàng
+disappointment|n=sự thất vọng|The result was a big disappointment.|Kết quả là một thất vọng lớn.|k:big disappointment = thất vọng lớn; hide your disappointment = giấu sự thất vọng
+cheerful|a=vui vẻ, tươi tắn|She is always cheerful in the morning.|Buổi sáng cô ấy lúc nào cũng vui vẻ.|k:cheerful smile = nụ cười tươi; stay cheerful = giữ tinh thần vui vẻ
+enthusiasm|n=lòng nhiệt tình, sự hăng hái|He spoke about the plan with enthusiasm.|Anh ấy nói về kế hoạch rất hăng hái.|k:great enthusiasm = nhiệt tình lớn; lose enthusiasm = mất hứng; enthusiasm for = sự nhiệt tình với
+careless|a=bất cẩn, cẩu thả|I made a careless mistake in the test.|Tôi mắc một lỗi bất cẩn trong bài thi.|k:careless mistake = lỗi bất cẩn; careless driving = lái xe ẩu
+devotion|n=sự tận tụy, hết lòng|Her devotion to her family is clear.|Sự hết lòng của cô ấy với gia đình rất rõ.|k:devotion to = sự tận tụy với; total devotion = sự hết lòng
+embarrassment|n=sự ngượng, xấu hổ|His face turned red with embarrassment.|Mặt anh ấy đỏ lên vì ngượng.|k:cause embarrassment = gây ngượng; red with embarrassment = đỏ mặt vì ngượng
+frustration|n=sự bực bội, nản lòng|She cried out in frustration.|Cô ấy kêu lên vì bực bội.|k:sense of frustration = cảm giác bực bội; in frustration = vì bực bội
+enthusiastic|a=nhiệt tình, hăng hái|He is enthusiastic about learning English.|Anh ấy rất hăng hái học tiếng Anh.|k:enthusiastic about = hào hứng với; enthusiastic supporter = người ủng hộ nhiệt tình
+admiration|n=sự ngưỡng mộ|I have great admiration for my mother.|Tôi rất ngưỡng mộ mẹ tôi.|k:admiration for = sự ngưỡng mộ dành cho; full of admiration = đầy ngưỡng mộ
+attachment|n=tệp đính kèm; sự gắn bó|I sent the file as an attachment.|Tôi đã gửi tệp dưới dạng đính kèm.|k:email attachment = tệp đính kèm thư; open an attachment = mở tệp đính kèm; emotional attachment = sự gắn bó tình cảm
+irritate|v=làm bực mình; làm rát, kích ứng|His loud voice irritates me.|Giọng nói to của anh ta làm tôi bực mình.|k:irritate the skin = làm kích ứng da
+fondness|n=sự yêu thích, trìu mến|She has a fondness for old films.|Cô ấy rất thích phim cũ.|k:fondness for = sự yêu thích đối với
+daze|n=trạng thái choáng váng|He walked around in a daze.|Anh ấy đi lại như người mất hồn.|k:in a daze = trong trạng thái choáng váng
+eagerness|n=sự háo hức|In his eagerness, he forgot his keys.|Vì háo hức quá, anh ấy quên chìa khóa.|k:eagerness to learn = sự ham học
+steam|n=hơi nước|Steam rose from the hot soup.|Hơi nước bốc lên từ bát canh nóng.|k:steam engine = động cơ hơi nước; let off steam = xả hơi, xả bực
+feast|n=bữa tiệc lớn, cỗ|The family prepared a feast for Tet.|Gia đình chuẩn bị mâm cỗ Tết.|k:wedding feast = tiệc cưới; hold a feast = mở tiệc
+folk|n=người, dân chúng; nhạc dân gian|Country folk are often friendly.|Người dân quê thường thân thiện.|k:folk music = nhạc dân gian; folk tale = truyện dân gian; old folk = người già
+filling|n=nhân bánh; miếng trám răng|The cake has a chocolate filling.|Bánh có nhân sô-cô-la.|k:chocolate filling = nhân sô-cô-la; have a filling = trám răng
+appetite|n=sự thèm ăn, cảm giác ngon miệng|I lost my appetite when I was ill.|Tôi ăn không ngon khi bị ốm.|k:lose your appetite = mất cảm giác thèm ăn; good appetite = ăn ngon miệng; loss of appetite = chứng chán ăn
+sour|a=chua|Lemons taste sour.|Chanh có vị chua.|k:sour taste = vị chua; go sour = bị chua, xấu đi; sour milk = sữa chua hỏng
+stir|v=khuấy; làm xúc động|Stir the soup slowly.|Khuấy canh chậm thôi.|k:stir well = khuấy đều; stir the soup = khuấy canh
+grill|v=nướng (vỉ)|n=vỉ nướng|We grilled fish on the beach.|Chúng tôi nướng cá trên bãi biển.|k:grilled chicken = gà nướng; grilled fish = cá nướng
+spicy|a=cay, nhiều gia vị|I can't eat spicy food.|Tôi không ăn được đồ cay.|k:spicy food = đồ ăn cay; hot and spicy = cay nóng
+crop|n=cây trồng; vụ thu hoạch|Rice is the main crop here.|Lúa là cây trồng chính ở đây.|k:grow crops = trồng trọt; rice crop = vụ lúa; good crop = vụ mùa tốt
+spice|n=gia vị|Add some spices to the meat.|Cho thêm ít gia vị vào thịt.|k:herbs and spices = rau thơm và gia vị; add spice = thêm gia vị
+vegetarian|n=người ăn chay|a=chay|My sister is a vegetarian.|Chị tôi là người ăn chay.|k:vegetarian food = đồ ăn chay; vegetarian restaurant = quán chay
+ripe|a=chín (trái cây)|These mangoes are not ripe yet.|Mấy quả xoài này chưa chín.|k:ripe fruit = trái cây chín; ripe tomatoes = cà chua chín
+gravy|n=nước xốt thịt|He poured gravy over the potatoes.|Anh ấy rưới nước xốt lên khoai tây.|k:meat and gravy = thịt và nước xốt
+loaf|n=ổ bánh mì|I bought a loaf of bread.|Tôi mua một ổ bánh mì.|k:a loaf of bread = một ổ bánh mì; sliced loaf = ổ bánh cắt lát
+ingredient|n=nguyên liệu, thành phần|Mix all the ingredients in a bowl.|Trộn mọi nguyên liệu trong bát.|k:main ingredient = nguyên liệu chính; fresh ingredients = nguyên liệu tươi; mix the ingredients = trộn nguyên liệu
+canteen|n=căng tin|We have lunch in the school canteen.|Chúng tôi ăn trưa ở căng tin trường.|k:school canteen = căng tin trường; staff canteen = căng tin nhân viên
+ration|n=khẩu phần|Each soldier got a daily ration of food.|Mỗi người lính nhận một khẩu phần ăn hằng ngày.|k:daily ration = khẩu phần hằng ngày; food ration = khẩu phần ăn
+sex|n=giới tính; tình dục|The form asks for your age and sex.|Mẫu đơn hỏi tuổi và giới tính của bạn.|k:the opposite sex = người khác giới; sex education = giáo dục giới tính
+rolling|a=nhấp nhô thoai thoải|The house looks over rolling hills.|Ngôi nhà nhìn ra những ngọn đồi thoai thoải.|k:rolling hills = đồi thoai thoải
+fifth|n=một phần năm|A fifth of the students were absent.|Một phần năm số học sinh vắng mặt.|k:a fifth of = một phần năm của; two fifths = hai phần năm
+bust|v=làm hỏng, làm vỡ (thân mật)|He busted his phone yesterday.|Hôm qua anh ấy làm hỏng điện thoại.|k:go bust = phá sản
+vice|n=thói xấu, tật xấu|Smoking is his only vice.|Hút thuốc là thói xấu duy nhất của anh ấy.|k:vice president = phó chủ tịch; vice versa = và ngược lại
+forth|r=ra phía trước (trang trọng)|He walked back and forth in the room.|Anh ấy đi đi lại lại trong phòng.|k:back and forth = qua lại, tới lui; and so forth = vân vân
+fetch|v=đi lấy về, đi đón về|Could you fetch my glasses, please?|Bạn đi lấy giúp tôi cái kính nhé?|k:fetch water = đi lấy nước; go and fetch = đi lấy
+strip|n=dải, mảnh dài hẹp|v=lột bỏ, cởi đồ|Cut the paper into strips.|Cắt giấy thành các dải.|k:a strip of paper = một dải giấy; comic strip = truyện tranh ngắn
+threatening|a=đe dọa, đáng sợ|She received a threatening letter.|Cô ấy nhận được một lá thư đe dọa.|k:threatening letter = thư đe dọa; threatening behaviour = hành vi đe dọa
+hop|n=cú nhảy lò cò; chuyến bay ngắn|It is just a short hop by plane.|Chỉ là một chặng bay ngắn.|k:hip hop = nhạc hip hop; short hop = chặng ngắn
+divine|a=thuộc thần thánh, thiêng liêng|They believed the king had divine power.|Họ tin rằng nhà vua có quyền năng thần thánh.|k:divine power = quyền năng thần thánh
+pound|n=bảng Anh; cân Anh (0,45 kg)|The book costs ten pounds.|Quyển sách giá mười bảng.|k:a pound of = một cân Anh; ten-pound note = tờ mười bảng
+closely|r=chặt chẽ; kỹ lưỡng|The two problems are closely related.|Hai vấn đề liên quan chặt chẽ với nhau.|k:closely related = liên quan chặt chẽ; look closely at = nhìn kỹ; work closely with = làm việc sát với
+sore|a=đau, nhức|I have a sore throat.|Tôi bị đau họng.|k:sore throat = đau họng; feel sore = thấy đau nhức
+spoil|v=làm hỏng; nuông chiều; bị thiu|The rain spoiled our picnic.|Mưa làm hỏng buổi dã ngoại của chúng tôi.|k:spoil a child = chiều hư con; spoil the fun = làm mất vui
+immediate|a=ngay lập tức; trực tiếp|We need an immediate answer.|Chúng tôi cần câu trả lời ngay.|k:immediate action = hành động ngay; immediate family = người thân ruột thịt; immediate effect = hiệu lực tức thì
+combination|n=sự kết hợp|Success is a combination of skill and luck.|Thành công là sự kết hợp giữa kỹ năng và may mắn.|k:a combination of = sự kết hợp của; in combination with = kết hợp với
+severe|a=nghiêm trọng, dữ dội; nghiêm khắc|She has a severe headache.|Cô ấy bị đau đầu dữ dội.|k:severe pain = cơn đau dữ dội; severe weather = thời tiết khắc nghiệt; severe punishment = hình phạt nặng
+nap|n=giấc ngủ ngắn|He takes a nap after lunch.|Anh ấy chợp mắt sau bữa trưa.|k:take a nap = chợp mắt; afternoon nap = giấc ngủ trưa
+drown|v=chết đuối|Two people drowned in the river.|Hai người chết đuối dưới sông.|k:nearly drown = suýt chết đuối; drown out = át tiếng
+alike|a=giống nhau|r=như nhau|The twins look alike.|Cặp sinh đôi trông giống nhau.|k:look alike = trông giống nhau; think alike = nghĩ giống nhau
+approve|v=phê duyệt; tán thành|The boss approved my plan.|Sếp đã duyệt kế hoạch của tôi.|k:approve of = tán thành; approve a plan = duyệt kế hoạch
+spiritual|a=thuộc tinh thần, tâm linh|He is the spiritual leader of the village.|Ông ấy là lãnh đạo tinh thần của làng.|k:spiritual leader = lãnh đạo tinh thần; spiritual life = đời sống tinh thần
+unexpected|a=bất ngờ|We had an unexpected visitor.|Chúng tôi có một vị khách bất ngờ.|k:unexpected result = kết quả bất ngờ; completely unexpected = hoàn toàn bất ngờ
+scan|v=quét (máy); đọc lướt|Scan the QR code to pay.|Quét mã QR để thanh toán.|k:scan a document = quét tài liệu; scan for = tìm lướt
+overnight|r=qua đêm; chỉ sau một đêm|a=qua đêm|We stayed overnight in Da Lat.|Chúng tôi ở lại Đà Lạt qua đêm.|k:stay overnight = ở lại qua đêm; overnight success = thành công chỉ sau một đêm
+lean|v=nghiêng, dựa vào|a=gầy; nạc|Don't lean against the wall.|Đừng dựa vào tường.|k:lean against = dựa vào; lean forward = nghiêng về trước; lean meat = thịt nạc
+bump|v=va, đụng vào|I bumped my head on the door.|Tôi bị cụng đầu vào cửa.|k:bump into = tình cờ gặp, va vào
+broad|a=rộng|He has broad shoulders.|Anh ấy có bờ vai rộng.|k:broad shoulders = vai rộng; broad range of = nhiều loại; in broad daylight = giữa ban ngày ban mặt
+stare|v=nhìn chằm chằm|It is rude to stare at people.|Nhìn chằm chằm người khác là bất lịch sự.|k:stare at = nhìn chằm chằm vào
+determine|v=xác định; quyết định|Tests can determine the cause of the problem.|Xét nghiệm có thể xác định nguyên nhân.|k:determine the cause = xác định nguyên nhân; be determined to = quyết tâm
+practical|a=thực tế, thiết thực|She gave me some practical advice.|Cô ấy cho tôi vài lời khuyên thiết thực.|k:practical advice = lời khuyên thiết thực; practical experience = kinh nghiệm thực tế
+marked|a=rõ rệt|There is a marked difference between them.|Có sự khác biệt rõ rệt giữa chúng.|k:marked difference = khác biệt rõ rệt; marked improvement = tiến bộ rõ rệt
+rubber|n=cao su; cục tẩy (Anh)|Tyres are made of rubber.|Lốp xe làm bằng cao su.|k:rubber band = dây thun; rubber gloves = găng tay cao su
+rely|v=dựa vào, tin cậy|You can always rely on me.|Bạn luôn có thể tin cậy tôi.|k:rely on = dựa vào; rely heavily on = phụ thuộc nhiều vào
+eastern|a=thuộc phía đông|They live in eastern Europe.|Họ sống ở Đông Âu.|k:eastern culture = văn hóa phương Đông; Eastern Europe = Đông Âu
+shave|v=cạo (râu, lông)|He shaves every morning.|Sáng nào anh ấy cũng cạo râu.|k:shave off = cạo sạch; shave your head = cạo đầu
+toss|v=ném nhẹ, tung|He tossed the ball to his son.|Anh ấy tung quả bóng cho con trai.|k:toss a coin = tung đồng xu; toss and turn = trằn trọc
+react|v=phản ứng|How did she react to the news?|Cô ấy phản ứng thế nào với tin đó?|k:react to = phản ứng với; react quickly = phản ứng nhanh; react badly = phản ứng xấu
+misery|n=sự khổ sở, cảnh khốn khổ|The war brought misery to millions.|Chiến tranh gây khốn khổ cho hàng triệu người.|k:cause misery = gây khổ sở; live in misery = sống trong khổ cực
+faithful|a=trung thành, chung thủy|A dog is a faithful friend.|Chó là người bạn trung thành.|k:faithful to = trung thành với; faithful friend = bạn trung thành
+content|n=nội dung|a=hài lòng|The content of the course is very useful.|Nội dung khóa học rất hữu ích.|k:content with = hài lòng với; table of contents = mục lục; web content = nội dung web
+hopeless|a=vô vọng; rất kém|The situation seems hopeless.|Tình hình có vẻ vô vọng.|k:hopeless situation = tình cảnh vô vọng; hopeless at = rất kém về
+liquid|n=chất lỏng|a=lỏng|Water is a liquid.|Nước là chất lỏng.|k:clear liquid = chất lỏng trong; liquid soap = xà phòng nước
+swell|v=sưng lên, phồng lên|My ankle began to swell.|Mắt cá chân tôi bắt đầu sưng.|k:swell up = sưng lên
+aggressive|a=hung hăng; quyết liệt|Some dogs are aggressive to strangers.|Một số con chó hung hăng với người lạ.|k:aggressive behaviour = hành vi hung hăng; become aggressive = trở nên hung hăng
+pale|a=xanh xao; nhạt màu|You look pale. Are you ill?|Trông bạn xanh xao. Bạn ốm à?|k:turn pale = tái mặt; pale blue = xanh nhạt; pale skin = da nhợt nhạt
+visual|a=thuộc thị giác, hình ảnh|Teachers use visual aids in class.|Giáo viên dùng đồ dùng trực quan trên lớp.|k:visual aids = đồ dùng trực quan; visual effects = hiệu ứng hình ảnh; visual arts = nghệ thuật thị giác
+fuss|n=sự làm ầm lên|Don't make a fuss about nothing.|Đừng làm ầm lên vì chuyện không đâu.|k:make a fuss = làm ầm lên; make a fuss of = chăm chút
+tin|n=thiếc; hộp thiếc, lon|Open a tin of tomatoes.|Mở một hộp cà chua đi.|k:a tin of = một hộp; tin opener = đồ khui hộp
+mere|a=chỉ là, vẻn vẹn|He won by a mere two points.|Anh ấy thắng vẻn vẹn hai điểm.|k:a mere = chỉ vẻn vẹn; the mere fact that = chỉ riêng việc
+storage|n=việc lưu trữ; chỗ chứa|My phone has no storage left.|Điện thoại của tôi hết bộ nhớ.|k:storage space = chỗ chứa; data storage = lưu trữ dữ liệu; cloud storage = lưu trữ đám mây
+alternative|n=lựa chọn khác|a=thay thế|We have no alternative but to wait.|Chúng ta không còn cách nào khác ngoài chờ.|k:have no alternative = không còn cách khác; alternative to = thứ thay cho; alternative energy = năng lượng thay thế
+dull|a=buồn tẻ; xỉn màu; âm u|The film was long and dull.|Bộ phim dài và buồn tẻ.|k:dull pain = cơn đau âm ỉ; dull day = ngày âm u
+tension|n=sự căng thẳng|There is tension between the two countries.|Có căng thẳng giữa hai nước.|k:reduce tension = giảm căng thẳng; tension between = căng thẳng giữa; rising tension = căng thẳng gia tăng
+bold|a=táo bạo; đậm (chữ)|It was a bold decision.|Đó là một quyết định táo bạo.|k:bold decision = quyết định táo bạo; in bold = in đậm
+dial|v=quay số, bấm số|n=mặt số|Dial 115 for an ambulance.|Bấm 115 để gọi xe cứu thương.|k:dial a number = bấm số; dial the wrong number = bấm nhầm số
+faint|a=mờ nhạt, yếu ớt|v=ngất xỉu|I heard a faint sound.|Tôi nghe thấy một âm thanh yếu ớt.|k:faint sound = tiếng khe khẽ; feel faint = thấy choáng; faint from hunger = ngất vì đói
+narrow|a=hẹp, chật|The streets are narrow here.|Đường phố ở đây hẹp.|k:narrow street = đường hẹp; narrow escape = thoát trong gang tấc; narrow down = thu hẹp lại
+observe|v=quan sát|Scientists observe animals in the wild.|Nhà khoa học quan sát động vật trong tự nhiên.|k:observe closely = quan sát kỹ; observe the rules = tuân thủ quy định
+conclusion|n=kết luận|We came to the same conclusion.|Chúng tôi đi đến cùng một kết luận.|k:come to a conclusion = đi đến kết luận; in conclusion = tóm lại; jump to conclusions = vội kết luận
+glorious|a=huy hoàng; tuyệt đẹp|It was a glorious summer day.|Đó là một ngày hè tuyệt đẹp.|k:glorious victory = chiến thắng vẻ vang; glorious weather = thời tiết tuyệt đẹp
+slight|a=nhẹ, không đáng kể|I have a slight headache.|Tôi hơi đau đầu.|k:slight change = thay đổi nhỏ; slight difference = khác biệt nhỏ; not in the slightest = không một chút nào
+electrical|a=thuộc điện|Turn off all electrical equipment.|Tắt hết thiết bị điện.|k:electrical equipment = thiết bị điện; electrical engineer = kỹ sư điện
+principle|n=nguyên tắc, nguyên lý|It is against my principles to lie.|Nói dối là trái nguyên tắc của tôi.|k:in principle = về nguyên tắc; basic principle = nguyên lý cơ bản; against my principles = trái nguyên tắc của tôi
+compliment|n=lời khen|He paid her a compliment on her English.|Anh ấy khen tiếng Anh của cô.|k:pay somebody a compliment = khen ai; take it as a compliment = coi đó là lời khen
+helpless|a=bất lực, không tự lo được|A newborn baby is helpless.|Trẻ sơ sinh không tự lo được.|k:feel helpless = cảm thấy bất lực
+formal|a=trang trọng; chính thức|You should wear formal clothes to the interview.|Bạn nên mặc đồ trang trọng khi phỏng vấn.|k:formal letter = thư trang trọng; formal education = giáo dục chính quy; formal dress = lễ phục
+vain|a=vô ích; tự phụ về ngoại hình|She tried in vain to open the door.|Cô ấy cố mở cửa mà vô ích.|k:in vain = vô ích; vain attempt = nỗ lực vô ích
+overcome|v=vượt qua, khắc phục|She overcame her fear of water.|Cô ấy vượt qua nỗi sợ nước.|k:overcome difficulties = vượt qua khó khăn; overcome fear = vượt qua nỗi sợ
+rank|n=cấp bậc, thứ hạng|He reached the rank of captain.|Anh ấy lên tới cấp đại úy.|k:high rank = cấp cao; the rank of = cấp bậc
+bare|a=trần, trống trơn|He walked on the sand in bare feet.|Anh ấy đi chân trần trên cát.|k:bare feet = chân trần; bare hands = tay không; the bare minimum = mức tối thiểu
+arrangement|n=sự sắp xếp, thu xếp|We made arrangements for the trip.|Chúng tôi đã thu xếp cho chuyến đi.|k:make arrangements = thu xếp; travel arrangements = việc sắp xếp chuyến đi
+locate|v=xác định vị trí; đặt tại|The office is located near the station.|Văn phòng nằm gần nhà ga.|k:be located in = nằm ở; locate the problem = tìm ra chỗ lỗi
+examine|v=kiểm tra, khám, xem xét|The doctor examined my throat.|Bác sĩ khám họng cho tôi.|k:examine carefully = xem xét kỹ; examine a patient = khám cho bệnh nhân
+outer|a=bên ngoài, phía ngoài|Remove the outer leaves first.|Bỏ các lá ngoài trước.|k:outer space = ngoài vũ trụ; outer layer = lớp ngoài
+luxury|n=sự xa xỉ; món đồ xa xỉ|A car is still a luxury for many people.|Ô tô vẫn là thứ xa xỉ với nhiều người.|k:luxury hotel = khách sạn sang; live in luxury = sống xa hoa; luxury goods = hàng xa xỉ
+handy|a=tiện dụng; ở gần tay|This little knife is very handy.|Con dao nhỏ này rất tiện.|k:come in handy = có lúc cần tới; keep something handy = để sẵn gần tay
+pace|n=tốc độ, nhịp độ|v=đi đi lại lại|Learn at your own pace.|Hãy học theo nhịp của riêng bạn.|k:at your own pace = theo nhịp của mình; keep pace with = theo kịp; a slow pace = nhịp chậm
+genetic|a=thuộc gen, di truyền|It is a genetic disease.|Đó là bệnh di truyền.|k:genetic disease = bệnh di truyền; genetic engineering = kỹ thuật gen
+absence|n=sự vắng mặt; sự thiếu|His absence from class worried the teacher.|Việc cậu ấy vắng học làm giáo viên lo.|k:in the absence of = khi không có; absence from = vắng mặt ở; leave of absence = nghỉ phép
+anyhow|r=dù sao thì|Anyhow, let's start the meeting.|Dù sao thì ta bắt đầu họp thôi.|k:anyhow, let's = thôi dù sao ta cứ
+wizard|n=phù thủy (nam); người rất giỏi|The wizard cast a spell.|Phù thủy niệm một câu thần chú.|k:computer wizard = cao thủ máy tính
+accurate|a=chính xác|The report is not accurate.|Báo cáo không chính xác.|k:accurate information = thông tin chính xác; accurate description = mô tả chính xác
+bald|a=hói đầu|My father is going bald.|Bố tôi đang hói dần.|k:go bald = bị hói; bald head = đầu hói
+confusing|a=gây khó hiểu, rối|The instructions are confusing.|Phần hướng dẫn rất rối.|k:confusing instructions = hướng dẫn khó hiểu; find it confusing = thấy khó hiểu
+generally|r=nói chung; thường thì|I generally get up at six.|Tôi thường dậy lúc sáu giờ.|k:generally speaking = nói chung; generally accepted = được chấp nhận rộng rãi
+secretly|r=một cách bí mật|They were secretly married.|Họ đã bí mật kết hôn.|k:secretly record = lén ghi âm
+declare|v=tuyên bố; khai báo|They declared independence in 1945.|Họ tuyên bố độc lập năm 1945.|k:declare war on = tuyên chiến với; declare independence = tuyên bố độc lập; anything to declare = có gì cần khai báo
+ensure|v=bảo đảm|Please ensure that all doors are locked.|Vui lòng bảo đảm mọi cửa đã khóa.|k:ensure that = bảo đảm rằng; ensure safety = bảo đảm an toàn
+bubble|n=bong bóng, bọt|Children love blowing bubbles.|Trẻ con thích thổi bong bóng.|k:blow bubbles = thổi bong bóng; soap bubble = bong bóng xà phòng; bubble tea = trà sữa trân châu
+associate|v=liên tưởng, gắn với|I associate this song with summer.|Bài hát này làm tôi nghĩ đến mùa hè.|k:associate something with = gắn cái gì với; be associated with = có liên quan với
+deed|n=việc làm, hành động|He did a good deed today.|Hôm nay cậu ấy làm một việc tốt.|k:do a good deed = làm việc tốt; heroic deed = hành động anh hùng
+length|n=chiều dài; độ dài|The room is five metres in length.|Căn phòng dài năm mét.|k:in length = về chiều dài; at length = kỹ lưỡng, dài dòng; the length of = độ dài của
+tournament|n=giải đấu|Our team won the tournament.|Đội chúng tôi vô địch giải đấu.|k:football tournament = giải bóng đá; win a tournament = vô địch giải
+minimum|n=mức tối thiểu|a=tối thiểu|You need a minimum of five points.|Bạn cần tối thiểu năm điểm.|k:a minimum of = tối thiểu; minimum wage = lương tối thiểu; keep to a minimum = giữ ở mức thấp nhất
+depression|n=trầm cảm; suy thoái kinh tế|He suffers from depression.|Anh ấy bị trầm cảm.|k:suffer from depression = bị trầm cảm; the Great Depression = cuộc Đại suy thoái
+approval|n=sự phê duyệt; sự tán thành|You need the teacher's approval.|Bạn cần được giáo viên đồng ý.|k:get approval = được duyệt; nod in approval = gật đầu đồng ý; without approval = không được phép
+bore|v=làm chán|I hope I'm not boring you.|Hy vọng tôi không làm bạn chán.|k:bore somebody to death = làm ai chán ngấy; be bored with = chán với
+fortunate|a=may mắn|I was fortunate to have good teachers.|Tôi may mắn có thầy cô giỏi.|k:fortunate enough to = đủ may mắn để; less fortunate = kém may mắn hơn
+orbit|n=quỹ đạo|The satellite is in orbit around the Earth.|Vệ tinh đang ở quỹ đạo quanh Trái Đất.|k:in orbit = trên quỹ đạo; go into orbit = bay vào quỹ đạo
+expose|v=để lộ, phơi bày; cho tiếp xúc|Do not expose your skin to strong sun.|Đừng để da tiếp xúc nắng gắt.|k:expose to = cho tiếp xúc với; expose the truth = phơi bày sự thật
+growth|n=sự tăng trưởng, phát triển|Economic growth was slow last year.|Năm ngoái kinh tế tăng trưởng chậm.|k:economic growth = tăng trưởng kinh tế; population growth = tăng dân số; growth rate = tốc độ tăng trưởng
+encounter|n=cuộc chạm trán, gặp gỡ|v=gặp phải|We encountered many problems.|Chúng tôi gặp phải nhiều vấn đề.|k:encounter difficulties = gặp khó khăn; first encounter = lần gặp đầu tiên
+accompany|v=đi cùng; kèm theo|Children must be accompanied by an adult.|Trẻ em phải có người lớn đi cùng.|k:accompanied by = có ai đi cùng; accompany somebody to = đi cùng ai tới
+sigh|n=tiếng thở dài|v=thở dài|She gave a sigh of relief.|Cô ấy thở phào nhẹ nhõm.|k:sigh of relief = tiếng thở phào; give a sigh = thở dài; sigh deeply = thở dài thườn thượt
+exclusive|a=độc quyền; cao cấp|He gave us an exclusive interview.|Anh ấy cho chúng tôi một cuộc phỏng vấn độc quyền.|k:exclusive interview = phỏng vấn độc quyền; exclusive rights = độc quyền; exclusive of = không bao gồm
+confusion|n=sự nhầm lẫn; sự lộn xộn|There was some confusion about the time.|Có chút nhầm lẫn về giờ giấc.|k:cause confusion = gây nhầm lẫn; avoid confusion = tránh nhầm lẫn; in confusion = trong lộn xộn
+lottery|n=xổ số|She won the lottery last year.|Năm ngoái cô ấy trúng xổ số.|k:win the lottery = trúng số; lottery ticket = vé số
+tremendous|a=to lớn, khủng khiếp; tuyệt vời|They made a tremendous effort.|Họ đã nỗ lực rất lớn.|k:tremendous amount of = rất nhiều; tremendous success = thành công lớn
+eager|a=háo hức, hăng hái|The students are eager to learn.|Học sinh rất ham học.|k:eager to = háo hức muốn; eager for = mong muốn có
+repay|v=trả lại (tiền, ơn)|I'll repay the money next week.|Tuần sau tôi sẽ trả lại tiền.|k:repay a loan = trả khoản vay; repay a debt = trả nợ
+compromise|n=sự thỏa hiệp|v=thỏa hiệp, nhượng bộ|Both sides reached a compromise.|Hai bên đạt được thỏa hiệp.|k:reach a compromise = đạt thỏa hiệp; make a compromise = nhượng bộ; compromise on = thỏa hiệp về
+majority|n=đa số, phần lớn|The majority of students live near the school.|Đa số học sinh sống gần trường.|k:the majority of = đa số; vast majority = tuyệt đại đa số; in the majority = chiếm đa số
+bent|n=năng khiếu, thiên hướng|She has a bent for music.|Cô ấy có năng khiếu âm nhạc.|k:have a bent for = có khiếu về; bent on = quyết làm bằng được
+essential|a=cần thiết, thiết yếu|Water is essential for life.|Nước thiết yếu cho sự sống.|k:essential for = thiết yếu cho; it is essential to = cần phải; absolutely essential = tuyệt đối cần thiết
+capacity|n=sức chứa; khả năng|The hall has a capacity of 500 people.|Hội trường có sức chứa 500 người.|k:a capacity of = sức chứa; full to capacity = chật kín; storage capacity = dung lượng lưu trữ
+healing|a=làm lành, chữa lành|Honey has healing properties.|Mật ong có tác dụng làm lành.|k:healing process = quá trình hồi phục; healing power = khả năng chữa lành
+assist|v=giúp đỡ, hỗ trợ|A nurse assisted the doctor.|Một y tá hỗ trợ bác sĩ.|k:assist with = hỗ trợ việc; assist somebody in = giúp ai trong việc
+shocking|a=gây sốc|The news was shocking.|Tin đó thật gây sốc.|k:shocking news = tin gây sốc
+contain|v=chứa, có|This drink contains a lot of sugar.|Đồ uống này chứa nhiều đường.|k:contain information = chứa thông tin; contain sugar = có đường
+gesture|n=cử chỉ, điệu bộ|He made a rude gesture.|Anh ta có một cử chỉ thô lỗ.|k:make a gesture = ra điệu bộ; hand gesture = cử chỉ tay; kind gesture = cử chỉ tử tế
+leap|v=nhảy vọt|n=cú nhảy; bước tiến|The cat leapt onto the table.|Con mèo nhảy phốc lên bàn.|k:leap year = năm nhuận; leap at the chance = chộp lấy cơ hội
+approximately|r=khoảng, xấp xỉ|The trip takes approximately two hours.|Chuyến đi mất khoảng hai tiếng.|k:approximately two hours = khoảng hai tiếng
+bounce|v=nảy lên|n=sự nảy|The ball bounced over the wall.|Quả bóng nảy qua tường.|k:bounce back = phục hồi, bật lại; bounce a ball = đập bóng
+unlikely|a=khó có khả năng|It is unlikely to rain today.|Hôm nay khó có mưa.|k:unlikely to = khó mà; highly unlikely = rất khó xảy ra
+engage|v=tham gia; thu hút|Good teachers engage their students.|Giáo viên giỏi thu hút được học sinh.|k:engage in = tham gia vào; get engaged = đính hôn
+mutual|a=lẫn nhau; chung|Their friendship is based on mutual respect.|Tình bạn của họ dựa trên sự tôn trọng lẫn nhau.|k:mutual friend = bạn chung; mutual respect = tôn trọng lẫn nhau
+offensive|a=xúc phạm; tấn công|His jokes were offensive.|Mấy câu đùa của anh ta thật xúc phạm.|k:offensive language = lời lẽ xúc phạm; find something offensive = thấy bị xúc phạm
+qualified|a=đủ trình độ, có bằng cấp|She is a qualified nurse.|Cô ấy là y tá có bằng cấp.|k:qualified teacher = giáo viên có bằng; highly qualified = trình độ cao; qualified for = đủ điều kiện cho
+melt|v=tan chảy|The ice is melting.|Băng đang tan.|k:melt away = tan biến; melt the butter = đun chảy bơ
+reserve|v=đặt trước; dành riêng|n=nguồn dự trữ; khu bảo tồn|I'd like to reserve a table for two.|Tôi muốn đặt bàn cho hai người.|k:reserve a table = đặt bàn; reserve a seat = giữ chỗ; nature reserve = khu bảo tồn thiên nhiên
+eliminate|v=loại bỏ, loại trừ|We must eliminate unnecessary costs.|Ta phải loại bỏ chi phí không cần thiết.|k:eliminate the risk = loại bỏ rủi ro; eliminate waste = loại bỏ lãng phí
+messy|a=bừa bộn|His room is always messy.|Phòng cậu ấy lúc nào cũng bừa bộn.|k:messy room = phòng bừa bộn; messy hair = tóc rối
+involve|v=bao gồm; làm liên lụy|The job involves a lot of travel.|Công việc này phải đi lại nhiều.|k:be involved in = tham gia, dính vào; get involved = tham gia vào
+spectacular|a=ngoạn mục, hùng vĩ|The view from the top is spectacular.|Cảnh nhìn từ trên đỉnh thật hùng vĩ.|k:spectacular view = cảnh hùng vĩ; spectacular success = thành công ngoạn mục
+depth|n=độ sâu|The lake has a depth of ten metres.|Hồ sâu mười mét.|k:in depth = chuyên sâu; a depth of = độ sâu; out of your depth = quá sức mình
+occur|v=xảy ra|The accident occurred at midnight.|Tai nạn xảy ra lúc nửa đêm.|k:occur to somebody = chợt nảy ra trong đầu ai; frequently occur = thường xảy ra
+annual|a=hằng năm|The school holds an annual sports day.|Trường tổ chức ngày thể thao hằng năm.|k:annual report = báo cáo thường niên; annual meeting = họp thường niên; annual income = thu nhập hằng năm
+sequence|n=trình tự, chuỗi|Put the pictures in the correct sequence.|Xếp các bức tranh theo đúng trình tự.|k:in sequence = theo thứ tự; a sequence of events = chuỗi sự kiện
+congratulate|v=chúc mừng|We congratulated her on passing the exam.|Chúng tôi chúc mừng cô ấy thi đỗ.|k:congratulate somebody on = chúc mừng ai về
+dot|n=dấu chấm|Put a dot on the letter i.|Đặt dấu chấm trên chữ i.|k:on the dot = đúng giờ; polka dots = chấm bi
+equally|r=như nhau, đồng đều|Both answers are equally good.|Cả hai câu trả lời đều tốt như nhau.|k:equally important = quan trọng như nhau; share equally = chia đều; treat equally = đối xử công bằng
+hesitate|v=do dự, ngần ngại|Don't hesitate to ask me.|Đừng ngại hỏi tôi.|k:don't hesitate to = đừng ngại; hesitate to = ngần ngại làm gì
+hatch|n=cửa sập, cửa hầm|He climbed through the hatch.|Anh ấy chui qua cửa sập.|k:escape hatch = cửa thoát hiểm
+persuade|v=thuyết phục|He persuaded me to join the club.|Anh ấy thuyết phục tôi vào câu lạc bộ.|k:persuade somebody to = thuyết phục ai làm gì
+regard|v=coi như, xem là|n=sự quan tâm; lời chào|She is regarded as a great teacher.|Cô ấy được coi là một giáo viên giỏi.|k:regard as = coi như; best regards = trân trọng (cuối thư); with regard to = về việc
+fold|v=gấp, gập|n=nếp gấp|Fold the paper in half.|Gấp đôi tờ giấy lại.|k:fold in half = gấp đôi; fold your arms = khoanh tay; fold up = gấp gọn
+despair|n=sự tuyệt vọng|He was in despair when he lost his job.|Anh ấy tuyệt vọng khi mất việc.|k:in despair = trong tuyệt vọng; deep despair = tuyệt vọng sâu sắc
+shiny|a=sáng bóng|He bought a shiny new car.|Anh ấy mua chiếc xe mới sáng bóng.|k:shiny hair = tóc bóng mượt; shiny shoes = giày bóng loáng
+conquer|v=chinh phục, xâm chiếm|She conquered her fear of flying.|Cô ấy chinh phục được nỗi sợ đi máy bay.|k:conquer your fear = chinh phục nỗi sợ; conquer a country = xâm chiếm một nước
+conscious|a=tỉnh táo; có ý thức về|The patient is now conscious.|Bệnh nhân giờ đã tỉnh.|k:conscious of = ý thức được; fully conscious = hoàn toàn tỉnh táo; health-conscious = quan tâm sức khỏe
+psychological|a=thuộc tâm lý|Stress can cause psychological problems.|Căng thẳng có thể gây vấn đề tâm lý.|k:psychological problems = vấn đề tâm lý; psychological effect = tác động tâm lý
+straw|n=rơm; ống hút|She drank the juice through a straw.|Cô ấy uống nước ép bằng ống hút.|k:straw hat = nón rơm; the last straw = giọt nước tràn ly; paper straw = ống hút giấy
+accuse|v=buộc tội, cáo buộc|They accused him of stealing.|Họ buộc tội anh ta ăn cắp.|k:accuse somebody of = buộc tội ai về
+wax|n=sáp|v=đánh sáp|Candles are made of wax.|Nến làm bằng sáp.|k:candle wax = sáp nến; ear wax = ráy tai
+herd|n=đàn, bầy (thú lớn)|A herd of cows crossed the road.|Một đàn bò băng qua đường.|k:a herd of = một đàn; herd of cattle = đàn gia súc
+beautifully|r=đẹp, hay|She sings beautifully.|Cô ấy hát rất hay.|k:beautifully designed = thiết kế đẹp; sing beautifully = hát hay
+objective|n=mục tiêu|a=khách quan|Our main objective is to improve speaking skills.|Mục tiêu chính của chúng tôi là cải thiện kỹ năng nói.|k:main objective = mục tiêu chính; achieve an objective = đạt mục tiêu; objective opinion = ý kiến khách quan
+altogether|r=hoàn toàn; tổng cộng|There are ten of us altogether.|Tổng cộng chúng tôi có mười người.|k:stop altogether = ngừng hẳn; not altogether = không hẳn
+attract|v=thu hút|The beach attracts many tourists.|Bãi biển thu hút nhiều du khách.|k:attract attention = thu hút sự chú ý; attract tourists = thu hút du khách; be attracted to = bị cuốn hút bởi
+restore|v=khôi phục, phục hồi|They restored the old temple.|Họ đã phục hồi ngôi đền cổ.|k:restore order = lập lại trật tự; restore a file = khôi phục tệp
+occasionally|r=thỉnh thoảng|We occasionally eat out.|Thỉnh thoảng chúng tôi đi ăn ngoài.|k:only occasionally = chỉ thỉnh thoảng
+classical|a=cổ điển|I enjoy classical music.|Tôi thích nhạc cổ điển.|k:classical music = nhạc cổ điển; classical ballet = ba lê cổ điển
+clip|n=cái kẹp; đoạn phim ngắn|I watched a short clip on YouTube.|Tôi xem một đoạn phim ngắn trên YouTube.|k:video clip = đoạn phim ngắn; paper clip = kẹp giấy
+organic|a=hữu cơ|We buy organic vegetables.|Chúng tôi mua rau hữu cơ.|k:organic food = thực phẩm hữu cơ; organic farming = canh tác hữu cơ
+seize|v=chộp lấy; tịch thu|Seize the chance while you can.|Hãy chộp lấy cơ hội khi còn có thể.|k:seize the opportunity = nắm lấy cơ hội; seize power = cướp chính quyền
+observation|n=sự quan sát; nhận xét|He made an interesting observation.|Anh ấy đưa ra một nhận xét thú vị.|k:make an observation = đưa ra nhận xét; under observation = đang được theo dõi
+endure|v=chịu đựng|They endured years of hardship.|Họ chịu đựng nhiều năm gian khổ.|k:endure pain = chịu đau; endure hardship = chịu gian khổ
+gap|n=khoảng trống, khoảng cách|Fill in the gaps with the correct words.|Điền từ đúng vào chỗ trống.|k:fill the gap = lấp chỗ trống; generation gap = khoảng cách thế hệ; gap year = năm nghỉ trước đại học
+possess|v=có, sở hữu|He possesses great talent.|Anh ấy có tài năng lớn.|k:possess the skills = có các kỹ năng
+delightful|a=thú vị, dễ chịu|We had a delightful evening.|Chúng tôi có một buổi tối thật thú vị.|k:delightful evening = buổi tối dễ chịu
+reduce|v=giảm, làm giảm|We need to reduce plastic waste.|Ta cần giảm rác thải nhựa.|k:reduce the cost = giảm chi phí; reduce the risk = giảm rủi ro; reduce by = giảm bao nhiêu; greatly reduce = giảm mạnh
+amusing|a=vui, buồn cười|He told an amusing story.|Anh ấy kể một câu chuyện vui.|k:amusing story = chuyện vui; find something amusing = thấy buồn cười
+visible|a=nhìn thấy được|The island is visible from the beach.|Từ bãi biển có thể nhìn thấy hòn đảo.|k:clearly visible = thấy rõ; visible to the naked eye = thấy được bằng mắt thường
+maintenance|n=việc bảo trì|The lift is closed for maintenance.|Thang máy đóng để bảo trì.|k:regular maintenance = bảo trì định kỳ; under maintenance = đang bảo trì
+variety|n=sự đa dạng; loại|The shop sells a variety of fruit.|Cửa hàng bán nhiều loại trái cây.|k:a variety of = nhiều loại; a wide variety = rất đa dạng
+inevitable|a=không thể tránh khỏi|Change is inevitable.|Thay đổi là điều không tránh khỏi.|k:inevitable result = kết quả tất yếu; almost inevitable = gần như không tránh được
+tick|v=đánh dấu tích|n=dấu tích|Tick the correct box.|Đánh dấu vào ô đúng.|k:tick the box = đánh dấu vào ô; tick off = gạch đã xong
+craft|n=nghề thủ công; con tàu|She teaches arts and crafts.|Cô ấy dạy thủ công mỹ nghệ.|k:arts and crafts = thủ công mỹ nghệ; craft village = làng nghề
+resident|n=cư dân, người ở|a=cư trú|Local residents complained about the noise.|Cư dân địa phương phàn nàn về tiếng ồn.|k:local resident = cư dân địa phương
+triumph|n=chiến thắng lớn|The match ended in triumph for our team.|Trận đấu kết thúc với chiến thắng lớn của đội tôi.|k:a triumph over = chiến thắng trước; in triumph = trong khải hoàn
+frequency|n=tần suất; tần số|The frequency of storms is increasing.|Tần suất bão đang tăng.|k:high frequency = tần số cao; the frequency of = tần suất của
+historical|a=thuộc lịch sử|The film is based on historical events.|Bộ phim dựa trên các sự kiện lịch sử.|k:historical event = sự kiện lịch sử; historical novel = tiểu thuyết lịch sử
+freely|r=tự do, thoải mái|People can speak freely here.|Ở đây mọi người có thể nói thoải mái.|k:speak freely = nói thoải mái; freely available = dễ có, sẵn có
+concentration|n=sự tập trung; nồng độ|Noise makes me lose my concentration.|Tiếng ồn làm tôi mất tập trung.|k:lose concentration = mất tập trung; powers of concentration = khả năng tập trung
+protective|a=bảo hộ, che chở|Workers must wear protective clothing.|Công nhân phải mặc đồ bảo hộ.|k:protective clothing = quần áo bảo hộ; protective of = hay che chở cho
+stunning|a=đẹp lộng lẫy; gây kinh ngạc|She looked stunning in red.|Cô ấy mặc đồ đỏ trông lộng lẫy.|k:stunning view = cảnh tuyệt đẹp; look stunning = trông lộng lẫy
+frustrated|a=bực bội, nản|I get frustrated when I can't find the word.|Tôi bực khi không nghĩ ra từ.|k:get frustrated = thấy bực bội; frustrated with = bực với
+breed|v=nhân giống; sinh sản|n=giống (thú nuôi)|What breed is your dog?|Chó của bạn giống gì?|k:breed of dog = giống chó; breed animals = nhân giống vật nuôi
+preserve|v=bảo tồn, giữ gìn|We must preserve our traditions.|Chúng ta phải giữ gìn truyền thống.|k:preserve the environment = bảo vệ môi trường; preserve traditions = giữ gìn truyền thống
+outstanding|a=xuất sắc, nổi bật|She is an outstanding student.|Cô ấy là một học sinh xuất sắc.|k:outstanding achievement = thành tích xuất sắc; outstanding performance = màn trình diễn xuất sắc
+thankful|a=biết ơn, thấy may|I'm thankful for your help.|Tôi biết ơn sự giúp đỡ của bạn.|k:thankful for = biết ơn vì; thankful that = thấy may là
+urge|n=sự thôi thúc|v=thúc giục|Doctors urge people to exercise more.|Bác sĩ kêu gọi mọi người tập thể dục nhiều hơn.|k:urge somebody to = thúc giục ai; resist the urge = kìm lại
+surrounding|a=xung quanh|We explored the surrounding countryside.|Chúng tôi khám phá vùng quê xung quanh.|k:surrounding area = khu vực xung quanh
+strain|n=sự căng thẳng, sức ép|v=làm căng, cố hết sức|Reading in the dark strains your eyes.|Đọc sách chỗ tối làm mỏi mắt.|k:under strain = chịu áp lực; eye strain = mỏi mắt; strain a muscle = căng cơ
+participate|v=tham gia|All students participate in the project.|Mọi học sinh đều tham gia dự án.|k:participate in = tham gia vào; actively participate = tích cực tham gia
+heavenly|a=tuyệt vời; thuộc thiên đường|The cake tastes heavenly.|Bánh có vị tuyệt vời.|k:heavenly body = thiên thể
+bark|n=tiếng sủa; vỏ cây|v=sủa|The dog barks at strangers.|Con chó sủa người lạ.|k:bark at = sủa; tree bark = vỏ cây
+casual|a=thoải mái, không trang trọng; tình cờ|You can wear casual clothes to work.|Bạn có thể mặc đồ thoải mái đi làm.|k:casual clothes = quần áo thường ngày; casual conversation = trò chuyện phiếm
+respectable|a=đứng đắn, đáng kính|He comes from a respectable family.|Anh ấy xuất thân từ gia đình nề nếp.|k:respectable family = gia đình nề nếp
+demonstration|n=cuộc biểu tình; sự minh họa|The teacher gave a demonstration of the experiment.|Giáo viên làm mẫu thí nghiệm.|k:give a demonstration = làm mẫu; take part in a demonstration = tham gia biểu tình
+inspection|n=sự kiểm tra, thanh tra|The kitchen passed the safety inspection.|Nhà bếp đã qua đợt kiểm tra an toàn.|k:safety inspection = kiểm tra an toàn; on closer inspection = khi xem kỹ hơn
+choke|v=nghẹn, hóc|He choked on a fish bone.|Anh ấy bị hóc xương cá.|k:choke on = hóc vì; choke to death = nghẹt thở mà chết
+resolve|v=giải quyết; quyết tâm|They resolved the problem quickly.|Họ giải quyết vấn đề nhanh chóng.|k:resolve a problem = giải quyết vấn đề; resolve a conflict = giải quyết xung đột
+mechanical|a=thuộc máy móc, cơ khí|The flight was delayed by a mechanical problem.|Chuyến bay bị hoãn do sự cố máy móc.|k:mechanical engineer = kỹ sư cơ khí; mechanical problem = sự cố máy móc
+extend|v=kéo dài, gia hạn; mở rộng|Can you extend the deadline?|Bạn gia hạn được không?|k:extend the deadline = gia hạn; extend a visa = gia hạn thị thực
+accomplish|v=hoàn thành, đạt được|We accomplished a lot today.|Hôm nay chúng ta làm được nhiều việc.|k:accomplish a goal = đạt mục tiêu; accomplish a task = hoàn thành nhiệm vụ
+lightly|r=nhẹ nhàng; qua loa|It was raining lightly.|Trời mưa nhẹ.|k:sleep lightly = ngủ không sâu; take something lightly = xem nhẹ
+layer|n=lớp, tầng|A thin layer of dust covered the table.|Một lớp bụi mỏng phủ trên bàn.|k:a thin layer = một lớp mỏng; ozone layer = tầng ô-zôn
+consideration|n=sự cân nhắc; sự quan tâm|Price is an important consideration.|Giá là điều quan trọng cần cân nhắc.|k:take into consideration = xem xét đến; careful consideration = cân nhắc kỹ; show consideration for = quan tâm đến
+registration|n=việc đăng ký|Registration for the course opens today.|Hôm nay mở đăng ký khóa học.|k:registration form = mẫu đăng ký; car registration = đăng ký xe; registration fee = phí đăng ký
+constitution|n=hiến pháp; thể trạng|The constitution protects our rights.|Hiến pháp bảo vệ quyền của chúng ta.|k:under the constitution = theo hiến pháp
+nevertheless|r=tuy nhiên, dù vậy|It was raining. Nevertheless, we went out.|Trời mưa. Dù vậy chúng tôi vẫn ra ngoài.|k:but nevertheless = nhưng dù vậy
+supposedly|r=nghe nói là, cho là|This is supposedly the best school in town.|Nghe nói đây là trường tốt nhất thị trấn.|k:supposedly safe = được cho là an toàn
+entertain|v=giải trí, làm vui; tiếp đãi|The clown entertained the children.|Chú hề làm bọn trẻ vui.|k:entertain guests = tiếp khách
+phantom|n=bóng ma|People say a phantom lives in the castle.|Người ta nói có bóng ma sống trong lâu đài.|k:phantom limb = chi ma (cảm giác còn chi đã mất)
+notion|n=ý niệm, quan niệm|I had no notion of the time.|Tôi chẳng có khái niệm gì về giờ giấc.|k:have no notion of = không biết gì về; the notion that = quan niệm rằng
+tease|v=trêu chọc|His friends tease him about his hair.|Bạn bè trêu cậu ấy về mái tóc.|k:tease somebody about = trêu ai về
+extent|n=mức độ, phạm vi|I agree with you to some extent.|Tôi đồng ý với bạn ở một mức độ nào đó.|k:to some extent = ở mức độ nào đó; to a large extent = phần lớn; the extent of = mức độ của
+shallow|a=nông; hời hợt|The water is shallow here.|Nước ở đây nông.|k:shallow water = nước nông; shallow end = đầu nông của hồ bơi
+horizon|n=đường chân trời|The sun sank below the horizon.|Mặt trời lặn xuống dưới đường chân trời.|k:on the horizon = ở chân trời, sắp tới; broaden your horizons = mở mang tầm mắt
+reflection|n=hình phản chiếu; sự suy ngẫm|He saw his reflection in the water.|Anh ấy thấy bóng mình dưới nước.|k:on reflection = nghĩ lại thì; reflection in the mirror = hình trong gương
+define|v=định nghĩa, xác định|How do you define success?|Bạn định nghĩa thành công thế nào?|k:define as = định nghĩa là; clearly defined = được xác định rõ
+farther|r=xa hơn|I can't walk any farther.|Tôi không đi xa hơn được nữa.|k:farther away = xa hơn; farther north = xa hơn về phía bắc
+acknowledge|v=thừa nhận; báo đã nhận|He acknowledged his mistake.|Anh ấy thừa nhận lỗi của mình.|k:acknowledge a mistake = thừa nhận lỗi; widely acknowledged = được thừa nhận rộng rãi
+terminal|n=nhà ga (sân bay); cửa sổ dòng lệnh|Our flight leaves from Terminal 2.|Chuyến bay của chúng tôi khởi hành ở nhà ga số 2.|k:airport terminal = nhà ga sân bay; bus terminal = bến xe
+fade|v=phai màu; mờ dần|The colours faded in the sun.|Màu bị phai dưới nắng.|k:fade away = mờ dần; fade in the sun = phai dưới nắng
+opposition|n=sự phản đối; phe đối lập|There is strong opposition to the plan.|Có sự phản đối mạnh mẽ với kế hoạch.|k:opposition to = sự phản đối; strong opposition = phản đối mạnh; opposition party = đảng đối lập
+rapid|a=nhanh chóng|The city has seen rapid growth.|Thành phố đã phát triển nhanh chóng.|k:rapid growth = tăng trưởng nhanh; rapid change = thay đổi nhanh
+unlucky|a=không may, xui|Some people think 13 is an unlucky number.|Có người cho rằng 13 là số xui.|k:unlucky number = số xui; unlucky enough to = xui đến mức
+challenging|a=đầy thử thách|Teaching is a challenging job.|Dạy học là công việc đầy thử thách.|k:challenging task = nhiệm vụ khó; challenging job = việc nhiều thử thách
+attraction|n=điểm thu hút; sự hấp dẫn|Ha Long Bay is a famous tourist attraction.|Vịnh Hạ Long là điểm du lịch nổi tiếng.|k:tourist attraction = điểm du lịch; main attraction = điểm thu hút chính
+expand|v=mở rộng, nở ra|The company plans to expand into Asia.|Công ty định mở rộng sang châu Á.|k:expand your vocabulary = mở rộng vốn từ; expand into = mở rộng sang; expand a business = mở rộng kinh doanh
+selection|n=sự lựa chọn; tuyển tập|The shop has a good selection of shoes.|Cửa hàng có nhiều mẫu giày để chọn.|k:a wide selection of = nhiều lựa chọn; natural selection = chọn lọc tự nhiên; make a selection = chọn
+democratic|a=dân chủ|They held democratic elections.|Họ tổ chức bầu cử dân chủ.|k:democratic country = nước dân chủ; democratic election = bầu cử dân chủ
+translate|v=dịch|Translate this sentence into English.|Dịch câu này sang tiếng Anh.|k:translate into = dịch sang; translate from = dịch từ
+sticky|a=dính, nhớp nháp|My hands are sticky with honey.|Tay tôi dính đầy mật ong.|k:sticky rice = xôi, gạo nếp; sticky tape = băng dính; sticky note = giấy ghi chú dán
+primitive|a=nguyên thủy, thô sơ|Primitive people lived in caves.|Người nguyên thủy sống trong hang.|k:primitive tools = công cụ thô sơ
+peculiar|a=kỳ lạ, khác thường|This soup has a peculiar taste.|Canh này có vị lạ.|k:peculiar smell = mùi lạ; peculiar to = chỉ có ở
+artistic|a=thuộc nghệ thuật; có khiếu nghệ thuật|My brother is very artistic.|Em trai tôi rất có khiếu nghệ thuật.|k:artistic talent = tài năng nghệ thuật
+atomic|a=thuộc nguyên tử|The atomic bomb killed thousands of people.|Bom nguyên tử đã giết hàng nghìn người.|k:atomic bomb = bom nguyên tử; atomic energy = năng lượng nguyên tử
+sensation|n=cảm giác; sự náo động|I had a burning sensation in my throat.|Tôi có cảm giác bỏng rát ở họng.|k:burning sensation = cảm giác bỏng rát; cause a sensation = gây xôn xao
+delight|n=sự vui sướng|v=làm vui thích|The children laughed with delight.|Bọn trẻ cười vui sướng.|k:to my delight = tôi rất vui là; take delight in = lấy làm thích thú
+caution|n=sự thận trọng|Drive with caution in the rain.|Lái xe thận trọng khi trời mưa.|k:with caution = một cách thận trọng; exercise caution = cẩn trọng
+thorough|a=kỹ lưỡng, triệt để|The doctor gave me a thorough check.|Bác sĩ kiểm tra tôi kỹ lưỡng.|k:thorough investigation = điều tra kỹ; thorough understanding = hiểu thấu đáo
+realistic|a=thực tế; giống thật|Set realistic goals for yourself.|Hãy đặt mục tiêu thực tế cho mình.|k:realistic goal = mục tiêu thực tế; be realistic about = thực tế về
+sufficient|a=đủ|We have sufficient time to finish.|Chúng ta có đủ thời gian để hoàn thành.|k:sufficient time = đủ thời gian; sufficient evidence = đủ bằng chứng
+overwhelming|a=áp đảo, choáng ngợp|The support was overwhelming.|Sự ủng hộ thật áp đảo.|k:overwhelming majority = đa số áp đảo; feel overwhelming = thấy choáng ngợp
+depressing|a=gây chán nản, buồn|The news is so depressing.|Tin tức thật buồn.|k:depressing news = tin buồn; find it depressing = thấy chán nản
+demonstrate|v=chứng minh; làm mẫu; biểu tình|He demonstrated how to use the machine.|Anh ấy làm mẫu cách dùng máy.|k:demonstrate how to = làm mẫu cách; demonstrate against = biểu tình chống
+sheer|a=hoàn toàn, thuần túy; dốc đứng|It was sheer luck.|Đó hoàn toàn là may mắn.|k:sheer luck = hoàn toàn may mắn; sheer size = kích thước khổng lồ
+unite|v=đoàn kết, hợp nhất|We should unite against poverty.|Chúng ta nên đoàn kết chống đói nghèo.|k:unite against = đoàn kết chống lại; the United Nations = Liên Hợp Quốc
+pause|v=dừng một lát|n=sự tạm dừng|He paused before answering.|Anh ấy ngừng một lát rồi trả lời.|k:pause for a moment = dừng một lát; after a pause = sau một lúc im lặng
+separation|n=sự tách rời, chia ly|The separation from his family was hard.|Việc xa gia đình thật khó khăn với anh ấy.|k:separation from = sự xa cách với; a period of separation = thời gian xa cách
+thirst|n=sự khát|He had a thirst for knowledge.|Anh ấy khát khao hiểu biết.|k:die of thirst = chết khát; thirst for knowledge = khát khao hiểu biết
+select|v=chọn|Select the best answer.|Chọn câu trả lời đúng nhất.|k:select from = chọn từ; carefully selected = được chọn kỹ
+rational|a=hợp lý, có lý trí|There must be a rational explanation.|Hẳn phải có một lời giải thích hợp lý.|k:rational explanation = lời giải thích hợp lý; rational decision = quyết định có lý trí
+competitive|a=cạnh tranh; ganh đua|The job market is very competitive.|Thị trường việc làm cạnh tranh rất cao.|k:highly competitive = cạnh tranh cao; competitive price = giá cạnh tranh
+definite|a=rõ ràng, dứt khoát|I need a definite answer by Friday.|Tôi cần câu trả lời dứt khoát trước thứ Sáu.|k:definite answer = câu trả lời dứt khoát; definite article = mạo từ xác định
+aspect|n=khía cạnh, mặt|We discussed every aspect of the problem.|Chúng tôi bàn mọi khía cạnh của vấn đề.|k:every aspect of = mọi mặt của; important aspect = khía cạnh quan trọng
+relate|v=liên hệ, liên quan|This chapter relates to history.|Chương này liên quan đến lịch sử.|k:relate to = liên quan đến, đồng cảm với; be related to = có họ với, liên quan tới
+dusty|a=đầy bụi|The shelf is dusty.|Cái kệ đầy bụi.|k:dusty road = con đường bụi bặm
+substitute|n=người, vật thay thế|v=thay thế|You can substitute oil for butter.|Bạn có thể dùng dầu thay bơ.|k:substitute for = thay cho; substitute teacher = giáo viên dạy thay
+summit|n=đỉnh núi; hội nghị thượng đỉnh|They reached the summit at dawn.|Họ lên tới đỉnh lúc bình minh.|k:reach the summit = lên tới đỉnh; summit meeting = hội nghị thượng đỉnh
+transform|v=biến đổi hoàn toàn|The internet has transformed our lives.|Internet đã làm thay đổi hẳn cuộc sống của ta.|k:transform into = biến thành; completely transform = thay đổi hoàn toàn
+gifted|a=có năng khiếu|She goes to a school for gifted children.|Cô bé học trường dành cho trẻ năng khiếu.|k:gifted child = trẻ có năng khiếu; gifted musician = nhạc sĩ tài năng
+undo|v=hoàn tác; cởi, tháo|Press Ctrl+Z to undo the change.|Nhấn Ctrl+Z để hoàn tác thay đổi.|k:undo a button = cởi cúc; undo the damage = khắc phục thiệt hại
+obtain|v=có được, thu được|You must obtain a visa first.|Bạn phải xin được thị thực trước.|k:obtain information = lấy thông tin; obtain permission = xin được phép
+mild|a=nhẹ, ôn hòa|The weather is mild in spring.|Mùa xuân thời tiết ôn hòa.|k:mild weather = thời tiết ôn hòa; mild pain = đau nhẹ
+blend|v=trộn, hòa lẫn|n=hỗn hợp|Blend the banana with milk.|Xay chuối với sữa.|k:blend in = hòa vào xung quanh; blend together = trộn lẫn; a blend of = sự pha trộn của
+establishment|n=sự thành lập; cơ sở|The establishment of the school took two years.|Việc thành lập trường mất hai năm.|k:the establishment of = việc thành lập
+partial|a=một phần; thiên vị|It was only a partial success.|Đó chỉ là thành công một phần.|k:partial success = thành công một phần; partial to = rất thích
+neutral|a=trung lập|Switzerland stayed neutral in the war.|Thụy Sĩ giữ trung lập trong chiến tranh.|k:remain neutral = giữ trung lập; neutral colour = màu trung tính
+surprisingly|r=đáng ngạc nhiên|The test was surprisingly easy.|Bài kiểm tra dễ đến ngạc nhiên.|k:not surprisingly = không có gì lạ; surprisingly good = tốt đến ngạc nhiên
+conservative|a=bảo thủ; dè dặt|My grandparents are quite conservative.|Ông bà tôi khá bảo thủ.|k:conservative estimate = ước tính dè dặt; conservative views = quan điểm bảo thủ
+specially|r=đặc biệt, riêng cho|The bag is specially made for laptops.|Túi này được làm riêng cho máy tính xách tay.|k:specially designed = được thiết kế riêng
+rebuild|v=xây lại|They rebuilt the house after the storm.|Họ xây lại nhà sau cơn bão.|k:rebuild your life = làm lại cuộc đời
+imaginary|a=tưởng tượng, không có thật|The child has an imaginary friend.|Đứa bé có một người bạn tưởng tượng.|k:imaginary friend = bạn tưởng tượng; imaginary world = thế giới tưởng tượng
+estimate|v=ước tính|n=con số ước tính|They estimate that 200 people came.|Họ ước tính có 200 người đến.|k:rough estimate = ước tính sơ bộ; estimate the cost = ước tính chi phí
+marble|n=đá cẩm thạch; hòn bi|The floor is made of marble.|Sàn làm bằng đá cẩm thạch.|k:marble floor = sàn đá cẩm thạch; play marbles = chơi bi
+curly|a=xoăn|She has long curly hair.|Cô ấy có mái tóc dài xoăn.|k:curly hair = tóc xoăn
+relatively|r=tương đối, khá|The hotel is relatively cheap.|Khách sạn này tương đối rẻ.|k:relatively easy = tương đối dễ; relatively small = tương đối nhỏ
+numerous|a=nhiều, đông đảo|I've been there on numerous occasions.|Tôi đã đến đó nhiều lần.|k:numerous times = nhiều lần; too numerous to mention = nhiều không kể hết
+flock|n=đàn (chim, cừu)|A flock of birds flew over the house.|Một đàn chim bay qua nhà.|k:a flock of birds = một đàn chim; a flock of sheep = một đàn cừu
+glimpse|n=cái nhìn thoáng qua|I caught a glimpse of her in the crowd.|Tôi thoáng thấy cô ấy trong đám đông.|k:catch a glimpse of = thoáng thấy; brief glimpse = cái nhìn thoáng
+newly|r=mới, vừa mới|They live in a newly built house.|Họ sống trong ngôi nhà mới xây.|k:newly married = mới cưới; newly built = mới xây
+distribution|n=sự phân phối, phân bố|The distribution of food was slow.|Việc phân phát thức ăn diễn ra chậm.|k:distribution of wealth = phân phối của cải; distribution channel = kênh phân phối
+apparent|a=rõ ràng; có vẻ như|It was apparent that he was tired.|Rõ ràng là anh ấy mệt.|k:for no apparent reason = không rõ lý do; become apparent = trở nên rõ ràng
+preparation|n=sự chuẩn bị|The preparation for the wedding took months.|Việc chuẩn bị đám cưới mất nhiều tháng.|k:in preparation for = để chuẩn bị cho; make preparations = chuẩn bị; exam preparation = ôn thi
+contribution|n=sự đóng góp|He made a big contribution to science.|Ông ấy đóng góp lớn cho khoa học.|k:make a contribution = đóng góp; contribution to = đóng góp cho; valuable contribution = đóng góp quý giá
+curve|n=đường cong|Slow down at the curve.|Đi chậm lại ở khúc cua.|k:learning curve = quá trình học cái mới; sharp curve = khúc cua gắt
+glance|v=liếc nhìn|n=cái liếc|She glanced at her watch.|Cô ấy liếc nhìn đồng hồ.|k:glance at = liếc nhìn; at first glance = thoạt nhìn; take a glance = liếc qua
+appreciation|n=sự trân trọng, biết ơn|I want to show my appreciation for your help.|Tôi muốn tỏ lòng biết ơn sự giúp đỡ của bạn.|k:show appreciation = tỏ lòng cảm kích; art appreciation = cảm thụ nghệ thuật
+historic|a=có ý nghĩa lịch sử, trọng đại|Hoi An is a historic town.|Hội An là một thị trấn cổ có ý nghĩa lịch sử.|k:historic building = tòa nhà lịch sử; historic moment = khoảnh khắc lịch sử
+promote|v=thăng chức; quảng bá, thúc đẩy|She was promoted to manager.|Cô ấy được thăng chức quản lý.|k:be promoted to = được thăng chức lên; promote a product = quảng bá sản phẩm; promote health = nâng cao sức khỏe
+part-time|a=bán thời gian|Many students have part-time jobs.|Nhiều sinh viên có việc làm thêm.|k:part-time job = việc làm thêm; work part-time = làm bán thời gian
+supportive|a=hay ủng hộ, giúp đỡ|My family is very supportive.|Gia đình tôi rất ủng hộ tôi.|k:supportive of = ủng hộ; supportive friends = bạn bè luôn ủng hộ
+publicly|r=công khai|He apologized publicly.|Anh ấy xin lỗi công khai.|k:publicly available = có sẵn công khai; publicly announce = công bố
+unpredictable|a=khó đoán|The weather here is unpredictable.|Thời tiết ở đây khó đoán.|k:unpredictable weather = thời tiết thất thường
+cautious|a=thận trọng|Be cautious when you cross the road.|Hãy thận trọng khi qua đường.|k:cautious about = thận trọng về; cautious driver = người lái xe cẩn thận
+comparison|n=sự so sánh|In comparison with Hanoi, Hue is quiet.|So với Hà Nội thì Huế yên tĩnh.|k:in comparison with = so với; make a comparison = so sánh; by comparison = khi so sánh
+improvement|n=sự cải thiện, tiến bộ|I can see a big improvement in your English.|Tôi thấy tiếng Anh của bạn tiến bộ nhiều.|k:room for improvement = còn chỗ để cải thiện; improvement in = tiến bộ về; make improvements = cải tiến
+ecstasy|n=sự ngây ngất, vui sướng tột độ|She closed her eyes in ecstasy.|Cô ấy nhắm mắt ngây ngất.|k:in ecstasy = trong ngây ngất
+tropical|a=nhiệt đới|Mangoes are a tropical fruit.|Xoài là trái cây nhiệt đới.|k:tropical fruit = trái cây nhiệt đới; tropical rainforest = rừng mưa nhiệt đới; tropical storm = bão nhiệt đới
+full-time|a=toàn thời gian|She has a full-time job in a bank.|Cô ấy làm toàn thời gian ở ngân hàng.|k:full-time job = việc toàn thời gian; work full-time = làm toàn thời gian
+considerable|a=đáng kể|It takes a considerable amount of time.|Việc đó mất lượng thời gian đáng kể.|k:considerable amount = lượng đáng kể; considerable effort = nỗ lực đáng kể
+inspire|v=truyền cảm hứng|Her story inspired many young people.|Câu chuyện của cô ấy truyền cảm hứng cho nhiều người trẻ.|k:inspire somebody to = truyền cảm hứng cho ai làm gì; be inspired by = lấy cảm hứng từ
+positively|r=một cách tích cực; chắc chắn|Try to think positively.|Hãy cố suy nghĩ tích cực.|k:think positively = nghĩ tích cực; respond positively = phản hồi tích cực
+vague|a=mơ hồ, không rõ|I only have a vague memory of him.|Tôi chỉ nhớ mang máng về anh ấy.|k:vague idea = ý nghĩ mơ hồ; vague memory = ký ức mờ nhạt
+decline|n=sự suy giảm|v=giảm sút; từ chối lịch sự|Sales have declined this year.|Năm nay doanh số giảm.|k:decline in = sự giảm về; decline an invitation = từ chối lời mời; in decline = đang suy giảm
+repeatedly|r=lặp đi lặp lại|I told him repeatedly to be careful.|Tôi đã nhắc anh ấy nhiều lần là phải cẩn thận.|k:repeatedly ask = hỏi đi hỏi lại
+greeting|n=lời chào|They exchanged greetings.|Họ chào hỏi nhau.|k:greeting card = thiệp chúc mừng; exchange greetings = chào hỏi nhau
+briefly|r=ngắn gọn; trong chốc lát|He explained the plan briefly.|Anh ấy giải thích kế hoạch ngắn gọn.|k:put briefly = nói ngắn gọn; briefly describe = mô tả ngắn
+slot|n=khe; suất giờ|Put the coin in the slot.|Bỏ đồng xu vào khe.|k:time slot = khung giờ; slot machine = máy đánh bạc
+cherish|v=trân trọng, nâng niu|I cherish the time with my grandparents.|Tôi trân trọng thời gian bên ông bà.|k:cherish a memory = trân trọng kỷ niệm
+sponge|n=miếng bọt biển|Clean the table with a wet sponge.|Lau bàn bằng miếng bọt biển ướt.|k:sponge cake = bánh bông lan
+riddle|n=câu đố|Can you solve this riddle?|Bạn giải được câu đố này không?|k:solve a riddle = giải câu đố
+scope|n=phạm vi|That question is beyond the scope of this lesson.|Câu hỏi đó nằm ngoài phạm vi bài này.|k:beyond the scope of = ngoài phạm vi; within the scope of = trong phạm vi
+devastating|a=tàn phá nặng nề; gây suy sụp|The flood was devastating.|Trận lũ tàn phá nặng nề.|k:devastating effect = tác động tàn phá; devastating news = tin gây suy sụp
+adapt|v=thích nghi; điều chỉnh|It took me a month to adapt to the new school.|Tôi mất một tháng để thích nghi với trường mới.|k:adapt to = thích nghi với; adapt a novel = chuyển thể tiểu thuyết
+farming|n=việc làm nông|Farming is hard work.|Làm nông rất vất vả.|k:fish farming = nuôi cá; organic farming = canh tác hữu cơ
+courageous|a=can đảm|It was a courageous decision.|Đó là một quyết định can đảm.|k:courageous decision = quyết định can đảm
+determination|n=sự quyết tâm|She studied with great determination.|Cô ấy học với quyết tâm cao.|k:great determination = quyết tâm cao; determination to succeed = quyết tâm thành công
+moreover|r=hơn nữa|The house is small. Moreover, it is far from work.|Nhà nhỏ. Hơn nữa, nó xa chỗ làm.|k:and moreover = và hơn nữa
+surround|v=bao quanh|Trees surround the lake.|Cây cối bao quanh hồ.|k:be surrounded by = được bao quanh bởi
+contribute|v=đóng góp; góp phần|Everyone contributed to the project.|Mọi người đều đóng góp cho dự án.|k:contribute to = đóng góp cho; contribute money = góp tiền
+obstacle|n=trở ngại, chướng ngại vật|Fear is the biggest obstacle to success.|Sợ hãi là trở ngại lớn nhất với thành công.|k:obstacle to = trở ngại với; overcome an obstacle = vượt trở ngại
+arise|v=nảy sinh, phát sinh|Call me if any problems arise.|Gọi cho tôi nếu có vấn đề phát sinh.|k:problems arise = vấn đề nảy sinh; arise from = bắt nguồn từ
+regain|v=lấy lại, giành lại|She slowly regained her strength.|Cô ấy dần lấy lại sức.|k:regain consciousness = tỉnh lại; regain control = giành lại quyền kiểm soát
+encouraging|a=đáng khích lệ|The results are encouraging.|Kết quả rất đáng khích lệ.|k:encouraging news = tin khích lệ; encouraging sign = dấu hiệu tốt
+firmly|r=chắc chắn, kiên quyết|He shook my hand firmly.|Anh ấy bắt tay tôi thật chặt.|k:firmly believe = tin chắc; hold firmly = giữ chặt
+reef|n=rạn đá ngầm, rạn san hô|Many fish live on the reef.|Nhiều loài cá sống ở rạn san hô.|k:coral reef = rạn san hô
+shameful|a=đáng xấu hổ|It was a shameful act.|Đó là một hành động đáng xấu hổ.|k:shameful behaviour = hành vi đáng xấu hổ
+strategic|a=thuộc chiến lược|The port is in a strategic position.|Cảng nằm ở vị trí chiến lược.|k:strategic plan = kế hoạch chiến lược; strategic position = vị trí chiến lược
+swollen|a=bị sưng|My foot is swollen.|Bàn chân tôi bị sưng.|k:swollen eyes = mắt sưng; badly swollen = sưng nặng
+disturbance|n=sự làm phiền; vụ náo động|I need to work without disturbance.|Tôi cần làm việc không bị làm phiền.|k:cause a disturbance = gây náo loạn; sleep disturbance = rối loạn giấc ngủ
+motivation|n=động lực|What is your motivation for learning English?|Động lực học tiếng Anh của bạn là gì?|k:lack motivation = thiếu động lực; motivation for = động lực để; strong motivation = động lực mạnh
+stressful|a=căng thẳng, gây áp lực|Moving house is stressful.|Chuyển nhà rất căng thẳng.|k:stressful job = công việc áp lực; stressful situation = tình huống căng thẳng
+bathe|v=tắm; rửa (vết thương)|Bathe the wound with clean water.|Rửa vết thương bằng nước sạch.|k:bathe a baby = tắm cho em bé
+stem|v=bắt nguồn (từ)|Many problems stem from a lack of money.|Nhiều vấn đề bắt nguồn từ thiếu tiền.|k:stem from = bắt nguồn từ
+nod|v=gật đầu|n=cái gật đầu|She nodded and smiled.|Cô ấy gật đầu và mỉm cười.|k:nod your head = gật đầu; nod off = ngủ gật; give a nod = gật đầu
+combine|v=kết hợp|The course combines theory with practice.|Khóa học kết hợp lý thuyết với thực hành.|k:combine with = kết hợp với; combine work and pleasure = vừa làm vừa chơi
+limp|v=đi khập khiễng|He limped off the field.|Anh ấy khập khiễng rời sân.|k:walk with a limp = đi khập khiễng
+hazard|n=mối nguy hiểm|Smoking is a health hazard.|Hút thuốc là mối nguy cho sức khỏe.|k:health hazard = mối nguy sức khỏe; fire hazard = nguy cơ cháy
+significance|n=tầm quan trọng, ý nghĩa|Few people understood the significance of the event.|Ít người hiểu ý nghĩa của sự kiện.|k:great significance = ý nghĩa lớn; cultural significance = ý nghĩa văn hóa
+illegally|r=bất hợp pháp|The car was illegally parked.|Chiếc xe bị đỗ sai luật.|k:illegally parked = đỗ sai chỗ; illegally download = tải lậu
+trim|n=việc cắt tỉa cho gọn|I just need a trim, please.|Tôi chỉ cần tỉa gọn thôi.|k:have a trim = tỉa tóc; in good trim = trong tình trạng tốt
+substantial|a=đáng kể, lớn|They won a substantial amount of money.|Họ thắng một khoản tiền lớn.|k:substantial amount = lượng lớn; substantial increase = tăng đáng kể
+emerge|v=xuất hiện, nổi lên|The sun emerged from behind the clouds.|Mặt trời ló ra sau đám mây.|k:emerge from = xuất hiện từ; emerge as = nổi lên như
+occasional|a=thỉnh thoảng|He enjoys an occasional cup of coffee.|Thỉnh thoảng anh ấy thích uống một tách cà phê.|k:occasional rain = thỉnh thoảng có mưa
+mend|v=sửa, vá|My mother mended my shirt.|Mẹ vá áo cho tôi.|k:mend a hole = vá lỗ thủng; on the mend = đang hồi phục
+athletic|a=khỏe mạnh, thuộc thể thao|She has an athletic body.|Cô ấy có thân hình khỏe khoắn.|k:athletic ability = năng lực thể thao; athletic shoes = giày thể thao
+worthwhile|a=đáng làm, bõ công|It was a worthwhile trip.|Đó là một chuyến đi đáng giá.|k:worthwhile cause = việc nghĩa đáng làm; make it worthwhile = làm cho đáng công
+damp|a=ẩm, hơi ướt|My clothes are still damp.|Quần áo của tôi vẫn còn ẩm.|k:damp cloth = khăn ẩm; cold and damp = lạnh và ẩm
+steep|a=dốc|The hill is very steep.|Ngọn đồi rất dốc.|k:steep hill = đồi dốc; steep price = giá cắt cổ
+accidental|a=tình cờ, do tai nạn|It was an accidental discovery.|Đó là một phát hiện tình cờ.|k:accidental death = cái chết do tai nạn; accidental damage = hư hỏng do sơ ý
+convey|v=truyền đạt; chuyên chở|Words cannot convey how I feel.|Lời nói không truyền tải được cảm xúc của tôi.|k:convey a message = truyền đạt thông điệp; convey meaning = truyền đạt ý nghĩa
+mourn|v=thương tiếc|The whole town mourned his death.|Cả thị trấn thương tiếc ông.|k:mourn for = thương tiếc; mourn the loss of = thương tiếc sự ra đi của
+furthermore|r=hơn nữa|It is cheap. Furthermore, it is easy to use.|Nó rẻ. Hơn nữa, nó dễ dùng.|k:and furthermore = và hơn nữa
+orderly|a=ngăn nắp, trật tự|Please leave in an orderly way.|Vui lòng ra về trật tự.|k:orderly queue = hàng ngay ngắn; in an orderly manner = một cách trật tự
+scold|v=mắng|His mother scolded him for being late.|Mẹ mắng cậu ấy vì về muộn.|k:scold somebody for = mắng ai vì
+certainty|n=sự chắc chắn|I can't say with certainty.|Tôi không thể nói chắc được.|k:with certainty = một cách chắc chắn; absolute certainty = chắc chắn tuyệt đối
+destructive|a=mang tính phá hoại|Fire can be very destructive.|Lửa có thể tàn phá ghê gớm.|k:destructive power = sức tàn phá; destructive behaviour = hành vi phá hoại
+literary|a=thuộc văn học|She won a literary prize.|Cô ấy đoạt giải văn học.|k:literary work = tác phẩm văn học; literary criticism = phê bình văn học
+excess|n=sự dư thừa, quá mức|An excess of sugar is bad for you.|Dư thừa đường có hại cho bạn.|k:in excess of = vượt quá; an excess of = quá nhiều; excess baggage = hành lý quá cân
+dependent|a=phụ thuộc|He is still dependent on his parents.|Anh ấy vẫn phụ thuộc bố mẹ.|k:dependent on = phụ thuộc vào
+abnormal|a=bất thường|The test showed abnormal results.|Xét nghiệm cho kết quả bất thường.|k:abnormal behaviour = hành vi bất thường
+generate|v=tạo ra, phát ra|Wind can generate electricity.|Gió có thể tạo ra điện.|k:generate electricity = phát điện; generate income = tạo thu nhập; generate ideas = nảy ý tưởng
+recite|v=đọc thuộc lòng|She recited a poem in class.|Cô bé đọc thuộc một bài thơ trước lớp.|k:recite a poem = đọc thuộc bài thơ
+tightly|r=chặt|Hold my hand tightly.|Nắm chặt tay tôi nhé.|k:hold tightly = giữ chặt; tightly packed = chật ních
+hasty|a=vội vàng, hấp tấp|Don't make a hasty decision.|Đừng quyết định vội vàng.|k:hasty decision = quyết định vội vàng
+acquire|v=có được, tiếp thu|Children acquire language quickly.|Trẻ em tiếp thu ngôn ngữ nhanh.|k:acquire knowledge = tiếp thu kiến thức; acquire a skill = học được kỹ năng
+dedicate|v=cống hiến, dành cho|He dedicated his life to teaching.|Ông ấy cống hiến cả đời cho việc dạy học.|k:dedicate your life to = cống hiến đời mình cho; dedicated to = tận tâm với
+occupy|v=chiếm; ở|The bed occupies most of the room.|Cái giường chiếm gần hết căn phòng.|k:occupy a position = giữ một vị trí; keep somebody occupied = làm ai bận rộn
+prejudice|n=định kiến|We must fight against racial prejudice.|Ta phải chống lại định kiến chủng tộc.|k:racial prejudice = định kiến chủng tộc; prejudice against = định kiến với
+attach|v=đính kèm, gắn vào|I attached a photo to the email.|Tôi đính kèm một tấm ảnh vào thư.|k:attach a file = đính kèm tệp; attach to = gắn vào; attach importance to = coi trọng
+typically|r=thường thì, điển hình|The course typically lasts three months.|Khóa học thường kéo dài ba tháng.|k:typically Vietnamese = đặc trưng Việt Nam
+spiral|a=hình xoắn ốc|They climbed the spiral stairs.|Họ leo cầu thang xoắn ốc.|k:spiral staircase = cầu thang xoắn ốc
+correction|n=sự sửa lỗi|The teacher made some corrections to my essay.|Giáo viên sửa vài chỗ trong bài của tôi.|k:make a correction = sửa lỗi; error correction = việc sửa lỗi
+frequent|a=thường xuyên|He is a frequent visitor here.|Anh ấy là khách quen ở đây.|k:frequent visitor = khách hay lui tới; frequent use = sử dụng thường xuyên
+negotiation|n=cuộc đàm phán|The negotiations lasted for months.|Các cuộc đàm phán kéo dài nhiều tháng.|k:open to negotiation = có thể thương lượng; enter into negotiations = bắt đầu đàm phán
+calculate|v=tính toán|Calculate the total cost.|Hãy tính tổng chi phí.|k:calculate the cost = tính chi phí; calculate how much = tính xem bao nhiêu
+mischief|n=trò nghịch ngợm|The boys are always getting into mischief.|Mấy cậu bé lúc nào cũng nghịch ngợm.|k:get into mischief = nghịch ngợm; up to mischief = đang bày trò
+controversial|a=gây tranh cãi|It is a controversial topic.|Đó là chủ đề gây tranh cãi.|k:controversial issue = vấn đề gây tranh cãi; highly controversial = gây tranh cãi lớn
+composition|n=bài luận; thành phần; tác phẩm nhạc|We wrote a composition about our family.|Chúng tôi viết bài luận về gia đình.|k:write a composition = viết bài luận; chemical composition = thành phần hóa học
+intentionally|r=cố ý|He did not hurt you intentionally.|Anh ấy không cố ý làm bạn đau.|k:intentionally ignore = cố tình lờ đi
+canned|a=đóng hộp|We ate canned fish.|Chúng tôi ăn cá hộp.|k:canned food = đồ hộp; canned fruit = trái cây đóng hộp
+prominent|a=nổi bật, có tiếng|He is a prominent scientist.|Ông ấy là nhà khoa học có tiếng.|k:prominent figure = nhân vật có tiếng; play a prominent role = đóng vai trò nổi bật
+qualify|v=đủ điều kiện; lấy được bằng|She qualified as a doctor last year.|Cô ấy lấy bằng bác sĩ năm ngoái.|k:qualify for = đủ điều kiện cho; qualify as = lấy bằng để làm
+meditation|n=thiền|Meditation helps me relax.|Thiền giúp tôi thư giãn.|k:practise meditation = tập thiền
+parcel|n=bưu kiện, gói hàng|A parcel arrived for you this morning.|Sáng nay có bưu kiện gửi cho bạn.|k:send a parcel = gửi bưu kiện; deliver a parcel = giao bưu kiện
+tighten|v=siết chặt|Tighten the screw.|Siết chặt con ốc đi.|k:tighten security = siết chặt an ninh; tighten your belt = thắt lưng buộc bụng
+acceptance|n=sự chấp nhận|She received a letter of acceptance from the university.|Cô ấy nhận được thư trúng tuyển của trường.|k:letter of acceptance = thư trúng tuyển; gain acceptance = được chấp nhận
+hopeful|a=đầy hy vọng|I'm hopeful about the future.|Tôi lạc quan về tương lai.|k:hopeful that = hy vọng rằng; hopeful about = lạc quan về
+consume|v=tiêu thụ; ăn uống|This car consumes a lot of petrol.|Xe này tốn nhiều xăng.|k:consume energy = tiêu thụ năng lượng; time-consuming = tốn thời gian
+probability|n=xác suất, khả năng|There is a high probability of rain.|Khả năng cao là có mưa.|k:high probability = xác suất cao; in all probability = rất có thể
+distribute|v=phân phát, phân phối|They distributed food to poor families.|Họ phát thức ăn cho các gia đình nghèo.|k:distribute to = phân phát cho; evenly distributed = phân bố đều
+extinction|n=sự tuyệt chủng|Tigers are in danger of extinction.|Hổ có nguy cơ tuyệt chủng.|k:in danger of extinction = có nguy cơ tuyệt chủng; face extinction = đối mặt tuyệt chủng
+tempt|v=cám dỗ, dụ|The cake tempted me.|Cái bánh làm tôi thèm.|k:be tempted to = muốn làm gì (dù không nên)
+conclude|v=kết luận; kết thúc|The study concluded that sleep is important.|Nghiên cứu kết luận rằng giấc ngủ quan trọng.|k:conclude that = kết luận rằng; to conclude = để kết lại
+absorb|v=hấp thụ, thấm; tiếp thu|Plants absorb water through their roots.|Cây hút nước qua rễ.|k:absorb information = tiếp thu thông tin; absorbed in = mải mê với
+racial|a=thuộc chủng tộc|The law bans racial discrimination.|Luật cấm phân biệt chủng tộc.|k:racial discrimination = phân biệt chủng tộc; racial equality = bình đẳng chủng tộc
+sphere|n=hình cầu; lĩnh vực|The Earth is not a perfect sphere.|Trái Đất không phải hình cầu hoàn hảo.|k:sphere of influence = phạm vi ảnh hưởng
+tremble|v=run rẩy|Her hands trembled with fear.|Tay cô ấy run lên vì sợ.|k:tremble with fear = run vì sợ
+remark|n=lời nhận xét|v=nhận xét|He made a rude remark about her hat.|Anh ta nói một câu thô lỗ về mũ của cô.|k:make a remark = đưa ra nhận xét; opening remarks = lời mở đầu
+formally|r=trang trọng; chính thức|They were never formally introduced.|Họ chưa từng được giới thiệu chính thức.|k:formally announce = chính thức công bố; dress formally = mặc trang trọng
+minority|n=thiểu số|Only a minority of people disagreed.|Chỉ một số ít người không đồng ý.|k:ethnic minority = dân tộc thiểu số; a small minority = thiểu số nhỏ
+inject|v=tiêm|The nurse injected him with medicine.|Y tá tiêm thuốc cho anh ấy.|k:inject into = tiêm vào; inject drugs = tiêm chích ma túy
+tendency|n=xu hướng|He has a tendency to talk too much.|Anh ấy có xu hướng nói quá nhiều.|k:have a tendency to = có xu hướng; a growing tendency = xu hướng tăng
+intensive|a=chuyên sâu, cấp tốc|I'm taking an intensive English course.|Tôi đang học khóa tiếng Anh cấp tốc.|k:intensive course = khóa cấp tốc; intensive care = chăm sóc tích cực
+lasting|a=lâu dài, bền|The trip left a lasting impression on me.|Chuyến đi để lại ấn tượng lâu dài trong tôi.|k:lasting impression = ấn tượng lâu dài; lasting effect = tác động lâu dài
+graphic|a=thuộc đồ họa; chi tiết sống động|She studies graphic design.|Cô ấy học thiết kế đồ họa.|k:graphic design = thiết kế đồ họa; graphic novel = tiểu thuyết tranh
+vivid|a=sống động, rõ nét|I have vivid memories of that day.|Tôi nhớ rất rõ ngày hôm đó.|k:vivid memory = ký ức rõ nét; vivid imagination = trí tưởng tượng phong phú; vivid colours = màu rực rỡ
+uncover|v=khám phá, phát hiện|The police uncovered the truth.|Cảnh sát tìm ra sự thật.|k:uncover the truth = tìm ra sự thật; uncover evidence = phát hiện bằng chứng
+blush|v=đỏ mặt|n=sự đỏ mặt|She blushed when he spoke to her.|Cô ấy đỏ mặt khi anh nói chuyện với cô.|k:blush with embarrassment = đỏ mặt vì ngượng
+continuous|a=liên tục|There was continuous rain for three days.|Trời mưa liên tục ba ngày.|k:present continuous = thì hiện tại tiếp diễn; continuous assessment = đánh giá thường xuyên
+distinction|n=sự khác biệt, phân biệt|What is the distinction between the two words?|Hai từ này khác nhau chỗ nào?|k:make a distinction = phân biệt; clear distinction = khác biệt rõ
+retain|v=giữ lại|I find it hard to retain new words.|Tôi thấy khó nhớ lâu từ mới.|k:retain information = nhớ được thông tin; retain control = giữ quyền kiểm soát
+educate|v=giáo dục|Parents should educate their children about money.|Bố mẹ nên dạy con về tiền bạc.|k:educate somebody about = giáo dục ai về; well educated = có học thức
+exploration|n=sự thám hiểm, khám phá|Space exploration is expensive.|Thám hiểm vũ trụ rất tốn kém.|k:space exploration = thám hiểm vũ trụ; oil exploration = thăm dò dầu
+newborn|a=mới sinh|The newborn baby is sleeping.|Em bé mới sinh đang ngủ.|k:newborn baby = trẻ sơ sinh
+applaud|v=vỗ tay khen ngợi|The audience applauded loudly.|Khán giả vỗ tay rầm rộ.|k:applaud loudly = vỗ tay to
+sparkle|n=sự lấp lánh|There was a sparkle in her eyes.|Mắt cô ấy long lanh.|k:sparkle in the sun = lấp lánh dưới nắng
+appoint|v=bổ nhiệm; hẹn|They appointed her as head teacher.|Họ bổ nhiệm bà làm hiệu trưởng.|k:appoint somebody as = bổ nhiệm ai làm; newly appointed = mới được bổ nhiệm
+trustworthy|a=đáng tin cậy|She is an honest and trustworthy person.|Cô ấy là người thật thà và đáng tin.|k:trustworthy source = nguồn đáng tin; trustworthy friend = bạn đáng tin
+assign|v=giao, phân công|The teacher assigned us homework.|Giáo viên giao bài tập cho chúng tôi.|k:assign a task = giao việc; assign to = phân cho
+scatter|v=rải rác, tung tóe|Toys were scattered on the floor.|Đồ chơi vương vãi trên sàn.|k:scattered around = vương vãi khắp nơi
+strengthen|v=củng cố, làm mạnh lên|Exercise strengthens your heart.|Tập thể dục làm tim khỏe hơn.|k:strengthen a relationship = củng cố quan hệ; strengthen muscles = làm khỏe cơ
+outdoor|a=ngoài trời|I enjoy outdoor activities.|Tôi thích hoạt động ngoài trời.|k:outdoor activity = hoạt động ngoài trời; outdoor swimming pool = bể bơi ngoài trời
+thump|v=đập thình thịch|My heart thumped with fear.|Tim tôi đập thình thịch vì sợ.|k:thump on the door = đấm cửa
+proportion|n=tỷ lệ, phần|A large proportion of students work part-time.|Một tỷ lệ lớn sinh viên đi làm thêm.|k:a large proportion of = phần lớn; in proportion to = tỷ lệ với; out of proportion = mất cân đối, quá mức
+quantity|n=số lượng|Quality is more important than quantity.|Chất lượng quan trọng hơn số lượng.|k:a large quantity of = số lượng lớn; in large quantities = với số lượng lớn
+indoors|r=trong nhà|We stayed indoors because of the rain.|Chúng tôi ở trong nhà vì trời mưa.|k:stay indoors = ở trong nhà; go indoors = vào nhà
+unclear|a=không rõ|The instructions are unclear.|Hướng dẫn không rõ.|k:it is unclear whether = chưa rõ liệu; unclear about = không rõ về
+largely|r=phần lớn, chủ yếu|The plan was largely successful.|Kế hoạch phần lớn thành công.|k:largely due to = phần lớn là do; largely responsible for = chịu trách nhiệm chính về
+misty|a=có sương mù|It was a cold, misty morning.|Đó là một buổi sáng lạnh, mù sương.|k:misty morning = sáng mù sương
+inhale|v=hít vào|Inhale slowly through your nose.|Hít vào chậm rãi bằng mũi.|k:inhale deeply = hít sâu; inhale smoke = hít phải khói
+resemble|v=giống với|She resembles her mother.|Cô ấy giống mẹ.|k:closely resemble = rất giống
+fragment|n=mảnh vỡ, mảnh|They found fragments of glass on the floor.|Họ tìm thấy mảnh kính vỡ trên sàn.|k:a fragment of = một mảnh; sentence fragment = câu thiếu thành phần
+differ|v=khác nhau|Our opinions differ on this.|Ý kiến chúng tôi khác nhau về chuyện này.|k:differ from = khác với; differ in = khác nhau về; opinions differ = ý kiến khác nhau
+forecast|n=dự báo|The weather forecast says it will rain.|Dự báo thời tiết nói trời sẽ mưa.|k:weather forecast = dự báo thời tiết; sales forecast = dự báo doanh số
+retail|n=bán lẻ|He works in retail.|Anh ấy làm trong ngành bán lẻ.|k:retail price = giá bán lẻ; retail store = cửa hàng bán lẻ
+genetically|r=về mặt di truyền|Some crops are genetically modified.|Một số cây trồng được biến đổi gen.|k:genetically modified = biến đổi gen
+unwell|a=không khỏe|I'm feeling unwell today.|Hôm nay tôi thấy không khỏe.|k:feel unwell = thấy không khỏe
+fasten|v=cài, thắt chặt|Please fasten your seat belt.|Vui lòng thắt dây an toàn.|k:fasten your seat belt = thắt dây an toàn
+construct|v=xây dựng|They are constructing a new bridge.|Họ đang xây một cây cầu mới.|k:construct a building = xây tòa nhà; construct a sentence = đặt câu
+inconvenient|a=bất tiện|Is this an inconvenient time to call?|Tôi gọi giờ này có bất tiện không?|k:inconvenient time = lúc không tiện
+hardship|n=sự gian khổ, thiếu thốn|Many families face financial hardship.|Nhiều gia đình gặp khó khăn tài chính.|k:financial hardship = khó khăn tài chính; suffer hardship = chịu gian khổ
+fashionable|a=hợp thời trang|She always wears fashionable clothes.|Cô ấy luôn mặc đồ hợp mốt.|k:fashionable clothes = quần áo hợp mốt
+disastrous|a=thảm khốc, tai hại|The decision had disastrous results.|Quyết định đó để lại hậu quả tai hại.|k:disastrous effect = tác động tai hại; prove disastrous = hóa ra tai hại
+highlight|n=điểm nổi bật nhất|The boat trip was the highlight of our holiday.|Chuyến đi thuyền là điểm nhấn của kỳ nghỉ.|k:the highlight of = điểm nhấn của; highlight the text = tô đậm đoạn chữ
+crossroads|n=ngã tư|Turn left at the crossroads.|Rẽ trái ở ngã tư.|k:at a crossroads = ở ngã rẽ, lúc phải chọn
+lifelong|a=suốt đời|They became lifelong friends.|Họ thành bạn suốt đời.|k:lifelong friend = bạn suốt đời; lifelong learning = học tập suốt đời
+abstract|a=trừu tượng|Love is an abstract idea.|Tình yêu là một khái niệm trừu tượng.|k:abstract art = tranh trừu tượng; abstract noun = danh từ trừu tượng
+unwanted|a=không mong muốn|She gave away her unwanted clothes.|Cô ấy cho đi những quần áo không dùng nữa.|k:unwanted attention = sự chú ý không mong muốn
+primarily|r=chủ yếu|The course is primarily for beginners.|Khóa học chủ yếu dành cho người mới.|k:primarily because = chủ yếu vì
+aloud|r=thành tiếng|Read the text aloud.|Đọc to đoạn văn lên.|k:read aloud = đọc thành tiếng; think aloud = nghĩ thành lời
+incorrect|a=sai, không đúng|Your answer is incorrect.|Câu trả lời của bạn sai.|k:incorrect answer = câu trả lời sai; incorrect password = sai mật khẩu
+agricultural|a=thuộc nông nghiệp|Coffee is an important agricultural product.|Cà phê là nông sản quan trọng.|k:agricultural products = nông sản; agricultural land = đất nông nghiệp
+politely|r=một cách lịch sự|He politely refused the offer.|Anh ấy lịch sự từ chối lời đề nghị.|k:ask politely = hỏi lịch sự; politely refuse = từ chối lịch sự
+stylish|a=có phong cách, sành điệu|She is a stylish dresser.|Cô ấy ăn mặc rất có gu.|k:stylish clothes = quần áo sành điệu
+renew|v=gia hạn; làm mới|I need to renew my passport.|Tôi cần gia hạn hộ chiếu.|k:renew a contract = gia hạn hợp đồng; renew a passport = gia hạn hộ chiếu; renewable energy = năng lượng tái tạo
+dangerously|r=một cách nguy hiểm|He was driving dangerously fast.|Anh ta lái xe nhanh đến nguy hiểm.|k:dangerously close = gần đến mức nguy hiểm; live dangerously = sống mạo hiểm
+stumble|v=vấp|I stumbled over a stone.|Tôi vấp phải hòn đá.|k:stumble over = vấp phải; stumble across = tình cờ thấy
+distinguish|v=phân biệt|Can you distinguish between these two sounds?|Bạn phân biệt được hai âm này không?|k:distinguish between = phân biệt giữa; distinguish from = phân biệt với
+accuracy|n=độ chính xác|Check your work for accuracy.|Kiểm tra lại độ chính xác của bài làm.|k:with accuracy = một cách chính xác; the accuracy of = độ chính xác của
+circular|a=hình tròn; vòng quanh|We sat at a circular table.|Chúng tôi ngồi ở bàn tròn.|k:circular shape = hình tròn; circular tour = chuyến đi vòng
+lawful|a=hợp pháp|It is not lawful to sell this.|Bán thứ này là không hợp pháp.|k:lawful owner = chủ sở hữu hợp pháp
+dissolve|v=hòa tan; giải tán|Sugar dissolves in water.|Đường tan trong nước.|k:dissolve in water = tan trong nước
+persuasive|a=có sức thuyết phục|He gave a persuasive speech.|Anh ấy có bài nói đầy thuyết phục.|k:persuasive argument = lập luận thuyết phục; persuasive essay = bài luận thuyết phục
+enjoyable|a=thú vị|It was an enjoyable evening.|Đó là một buổi tối thú vị.|k:enjoyable experience = trải nghiệm thú vị
+unusually|r=khác thường, lạ thường|It is unusually hot today.|Hôm nay nóng khác thường.|k:unusually high = cao bất thường
+uncertainty|n=sự không chắc chắn|There is uncertainty about the future.|Tương lai còn nhiều điều chưa chắc chắn.|k:uncertainty about = không chắc chắn về
+continuously|r=liên tục|It rained continuously for two days.|Trời mưa liên tục hai ngày.|k:work continuously = làm việc liên tục
+interact|v=tương tác|Children learn by interacting with others.|Trẻ học bằng cách tương tác với người khác.|k:interact with = tương tác với
+stormy|a=có bão, giông tố|The sea was stormy that night.|Đêm đó biển động dữ.|k:stormy weather = thời tiết giông bão; stormy relationship = mối quan hệ sóng gió
+fortnight|n=hai tuần|We spent a fortnight in Nha Trang.|Chúng tôi ở Nha Trang hai tuần.|k:once a fortnight = hai tuần một lần
+excellence|n=sự xuất sắc|The school is famous for excellence in science.|Trường nổi tiếng xuất sắc về khoa học.|k:academic excellence = thành tích học tập xuất sắc
+govern|v=cai trị, quản lý|The party has governed the country for years.|Đảng này đã lãnh đạo đất nước nhiều năm.|k:govern a country = quản lý đất nước; governed by rules = theo quy định
+enable|v=giúp cho có thể; bật|This app enables you to learn anywhere.|Ứng dụng này giúp bạn học ở mọi nơi.|k:enable somebody to = giúp ai có thể; enable notifications = bật thông báo
+bravely|r=một cách dũng cảm|The soldiers fought bravely.|Những người lính chiến đấu dũng cảm.|k:fight bravely = chiến đấu dũng cảm
+steadily|r=đều đặn|Prices are rising steadily.|Giá đang tăng đều.|k:increase steadily = tăng đều; work steadily = làm đều đặn
+oppression|n=sự áp bức|They fought against oppression.|Họ đấu tranh chống áp bức.|k:fight against oppression = chống áp bức
+festive|a=thuộc lễ hội, vui tươi|The streets have a festive feel at Tet.|Đường phố mang không khí lễ hội dịp Tết.|k:festive season = mùa lễ hội; festive atmosphere = không khí lễ hội
+afterward|r=sau đó|We had dinner and went for a walk afterward.|Chúng tôi ăn tối rồi đi dạo sau đó.|k:shortly afterward = ngay sau đó
+accurately|r=một cách chính xác|Measure the flour accurately.|Đong bột cho chính xác.|k:accurately describe = mô tả chính xác
+stun|v=làm choáng, làm sững sờ|The news stunned everyone.|Tin đó làm mọi người sững sờ.|k:stunned silence = im lặng sững sờ
+reclaim|v=đòi lại, lấy lại|Go to the desk to reclaim your bag.|Ra quầy để nhận lại túi của bạn.|k:baggage reclaim = nơi nhận hành lý; reclaim land = lấn biển, khai hoang
+passive|a=bị động, thụ động|He plays a passive role in the group.|Anh ấy khá thụ động trong nhóm.|k:passive voice = thể bị động; passive smoking = hút thuốc thụ động
+reduction|n=sự giảm|There was a reduction in traffic.|Lượng xe cộ đã giảm.|k:reduction in = sự giảm về; price reduction = giảm giá
+knit|v=đan len|My grandmother knitted this scarf.|Bà tôi đan cái khăn này.|k:knit a sweater = đan áo len; close-knit family = gia đình gắn bó
+unfit|a=không phù hợp; không đủ sức khỏe|The water is unfit to drink.|Nước này không uống được.|k:unfit for = không phù hợp với; unfit to drink = không uống được
+prosperous|a=thịnh vượng|It is a prosperous city.|Đó là một thành phố thịnh vượng.|k:prosperous country = đất nước thịnh vượng; prosperous New Year = năm mới phát tài
+disagreement|n=sự bất đồng|We had a disagreement about money.|Chúng tôi bất đồng về chuyện tiền bạc.|k:have a disagreement = có bất đồng; disagreement over = bất đồng về
+swarm|n=đàn, bầy (côn trùng)|A swarm of bees flew past.|Một đàn ong bay ngang qua.|k:a swarm of bees = một đàn ong
+imitate|v=bắt chước|Children often imitate their parents.|Trẻ con thường bắt chước bố mẹ.|k:imitate a voice = bắt chước giọng
+disable|v=vô hiệu hóa, tắt|Disable the alarm before you enter.|Tắt báo động trước khi vào.|k:disable notifications = tắt thông báo
+reproduce|v=sao chép, tái tạo; sinh sản|The machine can reproduce the sound exactly.|Máy có thể tái tạo chính xác âm thanh.|k:reproduce a bug = tái hiện lỗi (phần mềm)
+evident|a=hiển nhiên, rõ ràng|It was evident that she was happy.|Rõ ràng là cô ấy hạnh phúc.|k:clearly evident = rõ ràng; evident from = thấy rõ từ
+coastal|a=ven biển|Da Nang is a coastal city.|Đà Nẵng là thành phố ven biển.|k:coastal city = thành phố ven biển; coastal area = vùng ven biển
+outline|n=dàn ý; đường viền|v=phác thảo, nêu ý chính|Write an outline before your essay.|Hãy viết dàn ý trước khi viết bài.|k:write an outline = viết dàn ý; a rough outline = dàn ý sơ lược
+residential|a=thuộc khu dân cư|They live in a quiet residential area.|Họ sống ở khu dân cư yên tĩnh.|k:residential area = khu dân cư
+boast|n=lời khoe khoang|His boast turned out to be false.|Lời khoe của anh ta hóa ra là sai.|k:boast about = khoe về
+likeness|n=sự giống nhau|There is a strong likeness between the sisters.|Hai chị em rất giống nhau.|k:family likeness = nét giống nhau trong nhà
+auxiliary|a=phụ trợ|"Have" can be an auxiliary verb.|"Have" có thể là trợ động từ.|k:auxiliary verb = trợ động từ
+abundance|n=sự dồi dào|There is an abundance of fruit in summer.|Mùa hè có dồi dào trái cây.|k:in abundance = dồi dào; an abundance of = rất nhiều
+undergo|v=trải qua|He will undergo surgery tomorrow.|Ngày mai anh ấy sẽ phẫu thuật.|k:undergo surgery = phẫu thuật; undergo changes = trải qua thay đổi
+refusal|n=sự từ chối|His refusal to help surprised me.|Việc anh ấy từ chối giúp làm tôi ngạc nhiên.|k:refusal to = sự từ chối làm gì; flat refusal = từ chối thẳng
+hearty|a=nồng nhiệt; thịnh soạn|We had a hearty breakfast.|Chúng tôi ăn một bữa sáng no nê.|k:hearty meal = bữa ăn thịnh soạn; hearty welcome = sự đón tiếp nồng nhiệt
+liberate|v=giải phóng|The army liberated the city.|Quân đội giải phóng thành phố.|k:liberate from = giải phóng khỏi
+tumble|v=ngã nhào|She tumbled down the stairs.|Cô ấy ngã nhào xuống cầu thang.|k:tumble down = ngã lăn xuống; tumble dryer = máy sấy quần áo
+compose|v=sáng tác, soạn; tạo thành|He composed a song for his wife.|Anh ấy sáng tác một bài hát tặng vợ.|k:be composed of = gồm có; compose music = sáng tác nhạc; compose an email = soạn thư
+turbulence|n=sự nhiễu động (khi bay); sự hỗn loạn|The plane hit turbulence over the sea.|Máy bay gặp vùng nhiễu động trên biển.|k:hit turbulence = gặp vùng nhiễu động
+complicate|v=làm phức tạp thêm|Don't complicate the problem.|Đừng làm vấn đề phức tạp thêm.|k:complicate matters = làm rắc rối thêm
+earnest|a=nghiêm túc, tha thiết|She is an earnest student.|Cô ấy là một học sinh nghiêm túc.|k:in earnest = một cách nghiêm túc
+endanger|v=gây nguy hiểm cho|Smoking endangers your health.|Hút thuốc gây hại cho sức khỏe.|k:endangered species = loài có nguy cơ tuyệt chủng; endanger lives = đe dọa tính mạng
+carton|n=hộp giấy, thùng giấy|I bought a carton of milk.|Tôi mua một hộp sữa.|k:a carton of milk = một hộp sữa; egg carton = hộp đựng trứng
+unrelated|a=không liên quan|The two events are unrelated.|Hai sự kiện không liên quan đến nhau.|k:unrelated to = không liên quan đến
+requirement|n=yêu cầu|What are the requirements for this job?|Công việc này yêu cầu những gì?|k:meet the requirements = đáp ứng yêu cầu; entry requirements = điều kiện đầu vào; minimum requirement = yêu cầu tối thiểu
+diverse|a=đa dạng|Vietnam has a diverse culture.|Việt Nam có nền văn hóa đa dạng.|k:culturally diverse = đa dạng về văn hóa; diverse range of = nhiều loại đa dạng
+distinctly|r=một cách rõ ràng|I distinctly remember locking the door.|Tôi nhớ rõ là đã khóa cửa.|k:distinctly remember = nhớ rõ; distinctly different = khác rõ rệt
+emphasis|n=sự nhấn mạnh|The course puts emphasis on speaking.|Khóa học chú trọng kỹ năng nói.|k:put emphasis on = nhấn mạnh vào; place emphasis on = chú trọng
+moderate|a=vừa phải, trung bình|Do moderate exercise every day.|Hãy tập thể dục vừa phải mỗi ngày.|k:moderate exercise = tập vừa phải; moderate rain = mưa vừa
+characteristic|n=đặc điểm|a=đặc trưng|What are the main characteristics of this plant?|Đặc điểm chính của loài cây này là gì?|k:main characteristic = đặc điểm chính; characteristic of = đặc trưng của
+unheard|a=không ai nghe thấy|His cry for help went unheard.|Tiếng kêu cứu của anh ấy không ai nghe thấy.|k:unheard of = chưa từng có; go unheard = không ai nghe
+shiver|v=run (vì lạnh)|He was shivering with cold.|Anh ấy run lên vì lạnh.|k:shiver with cold = run vì lạnh
+animated|a=sôi nổi; hoạt hình|They had an animated discussion.|Họ thảo luận rất sôi nổi.|k:animated film = phim hoạt hình; animated discussion = thảo luận sôi nổi
+continually|r=liên tục, cứ mãi|She continually asks questions.|Cô ấy cứ hỏi liên tục.|k:continually change = thay đổi liên tục
+unfold|v=mở ra; diễn ra dần|He unfolded the map.|Anh ấy mở tấm bản đồ ra.|k:unfold a map = mở bản đồ; the story unfolds = câu chuyện dần diễn ra
+accessible|a=dễ tiếp cận, vào được|The museum is accessible to wheelchairs.|Bảo tàng có lối cho xe lăn.|k:accessible to = dễ tiếp cận với; easily accessible = dễ tiếp cận
+upward|a=hướng lên trên|Prices show an upward trend.|Giá có xu hướng tăng.|k:upward trend = xu hướng tăng
+meditate|v=ngồi thiền|She meditates for ten minutes a day.|Cô ấy ngồi thiền mười phút mỗi ngày.|k:meditate on = suy ngẫm về
+improper|a=không đúng, không phù hợp|Improper use of the machine is dangerous.|Dùng máy sai cách rất nguy hiểm.|k:improper use = sử dụng sai cách
+widespread|a=lan rộng, phổ biến|There is widespread support for the idea.|Ý tưởng này được ủng hộ rộng rãi.|k:widespread support = ủng hộ rộng rãi; widespread damage = thiệt hại trên diện rộng
+proclaim|v=tuyên bố, công bố|The country proclaimed its independence.|Đất nước tuyên bố độc lập.|k:proclaim independence = tuyên bố độc lập
+downward|a=hướng xuống dưới|Sales are on a downward path.|Doanh số đang đi xuống.|k:downward trend = xu hướng giảm
+attain|v=đạt được|He attained his goal after years of work.|Sau nhiều năm làm việc, anh ấy đạt được mục tiêu.|k:attain a goal = đạt mục tiêu; attain a level = đạt trình độ
+wither|v=héo úa|The flowers withered in the heat.|Hoa héo vì nóng.|k:wither away = héo mòn
+boldly|r=một cách táo bạo|She boldly asked for more money.|Cô ấy mạnh dạn xin thêm tiền.|k:boldly go = mạnh dạn đi
+owing|a=còn nợ; do, vì|The flight was late owing to bad weather.|Chuyến bay trễ do thời tiết xấu.|k:owing to = do, bởi vì
+specialize|v=chuyên về|She specializes in web design.|Cô ấy chuyên về thiết kế web.|k:specialize in = chuyên về
+outward|a=bên ngoài|There was no outward sign of pain.|Bề ngoài không có dấu hiệu đau đớn.|k:outward appearance = vẻ bề ngoài
+similarly|r=tương tự|Similarly, plants also need water.|Tương tự, cây cũng cần nước.|k:similarly priced = có giá tương tự
+decrease|n=sự giảm|There was a decrease in sales.|Doanh số đã giảm.|k:decrease in = sự giảm về; on the decrease = đang giảm
+abundant|a=dồi dào|Fish are abundant in this river.|Sông này rất nhiều cá.|k:abundant supply = nguồn cung dồi dào
+cultivate|v=trồng trọt; trau dồi|Farmers cultivate rice here.|Nông dân trồng lúa ở đây.|k:cultivate the land = canh tác; cultivate a habit = rèn thói quen
+evenly|r=đều|Spread the butter evenly.|Phết bơ cho đều.|k:spread evenly = phết đều; evenly divided = chia đều
+favorable|a=thuận lợi; tích cực|The weather is favorable for farming.|Thời tiết thuận lợi cho làm nông.|k:favorable conditions = điều kiện thuận lợi; favorable impression = ấn tượng tốt
+modify|v=sửa đổi, điều chỉnh|You can modify the settings.|Bạn có thể chỉnh lại cài đặt.|k:modify the settings = chỉnh cài đặt; genetically modified = biến đổi gen
+soothe|v=làm dịu|This cream will soothe your skin.|Kem này sẽ làm dịu da bạn.|k:soothe the pain = làm dịu cơn đau; soothe a baby = dỗ em bé
+vary|v=thay đổi, khác nhau|Prices vary from shop to shop.|Giá khác nhau tùy cửa hàng.|k:vary from = khác nhau từ; vary widely = khác nhau nhiều
+remainder|n=phần còn lại|He spent the remainder of the day in bed.|Anh ấy nằm trên giường suốt phần còn lại của ngày.|k:the remainder of = phần còn lại của
+remembrance|n=sự tưởng nhớ|They held a service in remembrance of the dead.|Họ tổ chức lễ tưởng nhớ người đã khuất.|k:in remembrance of = để tưởng nhớ
+rearrange|v=sắp xếp lại|I rearranged the furniture.|Tôi sắp xếp lại đồ đạc.|k:rearrange the furniture = kê lại đồ đạc; rearrange a meeting = dời lịch họp
+safeguard|v=bảo vệ|n=biện pháp bảo vệ|We must safeguard our data.|Ta phải bảo vệ dữ liệu của mình.|k:safeguard against = biện pháp phòng ngừa
+discourage|v=làm nản lòng; ngăn cản|Don't let one mistake discourage you.|Đừng để một lỗi làm bạn nản lòng.|k:discourage somebody from = can ngăn ai làm gì
+oily|a=nhiều dầu, nhờn|I try not to eat oily food.|Tôi cố không ăn đồ nhiều dầu mỡ.|k:oily skin = da dầu; oily food = đồ dầu mỡ; oily fish = cá béo
+preschool|a=mầm non|She has two preschool children.|Cô ấy có hai con tuổi mầm non.|k:preschool children = trẻ mầm non
+minimize|v=giảm tối đa; thu nhỏ|Wash your hands to minimize the risk.|Rửa tay để giảm rủi ro tới mức thấp nhất.|k:minimize the risk = giảm tối đa rủi ro; minimize a window = thu nhỏ cửa sổ
+measurement|n=số đo; việc đo|Take the measurements of the room.|Hãy đo kích thước căn phòng.|k:take measurements = đo đạc; unit of measurement = đơn vị đo
+vacancy|n=chỗ trống, vị trí cần tuyển|We have a vacancy for a driver.|Chúng tôi cần tuyển một lái xe.|k:job vacancy = vị trí cần tuyển; no vacancies = hết phòng; fill a vacancy = tuyển được người
+diligence|n=sự chăm chỉ|Her diligence helped her succeed.|Sự chăm chỉ giúp cô ấy thành công.|k:with diligence = một cách chăm chỉ
+willingness|n=sự sẵn lòng|He showed a willingness to learn.|Anh ấy cho thấy tinh thần sẵn sàng học hỏi.|k:willingness to = sự sẵn lòng làm gì
+breathless|a=hụt hơi|I was breathless after the run.|Chạy xong tôi hụt hơi.|k:leave somebody breathless = làm ai hụt hơi
+stricken|a=bị ảnh hưởng nặng, khốn khổ|Aid was sent to the stricken area.|Hàng cứu trợ được gửi tới vùng bị nạn.|k:grief-stricken = đau buồn tột độ; panic-stricken = hoảng loạn; poverty-stricken = nghèo khổ
+possessive|a=sở hữu (ngữ pháp); hay ghen, giữ khư khư|"My" is a possessive adjective.|"My" là tính từ sở hữu.|k:possessive pronoun = đại từ sở hữu; possessive about = giữ khư khư
+excitedly|r=một cách hào hứng|The children talked excitedly about the trip.|Bọn trẻ hào hứng nói về chuyến đi.|k:talk excitedly = nói chuyện hào hứng
+furthest|r=xa nhất|Who can jump the furthest?|Ai nhảy xa nhất?|k:furthest away = xa nhất; furthest from = xa nhất tính từ
+stripe|n=sọc, vằn|The zebra has black and white stripes.|Ngựa vằn có sọc đen trắng.|k:black and white stripes = sọc đen trắng
+second-hand|a=cũ, đã qua sử dụng|I bought a second-hand laptop.|Tôi mua một chiếc máy tính cũ.|k:second-hand car = xe cũ; second-hand shop = tiệm đồ cũ; second-hand smoke = khói thuốc thụ động
+consequently|r=do đó, vì vậy|He missed the bus and consequently was late.|Anh ấy lỡ xe buýt nên bị muộn.|k:and consequently = và do đó
+tasteless|a=nhạt nhẽo; kém duyên|The soup was tasteless.|Món canh nhạt nhẽo.|k:tasteless joke = trò đùa vô duyên
+emphasize|v=nhấn mạnh|The teacher emphasized the importance of practice.|Giáo viên nhấn mạnh tầm quan trọng của luyện tập.|k:emphasize the importance of = nhấn mạnh tầm quan trọng của; emphasize that = nhấn mạnh rằng
+diligent|a=chăm chỉ, cần cù|He is a diligent worker.|Anh ấy là người làm việc chăm chỉ.|k:diligent student = học sinh chăm chỉ
+purify|v=làm sạch, lọc|This machine purifies the air.|Máy này lọc không khí.|k:purify water = lọc nước; purify the air = lọc không khí
+timely|a=đúng lúc, kịp thời|Thank you for your timely help.|Cảm ơn sự giúp đỡ kịp thời của bạn.|k:in a timely manner = kịp thời; timely reminder = lời nhắc đúng lúc
+next-door|a=bên cạnh, sát vách|Our next-door neighbour is a nurse.|Hàng xóm sát vách nhà tôi là y tá.|k:next-door neighbour = hàng xóm sát vách
+humorous|a=hài hước|She wrote a humorous story.|Cô ấy viết một câu chuyện hài hước.|k:humorous story = chuyện hài hước
+deficiency|n=sự thiếu hụt|He has a vitamin D deficiency.|Anh ấy bị thiếu vitamin D.|k:vitamin deficiency = thiếu vitamin; iron deficiency = thiếu sắt
+indirectly|r=gián tiếp|The rise in oil prices indirectly affects food prices.|Giá dầu tăng gián tiếp ảnh hưởng đến giá thực phẩm.|k:directly or indirectly = trực tiếp hay gián tiếp
+intermission|n=giờ giải lao (buổi diễn)|We bought drinks during the intermission.|Chúng tôi mua nước lúc giải lao.|k:during the intermission = trong giờ giải lao
+unfriendly|a=không thân thiện|The waiter was unfriendly.|Người phục vụ không thân thiện.|k:unfriendly to = không thân thiện với
+usage|n=cách dùng; mức sử dụng|This book explains English usage.|Sách này giải thích cách dùng tiếng Anh.|k:water usage = lượng nước dùng; data usage = dung lượng đã dùng
+retrospect|n=sự nhìn lại|In retrospect, I made the wrong choice.|Nhìn lại, tôi đã chọn sai.|k:in retrospect = nhìn lại thì
+farthest|r=xa nhất|She sat farthest from the door.|Cô ấy ngồi xa cửa nhất.|k:farthest from = xa nhất tính từ
+complement|n=thứ bổ sung cho hoàn hảo; bổ ngữ|The wine is a perfect complement to the fish.|Rượu này rất hợp với món cá.|k:perfect complement to = thứ rất hợp với
+overwhelm|v=làm choáng ngợp, áp đảo|She was overwhelmed by the work.|Cô ấy bị ngợp vì công việc.|k:be overwhelmed by = bị choáng ngợp bởi; feel overwhelmed = thấy quá tải
+constitute|v=cấu thành, chiếm|Women constitute half of the staff.|Phụ nữ chiếm một nửa nhân viên.|k:constitute a threat = là mối đe dọa
+illuminate|v=chiếu sáng; làm sáng tỏ|Lamps illuminated the garden.|Đèn chiếu sáng khu vườn.|k:illuminated by = được chiếu sáng bởi
+internationally|r=trên phạm vi quốc tế|She is internationally famous.|Cô ấy nổi tiếng khắp thế giới.|k:internationally recognized = được quốc tế công nhận
+simplify|v=đơn giản hóa|Try to simplify your sentences.|Cố viết câu đơn giản hơn.|k:simplify the process = đơn giản hóa quy trình
+systematic|a=có hệ thống|We need a systematic approach.|Ta cần cách làm có hệ thống.|k:systematic approach = cách tiếp cận có hệ thống
+viewpoint|n=quan điểm|Try to see it from her viewpoint.|Hãy thử nhìn từ quan điểm của cô ấy.|k:from my viewpoint = theo quan điểm của tôi; different viewpoint = quan điểm khác
+furnish|v=trang bị nội thất; cung cấp|They furnished the flat cheaply.|Họ sắm nội thất cho căn hộ khá rẻ.|k:fully furnished = đầy đủ nội thất
+unfairly|r=không công bằng|He was treated unfairly.|Anh ấy bị đối xử không công bằng.|k:treat unfairly = đối xử bất công
+lessen|v=làm giảm bớt|This medicine will lessen the pain.|Thuốc này sẽ làm giảm cơn đau.|k:lessen the pain = giảm đau; lessen the impact = giảm tác động
+carelessness|n=sự bất cẩn|The accident was caused by carelessness.|Tai nạn xảy ra do bất cẩn.|k:through carelessness = do bất cẩn
+warmly|r=nồng nhiệt; ấm|They welcomed us warmly.|Họ chào đón chúng tôi nồng nhiệt.|k:welcome warmly = chào đón nồng nhiệt; dress warmly = mặc ấm
+piety|n=lòng mộ đạo; lòng hiếu thảo|He was known for his piety.|Ông ấy nổi tiếng là người mộ đạo.|k:filial piety = lòng hiếu thảo
+carelessly|r=một cách bất cẩn|He carelessly left the door open.|Anh ấy bất cẩn để cửa mở.|k:drive carelessly = lái xe ẩu
+shadowy|a=tối tăm, mờ ảo|A shadowy figure stood by the gate.|Một bóng người mờ ảo đứng cạnh cổng.|k:shadowy figure = bóng người mờ ảo
+pleasantly|r=một cách dễ chịu|I was pleasantly surprised by the food.|Tôi bất ngờ thú vị vì đồ ăn.|k:pleasantly surprised = bất ngờ thú vị
+curiously|r=một cách tò mò; lạ thay|The child looked at me curiously.|Đứa bé tò mò nhìn tôi.|k:look curiously at = tò mò nhìn; curiously enough = lạ thay
+wasteful|a=lãng phí|Leaving the lights on is wasteful.|Để đèn sáng như thế thật lãng phí.|k:wasteful of = lãng phí
+rudely|r=một cách thô lỗ|He rudely interrupted her.|Anh ta thô lỗ ngắt lời cô ấy.|k:rudely interrupt = thô lỗ ngắt lời
+restrict|v=hạn chế|The school restricts phone use.|Trường hạn chế dùng điện thoại.|k:restrict access = hạn chế truy cập; restrict to = giới hạn ở
+vividly|r=một cách sống động, rõ nét|I vividly remember my first day at school.|Tôi nhớ như in ngày đầu đi học.|k:vividly remember = nhớ như in; vividly describe = mô tả sống động
+classify|v=phân loại|The books are classified by subject.|Sách được phân loại theo chủ đề.|k:classify as = xếp vào loại; classify into = phân thành
+summarize|v=tóm tắt|Summarize the text in five sentences.|Tóm tắt đoạn văn trong năm câu.|k:summarize the main points = tóm tắt ý chính
+up-to-date|a=mới nhất, cập nhật|We need up-to-date information.|Chúng tôi cần thông tin mới nhất.|k:up-to-date information = thông tin mới nhất; keep up-to-date = luôn cập nhật
+extensively|r=rộng rãi, nhiều|She has travelled extensively in Asia.|Cô ấy đã đi nhiều nơi ở châu Á.|k:travel extensively = đi nhiều nơi; extensively used = được dùng rộng rãi
+enrich|v=làm phong phú|Reading enriches your vocabulary.|Đọc sách làm giàu vốn từ của bạn.|k:enrich your vocabulary = làm giàu vốn từ; enrich your life = làm phong phú cuộc sống
+indirect|a=gián tiếp|She gave an indirect answer.|Cô ấy trả lời vòng vo.|k:indirect speech = câu tường thuật gián tiếp; indirect effect = tác động gián tiếp
+paralyze|v=làm liệt, làm tê liệt|The accident paralyzed his legs.|Tai nạn làm anh ấy liệt hai chân.|k:paralyzed with fear = cứng người vì sợ
+untidy|a=bừa bộn, luộm thuộm|Your desk is so untidy.|Bàn của bạn bừa bộn quá.|k:untidy room = phòng bừa bộn
+limitation|n=sự hạn chế, giới hạn|Every method has its limitations.|Phương pháp nào cũng có hạn chế.|k:know your limitations = biết giới hạn của mình; time limitation = giới hạn thời gian
+derive|v=bắt nguồn từ; thu được từ|Many English words derive from Latin.|Nhiều từ tiếng Anh bắt nguồn từ tiếng Latin.|k:derive from = bắt nguồn từ; derive pleasure from = tìm thấy niềm vui từ
+continual|a=liên miên, lặp đi lặp lại|I'm tired of his continual complaints.|Tôi mệt vì anh ta than phiền liên miên.|k:continual complaints = than phiền liên miên
+annually|r=hằng năm|The festival is held annually.|Lễ hội được tổ chức hằng năm.|k:held annually = tổ chức hằng năm
+intermediate|a=trung cấp, ở giữa|This course is for intermediate learners.|Khóa này dành cho người học trung cấp.|k:intermediate level = trình độ trung cấp; intermediate stage = giai đoạn giữa
+westward|r=về phía tây|They travelled westward for days.|Họ đi về phía tây nhiều ngày.|k:head westward = đi về phía tây
+characterize|v=mô tả đặc điểm; là nét đặc trưng|The disease is characterized by high fever.|Bệnh này có đặc trưng là sốt cao.|k:be characterized by = có đặc trưng là
+oppress|v=áp bức|The king oppressed his people.|Nhà vua áp bức dân chúng.|k:oppressed people = người bị áp bức
+uninteresting|a=tẻ nhạt|The book was long and uninteresting.|Quyển sách dài và tẻ nhạt.|k:find it uninteresting = thấy tẻ nhạt
+brainstorming|n=việc cùng nhau nghĩ ý tưởng|We started with a brainstorming session.|Chúng tôi bắt đầu bằng buổi nghĩ ý tưởng chung.|k:brainstorming session = buổi nghĩ ý tưởng
+thunderous|a=vang như sấm|The singer received thunderous applause.|Ca sĩ nhận tràng pháo tay như sấm.|k:thunderous applause = tràng pháo tay như sấm
+outweigh|v=nặng hơn, lớn hơn (về mức quan trọng)|The advantages outweigh the disadvantages.|Ưu điểm nhiều hơn nhược điểm.|k:outweigh the disadvantages = vượt trội nhược điểm; outweigh the risks = lớn hơn rủi ro
+unify|v=thống nhất|The two parts of the country were unified.|Hai miền đất nước đã được thống nhất.|k:unify the country = thống nhất đất nước
+fascinate|v=mê hoặc, lôi cuốn|Space has always fascinated me.|Vũ trụ luôn cuốn hút tôi.|k:be fascinated by = bị cuốn hút bởi
+easygoing|a=dễ tính, thoải mái|My boss is friendly and easygoing.|Sếp tôi thân thiện và dễ tính.|k:easygoing person = người dễ tính
+fluently|r=trôi chảy, lưu loát|She speaks French fluently.|Cô ấy nói tiếng Pháp trôi chảy.|k:speak English fluently = nói tiếng Anh trôi chảy
+devastate|v=tàn phá|The storm devastated the village.|Cơn bão tàn phá ngôi làng.|k:be devastated by = suy sụp vì, bị tàn phá bởi
+transitional|a=chuyển tiếp|We are in a transitional period.|Chúng ta đang ở giai đoạn chuyển tiếp.|k:transitional period = giai đoạn chuyển tiếp
+noisily|r=ồn ào|He was eating noisily.|Anh ta ăn nhồm nhoàm ồn ào.|k:play noisily = chơi ồn ào
+reunification|n=sự tái thống nhất|The holiday celebrates the reunification of the country.|Ngày lễ mừng đất nước thống nhất.|k:national reunification = thống nhất đất nước
+involuntarily|r=một cách vô thức, không chủ ý|He shivered involuntarily.|Anh ấy bất giác rùng mình.|k:shiver involuntarily = bất giác rùng mình
+hurriedly|r=vội vàng|She hurriedly packed her bag.|Cô ấy vội vàng xếp túi.|k:hurriedly leave = vội vàng rời đi
+acknowledgment|n=sự thừa nhận; lời cảm ơn|He nodded in acknowledgment.|Anh ấy gật đầu đáp lại.|k:in acknowledgment of = để ghi nhận
+uninterested|a=không quan tâm|He seems uninterested in school.|Cậu ấy có vẻ không quan tâm việc học.|k:uninterested in = không quan tâm đến
+pronoun|n=đại từ|"She" is a pronoun.|"She" là một đại từ.|k:personal pronoun = đại từ nhân xưng; relative pronoun = đại từ quan hệ
+accustom|v=làm cho quen|I'm not accustomed to getting up early.|Tôi không quen dậy sớm.|k:be accustomed to = quen với; accustom yourself to = tập cho mình quen
+horrify|v=làm kinh hoàng|The photos horrified everyone.|Những bức ảnh làm mọi người kinh hoàng.|k:be horrified by = kinh hoàng vì
+immigrate|v=nhập cư|His family immigrated to Canada in 1990.|Gia đình anh ấy nhập cư vào Canada năm 1990.|k:immigrate to = nhập cư vào
+impair|v=làm suy giảm|Alcohol impairs your judgement.|Rượu làm giảm khả năng phán đoán.|k:visually impaired = khiếm thị; hearing impaired = khiếm thính
+modal|a=thuộc tình thái (động từ khuyết thiếu)|"Can" is a modal verb.|"Can" là động từ khuyết thiếu.|k:modal verb = động từ khuyết thiếu
+self-service|n=tự phục vụ|The restaurant is self-service.|Nhà hàng này tự phục vụ.|k:self-service restaurant = nhà hàng tự phục vụ
+breast|n=vú, ngực; ức (gà)|I cooked chicken breast for dinner.|Tôi nấu ức gà cho bữa tối.|k:breast cancer = ung thư vú; chicken breast = ức gà
+recovery|n=sự hồi phục|We wish you a quick recovery.|Chúc bạn mau bình phục.|k:make a full recovery = hồi phục hoàn toàn; economic recovery = phục hồi kinh tế; on the road to recovery = đang dần hồi phục
+bleed|v=chảy máu|Your nose is bleeding.|Mũi bạn đang chảy máu.|k:bleed to death = chảy máu đến chết; stop bleeding = cầm máu
+cough|v=ho|n=cơn ho|I have a bad cough.|Tôi bị ho nặng.|k:have a cough = bị ho; dry cough = ho khan; cough syrup = si-rô ho
+sickness|n=bệnh tật; sự buồn nôn|He was absent because of sickness.|Anh ấy vắng vì bị bệnh.|k:travel sickness = say tàu xe; morning sickness = ốm nghén; sickness bag = túi nôn
+prescription|n=đơn thuốc|You need a prescription for this medicine.|Thuốc này cần có đơn.|k:write a prescription = kê đơn; on prescription = theo đơn
+elbow|n=khuỷu tay|I hit my elbow on the table.|Tôi va khuỷu tay vào bàn.|k:elbow room = chỗ xoay xở
+disabled|a=khuyết tật|This parking space is for disabled people.|Chỗ đỗ này dành cho người khuyết tật.|k:disabled people = người khuyết tật; disabled access = lối cho người khuyết tật
+skeleton|n=bộ xương|We saw a dinosaur skeleton in the museum.|Chúng tôi xem bộ xương khủng long ở bảo tàng.|k:human skeleton = bộ xương người; skeleton key = chìa khóa vạn năng
+tablet|n=viên thuốc; máy tính bảng|Take one tablet after meals.|Uống một viên sau bữa ăn.|k:take a tablet = uống một viên; vitamin tablets = viên vitamin; tablet computer = máy tính bảng
+vein|n=tĩnh mạch; gân lá|You can see the veins in her hands.|Có thể thấy tĩnh mạch trên tay bà ấy.|k:blue veins = tĩnh mạch xanh
+sneeze|v=hắt hơi|n=cái hắt hơi|Dust makes me sneeze.|Bụi làm tôi hắt hơi.|k:cough and sneeze = ho và hắt hơi
+fitness|n=thể lực, sự khỏe mạnh|I run to improve my fitness.|Tôi chạy bộ để tăng thể lực.|k:physical fitness = thể lực; fitness centre = phòng tập; improve your fitness = tăng thể lực
+nucleus|n=hạt nhân; nhân tế bào|Each cell has a nucleus.|Mỗi tế bào có một nhân.|k:cell nucleus = nhân tế bào
+tissue|n=khăn giấy; mô (cơ thể)|Can you pass me a tissue?|Đưa giúp tôi tờ khăn giấy nhé?|k:a box of tissues = hộp khăn giấy; muscle tissue = mô cơ
+carpet|n=thảm|The bedroom has a thick carpet.|Phòng ngủ trải thảm dày.|k:red carpet = thảm đỏ; clean the carpet = giặt thảm
+ladder|n=cái thang|He climbed the ladder to the roof.|Anh ấy trèo thang lên mái.|k:climb a ladder = trèo thang; career ladder = nấc thang sự nghiệp
+plug|n=phích cắm|v=bịt, cắm|This plug doesn't fit the wall.|Phích cắm này không vừa ổ.|k:plug in = cắm điện; pull the plug = rút phích, dừng hẳn
+curtain|n=rèm, màn|Please close the curtains.|Làm ơn kéo rèm lại.|k:draw the curtains = kéo rèm; open the curtains = mở rèm
+journal|n=tạp chí chuyên ngành; nhật ký|She keeps a journal in English.|Cô ấy viết nhật ký bằng tiếng Anh.|k:keep a journal = viết nhật ký; medical journal = tạp chí y khoa
+pond|n=ao|There are fish in the pond.|Trong ao có cá.|k:fish pond = ao cá; garden pond = ao vườn
+jar|n=lọ, hũ|I opened a jar of jam.|Tôi mở một lọ mứt.|k:a jar of = một lọ; glass jar = lọ thủy tinh
+lodge|n=nhà nghỉ nhỏ (vùng núi, rừng)|We stayed in a mountain lodge.|Chúng tôi ở một nhà nghỉ trên núi.|k:lodge a complaint = nộp đơn khiếu nại; ski lodge = nhà nghỉ trượt tuyết
+antique|n=đồ cổ|a=cổ|He collects antique clocks.|Ông ấy sưu tầm đồng hồ cổ.|k:antique shop = tiệm đồ cổ; antique furniture = đồ gỗ cổ
+haunt|v=ám ảnh; (ma) ám|The memory still haunts her.|Ký ức đó vẫn ám ảnh cô ấy.|k:haunted house = nhà ma ám
+slope|n=dốc, sườn dốc|The house stands on a steep slope.|Ngôi nhà nằm trên sườn dốc.|k:steep slope = dốc đứng; ski slope = dốc trượt tuyết
+saucer|n=đĩa lót tách|She put the cup back on its saucer.|Cô ấy đặt tách lại lên đĩa lót.|k:cup and saucer = tách và đĩa lót; flying saucer = đĩa bay
+bedside|n=cạnh giường|There is a lamp on the bedside table.|Có cái đèn trên bàn đầu giường.|k:bedside table = bàn đầu giường; bedside lamp = đèn ngủ
+basin|n=chậu, bồn rửa; lưu vực sông|Wash your hands in the basin.|Rửa tay ở bồn rửa.|k:wash basin = bồn rửa mặt; river basin = lưu vực sông
+jazz|n=nhạc jazz|He plays jazz on the piano.|Anh ấy chơi nhạc jazz bằng piano.|k:jazz music = nhạc jazz; jazz band = ban nhạc jazz
+cycle|n=chu kỳ; xe đạp|v=đi xe đạp|I cycle to school every day.|Tôi đạp xe đến trường mỗi ngày.|k:life cycle = vòng đời; cycle lane = làn xe đạp; go cycling = đi đạp xe
+compete|v=cạnh tranh, thi đấu|Ten teams will compete for the prize.|Mười đội sẽ tranh giải.|k:compete with = cạnh tranh với; compete for = tranh giành; compete in = thi đấu ở
+puzzle|n=trò đố, câu đố|v=làm bối rối|I enjoy doing crossword puzzles.|Tôi thích giải ô chữ.|k:solve a puzzle = giải đố; jigsaw puzzle = trò xếp hình; crossword puzzle = ô chữ
+curiosity|n=sự tò mò|She opened the box out of curiosity.|Cô ấy mở hộp vì tò mò.|k:out of curiosity = vì tò mò; satisfy your curiosity = thỏa trí tò mò
+volume|n=âm lượng; thể tích; tập sách|Turn down the volume, please.|Vặn nhỏ âm lượng giúp tôi.|k:turn up the volume = vặn to; turn down the volume = vặn nhỏ
+edition|n=ấn bản, lần xuất bản|This is the second edition of the book.|Đây là ấn bản thứ hai của sách.|k:first edition = ấn bản đầu; limited edition = phiên bản giới hạn
+jog|v=chạy bộ chậm|n=buổi chạy bộ|I jog in the park every morning.|Sáng nào tôi cũng chạy bộ trong công viên.|k:go jogging = đi chạy bộ; go for a jog = đi chạy bộ
+swimmer|n=người bơi|My brother is a strong swimmer.|Anh tôi bơi rất giỏi.|k:strong swimmer = người bơi giỏi
+gymnastics|n=thể dục dụng cụ|She does gymnastics after school.|Tan học cô bé tập thể dục dụng cụ.|k:do gymnastics = tập thể dục dụng cụ
+smoker|n=người hút thuốc|My uncle is a heavy smoker.|Chú tôi nghiện thuốc nặng.|k:heavy smoker = người nghiện thuốc nặng
+spectator|n=khán giả (thể thao)|Thousands of spectators watched the match.|Hàng nghìn khán giả xem trận đấu.|k:spectator sport = môn thể thao thu hút khán giả
+climber|n=người leo núi|Two climbers reached the top.|Hai người leo núi lên tới đỉnh.|k:mountain climber = người leo núi
+deposit|n=tiền đặt cọc; tiền gửi|v=gửi tiền|You must pay a deposit of $100.|Bạn phải đặt cọc 100 đô.|k:pay a deposit = đặt cọc; deposit money = gửi tiền vào
+income|n=thu nhập|Her monthly income is small.|Thu nhập hằng tháng của cô ấy thấp.|k:monthly income = thu nhập tháng; low income = thu nhập thấp; income tax = thuế thu nhập; source of income = nguồn thu nhập
+negotiate|v=đàm phán, thương lượng|We negotiated a lower price.|Chúng tôi thương lượng được giá thấp hơn.|k:negotiate with = đàm phán với; negotiate a contract = đàm phán hợp đồng
+expense|n=chi phí|Travel expenses are paid by the company.|Công ty trả chi phí đi lại.|k:living expenses = chi phí sinh hoạt; at the expense of = đánh đổi bằng; travel expenses = chi phí đi lại
+invest|v=đầu tư|He invested money in his friend's business.|Anh ấy đầu tư tiền vào công ty của bạn.|k:invest in = đầu tư vào; invest time = đầu tư thời gian
+finance|n=tài chính|v=cấp vốn|She studies finance at university.|Cô ấy học tài chính ở đại học.|k:personal finance = tài chính cá nhân; finance department = phòng tài chính
+allowance|n=tiền trợ cấp, tiền tiêu vặt|His parents give him a monthly allowance.|Bố mẹ cho cậu ấy tiền tiêu hằng tháng.|k:monthly allowance = tiền tiêu hằng tháng; make allowances for = châm chước cho; baggage allowance = hành lý được mang
+consumer|n=người tiêu dùng|Consumers want lower prices.|Người tiêu dùng muốn giá thấp hơn.|k:consumer goods = hàng tiêu dùng; consumer behaviour = hành vi người tiêu dùng
+bull|n=bò đực|The farmer keeps one bull.|Người nông dân nuôi một con bò đực.|k:bull market = thị trường giá lên
+cattle|n=gia súc, trâu bò|The cattle are eating grass.|Đàn gia súc đang ăn cỏ.|k:herd of cattle = đàn gia súc; raise cattle = chăn nuôi gia súc; dairy cattle = bò sữa
+whale|n=cá voi|The blue whale is the largest animal.|Cá voi xanh là loài vật lớn nhất.|k:blue whale = cá voi xanh; whale watching = ngắm cá voi
+stream|n=dòng suối; luồng|v=phát trực tuyến|I stream music on my phone.|Tôi nghe nhạc trực tuyến trên điện thoại.|k:mountain stream = suối trên núi; live stream = phát trực tiếp; a stream of = một dòng, một loạt
+tide|n=thủy triều|The tide is coming in.|Thủy triều đang lên.|k:high tide = triều cường; low tide = triều thấp
+climate|n=khí hậu|Vietnam has a tropical climate.|Việt Nam có khí hậu nhiệt đới.|k:climate change = biến đổi khí hậu; tropical climate = khí hậu nhiệt đới; mild climate = khí hậu ôn hòa
+frost|n=sương giá|There was frost on the grass this morning.|Sáng nay có sương giá trên cỏ.|k:hard frost = sương giá nặng
+volcano|n=núi lửa|The volcano erupted last week.|Núi lửa phun trào tuần trước.|k:active volcano = núi lửa đang hoạt động; the volcano erupts = núi lửa phun trào
+warmth|n=hơi ấm; sự nồng ấm|We sat by the fire for warmth.|Chúng tôi ngồi bên lửa cho ấm.|k:warmth of the sun = hơi ấm mặt trời; body warmth = hơi ấm cơ thể
+ant|n=con kiến|There are ants in the kitchen.|Có kiến trong bếp.|k:ant hill = tổ kiến
+camel|n=lạc đà|We rode a camel in the desert.|Chúng tôi cưỡi lạc đà trên sa mạc.|k:ride a camel = cưỡi lạc đà
+wildlife|n=động vật hoang dã|The park protects wildlife.|Công viên bảo vệ động vật hoang dã.|k:protect wildlife = bảo vệ động vật hoang dã; wildlife park = vườn thú hoang dã
+tornado|n=lốc xoáy, vòi rồng|A tornado destroyed ten houses.|Lốc xoáy phá hủy mười ngôi nhà.|k:tornado warning = cảnh báo lốc xoáy
+extinct|a=tuyệt chủng; đã tắt (núi lửa)|Dinosaurs are extinct.|Khủng long đã tuyệt chủng.|k:become extinct = bị tuyệt chủng; extinct species = loài đã tuyệt chủng
+resource|n=tài nguyên, nguồn lực|Water is a precious resource.|Nước là tài nguyên quý.|k:natural resources = tài nguyên thiên nhiên; human resources = nhân sự; limited resources = nguồn lực hạn chế
+conservation|n=sự bảo tồn|She works in wildlife conservation.|Cô ấy làm về bảo tồn động vật hoang dã.|k:wildlife conservation = bảo tồn động vật hoang dã; energy conservation = tiết kiệm năng lượng; conservation area = khu bảo tồn
+misunderstanding|n=sự hiểu lầm|It was just a misunderstanding.|Đó chỉ là hiểu lầm thôi.|k:clear up a misunderstanding = hóa giải hiểu lầm; cause a misunderstanding = gây hiểu lầm
+relative|n=họ hàng|a=tương đối|We visit our relatives at Tet.|Chúng tôi thăm họ hàng dịp Tết.|k:close relative = họ hàng gần; distant relative = họ hàng xa; relative to = so với
+mankind|n=loài người, nhân loại|It was a great step for mankind.|Đó là một bước tiến lớn của nhân loại.|k:the history of mankind = lịch sử nhân loại
+companion|n=bạn đồng hành|His dog is his only companion.|Con chó là bạn đồng hành duy nhất của ông ấy.|k:travelling companion = bạn đường; constant companion = người bạn luôn ở bên
+household|n=hộ gia đình|Most households have a television.|Hầu hết các hộ gia đình có tivi.|k:household chores = việc nhà; household name = cái tên ai cũng biết; household goods = đồ gia dụng
+nickname|n=biệt danh|His nickname is "Bear".|Biệt danh của anh ấy là "Gấu".|k:give somebody a nickname = đặt biệt danh cho ai
+representative|n=người đại diện|A representative of the company spoke to us.|Đại diện công ty đã nói chuyện với chúng tôi.|k:sales representative = đại diện bán hàng; representative of = đại diện cho
+origin|n=nguồn gốc|What is the origin of this word?|Từ này có nguồn gốc từ đâu?|k:country of origin = nước xuất xứ; the origin of = nguồn gốc của
+relation|n=mối quan hệ; họ hàng|The two countries have good relations.|Hai nước có quan hệ tốt.|k:in relation to = liên quan đến; diplomatic relations = quan hệ ngoại giao; public relations = quan hệ công chúng
+adopt|v=nhận nuôi; áp dụng|They adopted a baby girl.|Họ nhận nuôi một bé gái.|k:adopt a child = nhận con nuôi; adopt a policy = thông qua chính sách; adopt a new method = áp dụng cách mới
+acquaintance|n=người quen|He is an acquaintance, not a friend.|Anh ấy là người quen, không phải bạn.|k:make somebody's acquaintance = làm quen với ai; mutual acquaintance = người quen chung
+caller|n=người gọi điện|The caller did not leave a name.|Người gọi không để lại tên.|k:unknown caller = số lạ gọi đến
+membership|n=tư cách hội viên|Gym membership is expensive here.|Phí hội viên phòng gym ở đây đắt.|k:membership card = thẻ hội viên; membership fee = phí hội viên; gym membership = thẻ tập gym
+preference|n=sự ưa thích hơn|Do you have a preference for tea or coffee?|Bạn thích trà hay cà phê hơn?|k:have a preference for = thích hơn; personal preference = sở thích cá nhân; in preference to = thay vì
+newcomer|n=người mới đến|She is a newcomer to the city.|Cô ấy là người mới đến thành phố.|k:newcomer to = người mới ở
+supporter|n=người ủng hộ, cổ động viên|Football supporters filled the streets.|Cổ động viên bóng đá đổ ra kín đường.|k:football supporter = cổ động viên bóng đá; strong supporter = người ủng hộ mạnh mẽ
+enthusiast|n=người say mê|He is a chess enthusiast.|Anh ấy mê cờ vua.|k:football enthusiast = người mê bóng đá
+register|v=đăng ký|n=sổ đăng ký, sổ điểm danh|You can register for the course online.|Bạn có thể đăng ký khóa học trên mạng.|k:register for = đăng ký; cash register = máy tính tiền; register with = đăng ký tại
+lecture|n=bài giảng (đại học)|I have a lecture at nine.|Tôi có tiết học lúc chín giờ.|k:attend a lecture = dự giảng; give a lecture = giảng bài; lecture hall = giảng đường
+era|n=thời đại, kỷ nguyên|We live in the digital era.|Chúng ta sống trong kỷ nguyên số.|k:the end of an era = kết thúc một thời; modern era = thời hiện đại
+institute|n=viện, học viện|He works at a research institute.|Anh ấy làm ở một viện nghiên cứu.|k:research institute = viện nghiên cứu
+organ|n=cơ quan nội tạng; đàn organ|The heart is a vital organ.|Tim là cơ quan sống còn.|k:vital organ = cơ quan sống còn; organ donor = người hiến tạng; internal organs = nội tạng
+engineering|n=ngành kỹ thuật|My brother studies engineering.|Anh tôi học ngành kỹ thuật.|k:software engineering = kỹ thuật phần mềm; civil engineering = kỹ thuật xây dựng; engineering student = sinh viên kỹ thuật
+philosophy|n=triết học; triết lý|She teaches philosophy at a university.|Cô ấy dạy triết học ở đại học.|k:philosophy of life = triết lý sống
+physics|n=vật lý|Physics is my favourite subject.|Vật lý là môn tôi thích nhất.|k:the laws of physics = các định luật vật lý; physics teacher = giáo viên vật lý
+civilization|n=nền văn minh|Egypt had an ancient civilization.|Ai Cập từng có nền văn minh cổ đại.|k:ancient civilization = nền văn minh cổ đại; modern civilization = văn minh hiện đại
+phrase|n=cụm từ|Learn the whole phrase, not just the word.|Hãy học cả cụm, đừng chỉ học từ lẻ.|k:useful phrase = cụm từ hữu ích; set phrase = cụm từ cố định
+chemistry|n=hóa học; sự hợp nhau|We did an experiment in chemistry class.|Chúng tôi làm thí nghiệm trong giờ hóa.|k:chemistry lesson = tiết hóa; chemistry between = sự ăn ý giữa
+logic|n=logic, lý lẽ|I don't understand the logic of his plan.|Tôi không hiểu logic trong kế hoạch của anh ấy.|k:follow the logic = hiểu lập luận; business logic = logic nghiệp vụ
+compound|n=hợp chất; từ ghép|Water is a compound of hydrogen and oxygen.|Nước là hợp chất của hydro và oxy.|k:chemical compound = hợp chất hóa học; compound noun = danh từ ghép
+literature|n=văn học|She loves English literature.|Cô ấy yêu văn học Anh.|k:English literature = văn học Anh; a work of literature = tác phẩm văn học
+scholarship|n=học bổng|He won a scholarship to study abroad.|Anh ấy giành được học bổng du học.|k:win a scholarship = giành học bổng; apply for a scholarship = xin học bổng; full scholarship = học bổng toàn phần
+initial|a=ban đầu|n=chữ cái đầu tên|My initial reaction was surprise.|Phản ứng ban đầu của tôi là ngạc nhiên.|k:initial stage = giai đoạn đầu; initial reaction = phản ứng ban đầu
+graduation|n=lễ tốt nghiệp, sự tốt nghiệp|My parents came to my graduation.|Bố mẹ đến dự lễ tốt nghiệp của tôi.|k:graduation ceremony = lễ tốt nghiệp; after graduation = sau khi tốt nghiệp
+examination|n=kỳ thi; việc khám, kiểm tra|The final examination is in June.|Kỳ thi cuối kỳ vào tháng Sáu.|k:take an examination = dự thi; medical examination = khám sức khỏe; pass an examination = thi đỗ
+definition|n=định nghĩa|Look up the definition in a dictionary.|Tra định nghĩa trong từ điển.|k:by definition = theo định nghĩa; clear definition = định nghĩa rõ ràng; high definition = độ nét cao
+handwriting|n=chữ viết tay|Your handwriting is beautiful.|Chữ viết của bạn đẹp quá.|k:neat handwriting = chữ viết ngay ngắn; bad handwriting = chữ xấu
+biology|n=sinh học|We study plants in biology.|Chúng tôi học về thực vật trong môn sinh học.|k:biology class = giờ sinh học; marine biology = sinh học biển
+achievement|n=thành tựu, thành tích|Learning a language is a great achievement.|Học được một ngôn ngữ là thành tựu lớn.|k:great achievement = thành tựu lớn; sense of achievement = cảm giác thành công; academic achievement = thành tích học tập
+breeding|n=sự sinh sản; việc nhân giống|Spring is the breeding season for birds.|Mùa xuân là mùa sinh sản của chim.|k:breeding season = mùa sinh sản
+absent|a=vắng mặt|Two students are absent today.|Hôm nay có hai học sinh vắng mặt.|k:absent from = vắng mặt ở; absent-minded = đãng trí
+scholar|n=học giả|He is a famous history scholar.|Ông ấy là học giả sử học nổi tiếng.|k:leading scholar = học giả hàng đầu
+academic|a=thuộc học thuật, học tập|The academic year starts in September.|Năm học bắt đầu vào tháng Chín.|k:academic year = năm học; academic writing = viết học thuật; academic performance = kết quả học tập
+admission|n=sự nhận vào; vé vào cửa; sự thừa nhận|Admission to the museum is free.|Vào bảo tàng miễn phí.|k:free admission = vào cửa miễn phí; admission fee = phí vào cửa; university admission = tuyển sinh đại học
+bronze|n=đồng thiếc; huy chương đồng|He won a bronze medal.|Anh ấy giành huy chương đồng.|k:bronze medal = huy chương đồng; Bronze Age = thời đại đồ đồng
+mathematics|n=toán học|She has a degree in mathematics.|Cô ấy có bằng toán học.|k:mathematics teacher = giáo viên toán
+declaration|n=bản tuyên ngôn; tờ khai|Fill in the customs declaration.|Hãy điền tờ khai hải quan.|k:Declaration of Independence = Tuyên ngôn Độc lập; customs declaration = tờ khai hải quan
+spelling|n=chính tả, cách viết|Check your spelling before you send it.|Kiểm tra chính tả trước khi gửi.|k:spelling mistake = lỗi chính tả; check your spelling = kiểm tra chính tả
+oral|a=bằng lời nói; thuộc miệng|We have an oral test tomorrow.|Mai chúng tôi thi nói.|k:oral exam = thi nói; oral presentation = bài thuyết trình
+critic|n=nhà phê bình|The critics loved the film.|Các nhà phê bình rất thích bộ phim.|k:film critic = nhà phê bình phim; food critic = nhà phê bình ẩm thực
+instruction|n=lời hướng dẫn, chỉ dẫn|Read the instructions carefully.|Đọc kỹ hướng dẫn.|k:follow the instructions = làm theo hướng dẫn; instruction manual = sách hướng dẫn; give instructions = hướng dẫn
+memorize|v=học thuộc|Don't just memorize the rules.|Đừng chỉ học thuộc quy tắc.|k:memorize a list = học thuộc danh sách
+dioxide|n=đi-ô-xít|Trees take in carbon dioxide.|Cây hấp thụ khí CO2.|k:carbon dioxide = khí CO2
+adviser|n=cố vấn|Talk to your academic adviser.|Hãy nói chuyện với cố vấn học tập của bạn.|k:financial adviser = cố vấn tài chính; academic adviser = cố vấn học tập
+diameter|n=đường kính|The circle is ten centimetres in diameter.|Hình tròn có đường kính mười xăng-ti-mét.|k:in diameter = về đường kính
+calculation|n=phép tính, sự tính toán|I did a quick calculation.|Tôi tính nhẩm nhanh.|k:do a calculation = làm phép tính; make a calculation = tính toán
+proverb|n=tục ngữ|There is an old proverb about patience.|Có một câu tục ngữ cổ về lòng kiên nhẫn.|k:old proverb = tục ngữ cổ; as the proverb says = như tục ngữ có câu
+flunk|v=thi trượt (thân mật)|I flunked my math test.|Tôi trượt bài kiểm tra toán.|k:flunk a test = trượt bài kiểm tra; flunk out = bị đuổi vì học kém
+revision|n=việc ôn thi; sự sửa đổi|I'm doing revision for my exams.|Tôi đang ôn thi.|k:do revision = ôn bài; make revisions = chỉnh sửa
+ecology|n=sinh thái học|She studies the ecology of forests.|Cô ấy nghiên cứu sinh thái rừng.|k:marine ecology = sinh thái biển
+idiom|n=thành ngữ|"Break a leg" is an English idiom.|"Break a leg" là một thành ngữ tiếng Anh.|k:English idiom = thành ngữ tiếng Anh; use an idiom = dùng thành ngữ
+antonym|n=từ trái nghĩa|"Hot" is the antonym of "cold".|"Hot" là từ trái nghĩa của "cold".|k:antonym of = từ trái nghĩa của
+participle|n=phân từ|"Gone" is the past participle of "go".|"Gone" là quá khứ phân từ của "go".|k:past participle = quá khứ phân từ; present participle = hiện tại phân từ
+suicide|n=sự tự tử|The charity works on suicide prevention.|Tổ chức từ thiện này làm về phòng chống tự tử.|k:suicide prevention = phòng chống tự tử
+radiation|n=bức xạ, phóng xạ|Too much radiation is harmful.|Quá nhiều bức xạ thì có hại.|k:nuclear radiation = phóng xạ hạt nhân; exposure to radiation = phơi nhiễm phóng xạ
+hunger|n=cơn đói, nạn đói|Many children still suffer from hunger.|Nhiều trẻ em vẫn chịu cảnh đói.|k:die of hunger = chết đói; world hunger = nạn đói thế giới; hunger strike = tuyệt thực
+announce|v=thông báo, công bố|They announced the results yesterday.|Hôm qua họ công bố kết quả.|k:announce the results = công bố kết quả; announce that = thông báo rằng
+gossip|n=chuyện ngồi lê đôi mách|v=buôn chuyện|Don't listen to gossip.|Đừng nghe chuyện đồn thổi.|k:gossip about = buôn chuyện về; the latest gossip = tin đồn mới nhất
+announcement|n=thông báo|I have an important announcement.|Tôi có một thông báo quan trọng.|k:make an announcement = đưa ra thông báo; official announcement = thông báo chính thức
+theft|n=tội trộm cắp|He was arrested for theft.|Anh ta bị bắt vì trộm cắp.|k:car theft = trộm ô tô; identity theft = đánh cắp danh tính
+belief|n=niềm tin|She has a strong belief in God.|Cô ấy tin Chúa mãnh liệt.|k:belief in = niềm tin vào; religious beliefs = tín ngưỡng; beyond belief = không thể tin nổi
+volunteer|v=tình nguyện|n=tình nguyện viên|I work as a volunteer at a hospital.|Tôi làm tình nguyện viên ở bệnh viện.|k:volunteer to = tình nguyện làm; volunteer work = việc tình nguyện
+democracy|n=nền dân chủ|People fought for democracy.|Người dân đấu tranh cho dân chủ.|k:fight for democracy = đấu tranh cho dân chủ
+invasion|n=cuộc xâm lược|The country was ready for an invasion.|Đất nước đã sẵn sàng đối phó xâm lược.|k:invasion of privacy = xâm phạm đời tư; foreign invasion = ngoại xâm
+celebrity|n=người nổi tiếng|She became a celebrity overnight.|Cô ấy nổi tiếng chỉ sau một đêm.|k:celebrity gossip = chuyện hậu trường người nổi tiếng; local celebrity = người nổi tiếng trong vùng
+suspicion|n=sự nghi ngờ|He was arrested on suspicion of murder.|Anh ta bị bắt vì nghi giết người.|k:on suspicion of = vì bị nghi; arouse suspicion = gây nghi ngờ; under suspicion = bị nghi ngờ
+collapse|v=sụp đổ; ngã quỵ|The roof collapsed under the snow.|Mái nhà sập vì tuyết.|k:collapse from exhaustion = ngã quỵ vì kiệt sức
+survivor|n=người sống sót|There were only two survivors.|Chỉ có hai người sống sót.|k:sole survivor = người sống sót duy nhất; cancer survivor = người chiến thắng ung thư
+poverty|n=sự nghèo đói|Many people still live in poverty.|Nhiều người vẫn sống trong nghèo đói.|k:live in poverty = sống trong nghèo đói; poverty line = chuẩn nghèo; reduce poverty = giảm nghèo
+medium|a=cỡ vừa, trung bình|n=phương tiện truyền đạt|I'd like a medium coffee, please.|Cho tôi một cà phê cỡ vừa.|k:medium size = cỡ vừa; medium heat = lửa vừa; social media = mạng xã hội
+cultural|a=thuộc văn hóa|There are cultural differences between us.|Giữa chúng ta có khác biệt văn hóa.|k:cultural differences = khác biệt văn hóa; cultural heritage = di sản văn hóa; cultural exchange = giao lưu văn hóa
+telegram|n=điện tín|He sent a telegram to his family.|Ông ấy gửi điện tín về nhà.|k:send a telegram = gửi điện tín
+alcoholic|a=có cồn|n=người nghiện rượu|They don't sell alcoholic drinks.|Họ không bán đồ uống có cồn.|k:alcoholic drinks = đồ uống có cồn; non-alcoholic = không cồn
+immigration|n=sự nhập cư|You must go through immigration at the airport.|Bạn phải qua khâu nhập cảnh ở sân bay.|k:immigration officer = nhân viên xuất nhập cảnh; go through immigration = làm thủ tục nhập cảnh; illegal immigration = nhập cư trái phép
+disk|n=đĩa, ổ đĩa|Save the file on the hard disk.|Lưu tệp vào ổ cứng.|k:hard disk = ổ cứng; disk space = dung lượng ổ đĩa
+liberation|n=sự giải phóng|They celebrated the liberation of the city.|Họ ăn mừng ngày giải phóng thành phố.|k:national liberation = giải phóng dân tộc
+shortage|n=sự thiếu hụt|There is a shortage of teachers.|Đang thiếu giáo viên.|k:a shortage of = thiếu; water shortage = thiếu nước; labour shortage = thiếu lao động
+trend|n=xu hướng, trào lưu|She follows the latest fashion trends.|Cô ấy theo các xu hướng thời trang mới nhất.|k:fashion trend = xu hướng thời trang; follow a trend = chạy theo xu hướng; latest trend = xu hướng mới nhất
+regulation|n=quy định|We must follow safety regulations.|Ta phải tuân theo quy định an toàn.|k:rules and regulations = nội quy; safety regulations = quy định an toàn; traffic regulations = luật giao thông
+advertise|v=quảng cáo; đăng tin|They advertise their products online.|Họ quảng cáo sản phẩm trên mạng.|k:advertise a product = quảng cáo sản phẩm; advertise a job = đăng tin tuyển dụng
+prohibition|n=sự cấm|There is a prohibition on smoking here.|Ở đây có lệnh cấm hút thuốc.|k:prohibition on = lệnh cấm
+electronic|a=điện tử|Turn off all electronic devices.|Tắt mọi thiết bị điện tử.|k:electronic device = thiết bị điện tử; electronic music = nhạc điện tử; electronic dictionary = từ điển điện tử
+formula|n=công thức|Do you remember the formula?|Bạn nhớ công thức không?|k:math formula = công thức toán; formula for success = công thức thành công; baby formula = sữa công thức
+element|n=yếu tố; nguyên tố|Trust is a key element of friendship.|Lòng tin là yếu tố then chốt của tình bạn.|k:key element = yếu tố then chốt; chemical element = nguyên tố hóa học; element of surprise = yếu tố bất ngờ
+password|n=mật khẩu|I forgot my password.|Tôi quên mật khẩu.|k:enter your password = nhập mật khẩu; change your password = đổi mật khẩu; strong password = mật khẩu mạnh; reset your password = đặt lại mật khẩu
+laboratory|n=phòng thí nghiệm|The tests were done in a laboratory.|Các xét nghiệm được làm trong phòng thí nghiệm.|k:science laboratory = phòng thí nghiệm khoa học; laboratory test = xét nghiệm
+update|v=cập nhật|You should update the app.|Bạn nên cập nhật ứng dụng.|k:update the software = cập nhật phần mềm; software update = bản cập nhật; keep somebody updated = báo tin thường xuyên cho ai
+delete|v=xóa|I deleted the file by mistake.|Tôi xóa nhầm tệp.|k:delete a file = xóa tệp; delete an account = xóa tài khoản; delete a message = xóa tin nhắn
+analyze|v=phân tích|We need to analyze the data.|Ta cần phân tích dữ liệu.|k:analyze the data = phân tích dữ liệu; analyze a problem = phân tích vấn đề
+virtual|a=ảo; gần như|We had a virtual meeting.|Chúng tôi họp trực tuyến.|k:virtual reality = thực tế ảo; virtual meeting = họp trực tuyến; virtual assistant = trợ lý ảo
+install|v=cài đặt, lắp đặt|Install the program on your computer.|Cài chương trình vào máy tính của bạn.|k:install software = cài phần mềm; install an app = cài ứng dụng; install a camera = lắp máy quay
+arrival|n=sự đến nơi|Call me on your arrival.|Đến nơi thì gọi cho tôi.|k:on arrival = khi đến nơi; arrival time = giờ đến; new arrival = người mới, hàng mới
+republic|n=nước cộng hòa|Vietnam is a socialist republic.|Việt Nam là nước cộng hòa xã hội chủ nghĩa.|k:Czech Republic = Cộng hòa Séc; people's republic = cộng hòa nhân dân
+destination|n=điểm đến|Da Lat is a popular tourist destination.|Đà Lạt là điểm du lịch được ưa chuộng.|k:tourist destination = điểm du lịch; reach your destination = tới nơi; holiday destination = điểm nghỉ mát
+carriage|n=toa tàu; xe ngựa|Our seats are in the third carriage.|Ghế của chúng tôi ở toa thứ ba.|k:railway carriage = toa tàu; horse-drawn carriage = xe ngựa
+platform|n=sân ga; nền tảng|The train leaves from platform 5.|Tàu chạy từ sân ga số 5.|k:railway platform = sân ga; social media platform = nền tảng mạng xã hội; online platform = nền tảng trực tuyến
+administration|n=việc quản lý hành chính; chính quyền|She works in hospital administration.|Cô ấy làm hành chính bệnh viện.|k:business administration = quản trị kinh doanh; public administration = hành chính công
+resort|n=khu nghỉ dưỡng|v=phải dùng đến|We stayed at a beach resort.|Chúng tôi ở khu nghỉ dưỡng ven biển.|k:seaside resort = khu nghỉ mát ven biển; as a last resort = biện pháp cuối cùng; resort to = phải dùng đến
+customs|n=hải quan|We went through customs quickly.|Chúng tôi qua hải quan nhanh.|k:go through customs = qua hải quan; customs officer = nhân viên hải quan; customs duty = thuế hải quan
+reservation|n=việc đặt chỗ; sự e ngại|I have a reservation for two nights.|Tôi đã đặt phòng hai đêm.|k:make a reservation = đặt chỗ; hotel reservation = đặt phòng khách sạn; cancel a reservation = hủy đặt chỗ
+stall|n=quầy, sạp hàng|She runs a fruit stall at the market.|Cô ấy bán ở sạp trái cây ngoài chợ.|k:market stall = sạp chợ; food stall = quầy đồ ăn
+fountain|n=đài phun nước|There is a fountain in the square.|Quảng trường có đài phun nước.|k:drinking fountain = vòi nước uống công cộng; fountain pen = bút máy
+railroad|n=đường sắt (Mỹ)|The railroad crosses the whole country.|Tuyến đường sắt chạy xuyên cả nước.|k:railroad track = đường ray; railroad station = nhà ga
+railway|n=đường sắt|They are building a new railway.|Họ đang xây tuyến đường sắt mới.|k:railway station = nhà ga; railway line = tuyến đường sắt
+syndrome|n=hội chứng|The baby was born with Down syndrome.|Em bé sinh ra mắc hội chứng Down.|k:Down syndrome = hội chứng Down
+departure|n=sự khởi hành|Check the departure time.|Hãy xem lại giờ khởi hành.|k:departure time = giờ khởi hành; departure lounge = phòng chờ; departure gate = cửa ra máy bay
+voyage|n=chuyến đi dài (biển, vũ trụ)|The voyage across the ocean took two weeks.|Chuyến đi vượt đại dương mất hai tuần.|k:sea voyage = chuyến đi biển; maiden voyage = chuyến đầu tiên của tàu
+confirmation|n=sự xác nhận|You will receive a confirmation by email.|Bạn sẽ nhận xác nhận qua thư điện tử.|k:confirmation email = thư xác nhận; written confirmation = xác nhận bằng văn bản
+inquiry|n=câu hỏi thông tin; cuộc điều tra|We received many inquiries about the course.|Chúng tôi nhận nhiều câu hỏi về khóa học.|k:make an inquiry = hỏi thông tin; public inquiry = điều tra công khai
+rail|n=đường sắt; thanh vịn|It is cheaper to travel by rail.|Đi tàu hỏa rẻ hơn.|k:by rail = bằng tàu hỏa; rail travel = đi lại bằng tàu; rail network = mạng đường sắt
+visa|n=thị thực|You need a visa to enter the country.|Bạn cần thị thực để nhập cảnh.|k:apply for a visa = xin thị thực; student visa = thị thực du học; tourist visa = thị thực du lịch
+currency|n=tiền tệ|The dong is the currency of Vietnam.|Đồng là đơn vị tiền tệ của Việt Nam.|k:foreign currency = ngoại tệ; local currency = nội tệ; currency exchange = đổi tiền
+depart|v=khởi hành|The train departs at noon.|Tàu khởi hành lúc giữa trưa.|k:depart from = khởi hành từ; depart for = lên đường tới
+monument|n=tượng đài, di tích|The monument honours the soldiers.|Tượng đài vinh danh những người lính.|k:national monument = di tích quốc gia; ancient monument = di tích cổ
+harbour|n=bến cảng|The boats are in the harbour.|Thuyền đang ở trong cảng.|k:fishing harbour = cảng cá
+ache|n=cơn đau âm ỉ|v=đau nhức|My legs ache after the walk.|Chân tôi nhức sau khi đi bộ.|k:aches and pains = đau nhức mình mẩy; stomach ache = đau bụng
+paddle|n=mái chèo|v=chèo thuyền|We paddled across the lake.|Chúng tôi chèo thuyền qua hồ.|k:paddle a canoe = chèo xuồng
+gall|n=sự trơ trẽn|He had the gall to ask for more money.|Anh ta còn trơ trẽn đòi thêm tiền.|k:have the gall to = dám trơ trẽn; gall bladder = túi mật
+tourism|n=ngành du lịch|Tourism is important to Hoi An.|Du lịch rất quan trọng với Hội An.|k:tourism industry = ngành du lịch; mass tourism = du lịch đại trà
+citizenship|n=quyền công dân, quốc tịch|He applied for American citizenship.|Anh ấy xin nhập quốc tịch Mỹ.|k:apply for citizenship = xin nhập quốc tịch; dual citizenship = hai quốc tịch
+assistance|n=sự giúp đỡ|Do you need any assistance?|Bạn có cần giúp gì không?|k:need assistance = cần giúp đỡ; financial assistance = hỗ trợ tài chính; technical assistance = hỗ trợ kỹ thuật
+profession|n=nghề nghiệp (cần đào tạo)|Teaching is a noble profession.|Dạy học là nghề cao quý.|k:teaching profession = nghề dạy học; medical profession = ngành y; by profession = về nghề nghiệp
+designer|n=nhà thiết kế|She is a web designer.|Cô ấy là nhà thiết kế web.|k:fashion designer = nhà thiết kế thời trang; web designer = nhà thiết kế web; graphic designer = nhà thiết kế đồ họa
+presentation|n=bài thuyết trình|I have to give a presentation tomorrow.|Mai tôi phải thuyết trình.|k:give a presentation = thuyết trình; presentation skills = kỹ năng thuyết trình
+leadership|n=sự lãnh đạo|He showed good leadership.|Anh ấy cho thấy khả năng lãnh đạo tốt.|k:leadership skills = kỹ năng lãnh đạo; under the leadership of = dưới sự lãnh đạo của
+specialist|n=chuyên gia; bác sĩ chuyên khoa|You should see a heart specialist.|Bạn nên khám bác sĩ chuyên khoa tim.|k:specialist in = chuyên gia về; see a specialist = khám chuyên khoa
+architect|n=kiến trúc sư|The architect designed the new school.|Kiến trúc sư thiết kế ngôi trường mới.|k:software architect = kiến trúc sư phần mềm; landscape architect = kiến trúc sư cảnh quan
+efficient|a=hiệu quả, năng suất|This machine is more efficient.|Máy này hiệu quả hơn.|k:efficient way = cách hiệu quả; energy-efficient = tiết kiệm năng lượng; highly efficient = rất hiệu quả
+deadline|n=hạn chót|The deadline is next Monday.|Hạn chót là thứ Hai tới.|k:meet the deadline = kịp hạn; miss the deadline = trễ hạn; set a deadline = đặt hạn; tight deadline = hạn gấp
+unemployed|a=thất nghiệp|He has been unemployed for six months.|Anh ấy thất nghiệp sáu tháng rồi.|k:the unemployed = người thất nghiệp; become unemployed = bị thất nghiệp
+employment|n=việc làm|She is looking for employment.|Cô ấy đang tìm việc làm.|k:full-time employment = việc làm toàn thời gian; find employment = tìm được việc; employment contract = hợp đồng lao động
+transportation|n=giao thông, vận chuyển (Mỹ)|Public transportation is cheap here.|Giao thông công cộng ở đây rẻ.|k:public transportation = giao thông công cộng; means of transportation = phương tiện đi lại
+unemployment|n=nạn thất nghiệp|Unemployment is rising.|Thất nghiệp đang tăng.|k:unemployment rate = tỷ lệ thất nghiệp; high unemployment = thất nghiệp cao
+examiner|n=giám khảo|The examiner asked me about my hobbies.|Giám khảo hỏi tôi về sở thích.|k:driving examiner = giám khảo thi lái xe
+efficiency|n=hiệu suất, hiệu quả|We need to improve efficiency.|Ta cần nâng cao hiệu suất.|k:improve efficiency = nâng cao hiệu suất; energy efficiency = hiệu quả năng lượng
+consumption|n=sự tiêu thụ|We must reduce our energy consumption.|Ta phải giảm tiêu thụ năng lượng.|k:energy consumption = tiêu thụ năng lượng; alcohol consumption = việc uống rượu bia
+ironing|n=việc là, ủi quần áo|I do the ironing on Sundays.|Tôi ủi đồ vào Chủ nhật.|k:do the ironing = ủi đồ; ironing board = bàn ủi đồ
+overwork|n=sự làm việc quá sức|He became ill through overwork.|Anh ấy đổ bệnh vì làm việc quá sức.|k:suffer from overwork = kiệt sức vì làm quá nhiều
