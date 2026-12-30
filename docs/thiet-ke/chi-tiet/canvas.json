@@ -1,4 +1,5 @@
 {
+  "v": 3,
   "attachments": {},
   "boards": {
     "Calendar.dc.html": {
@@ -295,6 +296,5 @@
     "EnglishCard.dc.html"
   ],
   "pages": [],
-  "title": "Giao diện chi tiết đợt 1",
-  "v": 3
+  "title": "Giao diện chi tiết đợt 1"
 }
