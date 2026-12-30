@@ -1,5 +1,4 @@
 {
-  "v": 3,
   "attachments": {},
   "boards": {
     "Calendar.dc.html": {
@@ -73,6 +72,14 @@
       "w": 390,
       "x": 940,
       "y": 1240
+    },
+    "Labels.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Nhãn",
+      "w": 390,
+      "x": 1880,
+      "y": 2480
     },
     "Main.dc.html": {
       "h": 844,
@@ -276,6 +283,7 @@
     "Notes.dc.html",
     "Tools.dc.html",
     "Templates.dc.html",
+    "Labels.dc.html",
     "WebCalendar.dc.html",
     "CalendarDay.dc.html",
     "WebToday.dc.html",
@@ -287,5 +295,6 @@
     "EnglishCard.dc.html"
   ],
   "pages": [],
-  "title": "Giao diện chi tiết đợt 1"
+  "title": "Giao diện chi tiết đợt 1",
+  "v": 3
 }

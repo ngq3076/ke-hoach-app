@@ -3,6 +3,7 @@
     <div style="[[trang]]">
       <h1 style="[[h1]]; min-height: 44px; display: flex; align-items: center">Tiện ích</h1>
       <div style="[[muc]]; margin-top: -16px">
+        <button type="button" onClick="{{ goLabels }}" style="[[hang]]; cursor: pointer"><span style="[[gian]]">Nhãn</span>[[i-vao]]</button>
         <button type="button" onClick="{{ goTemplates }}" style="[[hang]]; cursor: pointer"><span style="[[gian]]">Mẫu checklist</span>[[i-vao]]</button>
         <button type="button" onClick="{{ goPerms }}" style="[[hang]]; cursor: pointer"><span style="[[gian]]">Quyền nhắc hẹn</span><span style="font-size: 13px; color: {{ permFg }}">{{ permText }}</span>[[i-vao]]</button>
         <label style="[[hang]]; cursor: pointer"><span style="[[gian]]">Nhắc tối “Mai có gì”</span><input type="checkbox" checked="{{ night }}" onChange="{{ toggleNight }}" style="[[tick]]"></label>

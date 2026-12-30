@@ -120,7 +120,7 @@ Hôm nay · Lịch trong ngày · Sắp đến hạn · Chi tiết việc\
 Lịch · Tuần và ngày · Thêm sự kiện · Nhập TKB từ ảnh · Xem lại rồi lưu\
 Kế hoạch · Mốc và checklist · Việc cần làm · Xếp giờ chuẩn bị · Lộ trình học\
 Ghi chú · Tìm và lọc · Soạn ghi chú · Hộp ý tưởng\
-Tiện ích · Bật/tắt module · Mẫu checklist · Quyền thông báo · Tài khoản · Học tiếng Anh (Tiếng Anh, Chuyên ngành CNTT)\
+Tiện ích · Bật/tắt module · Nhãn · Mẫu checklist · Quyền thông báo · Tài khoản · Học tiếng Anh (Tiếng Anh, Chuyên ngành CNTT)\
 Nút +: gõ một câu để ghi (đợt 2 thêm ảnh)\
 Lần đầu mở: đăng nhập, cấp quyền, thử nhắc\
 Đợt 1 · Đợt 2 · Đợt 3
@@ -134,7 +134,7 @@ Trên Android, 5 mục là thanh điều hướng dưới, nút + nổi phía tr
 1 · Lần đầu · Đăng nhập · Cấp 3 quyền cho nhắc hẹn · Gửi nhắc thử sau 1 phút · Vào Hôm nay hoặc thêm TKB\
 2 · Nhập TKB · Chụp ảnh thời khóa biểu · App đọc, tô ô chưa chắc · Bạn sửa, chọn ngày học · Lưu vào lịch kèm nhắc\
 3 · Ghi nhanh · Bấm nút + · Gõ một câu · Xem app hiểu gì, sửa nếu sai · Lưu\
-4 · Mốc · Tạo mốc hạn, thi, dạy · Checklist theo mẫu, sửa được · Xếp vào giờ trống · Nhắc từng bước\
+4 · Mốc · Tạo mốc hạn, thi, dạy · Checklist theo mẫu có sẵn hoặc tự thêm · Chỉnh giờ từng bước tới phút · Xếp vào giờ trống · Nhắc từng bước\
 5 · Lộ trình · Mục tiêu, giờ mỗi tuần · AI đề xuất lộ trình · Bạn sửa từng tuần · Xếp giờ học vào lịch\
 6 · Nhắc hẹn · Thông báo nổ · Xong, hoãn hoặc dời · Bỏ lỡ: tối đó app hỏi lại · Đề xuất giờ trống khác\
 7 · Học từ mới (thêm 30/12) · Mở từ thông báo hoặc thẻ · Chọn New Vocab hay New IT Vocab · Xem từ, bấm Đã biết hoặc Lưu · Từ đến hạn quay lại để ôn\
@@ -175,7 +175,7 @@ Muốn thêm tiện ích, chỉ cần làm màn hình và bảng dữ liệu ri�
 | --- | --- |
 | Sự kiện | Tên, giờ, địa điểm, lặp theo tuần, nguồn (gõ tay hay ảnh) |
 | Việc | Tên, hạn, xong hay chưa, mốc liên quan |
-| Mốc | Ngày giờ, loại (nộp, thi, buổi dạy), checklist theo mẫu |
+| Mốc | Ngày giờ, checklist theo mẫu tự thêm được, từng bước có giờ riêng |
 | Lời nhắc | Giờ nổ, gắn với sự kiện, việc hoặc mốc, trạng thái |
 | Ghi chú | Nội dung, thẻ, mốc liên quan |
 | Lộ trình | Mục tiêu, giờ mỗi tuần, từng tuần và tài liệu |

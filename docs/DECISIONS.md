@@ -41,3 +41,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Câu ví dụ chỉ hiện tiếng Anh ở cả hai bộ; nghĩa từ và cụm vẫn tiếng Việt. Bản dịch câu giữ trong tệp soạn tay | người dùng yêu cầu |
 | 30/12/2026 | Giao diện đơn giản, sạch: bỏ chữ giải thích, bỏ thẻ, một nút xanh mỗi màn; theo `thiet-ke/QUY-CHUAN.md`, máy tự kiểm | người dùng yêu cầu, thấy chữ giải thích trông như AI làm |
 | 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |
+| 30/12/2026 | Nhãn (Học, Dạy, Dự án) và mẫu checklist (Nộp bài, Thi, Buổi dạy) là danh sách người dùng tự thêm, sửa, xóa; nhãn dùng chung cho Lịch và Ghi chú | người dùng yêu cầu, danh sách cố định không dùng được |
+| 30/12/2026 | Bước và lời nhắc đặt tới từng phút; bước có thể đứng sau mốc; một buổi nhiều lần nhắc | người dùng yêu cầu chi tiết tới từng phút |

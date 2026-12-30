@@ -15,8 +15,10 @@ Không có bảng riêng. Đọc, ghi `events` qua `data`.
 - Đầu tuần ghi "Tuần 5" theo học kỳ. Tuần nghỉ hiện mờ, không nhắc.
 - Sự kiện lặp theo tuần, tháng hoặc năm, có ngày bắt đầu và kết thúc.
 - Với một buổi trong chuỗi: đổi giờ, phòng, ngày; cho nghỉ; thêm buổi bù. Các buổi khác giữ nguyên.
+- Mỗi buổi đặt nhiều lần nhắc, tự nhập số phút, giờ, ngày. Đổi giờ bắt đầu thì giờ kết thúc đi theo, giữ độ dài buổi.
 - Trùng giờ thì báo nhưng vẫn cho lưu.
-- Buổi dạy ghi rõ đứng chính hay trợ giảng.
+- Nhãn lấy từ `data`, thêm mới ngay trong form, không bắt buộc.
+- Nhãn Dạy có sẵn: buổi ghi rõ đứng chính hay trợ giảng.
 - Nhập thời khóa biểu từ ảnh là tiện ích riêng (đợt 2), không nằm ở đây.
 
 ## Kiểm thử
@@ -28,3 +30,4 @@ Tuần vắt qua hai tháng; tuần nghỉ Tết; môn học hai buổi một tu
 - 30/12/2026: thêm học kỳ, môn, nhập theo tiết (đã duyệt, chưa vẽ màn).
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
+- 30/12/2026: nhãn tự thêm; nhiều lần nhắc tới từng phút.

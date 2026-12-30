@@ -2,14 +2,15 @@
 
 ## Luật
 - `profiles`: cài đặt, giờ rảnh, giờ ngủ, bảng giờ của từng tiết.
+- `labels` (nhãn): tên, màu (chọn trong bảng màu có sẵn), thứ tự. Có sẵn Học, Dạy, Dự án; người dùng thêm, đổi tên, đổi màu, xóa. Không trùng tên (không phân biệt hoa thường, dấu). Mục giữ `label_id`, có thể trống. Xóa nhãn thì mục vẫn còn, chỉ hết nhãn; khôi phục được như mọi thứ đã xóa.
 - `terms` (học kỳ): tên, ngày đầu tuần 1, số tuần, các khoảng nghỉ (Tết, thi). Mỗi lúc chỉ một học kỳ đang mở.
-- `courses` (môn hoặc lớp dạy): học kỳ, tên, mã, vai, phòng, giảng viên, màu.
-- `events`: tên, giờ, địa điểm, lặp (không, tuần, tháng, năm; từ ngày, đến ngày), vai, nguồn, môn (có thể trống).
+- `courses` (môn hoặc lớp dạy): học kỳ, tên, mã, nhãn, phòng, giảng viên, màu.
+- `events`: tên, giờ, địa điểm, lặp (không, tuần, tháng, năm; từ ngày, đến ngày), nhãn, đứng chính hay trợ giảng (có thể trống), nguồn, môn (có thể trống).
 - Đổi hay nghỉ một buổi trong chuỗi: lưu ngoại lệ theo ngày của buổi đó, không sửa cả chuỗi. Buổi bù là một sự kiện không lặp.
 - Lặp theo tháng mà tháng thiếu ngày thì lấy ngày cuối tháng (đề xuất).
-- `tasks`: tên, hạn, xong chưa, mốc liên quan, môn. Bước checklist là việc gắn với một mốc.
-- `milestones`: ngày giờ, loại (nộp, thi, buổi dạy), vai, môn.
-- `reminders`: giờ nổ, gắn với sự kiện, việc hoặc mốc, trạng thái.
+- `tasks`: tên, hạn, xong chưa, mốc liên quan, môn. Bước checklist là việc gắn với một mốc, giữ thêm khoảng cách tới mốc: số, đơn vị (phút, giờ, ngày), trước hay sau, giờ riêng (chỉ với đơn vị ngày, có thể trống).
+- `milestones`: ngày giờ, mẫu đã dùng (có thể trống), nhãn, môn.
+- `reminders`: giờ nổ, chính xác tới phút, gắn với sự kiện, việc hoặc bước, trạng thái. Một mục có nhiều lời nhắc.
 - Buổi học thuộc một học kỳ tự lặp tới hết số tuần và tự bỏ khoảng nghỉ của học kỳ đó. Đổi khoảng nghỉ thì lịch đổi theo.
 - Mốc và việc một lần lưu giờ UTC. Chuỗi lặp lưu giờ địa phương kèm múi giờ ("07:00, Asia/Ho_Chi_Minh"), để đi nước khác hay đổi giờ mùa không làm lệch buổi học.
 - Đổi bảng chỉ bằng migration.
@@ -35,3 +36,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 25/12/2026: tạo từ thiết kế đã duyệt.
 - 29/12/2026: thêm lặp tháng, năm, ngoại lệ một buổi, theo quyết định cùng ngày.
 - 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Theo `docs/DANH-GIA.md`, đã duyệt.
+- 30/12/2026: nhãn thành bảng riêng do người dùng tự thêm, thay ba vai cố định; bước và lời nhắc tính tới phút; một mục nhiều lời nhắc. Người dùng yêu cầu.

@@ -10,7 +10,8 @@
   ],
   "tables": [],
   "screens": [
-    "Tools.dc.html"
+    "Tools.dc.html",
+    "Labels.dc.html"
   ],
   "provides": {}
 }

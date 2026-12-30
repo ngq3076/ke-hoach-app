@@ -11,14 +11,18 @@ Bảng riêng: mẫu checklist (`plan_templates`). Mốc và việc nằm ở `d
 
 ## Luật
 - Mốc chọn được môn; bấm vào môn thấy mọi hạn của môn đó.
-- 3 mẫu: nộp bài, thi, buổi dạy. Sửa được từng bước và ngày.
-- Bước tính lùi từ ngày của mốc (T-6 đến T).
+- Mẫu là danh sách tự thêm, đổi tên, xóa; có sẵn Nộp bài, Thi, Buổi dạy. Luôn còn ít nhất một mẫu. Lúc tạo mốc, bấm + để lưu các bước đang soạn thành mẫu mới.
+- Xóa hay sửa mẫu không đổi mốc đã tạo.
+- Bước trong mẫu: số và đơn vị (phút, giờ, ngày), trước hoặc sau mốc; đơn vị ngày đặt được giờ riêng, trống thì theo giờ của mốc.
+- Bước trong một mốc: chọn thẳng ngày và giờ. Bước tính theo phút, giờ vẫn đi theo khi dời giờ mốc.
+- Mốc chưa có giờ vẫn lưu được; bước tính theo phút ghi "chưa có giờ" và chưa nhắc.
+- Mốc trong ngày đếm theo giờ và phút.
 - Mốc quá gần thì dồn các bước vào những ngày còn lại (đề xuất).
 - Dời mốc thì các bước chưa xong dời theo (đề xuất).
 - Xếp bước vào giờ trống là việc của đợt 2.
 
 ## Kiểm thử
-Mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn việc dở.
+Lùi phút qua nửa đêm; mốc chưa có giờ; bước sau mốc; hai mẫu trùng tên; mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn việc dở.
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
@@ -26,3 +30,4 @@ Mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn vi
 - 30/12/2026: gắn mốc với môn.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
+- 30/12/2026: mẫu tự thêm; bước tính tới phút, trước hoặc sau mốc.

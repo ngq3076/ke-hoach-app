@@ -2,7 +2,7 @@
   <sc-if value="{{ is.eventForm }}" hint-placeholder-val="{{ false }}">
     <div style="[[trang-con]]; gap: 16px">
       <label style="[[nhan]]">Tên<input type="text" autocomplete="off" value="{{ f.title }}" onChange="{{ set.title }}" style="[[o]]"></label>
-      <div role="group" aria-label="Vai" style="[[nhom]]"><sc-for list="{{ roleChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      [[@nhan roleChips form nhãn]]
       <sc-if value="{{ f.isTeach }}" hint-placeholder-val="{{ false }}"><div role="group" aria-label="Vai trong buổi dạy" style="[[nhom]]"><sc-for list="{{ teachChips }}" as="c" hint-placeholder-count="2"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div></sc-if>
       <label style="[[nhan]]">Ngày<input type="date" value="{{ f.date }}" onChange="{{ set.date }}" style="[[o]]"></label>
       <div style="[[doi]]">
@@ -17,7 +17,11 @@
           <sc-if value="{{ f.repeats }}" hint-placeholder-val="{{ true }}"><label style="[[nhan]]">Đến ngày<input type="date" value="{{ f.until }}" onChange="{{ set.until }}" style="[[o]]"></label></sc-if>
         </div>
       </sc-if>
-      <label style="[[nhan]]">Nhắc<select value="{{ f.remind }}" onChange="{{ set.remind }}" style="[[o]]"><option value="0">Không nhắc</option><option value="15">Trước 15 phút</option><option value="30">Trước 30 phút</option><option value="60">Trước 1 giờ</option></select></label>
+      <section style="[[muc]]; gap: 8px">
+        <h2 style="[[h2]]">Nhắc</h2>
+        <sc-for list="{{ rems }}" as="n" hint-placeholder-count="1"><div style="display: flex; gap: 8px"><input type="number" inputmode="numeric" min="0" max="999" aria-label="{{ n.aria }}" value="{{ n.num }}" onChange="{{ n.setN }}" style="[[o]]; width: 72px"><select aria-label="Đơn vị" value="{{ n.u }}" onChange="{{ n.setU }}" style="[[o]]; flex: 1; min-width: 0"><option value="m">phút trước</option><option value="h">giờ trước</option><option value="d">ngày trước</option></select><button type="button" aria-label="{{ n.rm }}" onClick="{{ n.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div></sc-for>
+        <button type="button" onClick="{{ addRem }}" style="[[nut-chu]]; align-self: flex-start">Thêm nhắc</button>
+      </section>
     </div>
     <div style="[[day]]">
       <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="[[loi]]">{{ err }}</div></sc-if>

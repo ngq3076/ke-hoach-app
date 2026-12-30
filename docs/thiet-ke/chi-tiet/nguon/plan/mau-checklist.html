@@ -1,12 +1,16 @@
   <!-- Mẫu checklist -->
   <sc-if value="{{ is.templates }}" hint-placeholder-val="{{ false }}">
     <div style="[[trang-con]]; gap: 16px">
-      <div role="group" aria-label="Mẫu" style="[[nhom]]"><sc-for list="{{ tplChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      [[@nhan tplChips tpl mẫu]]
+      <label style="[[nhan]]">Tên mẫu<input type="text" autocomplete="off" maxlength="24" value="{{ tplName }}" onChange="{{ setTplName }}" style="[[o]]"></label>
       <div style="[[muc]]">
-        <div style="display: flex; gap: 12px; font-size: 13px; color: #62646c"><span style="[[gian]]">Bước</span><span style="width: 104px">Trước (ngày)</span></div>
-        <sc-for list="{{ tplSteps }}" as="s" hint-placeholder-count="5"><div style="[[hang]]; padding: 0; gap: 8px"><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.setT }}" style="[[gian]]; height: 44px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px"><input type="number" inputmode="numeric" min="0" max="60" aria-label="{{ s.ariaOff }}" value="{{ s.off }}" onChange="{{ s.setOff }}" style="[[o]]; width: 60px; height: 44px"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div></sc-for>
+        <sc-for list="{{ tplSteps }}" as="s" hint-placeholder-count="5"><div style="[[buoc]]">
+          <div style="display: flex; align-items: center; min-height: 52px"><input type="text" aria-label="{{ s.aria }}" placeholder="Tên bước" autocomplete="off" value="{{ s.t }}" onChange="{{ s.setT }}" style="[[o-tran]]"><button type="button" aria-expanded="{{ s.open }}" aria-label="{{ s.ariaWhen }}" onClick="{{ s.expand }}" style="[[nut-gio]]; color: {{ s.whenFg }}">{{ s.when }}</button><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div>
+          <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 8px; padding-bottom: 12px"><input type="number" inputmode="numeric" min="0" max="999" aria-label="Cách mốc bao nhiêu" value="{{ s.num }}" onChange="{{ s.setOff }}" style="[[o]]; width: 60px"><select aria-label="Đơn vị" value="{{ s.unit }}" onChange="{{ s.setUnit }}" style="[[o]]; flex: 1; min-width: 0"><option value="m">phút trước</option><option value="h">giờ trước</option><option value="d">ngày trước</option><option value="-m">phút sau</option><option value="-h">giờ sau</option><option value="-d">ngày sau</option></select><sc-if value="{{ s.byDay }}" hint-placeholder-val="{{ true }}"><input type="time" aria-label="Lúc" value="{{ s.clock }}" onChange="{{ s.setAt }}" style="[[o]]; width: 140px"></sc-if></div></sc-if>
+        </div></sc-for>
       </div>
       <button type="button" onClick="{{ addTpl }}" style="[[nut-phu]]">Thêm bước</button>
+      <sc-if value="{{ canDelTpl }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ delTpl }}" style="[[nut-xoa]]">Xóa mẫu</button></sc-if>
     </div>
   </sc-if>
 

@@ -21,6 +21,12 @@ Máy kiểm phần đo được: `node scripts/kiem-giao-dien.mjs` (nằm trong 
 - Khoảng cách: 4, 8, 12, 16, 24, 32. Trong nhóm thì sát, giữa hai nhóm là 32.
 - Căn trái. Số, giờ căn cột (`tabular-nums`).
 
+## Danh sách và giờ
+- **Danh sách phân loại không được cố định** (nhãn, mẫu và những thứ tương tự): dùng khối `[[@nhan danh-sach khoa tên]]`, có nút + để thêm ngay tại chỗ, dài thì cuộn ngang. Khung chọn cố định chỉ dành cho thứ app tự quyết, như Tuần và Ngày.
+- **Giờ tới từng phút.** Khoảng cách thời gian là ô số kèm đơn vị phút, giờ, ngày; không dùng danh sách mốc phút có sẵn.
+- Dòng gọn trước, ô sửa mở ra khi bấm vào giờ. Mỗi lúc chỉ mở một dòng.
+- Web rộng thì xếp hai cột, không để trống nửa màn.
+
 ## Màu
 | Dùng cho | Màu |
 |---|---|
@@ -29,9 +35,9 @@ Máy kiểm phần đo được: `node scripts/kiem-giao-dien.mjs` (nằm trong 
 | Nét ngăn; viền ô nhập | `#e9e9ec`; `#d3d4d9` |
 | Nhấn: nút chính, mục đang chọn, hôm nay | `#1d4ed8` |
 | Lỗi, quá hạn, xóa | `#b42318` |
-| Vai Học, Dạy, Dự án: chấm tròn 8px, luôn kèm chữ | `#1d4ed8`, `#d97706`, `#15803d` |
+| Nhãn: chấm tròn 8px, luôn kèm chữ; người dùng chọn trong 6 màu | `#1d4ed8`, `#d97706`, `#15803d`, `#7c3aed`, `#db2777`, `#0e7490` |
 
-Khối tô màu nhạt theo vai chỉ dùng trong lưới lịch, nơi hình khối mang nghĩa giờ giấc.
+Khối tô màu nhạt theo nhãn chỉ dùng trong lưới lịch, nơi hình khối mang nghĩa giờ giấc.
 
 ## Chữ viết
 Be Vietnam Pro, hai độ đậm 400 và 600. Cỡ: 12 (menu dưới, cột giờ), 13 (chữ phụ), 15 (chữ thường), 16 (trong ô nhập, để iPhone không tự phóng to), 17 (tiêu đề màn con), 24 (tiêu đề màn), 32 (từ đang học).

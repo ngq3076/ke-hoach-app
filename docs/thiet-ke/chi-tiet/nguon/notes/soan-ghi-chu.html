@@ -3,7 +3,7 @@
     <div style="flex: 1; min-height: 0; padding: 8px 20px 16px; display: flex; flex-direction: column; gap: 12px">
       <input type="text" aria-label="Tiêu đề" placeholder="Tiêu đề" autocomplete="off" value="{{ nt.title }}" onChange="{{ nt.setTitle }}" style="height: 48px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">
       <textarea aria-label="Nội dung" placeholder="Nội dung" value="{{ nt.body }}" onChange="{{ nt.setBody }}" style="flex: 1; min-height: 0; box-sizing: border-box; resize: none; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px; line-height: 1.6"></textarea>
-      <div role="group" aria-label="Vai" style="[[nhom]]"><sc-for list="{{ nt.chips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      [[@nhan nt.chips note nhãn]]
       <label style="[[nhan]]">Mốc<select value="{{ nt.ms }}" onChange="{{ nt.setMs }}" style="[[o]]"><option value="">Không</option><sc-for list="{{ nt.opts }}" as="o" hint-placeholder-count="2"><option value="{{ o.id }}">{{ o.title }}</option></sc-for></select></label>
       <div style="[[doi]]; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr)"><button type="button" onClick="{{ nt.del }}" style="[[nut-xoa]]">{{ nt.delLabel }}</button><button type="button" onClick="{{ nt.save }}" style="[[nut-chinh]]">Lưu</button></div>
     </div>

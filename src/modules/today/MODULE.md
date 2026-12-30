@@ -11,6 +11,7 @@ Không có bảng riêng. Đọc sự kiện, việc, mốc từ `data`.
 
 ## Luật
 - 3 khối: lịch trong ngày, cần làm, sắp đến hạn.
+- Cần làm xếp theo giờ, việc và bước trộn chung.
 - Mốc sắp đến ghi rõ còn mấy ngày.
 - Tiện ích khác muốn hiện ở đây thì khai `provides.today`, không sửa màn này.
 
@@ -22,3 +23,4 @@ Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc 
 - 29/12/2026: vẽ bản chi tiết.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
+- 30/12/2026: Cần làm xếp theo giờ, bước hiện giờ.

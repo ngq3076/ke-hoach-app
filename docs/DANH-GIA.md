@@ -43,3 +43,13 @@ Quá nhiều từ: 5 từ mỗi ngày thì cấp A và B1 (4.215 từ) đã hế
 | 10 người ngoài soát 200 từ | chưa, cần nhờ giảng viên |
 
 App: mục 1 đã viết mã bản thử nhưng chưa dựng được bản cài (GitHub chặn vì thanh toán). Mục 2 đến 9 mới xong đặc tả, chưa có mã.
+
+## Giao diện đã đủ thông minh chưa (30/12, chiều)
+Chưa. Đã sửa ngay: danh sách cố định, giờ chỉ tới ngày, nhắc chỉ 3 mức, giờ kết thúc không đi theo giờ bắt đầu, việc không xếp theo giờ, web để trống nửa màn. Còn lại, chờ duyệt:
+
+| # | Còn thiếu | Bằng chứng | Đề xuất |
+|---|---|---|---|
+| 1 | Màn học kỳ và môn chưa vẽ | đã duyệt 30/12, chưa có khung | vẽ trước khi viết mã Lịch; chọn môn thì tự điền nhãn, phòng |
+| 2 | Bước có thể rơi vào giờ học, giờ dạy | bản vẽ: bước 20:00 ngày 29/12 nằm trong buổi dạy 18:00–20:30 | trùng thì đề xuất giờ sau khi tan, bấm mới đổi |
+| 3 | Mức nhắc giống nhau cho mọi nhãn | buổi mới luôn là 30 phút | nhớ mức nhắc dùng gần nhất của từng nhãn |
+| 4 | Bước lỡ chỉ hiện đỏ | mới có luật cho việc lỡ | nhắc tối hỏi lại cả bước: Xong hoặc Dời |

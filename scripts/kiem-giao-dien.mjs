@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join, relative } from 'node:path'
 import { ROOT } from './phan.mjs'
 
-const MAU = new Set('ffffff f3f3f5 fafafa 18181b 62646c e9e9ec d3d4d9 1d4ed8 b42318 d97706 15803d ececef f0f0f2 e3e3e7 9a9ca5 fdecea e9effe 1e3a8a fdeeda 6b2f00 e0f3e8 0e4d33 1b1b1f'.split(' '))
+const MAU = new Set('ffffff f3f3f5 fafafa 18181b 62646c e9e9ec d3d4d9 1d4ed8 b42318 d97706 15803d ececef f0f0f2 e3e3e7 9a9ca5 fdecea e9effe 1e3a8a fdeeda 6b2f00 e0f3e8 0e4d33 f1eafe 4c1d95 7c3aed fde8ef 831843 db2777 ddf3f5 134e4a 0e7490'.split(' '))
 const CO = new Set(['12', '13', '15', '16', '17', '24', '32'])
 const DAI = 32 // số ký tự của một câu chữ cố định; dài hơn gần như luôn là câu giải thích
 const NGOAI_LE = new Set(['docs/thiet-ke/chi-tiet/nguon/core/reminders/man-khoa.html']) // màn khóa của Android, không phải giao diện app

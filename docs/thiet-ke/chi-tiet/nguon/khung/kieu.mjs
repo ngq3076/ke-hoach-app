@@ -30,6 +30,14 @@ export const KIEU = {
   // Chọn một trong vài
   nhom: 'display: flex; gap: 2px; padding: 2px; border-radius: 10px; background: #f3f3f5',
   chon: 'flex: 1; min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; font: inherit; font-size: 15px; font-weight: 600; white-space: nowrap; cursor: pointer',
+  // Dãy nhãn: danh sách người dùng tự thêm, dài thì cuộn ngang, nút thêm luôn thấy
+  day_nhan: 'display: flex; align-items: center; gap: 4px; min-height: 48px',
+  cuon: 'flex: 1; min-width: 0; display: flex; gap: 4px; padding: 2px; overflow-x: auto; scrollbar-width: none',
+  the: 'min-height: 44px; flex-shrink: 0; padding: 0 12px; border: 0; border-radius: 10px; font: inherit; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; cursor: pointer',
+  // Một bước: dòng gọn, bấm vào giờ thì mở ô sửa ngay dưới
+  buoc: 'border-bottom: 1px solid #e9e9ec; display: flex; flex-direction: column',
+  'o-tran': 'flex: 1; min-width: 0; height: 44px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px',
+  'nut-gio': 'min-height: 44px; padding: 0 0 0 8px; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer',
   // Danh sách: dòng phẳng, ngăn bằng một nét mảnh, không bọc thẻ
   hang: 'display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; box-sizing: border-box; padding: 10px 0; border: 0; border-bottom: 1px solid #e9e9ec; background: transparent; color: #18181b; font: inherit; text-align: left',
   gian: 'flex: 1; min-width: 0',
@@ -38,4 +46,6 @@ export const KIEU = {
   'i-trai': svg('<path d="M15 5l-7 7 7 7"/>'), 'i-phai': svg('<path d="M9 5l7 7-7 7"/>'), 'i-vao': svg('<path d="M9 6l6 6-6 6" stroke="#9a9ca5"/>', 18),
   'i-dong': svg('<path d="M6 6l12 12M18 6L6 18"/>'), 'i-tim': svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'), 'i-cong': svg('<path d="M12 5v14M5 12h14"/>'),
 }
-export const thay = (html) => html.replace(/\[\[([a-z0-9-]+)\]\]/g, (_, ten) => { if (!KIEU[ten]) throw new Error(`Không có kiểu [[${ten}]] trong kieu.mjs`); return KIEU[ten] })
+// [[@nhan danh-sach khoa tên]]: một dãy nhãn kèm nút thêm tại chỗ. Mọi chỗ chọn nhãn, mẫu đều dùng khối này.
+const nhan = (list, key, ten) => `<div style="[[day_nhan]]"><sc-if value="{{ adding.${key} }}" hint-placeholder-val="{{ false }}"><input type="text" autofocus autocomplete="off" maxlength="24" aria-label="Tên ${ten} mới" placeholder="Tên ${ten}" value="{{ addText }}" onChange="{{ setAdd }}" onKeyDown="{{ addKey }}" style="[[o]]; flex: 1; height: 44px"><button type="button" onClick="{{ addSave }}" style="[[nut-chu]]; min-height: 44px; padding: 0 8px">Thêm</button><button type="button" onClick="{{ addCancel }}" aria-label="Bỏ" style="[[nut-icon]]; color: #62646c">[[i-dong]]</button></sc-if><sc-if value="{{ notAdding.${key} }}" hint-placeholder-val="{{ true }}"><div role="group" aria-label="${ten[0].toUpperCase() + ten.slice(1)}" style="[[cuon]]"><sc-for list="{{ ${list} }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[the]]; background: {{ c.bg }}; color: {{ c.fg }}"><sc-if value="{{ c.dot }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="[[cham]]; background: {{ c.dot }}"></span></sc-if>{{ c.label }}</button></sc-for></div><button type="button" onClick="{{ addOpen.${key} }}" aria-label="Thêm ${ten}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-cong]]</button></sc-if></div>`
+export const thay = (html) => html.replace(/\[\[@nhan (\S+) (\S+) ([^\]]+)\]\]/g, (_, list, key, ten) => nhan(list, key, ten)).replace(/\[\[([a-z0-9_-]+)\]\]/g, (_, ten) => { if (!KIEU[ten]) throw new Error(`Không có kiểu [[${ten}]] trong kieu.mjs`); return KIEU[ten] })

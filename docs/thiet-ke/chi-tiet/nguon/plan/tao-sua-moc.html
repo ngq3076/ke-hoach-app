@@ -2,16 +2,18 @@
   <sc-if value="{{ is.msForm }}" hint-placeholder-val="{{ false }}">
     <div style="[[trang-con]]; gap: 16px">
       <label style="[[nhan]]">Tên<input type="text" autocomplete="off" value="{{ g.title }}" onChange="{{ gset.title }}" style="[[o]]"></label>
-      <div role="group" aria-label="Mẫu checklist" style="[[nhom]]"><sc-for list="{{ typeChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      [[@nhan typeChips ms mẫu]]
       <div style="[[doi]]">
         <label style="[[nhan]]">Ngày<input type="date" value="{{ g.date }}" onChange="{{ gset.date }}" style="[[o]]"></label>
         <label style="[[nhan]]">Giờ<input type="time" value="{{ g.time }}" onChange="{{ gset.time }}" style="[[o]]"></label>
       </div>
       <section style="[[muc]]; padding-top: 8px">
         <h2 style="[[h2]]">Các bước</h2>
-        <sc-for list="{{ gsteps }}" as="s" hint-placeholder-count="5">
-          <div style="[[hang]]; padding: 0; min-height: 52px"><span style="width: 72px; font-size: 13px; color: #62646c">{{ s.when }}</span><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.edit }}" style="[[gian]]; height: 44px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div>
-        </sc-for>
+        <sc-for list="{{ gsteps }}" as="s" hint-placeholder-count="5"><div style="[[buoc]]">
+          <div style="display: flex; align-items: center; min-height: 52px"><input type="text" aria-label="{{ s.aria }}" placeholder="Tên bước" autocomplete="off" value="{{ s.t }}" onChange="{{ s.setT }}" style="[[o-tran]]"><button type="button" aria-expanded="{{ s.open }}" aria-label="{{ s.ariaWhen }}" onClick="{{ s.expand }}" style="[[nut-gio]]; color: {{ s.whenFg }}">{{ s.when }}</button><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div>
+          <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 8px; padding-bottom: 12px"><input type="date" aria-label="Ngày" value="{{ s.on }}" onChange="{{ s.setOn }}" style="[[o]]; flex: 1; min-width: 0"><input type="time" aria-label="Lúc" value="{{ s.clock }}" onChange="{{ s.setAt }}" style="[[o]]; flex: 1; min-width: 0"></div></sc-if>
+        </div></sc-for>
+        <button type="button" onClick="{{ addStep }}" style="[[nut-chu]]; align-self: flex-start">Thêm bước</button>
       </section>
     </div>
     <div style="[[day]]">

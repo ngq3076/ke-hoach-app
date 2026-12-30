@@ -1,0 +1,8 @@
+  <!-- Nhãn -->
+  <sc-if value="{{ is.labels }}" hint-placeholder-val="{{ false }}">
+    <div style="[[trang-con]]; gap: 0">
+      <sc-for list="{{ labelRows }}" as="l" hint-placeholder-count="3"><div style="[[hang]]; padding: 0; gap: 4px"><button type="button" onClick="{{ l.recolor }}" aria-label="{{ l.ariaColor }}" style="[[nut-icon]]; margin-left: -12px"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 8px; background: {{ l.dot }}"></span></button><input type="text" aria-label="{{ l.aria }}" maxlength="24" value="{{ l.n }}" onChange="{{ l.rename }}" style="[[gian]]; height: 44px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px"><span style="font-size: 13px; color: #62646c">{{ l.used }}</span><button type="button" aria-label="{{ l.rm }}" onClick="{{ l.remove }}" style="[[nut-icon]]; margin-right: -12px; color: #62646c">[[i-dong]]</button></div></sc-for>
+      <input type="text" aria-label="Nhãn mới" placeholder="Thêm nhãn, nhấn Enter…" autocomplete="off" maxlength="24" value="{{ newLabel }}" onChange="{{ setNewLabel }}" onKeyDown="{{ labelKey }}" style="height: 56px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px">
+    </div>
+  </sc-if>
+

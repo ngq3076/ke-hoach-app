@@ -10,7 +10,8 @@ Danh sách và hộp ý tưởng. Soạn ghi chú (mở từ nút Viết).
 Bảng riêng: ghi chú (`notes_items`), ý tưởng (`notes_ideas`).
 
 ## Luật
-- Gắn thẻ vai: học, dạy, dự án.
+- Gắn một nhãn hoặc không gắn. Nhãn lấy từ `data`, thêm mới ngay ở dãy lọc hoặc lúc soạn.
+- Đang lọc theo nhãn nào thì ghi chú mới mang nhãn đó.
 - Ghi chú gắn được với một mốc và một môn; lọc theo môn.
 - Bấm "Thành việc" ở một ý tưởng sẽ tạo việc trong `data`.
 
@@ -23,3 +24,4 @@ Ghi chú trống; ghi chú rất dài; tìm không dấu; mốc gắn kèm bị 
 - 30/12/2026: gắn ghi chú với môn.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
+- 30/12/2026: nhãn tự thêm thay cho ba thẻ cố định; web xếp ghi chú và ý tưởng thành hai cột.

@@ -26,8 +26,9 @@ Làm hay sửa tiện ích chỉ cần đọc file này, không cần đọc ru�
 | `settings` | thêm một phần trong mục Tiện ích |
 
 ## Tiện ích được dùng
-- `data`: đọc, ghi sự kiện, việc, mốc, học kỳ, môn và vai (học, dạy, dự án). Xóa qua `data` luôn vào Thùng rác.
+- `data`: đọc, ghi sự kiện, việc, mốc, học kỳ, môn và nhãn (người dùng tự thêm, không viết cứng tên nhãn nào). Xóa qua `data` luôn vào Thùng rác.
 - `reminders`: đặt, hoãn, hủy lời nhắc, và phải khai loại `quan-trong` hay `tu-vung`.
+- Giờ của mọi lời nhắc chính xác tới phút; một mục đặt được nhiều lời nhắc.
 - `ui`: màu, chữ, thành phần dùng chung.
 
 ## Trang

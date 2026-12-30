@@ -8,7 +8,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 const dir = process.argv[2] || (existsSync(join(here, 'Main.dc.html')) ? here : join(here, '../project'))
 // Main ghép từ thư mục nguon/: mỗi phần của app một thư mục, sửa màn nào thì chỉ mở tệp của màn đó. Đừng sửa thẳng Main.dc.html.
 const source = (file) => (file.endsWith('.html') ? thay : String)(readFileSync(join(here, 'nguon', file), 'utf8'))
-const ORDER = ['core/auth/dang-nhap', 'core/auth/quyen', 'core/reminders/man-khoa', 'khung/thanh-tren', 'today/hom-nay', 'calendar/lich', 'calendar/chi-tiet-buoi', 'calendar/them-sua-buoi', 'plan/ke-hoach', 'plan/chi-tiet-moc', 'plan/tao-sua-moc', 'plan/chi-tiet-viec', 'notes/ghi-chu', 'notes/soan-ghi-chu', 'core/search/tim-kiem', 'tools/tien-ich', 'plan/mau-checklist', 'khung/muc-chinh', 'core/capture/ghi-nhanh', 'khung/bao']
+const ORDER = ['core/auth/dang-nhap', 'core/auth/quyen', 'core/reminders/man-khoa', 'khung/thanh-tren', 'today/hom-nay', 'calendar/lich', 'calendar/chi-tiet-buoi', 'calendar/them-sua-buoi', 'plan/ke-hoach', 'plan/chi-tiet-moc', 'plan/tao-sua-moc', 'plan/chi-tiet-viec', 'notes/ghi-chu', 'notes/soan-ghi-chu', 'core/search/tim-kiem', 'tools/tien-ich', 'tools/nhan', 'plan/mau-checklist', 'khung/muc-chinh', 'core/capture/ghi-nhanh', 'khung/bao']
 const main = source('khung/dau.html') + ORDER.map((file) => source(`${file}.html`)).join('') + source('khung/cuoi.html').replace('@@LOGIC@@', () => source('khung/logic.js'))
 writeFileSync(join(dir, 'Main.dc.html'), main)
 const font = main.match(/<link rel="stylesheet"[^>]*>/)[0]
@@ -33,7 +33,7 @@ ${script}
 `
 
 // Mỗi màn một khung, tất cả là cùng một app mở sẵn ở màn đó.
-const screens = { Onboarding: ['login', 'Đăng nhập, cấp quyền'], QuickCapture: ['capture', 'Ghi nhanh'], Reminder: ['lock', 'Nhắc hẹn'], Evening: ['night', 'Nhắc tối'], Calendar: ['calendar', 'Lịch tuần'], CalendarDay: ['day', 'Lịch theo ngày'], Event: ['event', 'Chi tiết buổi'], EventForm: ['eventForm', 'Thêm buổi'], Plan: ['plan', 'Kế hoạch'], Milestone: ['milestone', 'Mốc và checklist'], MilestoneForm: ['msForm', 'Tạo mốc'], Notes: ['notes', 'Ghi chú'], Tools: ['tools', 'Tiện ích'], Templates: ['templates', 'Mẫu checklist'] }
+const screens = { Onboarding: ['login', 'Đăng nhập, cấp quyền'], QuickCapture: ['capture', 'Ghi nhanh'], Reminder: ['lock', 'Nhắc hẹn'], Evening: ['night', 'Nhắc tối'], Calendar: ['calendar', 'Lịch tuần'], CalendarDay: ['day', 'Lịch theo ngày'], Event: ['event', 'Chi tiết buổi'], EventForm: ['eventForm', 'Thêm buổi'], Plan: ['plan', 'Kế hoạch'], Milestone: ['milestone', 'Mốc và checklist'], MilestoneForm: ['msForm', 'Tạo mốc'], Notes: ['notes', 'Ghi chú'], Tools: ['tools', 'Tiện ích'], Templates: ['templates', 'Mẫu checklist'], Labels: ['labels', 'Nhãn'] }
 for (const [file, [start, title]] of Object.entries(screens)) {
   writeFileSync(join(dir, `${file}.dc.html`), page(title, `<div style="width: 390px; height: 844px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #18181b"><dc-import name="Main" start="${start}" hint-size="390px,844px"></dc-import></div>`, `<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
@@ -49,8 +49,19 @@ const block = (name) => {
   return m[1].trimEnd()
 }
 const inner = (s) => s.slice(s.indexOf('>') + 1, s.lastIndexOf('</sc-if>'))
-const wide = (s) => inner(s).replace('padding: 24px 20px 104px', 'padding: 0 0 40px; max-width: 640px')
-const panel = ['Chi tiết buổi', 'Thêm, sửa buổi', 'Chi tiết mốc', 'Tạo, sửa mốc', 'Chi tiết việc', 'Soạn ghi chú', 'Tìm kiếm', 'Mẫu checklist'].map(block).join('\n')
+// Web rộng: hai khối đứng cạnh nhau, dãy nhãn xuống dòng thay vì cuộn ngang.
+const wrap = (s) => s.replaceAll('overflow-x: auto; scrollbar-width: none', 'flex-wrap: wrap')
+const CU = 'padding: 24px 20px 104px; display: flex; flex-direction: column; gap: 32px'
+const MOI = 'padding: 0 0 40px; display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: 24px 56px'
+const wide = (s) => {
+  let h = wrap(inner(s))
+  if (!h.includes(CU)) throw new Error('Màn web: không thấy kiểu trang để đổi')
+  h = h.replace(CU, MOI)
+  h = h.replace(/^(\s*<div[^>]*>\s*)<header style="/, '$1<header style="flex: 1 1 100%; ')
+  h = h.replace(/^(\s*<div[^>]*>\s*)<div style="/, '$1<div style="flex: 3 1 380px; min-width: 0; ')
+  return h.replaceAll('<section style="', '<section style="flex: 2 1 300px; min-width: 0; ')
+}
+const panel = wrap(['Chi tiết buổi', 'Thêm, sửa buổi', 'Chi tiết mốc', 'Tạo, sửa mốc', 'Chi tiết việc', 'Soạn ghi chú', 'Tìm kiếm', 'Mẫu checklist', 'Nhãn'].map(block).join('\n'))
 const capture = block('Ghi nhanh').match(/<section aria-label="Ghi nhanh"[\s\S]*<\/section>/)[0].replace('border-radius: 16px 16px 0 0', 'border-radius: 16px; width: min(520px, 100%); box-sizing: border-box')
 const todo = block('Hôm nay')
 const due = todo.match(/<section[^>]*>\s*<h2[^>]*>Sắp đến hạn[\s\S]*?<\/section>/)[0]
@@ -83,6 +94,7 @@ const body = thay(`<div style="position: relative; min-height: 100vh; box-sizing
     <sc-if value="{{ web.notes }}" hint-placeholder-val="{{ false }}">${wide(block('Ghi chú'))}</sc-if>
     <sc-if value="{{ web.tools }}" hint-placeholder-val="{{ false }}">
       <div style="max-width: 640px; [[muc]]; gap: 16px"><header style="[[dau]]"><h1 style="[[h1]]">Tiện ích</h1></header><div style="[[muc]]">
+        <button type="button" onClick="{{ goLabels }}" style="[[hang]]; cursor: pointer"><span style="[[gian]]">Nhãn</span>[[i-vao]]</button>
         <button type="button" onClick="{{ goTemplates }}" style="[[hang]]; cursor: pointer"><span style="[[gian]]">Mẫu checklist</span>[[i-vao]]</button>
         <div style="[[hang]]"><span style="[[gian]]">Điện thoại</span><span style="font-size: 13px; color: #62646c">{{ phoneText }}</span></div></div></div>
     </sc-if>
@@ -101,7 +113,7 @@ const web = code.replace('  renderVals() {', '  phoneVals() {').replace(/\}\s*$/
   // Phần riêng của web
   renderVals() {
     const v = this.phoneVals(), S = this.state, scr = this.screen(), tabs = ['today', 'calendar', 'plan', 'notes', 'tools'];
-    const tab = tabs.includes(scr) ? scr : [...S.hist].reverse().find((x) => tabs.includes(x)) || { event: 'calendar', eventForm: 'calendar', milestone: 'plan', msForm: 'plan', note: 'notes', templates: 'tools' }[scr] || 'today';
+    const tab = tabs.includes(scr) ? scr : [...S.hist].reverse().find((x) => tabs.includes(x)) || { event: 'calendar', eventForm: 'calendar', milestone: 'plan', msForm: 'plan', note: 'notes', templates: 'tools', labels: 'tools' }[scr] || 'today';
     const mon = this.add(S.day, -this.dow(S.day)), H = 40;
     const gridDays = [0, 1, 2, 3, 4, 5, 6].map((i) => { const x = this.add(mon, i); return { dow: i < 6 ? 'Thứ ' + (i + 2) : 'CN', dm: this.dm(x), fg: x === this.TODAY ? '#1d4ed8' : '#18181b', blocks: this.occ(x).map((e) => { const second = e.clash && (e.clash.start < e.start || (e.clash.start === e.start && e.clash.id < e.id)); return { ...this.evRow(e), title: e.clash ? e.title : this.evName(e), meta: e.clash ? e.start : e.start + '–' + e.end, top: (this.min(e.start) - 360) / 60 * H + 'px', height: Math.max(40, (this.min(e.end) - this.min(e.start)) / 60 * H) + 'px', left: second ? '50%' : '2px', width: e.clash ? '48%' : 'calc(100% - 4px)' }; }) }; });
     const clash = [0, 1, 2, 3, 4, 5, 6].flatMap((i) => this.occ(this.add(mon, i)).filter((e) => e.clash)).slice(0, 1);

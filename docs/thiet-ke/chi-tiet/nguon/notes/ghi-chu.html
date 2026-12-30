@@ -1,14 +1,16 @@
   <!-- Ghi chú -->
   <sc-if value="{{ is.notes }}" hint-placeholder-val="{{ false }}">
-    <div style="[[trang]]; gap: 16px">
+    <div style="[[trang]]; gap: 32px">
+      <div style="[[muc]]; gap: 16px">
       <header style="[[dau]]"><h1 style="[[h1]]">Ghi chú</h1><button type="button" onClick="{{ newNote }}" style="[[nut-chu]]; min-height: 44px">Viết</button></header>
       <input type="search" aria-label="Tìm trong ghi chú" placeholder="Tìm" value="{{ nq }}" onChange="{{ setNq }}" style="[[o]]">
-      <div role="group" aria-label="Lọc theo vai" style="[[nhom]]"><sc-for list="{{ noteChips }}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; padding: 0 4px; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      [[@nhan noteChips filter nhãn]]
       <div style="[[muc]]">
         <sc-for list="{{ noteList }}" as="n" hint-placeholder-count="2"><button type="button" onClick="{{ n.open }}" style="[[hang]]; align-items: baseline; padding: 14px 0; cursor: pointer"><span aria-hidden="true" style="[[cham]]; background: {{ n.dot }}"></span><span style="[[gian]]"><span style="[[ten]]">{{ n.title }}</span><span style="display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis">{{ n.preview }}</span><span style="[[phu]]">{{ n.meta }}</span></span></button></sc-for>
         <sc-if value="{{ noNotes }}" hint-placeholder-val="{{ false }}"><p style="[[trong]]">Không có ghi chú</p></sc-if>
       </div>
-      <section style="[[muc]]; padding-top: 16px">
+      </div>
+      <section style="[[muc]]">
         <h2 style="[[h2]]">Ý tưởng</h2>
         <sc-for list="{{ ideaList }}" as="i" hint-placeholder-count="2"><div style="[[hang]]; padding: 0; min-height: 52px"><span style="[[gian]]">{{ i.t }}</span><button type="button" onClick="{{ i.make }}" style="[[nut-chu]]; min-height: 44px; font-size: 13px">Thành việc</button></div></sc-for>
         <input type="text" aria-label="Ý mới" placeholder="Thêm ý, nhấn Enter…" autocomplete="off" value="{{ idea }}" onChange="{{ setIdea }}" onKeyDown="{{ ideaKey }}" style="height: 52px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 16px">
