@@ -36,6 +36,8 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 | Mốc có checklist | 3 mẫu; bước tính lùi từ ngày mốc; mốc ngay hôm nay vẫn tạo được |
 | Nhắc hẹn trên điện thoại | nổ khi app đóng và sau khi khởi động lại máy; có Xong, Hoãn 15 phút, Dời lịch; sửa hay xóa mục thì lời nhắc đổi theo |
 | Ghi nhanh | gõ một câu, xem lại rồi mới lưu |
+| Học kỳ và môn | tạo học kỳ một lần; thêm môn theo thứ và tiết; tuần nghỉ tự bỏ buổi và bỏ nhắc; hạn, ghi chú gắn được với môn |
+| Không mất dữ liệu | xóa nhầm khôi phục được trong 30 ngày; xuất ra tệp và nhập lại được |
 | Ghi chú | thẻ vai, gắn mốc, hộp ý tưởng |
 | Màn Hôm nay | lịch trong ngày, cần làm, sắp đến hạn kèm số ngày còn lại |
 | Đặt nhắc cho mục thêm trên web | thêm trên web, không mở app điện thoại, điện thoại vẫn nhắc. Độ trễ cho phép: chốt sau khi thử ở chặng 1 |

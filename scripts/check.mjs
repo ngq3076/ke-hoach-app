@@ -10,7 +10,7 @@ const SRC = join(ROOT, 'src')
 const CORE = join(SRC, 'core')
 const MODULES = join(SRC, 'modules')
 
-const CORE_TABLES = ['profiles', 'events', 'tasks', 'milestones', 'reminders']
+const CORE_TABLES = ['profiles', 'events', 'tasks', 'milestones', 'reminders', 'terms', 'courses']
 const PHASES = [1, 2, 3, 'later']
 const STATUSES = ['planned', 'designed', 'building', 'live', 'off']
 const PROVIDES = ['today', 'quickCapture', 'reminders', 'search', 'settings']

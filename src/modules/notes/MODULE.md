@@ -11,7 +11,7 @@ Bảng riêng: ghi chú (`notes_items`), ý tưởng (`notes_ideas`).
 
 ## Luật
 - Gắn thẻ vai: học, dạy, dự án.
-- Ghi chú gắn được với một mốc.
+- Ghi chú gắn được với một mốc và một môn; lọc theo môn.
 - Bấm "Thành việc" ở một ý tưởng sẽ tạo việc trong `data`.
 
 ## Kiểm thử
@@ -20,3 +20,4 @@ Ghi chú trống; ghi chú rất dài; tìm không dấu; mốc gắn kèm bị 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
 - 29/12/2026: vẽ bản chi tiết.
+- 30/12/2026: gắn ghi chú với môn.

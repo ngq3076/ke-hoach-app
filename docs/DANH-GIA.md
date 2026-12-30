@@ -1,5 +1,5 @@
 # Đánh giá chỗ yếu, 30/12/2026
-Đề xuất chờ duyệt, chưa đổi đặc tả. "Đo" là đã kiểm trên dữ liệu hoặc đã tìm trong đặc tả; "đoán" là chưa thử.
+Đã duyệt 30/12: app mục 1 đến 9, từ vựng mục 1 đến 9 (mục 10 cần nhờ người ngoài). App mục 10 để sau đợt 1. Các mục 2 đến 9 của app đã đưa vào đặc tả. "Đo" là đã kiểm trên dữ liệu hoặc đã tìm trong đặc tả; "đoán" là chưa thử.
 
 ## App
 | # | Chỗ yếu | Hậu quả | Đề xuất | Lúc nào |

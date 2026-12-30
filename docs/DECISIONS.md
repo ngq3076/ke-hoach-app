@@ -26,3 +26,7 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 29/12/2026 | Từ vựng: mỗi từ kèm từ dễ nhầm, và phrasal verb, collocation liên quan | người dùng yêu cầu; hay nhầm các cặp như desert, dessert |
 | 30/12/2026 | Kho từ đặt trên mạng, không gói vào app; app phải nhẹ và không bắt chờ tải | người dùng yêu cầu; cách làm ở `TOI-UU.md`, nơi đặt còn chờ duyệt |
 | 30/12/2026 | Nghĩa, phiên âm phải so nhiều nguồn trước khi dùng | người dùng yêu cầu |
+| 30/12/2026 | Duyệt 5 việc trong `DANH-GIA.md`: viết mã bản thử nhắc hẹn; sửa đồng bộ (dấu xóa, `rev`, sao lưu); thêm học kỳ và môn vào đợt 1; làm sâu từ vựng cấp A, B1; chủ đề Lập trình web | chỗ yếu tìm được khi rà soát |
+| 30/12/2026 | Dừng soạn thêm từ B2, C | 5 từ mỗi ngày thì A và B1 đã đủ hơn 2 năm |
+| 30/12/2026 | Nhắc quan trọng đặt trước 60 ngày, không phải 7 ngày như đề xuất đầu; 7 ngày chỉ áp cho từ vựng | nếu chỉ 7 ngày thì lâu không mở app là mất nhắc hạn nộp |
+| 30/12/2026 | Từ dễ nhầm nằm ở nhiều nhóm thì hiện ở cả các nhóm | người dùng thấy dễ nhớ hơn |

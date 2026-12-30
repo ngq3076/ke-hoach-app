@@ -4,12 +4,15 @@
 Xem lịch theo tuần và ngày, thêm sự kiện bằng tay.
 
 ## Màn hình
-Lịch tuần và ngày, chi tiết buổi, thêm và sửa buổi; trên web chi tiết mở bên phải. Không có xem theo tháng.
+Lịch tuần và ngày, chi tiết buổi, thêm và sửa buổi, học kỳ và môn (chưa vẽ); trên web chi tiết mở bên phải. Không có xem theo tháng.
 
 ## Dữ liệu
 Không có bảng riêng. Đọc, ghi `events` qua `data`.
 
 ## Luật
+- Đầu kỳ: tạo học kỳ một lần (ngày đầu tuần 1, số tuần, tuần nghỉ), rồi mỗi môn nhập thứ, tiết bắt đầu, tiết kết thúc, phòng. Không phải nhập giờ.
+- Giờ của từng tiết là một bảng sửa được trong cài đặt; trường đổi giờ thì sửa một chỗ.
+- Đầu tuần ghi "Tuần 5" theo học kỳ. Tuần nghỉ hiện mờ, không nhắc.
 - Sự kiện lặp theo tuần, tháng hoặc năm, có ngày bắt đầu và kết thúc.
 - Với một buổi trong chuỗi: đổi giờ, phòng, ngày; cho nghỉ; thêm buổi bù. Các buổi khác giữ nguyên.
 - Trùng giờ thì báo nhưng vẫn cho lưu.
@@ -17,8 +20,9 @@ Không có bảng riêng. Đọc, ghi `events` qua `data`.
 - Nhập thời khóa biểu từ ảnh là tiện ích riêng (đợt 2), không nằm ở đây.
 
 ## Kiểm thử
-Tuần vắt qua hai tháng; hai buổi trùng giờ; nghỉ một buổi trong chuỗi lặp; giờ kết thúc sớm hơn giờ bắt đầu.
+Tuần vắt qua hai tháng; tuần nghỉ Tết; môn học hai buổi một tuần; đổi bảng giờ tiết giữa kỳ; hai buổi trùng giờ; nghỉ một buổi trong chuỗi lặp; giờ kết thúc sớm hơn giờ bắt đầu.
 
 ## Lịch sử
 - 25/12/2026: tạo từ khung sườn đã duyệt.
 - 29/12/2026: thêm A, B, C; vẽ bản chi tiết.
+- 30/12/2026: thêm học kỳ, môn, nhập theo tiết (đã duyệt, chưa vẽ màn).

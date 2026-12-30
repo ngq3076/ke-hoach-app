@@ -83,7 +83,7 @@ const veDong = (cho: string, dong: Dong[]) =>
     const d = document.createElement('div'), trai = document.createElement('div'), phai = document.createElement('div')
     d.className = 'dong'
     trai.append(Object.assign(document.createElement('strong'), { textContent: ten }), Object.assign(document.createElement('span'), { textContent: mota, className: lop || 'phu' }))
-    phai.style.cssText = 'display:flex;gap:8px'
+    phai.style.cssText = 'display:flex;gap:8px;flex-shrink:0;white-space:nowrap'
     phai.append(...nut.map(([chu, lam]) => Object.assign(document.createElement('button'), { textContent: chu, onclick: lam })))
     d.append(trai, phai)
     return d

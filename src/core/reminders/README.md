@@ -5,7 +5,10 @@
 - Mục thêm trên web phải nhắc được dù chưa mở app điện thoại. Cách làm và độ trễ: thử ở chặng 1.
 - Nhắc tối "mai có gì": gộp lịch, bước chuẩn bị và việc của ngày mai; giờ đổi được, mặc định 21:00 (đề xuất).
 - Web cho biết điện thoại đã nhận lời nhắc hay chưa (đề xuất).
-- Trên thông báo: Xong, Hoãn 15 phút, Dời lịch.
+- Hai kênh thông báo: `quan-trong` (lịch, việc, mốc; kêu và hiện nổi) và `tu-vung` (lặng lẽ, không kêu). Người dùng tắt riêng từng kênh được.
+- Android chặn ở 500 báo thức mỗi app nên không đặt hết: `chon-nhac.ts` chọn tối đa 400. Quan trọng đặt trước tới 60 ngày, để lâu không mở app vẫn được nhắc; từ vựng chỉ 7 ngày và chỉ dùng chỗ còn lại.
+- Đặt lại mỗi khi mở app, sau khi đồng bộ và sau khi sửa. Chỉ hủy và đặt phần khác nhau (`doiChieu`).
+- Trên thông báo: Xong, Hoãn 15 phút, Dời lịch. Với plugin hiện tại, bấm nút là mở app; muốn làm ngầm phải tự viết phần Android.
 - Bỏ lỡ thì tối đó app hỏi lại, không tự xóa việc.
 - Android 13 trở lên phải xin quyền thông báo. Android 14 thường tắt sẵn quyền báo thức chính xác: xin bật, không được thì báo là nhắc có thể lệch giờ.
 - Sửa hay xóa sự kiện, việc, mốc thì lời nhắc đổi theo (đề xuất).
@@ -19,3 +22,4 @@ Phải thử trên điện thoại thật: app đã đóng, máy khởi động 
 ## Lịch sử
 - 25/12/2026: tạo từ thiết kế đã duyệt.
 - 29/12/2026: thêm nhắc cho mục từ web và nhắc tối.
+- 30/12/2026: thêm hai kênh, giới hạn số nhắc, `chon-nhac.ts` kèm test; bản thử chặng 1a ở `ban-thu/nhac-hen/`.

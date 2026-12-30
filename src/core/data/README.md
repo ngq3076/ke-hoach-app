@@ -1,20 +1,37 @@
 # data: dữ liệu dùng chung và đồng bộ
 
 ## Luật
-- `profiles`: cài đặt, giờ rảnh, giờ ngủ.
-- `events`: tên, giờ, địa điểm, lặp (không, tuần, tháng, năm; từ ngày, đến ngày), vai, nguồn.
+- `profiles`: cài đặt, giờ rảnh, giờ ngủ, bảng giờ của từng tiết.
+- `terms` (học kỳ): tên, ngày đầu tuần 1, số tuần, các khoảng nghỉ (Tết, thi). Mỗi lúc chỉ một học kỳ đang mở.
+- `courses` (môn hoặc lớp dạy): học kỳ, tên, mã, vai, phòng, giảng viên, màu.
+- `events`: tên, giờ, địa điểm, lặp (không, tuần, tháng, năm; từ ngày, đến ngày), vai, nguồn, môn (có thể trống).
 - Đổi hay nghỉ một buổi trong chuỗi: lưu ngoại lệ theo ngày của buổi đó, không sửa cả chuỗi. Buổi bù là một sự kiện không lặp.
 - Lặp theo tháng mà tháng thiếu ngày thì lấy ngày cuối tháng (đề xuất).
-- `tasks`: tên, hạn, xong chưa, mốc liên quan. Bước checklist là việc gắn với một mốc.
-- `milestones`: ngày giờ, loại (nộp, thi, buổi dạy), vai.
+- `tasks`: tên, hạn, xong chưa, mốc liên quan, môn. Bước checklist là việc gắn với một mốc.
+- `milestones`: ngày giờ, loại (nộp, thi, buổi dạy), vai, môn.
 - `reminders`: giờ nổ, gắn với sự kiện, việc hoặc mốc, trạng thái.
-- Bảng nào cũng có `user_id`, `updated_at` và phân quyền theo dòng.
-- Giờ lưu theo UTC, hiện theo giờ máy. Đổi bảng chỉ bằng migration.
-- Sửa cùng một mục trên 2 máy: giữ bản sửa sau.
+- Buổi học thuộc một học kỳ tự lặp tới hết số tuần và tự bỏ khoảng nghỉ của học kỳ đó. Đổi khoảng nghỉ thì lịch đổi theo.
+- Mốc và việc một lần lưu giờ UTC. Chuỗi lặp lưu giờ địa phương kèm múi giờ ("07:00, Asia/Ho_Chi_Minh"), để đi nước khác hay đổi giờ mùa không làm lệch buổi học.
+- Đổi bảng chỉ bằng migration.
+
+### Đồng bộ
+- Bảng nào cũng có: `id` (máy tự tạo, UUID), `user_id`, `edited_at` (lúc người dùng sửa), `deleted_at`, `rev`, và phân quyền theo dòng.
+- **Ghi vào máy trước.** Màn đổi ngay, thay đổi vào hàng chờ rồi mới đẩy lên. Đẩy lại cùng một thay đổi không sinh bản thứ hai.
+- **`rev` do máy chủ đánh**, tăng dần cho từng người dùng, trong cùng giao dịch với lần ghi và có khóa, nên số nhỏ luôn hiện ra trước số lớn. Máy chỉ kéo các dòng có `rev` lớn hơn số đã có. Không kéo theo giờ, vì sửa lúc mất mạng rồi đẩy muộn sẽ bị bỏ sót.
+- **Xóa là đặt `deleted_at`**, không xóa dòng ngay: máy khác thấy để gỡ mục và hủy lời nhắc. Mục đã xóa nằm ở Thùng rác 30 ngày, khôi phục được, sau đó mới xóa hẳn.
+- Máy nào không đồng bộ quá 30 ngày thì tải lại từ đầu, vì có thể đã lỡ dấu xóa. Thay đổi đang chờ của máy đó được đẩy lên trước.
+- Sửa cùng một mục trên 2 máy: giữ bản có `edited_at` sau. Giờ máy chạy nhanh hơn máy chủ thì tính bằng giờ máy chủ. Xóa và sửa cùng lúc cũng theo luật này.
+- Đăng xuất khi còn thay đổi chờ: hỏi trước, không tự bỏ.
+
+### Sao lưu
+- Nút "Xuất dữ liệu" tạo một tệp JSON đủ mọi bảng, kèm số phiên bản. Nhập lại được; mục trùng `id` thì giữ bản sửa sau.
+- Điện thoại tự xuất mỗi tuần vào thư mục của app, giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
+- Máy chủ miễn phí tự tạm dừng khi ít dùng: app vẫn chạy trên máy, và nói rõ "chưa đồng bộ từ ngày...".
 
 ## Kiểm thử
-Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu.
+Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu; máy A sửa lúc mất mạng, máy B đồng bộ, rồi A mới đẩy lên; xóa ở A khi B đang mất mạng; đồng hồ máy chạy sai; đẩy hai lần; quá 30 ngày; tuần nghỉ Tết giữa học kỳ; xuất rồi nhập lại phải y như cũ.
 
 ## Lịch sử
 - 25/12/2026: tạo từ thiết kế đã duyệt.
 - 29/12/2026: thêm lặp tháng, năm, ngoại lệ một buổi, theo quyết định cùng ngày.
+- 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Theo `docs/DANH-GIA.md`, đã duyệt.
