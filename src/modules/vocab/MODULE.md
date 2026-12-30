@@ -7,7 +7,7 @@ Mỗi ngày đưa vài từ tiếng Anh mới, chia hai mục đứng riêng tro
 
 | Mục | Từ mới mỗi ngày | Kho | Mức |
 |---|---|---|---|
-| **Tiếng Anh** | New Vocab | 6.024 từ, 20 chủ đề đời sống | A, B, C |
+| **Tiếng Anh** | New Vocab | 6.025 từ, 20 chủ đề đời sống | A, B, C |
 | **Chuyên ngành CNTT** | New IT Vocab | 917 từ, 20 chủ đề trong 5 nhóm | cơ bản, trong nghề, chuyên sâu |
 
 Hai mục có số từ, mức, chủ đề, sổ đã biết và lịch ôn riêng. Tắt một mục không ảnh hưởng mục kia.

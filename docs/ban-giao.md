@@ -20,6 +20,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Khung quản lý: `docs/KHUNG-QUAN-LY.md`, bảng tự sinh `docs/BANG.md`, `scripts/pham-vi.mjs` và hook chặn sửa lan.
 - Bản vẽ tách theo phần ở `docs/thiet-ke/chi-tiet/nguon/`; `Main.dc.html` nay là tệp dựng ra, không sửa tay. Phần logic bấm thử vẫn chung một tệp (`nguon/khung/logic.js`), bỏ đi khi có app thật.
 - Kho từ nay ở repo công khai `ngq3076/dictionary` (bản chính, `bash dung.sh` dựng và kiểm). `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa.
+- Đã rà lại cả hai bộ từ (30/12): chi tiết ở "Lịch sử" trong README của repo `dictionary`.
 - Kho từ có thêm bộ chuyên ngành CNTT (917 từ, `build/it/`); câu ví dụ chỉ xuất tiếng Anh ở cả hai bộ.
 - Tiện ích Từ vựng đổi thành **Học tiếng Anh**, hai mục (New Vocab, New IT Vocab). 5 màn bấm thử ở hàng cuối bảng giao diện, chờ duyệt.
 - Toàn bộ giao diện vẽ lại theo `docs/thiet-ke/QUY-CHUAN.md` (gọn, không chữ giải thích). Kiểu chung ở `nguon/khung/kieu.mjs`, máy kiểm `scripts/kiem-giao-dien.mjs`, skill `giao-dien-gon`.
@@ -35,7 +36,7 @@ GitHub Actions không khởi động: "recent account payments have failed or yo
 2. Bước 2: `data` lưu trên máy, theo `src/core/data/README.md`. Sửa lõi nên trình cách làm trước khi viết.
 3. Người dùng duyệt giao diện Lịch (tính năng đầu tiên). Màn học kỳ, môn, thùng rác, xuất dữ liệu chưa vẽ.
 4. Hết kẹt GitHub: chạy lại "Bản thử nhắc hẹn", đưa người dùng link tải.
-5. Khi rảnh: câu cho 5.085 cụm cấp A, B1 (repo `ngq3076/dictionary`, `build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ và bộ CNTT (AI soạn, chưa ai soát).
+5. Khi rảnh: câu cho 4.838 cụm cấp A, B1 (repo `ngq3076/dictionary`, `build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ và bộ CNTT (AI soạn, chưa ai soát).
 
 ## Chạy và kiểm tra (đạt ngày 30/12)
 - `npm run kiem`, `npm run build`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`.

@@ -8,7 +8,7 @@ Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.m
 | Khung sườn 22 màn (web, Android, Từ vựng) | `thiet-ke/man-hinh/` |
 | Bộ quy tắc, cấu trúc module, script kiểm tra | `../CLAUDE.md`, `WORKFLOW.md`, `../scripts/` |
 | Đặc tả đợt 1 theo từng phần | `../src/core/`, `../src/modules/` |
-| Kho từ hai bộ: tiếng Anh 6.024 từ, chuyên ngành CNTT 917 từ (20 chủ đề, 5 nhóm); câu ví dụ chỉ tiếng Anh | repo công khai `ngq3076/dictionary` |
+| Kho từ hai bộ: tiếng Anh 6.025 từ, chuyên ngành CNTT 917 từ (20 chủ đề, 5 nhóm); câu ví dụ chỉ tiếng Anh | repo công khai `ngq3076/dictionary` |
 | Đặc tả và 5 màn bấm thử Học tiếng Anh | `../src/modules/vocab/`, `thiet-ke/chi-tiet/` |
 | Quy chuẩn giao diện, skill và máy kiểm | `thiet-ke/QUY-CHUAN.md`, `../.claude/skills/giao-dien-gon/` |
 | Khung quản lý: chia phần, bảng tình trạng, chặn sửa lan | `KHUNG-QUAN-LY.md`, `BANG.md` |
