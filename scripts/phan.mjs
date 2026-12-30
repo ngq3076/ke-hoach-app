@@ -17,13 +17,14 @@ export const cacPhan = () => {
   const ghi = doc('docs/phan.json')
   const ra = {
     khung: ['src/app/', 'src/main', 'index.html', 'package.json', 'package-lock.json', 'vite.config.ts', 'tsconfig.json', 'scripts/do-nang.mjs', 'scripts/dong-goi-xem.mjs', `${VE}/khung/`],
-    'kho-tu': ['noi-dung/kho-tu/', 'docs/thiet-ke/chi-tiet/dung-tu-vung.mjs'],
+    'kho-tu': ['noi-dung/kho-tu/'],
     'ban-thu': ['ban-thu/', '.github/workflows/thu-nhac.yml'],
   }
   for (const id of thuMuc('src/core')) ra[id] = [`src/core/${id}/`, `${VE}/core/${id}/`]
   const tienIch = thuMuc('src/modules')
   // registry.ts, CLAUDE.md: thêm tiện ích mới cần một dòng ở mỗi nơi.
   for (const id of tienIch) ra[id] = [`src/modules/${id}/`, `${VE}/${id}/`, 'src/modules/registry.ts', 'CLAUDE.md', `supabase/migrations/*_${id}`]
+  ra.vocab?.push('docs/thiet-ke/chi-tiet/dung-tu-vung.mjs')
   return Object.entries(ra).map(([id, vung]) => {
     const g = ghi[id] ?? {}
     if (!tienIch.includes(id)) return { id, vung, ten: g.ten ?? id, lop: g.lop ?? 'Dùng chung', trangThai: g.trangThai ?? 'planned', viec: g.viec ?? '' }

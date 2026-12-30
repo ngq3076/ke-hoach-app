@@ -29,7 +29,7 @@ Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trư�
 | `plan` | Kế hoạch | 1 |
 | `notes` | Ghi chú | 1 |
 | `tools` | Mục Tiện ích (bật tắt, cài đặt) | 1 |
-| `vocab` | Từ vựng hôm nay | sau |
+| `vocab` | Học tiếng Anh | sau |
 <!-- modules:end -->
 
 Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập thời khóa biểu từ ảnh (đợt 2, đã có khung `ImportReview`), lộ trình học (đợt 3, đã có khung `Roadmap`, `WebRoadmap`), Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.

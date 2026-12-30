@@ -11,7 +11,7 @@
   "plan": { "viec": "Bước 3, sau Hôm nay" },
   "notes": { "viec": "Bước 3, sau Kế hoạch" },
   "tools": { "viec": "Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu" },
-  "vocab": { "viec": "Bước 5: màn học trước, lịch ôn sau" },
-  "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; soạn câu cho cụm còn thiếu" },
+  "vocab": { "viec": "Người dùng duyệt 5 màn mới; viết mã ở bước 5: màn học trước, lịch ôn sau" },
+  "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; nhờ người soát bộ CNTT; soạn câu cho cụm còn thiếu" },
   "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Chờ GitHub hết chặn, dựng bản cài" }
 }

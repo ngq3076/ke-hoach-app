@@ -14,7 +14,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 | `plan` | Kế hoạch | Đã vẽ | Bước 3, sau Hôm nay | `src/modules/plan/` |
 | `today` | Hôm nay | Đã vẽ | Bước 3, sau Lịch | `src/modules/today/` |
 | `tools` | Tiện ích | Đã vẽ | Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu | `src/modules/tools/` |
-| `vocab` | Từ vựng hôm nay | Mới có đặc tả | Bước 5: màn học trước, lịch ôn sau | `src/modules/vocab/` |
+| `vocab` | Học tiếng Anh | Mới có đặc tả | Người dùng duyệt 5 màn mới; viết mã ở bước 5: màn học trước, lịch ôn sau | `src/modules/vocab/` |
 
 ## Dùng chung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
@@ -29,7 +29,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Nội dung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `kho-tu` | Kho từ điển | Đang làm | Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; soạn câu cho cụm còn thiếu | `noi-dung/kho-tu/` |
+| `kho-tu` | Kho từ điển | Đang làm | Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; nhờ người soát bộ CNTT; soạn câu cho cụm còn thiếu | `noi-dung/kho-tu/` |
 
 ## Thử riêng
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |

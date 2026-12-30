@@ -7,7 +7,7 @@ export default function Trang({ tienIch }: TrangProps) {
       <h1>Tiện ích</h1>
       {tienIch.length
         ? tienIch.map((t) => <a key={t.id} class="dong" href={t.duong}>{t.ten}</a>)
-        : <p>Từ vựng, cài đặt và các tiện ích thêm sau sẽ nằm ở đây.</p>}
+        : <p>Học tiếng Anh, cài đặt và các tiện ích thêm sau sẽ nằm ở đây.</p>}
     </div>
   )
 }

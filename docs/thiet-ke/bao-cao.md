@@ -120,14 +120,14 @@ Hôm nay · Lịch trong ngày · Sắp đến hạn · Chi tiết việc\
 Lịch · Tuần và ngày · Thêm sự kiện · Nhập TKB từ ảnh · Xem lại rồi lưu\
 Kế hoạch · Mốc và checklist · Việc cần làm · Xếp giờ chuẩn bị · Lộ trình học\
 Ghi chú · Tìm và lọc · Soạn ghi chú · Hộp ý tưởng\
-Tiện ích · Bật/tắt module · Mẫu checklist · Quyền thông báo · Tài khoản\
+Tiện ích · Bật/tắt module · Mẫu checklist · Quyền thông báo · Tài khoản · Học tiếng Anh (Tiếng Anh, Chuyên ngành CNTT)\
 Nút +: gõ một câu để ghi (đợt 2 thêm ảnh)\
 Lần đầu mở: đăng nhập, cấp quyền, thử nhắc\
 Đợt 1 · Đợt 2 · Đợt 3
 
 Trên Android, 5 mục là thanh điều hướng dưới, nút + nổi phía trên; trên web là cột bên trái. Tiện ích mới sau này vào mục Tiện ích, không phải xáo lại 4 mục còn lại.
 
-## User flow: 6 luồng, mỗi luồng 4 bước
+## User flow: 7 luồng, mỗi luồng 4 bước
 
 *Diagram: 4 luồng dùng được từ đợt 1; ảnh và lộ trình đến sau (user flow · 6 luồng chính)*
 
@@ -137,6 +137,7 @@ Trên Android, 5 mục là thanh điều hướng dưới, nút + nổi phía tr
 4 · Mốc · Tạo mốc hạn, thi, dạy · Checklist theo mẫu, sửa được · Xếp vào giờ trống · Nhắc từng bước\
 5 · Lộ trình · Mục tiêu, giờ mỗi tuần · AI đề xuất lộ trình · Bạn sửa từng tuần · Xếp giờ học vào lịch\
 6 · Nhắc hẹn · Thông báo nổ · Xong, hoãn hoặc dời · Bỏ lỡ: tối đó app hỏi lại · Đề xuất giờ trống khác\
+7 · Học từ mới (thêm 30/12) · Mở từ thông báo hoặc thẻ · Chọn New Vocab hay New IT Vocab · Xem từ, bấm Đã biết hoặc Lưu · Từ đến hạn quay lại để ôn\
 Đợt 1 · Đợt 2 · Đợt 3
 
 Luồng nào app tự đọc hay tự đề xuất thì bạn luôn xem lại trước khi lưu. Đó là quy tắc chung cho mọi tiện ích thêm sau này.

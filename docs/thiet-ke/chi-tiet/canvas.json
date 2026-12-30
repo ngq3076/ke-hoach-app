@@ -1,234 +1,291 @@
 {
- "v": 3,
- "createdOnFiles": {
-  "v": 1,
-  "at": "2026-12-29T06:30:00Z"
- },
- "title": "Giao diện chi tiết đợt 1",
- "launch": {
-  "view": "canvas"
- },
- "pages": [],
- "boards": {
-  "Main.dc.html": {
-   "x": 0,
-   "y": 0,
-   "w": 390,
-   "h": 844,
-   "title": "Bấm thử từ đây · Hôm nay",
-   "is_interactive": true
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Calendar.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Việc 2 · Lịch tuần",
+      "w": 390,
+      "x": 0,
+      "y": 1240
+    },
+    "CalendarDay.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Lịch theo ngày",
+      "w": 390,
+      "x": 2350,
+      "y": 1240
+    },
+    "English.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Học tiếng Anh · bấm thử từ đây",
+      "w": 390,
+      "x": 0,
+      "y": 5160
+    },
+    "EnglishCard.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Thẻ trên màn Hôm nay",
+      "w": 390,
+      "x": 1880,
+      "y": 5160
+    },
+    "EnglishIT.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Mục Chuyên ngành CNTT",
+      "w": 390,
+      "x": 470,
+      "y": 5160
+    },
+    "EnglishSettings.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Cài đặt · New Vocab, New IT Vocab",
+      "w": 390,
+      "x": 1410,
+      "y": 5160
+    },
+    "Evening.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Nhắc tối, mai có gì",
+      "w": 390,
+      "x": 1880,
+      "y": 1240
+    },
+    "Event.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Chi tiết buổi",
+      "w": 390,
+      "x": 470,
+      "y": 1240
+    },
+    "EventForm.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Thêm, sửa buổi",
+      "w": 390,
+      "x": 940,
+      "y": 1240
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Bấm thử từ đây · Hôm nay",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Milestone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Mốc và checklist",
+      "w": 390,
+      "x": 1880,
+      "y": 0
+    },
+    "MilestoneForm.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Việc 3 · Tạo mốc",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Notes.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Việc 5 · Ghi chú",
+      "w": 390,
+      "x": 470,
+      "y": 2480
+    },
+    "Onboarding.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Đăng nhập, cấp quyền",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Plan.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Kế hoạch",
+      "w": 390,
+      "x": 0,
+      "y": 2480
+    },
+    "QuickCapture.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Việc 1 · Ghi nhanh",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Reminder.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Việc 4 · Nhắc hẹn",
+      "w": 390,
+      "x": 1410,
+      "y": 1240
+    },
+    "Templates.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Mẫu checklist",
+      "w": 390,
+      "x": 1410,
+      "y": 2480
+    },
+    "Tools.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Tiện ích",
+      "w": 390,
+      "x": 940,
+      "y": 2480
+    },
+    "VocabWord.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "Chi tiết một từ",
+      "w": 390,
+      "x": 940,
+      "y": 5160
+    },
+    "WebCalendar.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "title": "Web · cùng dữ liệu, 5 mục chính",
+      "w": 1280,
+      "x": 0,
+      "y": 3720
+    },
+    "WebEvent.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "title": "Web · chi tiết buổi",
+      "w": 1280,
+      "x": 2720,
+      "y": 3720
+    },
+    "WebToday.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "title": "Web · Hôm nay",
+      "w": 1280,
+      "x": 1360,
+      "y": 3720
+    }
   },
-  "Onboarding.dc.html": {
-   "x": 470,
-   "y": 0,
-   "w": 390,
-   "h": 844,
-   "title": "Đăng nhập, cấp quyền",
-   "is_interactive": true
+  "createdOnFiles": {
+    "at": "2026-12-29T06:30:00Z",
+    "v": 1
   },
-  "QuickCapture.dc.html": {
-   "x": 940,
-   "y": 0,
-   "w": 390,
-   "h": 844,
-   "title": "Việc 1 · Ghi nhanh",
-   "is_interactive": true
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
   },
-  "MilestoneForm.dc.html": {
-   "x": 1410,
-   "y": 0,
-   "w": 390,
-   "h": 844,
-   "title": "Việc 3 · Tạo mốc",
-   "is_interactive": true
+  "noteOrder": [
+    "t1",
+    "s1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "s2"
+  ],
+  "notes": {
+    "s1": {
+      "text": "5 việc bấm thử\n\n1. Ghi một hạn: bấm +, gõ một câu, lưu.\n2. Xem lịch dạy: mở Lịch.\n3. Lập checklist: Kế hoạch, Tạo mốc.\n4. Hoãn một nhắc: khung Nhắc hẹn ở hàng dưới.\n5. Thêm ghi chú: Ghi chú, Viết.\n\nMôn học, giờ và phòng chỉ là ví dụ. Hôm nay trong bản thử là thứ Ba 29/12/2026, 16:20.\n\nMỗi khung là một lượt thử riêng, dữ liệu không chuyền sang khung khác.",
+      "w": 360,
+      "x": -400,
+      "y": 0
+    },
+    "s2": {
+      "text": "Từ, nghĩa, phiên âm và câu lấy từ kho thật. Bản thử chỉ mang theo một phần nhỏ của mỗi chủ đề.\n\nThử: đổi mục Tiếng Anh, Chuyên ngành CNTT; mở branch rồi sang nghĩa bên bộ kia; vào Cài đặt đổi số từ của từng mục, đặt 0 để tắt.\n\nChạm Đã biết thì đổi sang từ khác.",
+      "w": 360,
+      "x": 2350,
+      "y": 5160
+    },
+    "t1": {
+      "kind": "title1",
+      "maxW": 2270,
+      "text": "Điện thoại · bấm Play để đi thử",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t2": {
+      "kind": "title1",
+      "maxW": 2270,
+      "text": "Lịch và nhắc hẹn",
+      "w": 240,
+      "x": 0,
+      "y": 940
+    },
+    "t3": {
+      "kind": "title1",
+      "maxW": 1800,
+      "text": "Kế hoạch, ghi chú, cài đặt",
+      "w": 240,
+      "x": 0,
+      "y": 2180
+    },
+    "t4": {
+      "kind": "title1",
+      "maxW": 1280,
+      "text": "Web",
+      "w": 240,
+      "x": 0,
+      "y": 3420
+    },
+    "t5": {
+      "kind": "title1",
+      "maxW": 2270,
+      "text": "Học tiếng Anh · hai mục riêng",
+      "w": 240,
+      "x": 0,
+      "y": 4860
+    }
   },
-  "Milestone.dc.html": {
-   "x": 1880,
-   "y": 0,
-   "w": 390,
-   "h": 844,
-   "title": "Mốc và checklist",
-   "is_interactive": true
-  },
-  "Calendar.dc.html": {
-   "x": 0,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Việc 2 · Lịch tuần",
-   "is_interactive": true
-  },
-  "Event.dc.html": {
-   "x": 470,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Chi tiết buổi",
-   "is_interactive": true
-  },
-  "EventForm.dc.html": {
-   "x": 940,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Thêm, sửa buổi",
-   "is_interactive": true
-  },
-  "Reminder.dc.html": {
-   "x": 1410,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Việc 4 · Nhắc hẹn",
-   "is_interactive": true
-  },
-  "Evening.dc.html": {
-   "x": 1880,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Nhắc tối, mai có gì",
-   "is_interactive": true
-  },
-  "Plan.dc.html": {
-   "x": 0,
-   "y": 2480,
-   "w": 390,
-   "h": 844,
-   "title": "Kế hoạch",
-   "is_interactive": true
-  },
-  "Notes.dc.html": {
-   "x": 470,
-   "y": 2480,
-   "w": 390,
-   "h": 844,
-   "title": "Việc 5 · Ghi chú",
-   "is_interactive": true
-  },
-  "Tools.dc.html": {
-   "x": 940,
-   "y": 2480,
-   "w": 390,
-   "h": 844,
-   "title": "Tiện ích",
-   "is_interactive": true
-  },
-  "Templates.dc.html": {
-   "x": 1410,
-   "y": 2480,
-   "w": 390,
-   "h": 844,
-   "title": "Mẫu checklist",
-   "is_interactive": true
-  },
-  "WebCalendar.dc.html": {
-   "x": 0,
-   "y": 3720,
-   "w": 1280,
-   "h": 960,
-   "expand": "fill",
-   "title": "Web · cùng dữ liệu, 5 mục chính",
-   "is_interactive": true
-  },
-  "CalendarDay.dc.html": {
-   "x": 2350,
-   "y": 1240,
-   "w": 390,
-   "h": 844,
-   "title": "Lịch theo ngày",
-   "is_interactive": true
-  },
-  "WebToday.dc.html": {
-   "x": 1360,
-   "y": 3720,
-   "w": 1280,
-   "h": 960,
-   "expand": "fill",
-   "title": "Web · Hôm nay",
-   "is_interactive": true
-  },
-  "WebEvent.dc.html": {
-   "x": 2720,
-   "y": 3720,
-   "w": 1280,
-   "h": 960,
-   "expand": "fill",
-   "title": "Web · chi tiết buổi",
-   "is_interactive": true
-  },
-  "VocabWord.dc.html": {
-   "x": 0,
-   "y": 5160,
-   "w": 390,
-   "h": 844,
-   "title": "Chi tiết từ · dữ liệu thật",
-   "is_interactive": true
-  }
- },
- "order": [
-  "Main.dc.html",
-  "Onboarding.dc.html",
-  "QuickCapture.dc.html",
-  "MilestoneForm.dc.html",
-  "Milestone.dc.html",
-  "Calendar.dc.html",
-  "Event.dc.html",
-  "EventForm.dc.html",
-  "Reminder.dc.html",
-  "Evening.dc.html",
-  "Plan.dc.html",
-  "Notes.dc.html",
-  "Tools.dc.html",
-  "Templates.dc.html",
-  "WebCalendar.dc.html",
-  "CalendarDay.dc.html",
-  "WebToday.dc.html",
-  "WebEvent.dc.html",
-  "VocabWord.dc.html"
- ],
- "notes": {
-  "t1": {
-   "x": 0,
-   "y": -300,
-   "text": "Điện thoại · bấm Play để đi thử",
-   "kind": "title1",
-   "maxW": 2270
-  },
-  "s1": {
-   "x": -440,
-   "y": 0,
-   "w": 360,
-   "text": "5 việc bấm thử\n\n1. Ghi một hạn: bấm +, gõ một câu, lưu.\n2. Xem lịch dạy: mở Lịch.\n3. Lập checklist: Kế hoạch, Tạo mốc.\n4. Hoãn một nhắc: khung Nhắc hẹn ở hàng dưới.\n5. Thêm ghi chú: Ghi chú, Viết.\n\nMôn học, giờ và phòng chỉ là ví dụ. Hôm nay trong bản thử là thứ Ba 29/12/2026, 16:20.\n\nMỗi khung là một lượt thử riêng, dữ liệu không chuyền sang khung khác."
-  },
-  "t2": {
-   "x": 0,
-   "y": 940,
-   "text": "Lịch và nhắc hẹn",
-   "kind": "title1",
-   "maxW": 2270
-  },
-  "t3": {
-   "x": 0,
-   "y": 2180,
-   "text": "Kế hoạch, ghi chú, cài đặt",
-   "kind": "title1",
-   "maxW": 1800
-  },
-  "t4": {
-   "x": 0,
-   "y": 3420,
-   "text": "Web",
-   "kind": "title1",
-   "maxW": 1280
-  },
-  "t5": {
-   "x": 0,
-   "y": 4860,
-   "text": "Từ vựng",
-   "kind": "title1",
-   "maxW": 900
-  }
- },
- "designSystems": []
+  "order": [
+    "Main.dc.html",
+    "Onboarding.dc.html",
+    "QuickCapture.dc.html",
+    "MilestoneForm.dc.html",
+    "Milestone.dc.html",
+    "Calendar.dc.html",
+    "Event.dc.html",
+    "EventForm.dc.html",
+    "Reminder.dc.html",
+    "Evening.dc.html",
+    "Plan.dc.html",
+    "Notes.dc.html",
+    "Tools.dc.html",
+    "Templates.dc.html",
+    "WebCalendar.dc.html",
+    "CalendarDay.dc.html",
+    "WebToday.dc.html",
+    "WebEvent.dc.html",
+    "English.dc.html",
+    "EnglishIT.dc.html",
+    "VocabWord.dc.html",
+    "EnglishSettings.dc.html",
+    "EnglishCard.dc.html"
+  ],
+  "pages": [],
+  "title": "Giao diện chi tiết đợt 1"
 }

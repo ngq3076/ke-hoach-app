@@ -50,7 +50,7 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 - E. Mẫu ghi chú sau buổi dạy (chưa duyệt).
 
 ### P2, chưa làm nhưng chừa đường
-Tiện ích cắm qua `provides` (xem `src/core/CONTRACT.md`): Từ vựng, điểm danh, tính điểm, sổ dự án.
+Tiện ích cắm qua `provides` (xem `src/core/CONTRACT.md`): Học tiếng Anh, điểm danh, tính điểm, sổ dự án.
 
 ## Câu hỏi còn mở
 | Câu hỏi | Ai trả lời | Chặn việc code? |

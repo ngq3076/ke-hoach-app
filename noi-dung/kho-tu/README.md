@@ -1,5 +1,5 @@
 # Kho từ điển Anh - Việt
-> **Đừng sửa ở đây.** Từ 30/12/2026 bản chính là repo công khai https://github.com/ngq3076/dictionary (sửa từ, dựng, phát hành đều ở đó). Thư mục này là bản lưu lúc tách, giữ lại vì bản vẽ và script đo còn đọc `data/`; phần này có nghĩa chưa rõ giấy phép nên chỉ để ở repo riêng tư.
+> **Đừng sửa ở đây.** Từ 30/12/2026 bản chính là repo công khai https://github.com/ngq3076/dictionary (sửa từ, dựng, phát hành đều ở đó). Thư mục này là bản lưu lúc tách, giữ lại vì script đo còn đọc `data/` và để tham khảo 2.206 từ chưa soạn; phần đó có nghĩa chưa rõ giấy phép nên chỉ để ở repo riêng tư.
 
 Phần nội dung, tách khỏi mã app. Sửa từ ở đây, dựng lại, đưa bản mới lên mạng; app tự tải gói đã đổi, không phải cài lại.
 

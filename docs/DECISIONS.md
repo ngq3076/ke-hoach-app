@@ -36,4 +36,7 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Dùng Preact 11 thay React | nhẹ hơn khoảng 59 KB, cách viết gần như giống |
 | 30/12/2026 | Tạo repo công khai `ke-hoach-app-kho-tu`, chỉ chứa từ tự soạn và nguồn mở | app tải kho từ trên mạng; sửa từ không phải cài lại app |
 | 30/12/2026 | Repo công khai của kho từ là `ngq3076/dictionary` (thay tên `ke-hoach-app-kho-tu`), và là bản chính để sửa từ; phần chưa rõ giấy phép không đưa lên | người dùng tạo repo và yêu cầu chép sang |
+| 30/12/2026 | Tiếng Anh chuyên ngành CNTT là bộ riêng, tách khỏi bộ thường, thay chủ đề "Lập trình web" | người dùng yêu cầu |
+| 30/12/2026 | Tiện ích đổi tên thành Học tiếng Anh, hai mục Tiếng Anh và Chuyên ngành CNTT; từ mới mỗi ngày chia New Vocab và New IT Vocab, số từ chỉnh riêng (0 là tắt) | người dùng yêu cầu |
+| 30/12/2026 | Câu ví dụ chỉ hiện tiếng Anh ở cả hai bộ; nghĩa từ và cụm vẫn tiếng Việt. Bản dịch câu giữ trong tệp soạn tay | người dùng yêu cầu |
 | 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |

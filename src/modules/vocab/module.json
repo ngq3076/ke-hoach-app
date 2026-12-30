@@ -1,12 +1,14 @@
 {
   "id": "vocab",
-  "name": "Từ vựng hôm nay",
+  "name": "Học tiếng Anh",
   "phase": "later",
   "status": "planned",
   "nav": "tools",
   "routes": [
     "/vocab",
-    "/vocab/word/:word",
+    "/vocab/it",
+    "/vocab/topic/:bo/:id",
+    "/vocab/word/:bo/:word",
     "/vocab/settings"
   ],
   "tables": [
@@ -16,11 +18,12 @@
     "vocab_reviews"
   ],
   "screens": [
-    "VocabToday.dc.html",
+    "English.dc.html",
+    "EnglishIT.dc.html",
     "VocabWord.dc.html",
-    "VocabSettings.dc.html",
+    "EnglishSettings.dc.html",
+    "EnglishCard.dc.html",
     "VocabLock.dc.html",
-    "VocabCard.dc.html",
     "VocabReview.dc.html",
     "VocabSearch.dc.html",
     "VocabDrip.dc.html"
