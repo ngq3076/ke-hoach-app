@@ -1,0 +1,39 @@
+# Câu máy ghép nhầm cho cụm. Mỗi dòng: cụm|câu.
+have an idea|I have no idea where he is.
+turn the page|Turn to page ten.
+urge somebody to|I felt a strong urge to laugh.
+salt water|Salt the water before adding the pasta.
+do harm to|It won't do any harm.
+pay the price|Adults pay full price.
+be on a diet|She went on a diet after the holidays.
+next door to|There was a burglary next door.
+closed door|She closed the door quietly.
+sealed envelope|He sealed the envelope.
+draw the line|Use a ruler to draw lines.
+love poetry|She loves reading poetry.
+work hard|The work is hard but the pay is good.
+user name|Sort the users by name.
+oppressed people|The king oppressed his people.
+dare to|They dared me to jump into the cold water.
+take courage|It takes courage to say no.
+take care|She takes care of elderly people.
+alternative to|We have no alternative but to wait.
+pay attention to|Please pay attention.
+characteristic of|What are the main characteristics of this plant?
+explain to somebody|He explained how to use the machine.
+offer help|Thank you for your offer of help.
+for life|Water is essential for life.
+on the edge of|Don't sit on the edge of the table.
+in good health|Diet plays a role in good health.
+do exercise|Do exercise three on page ten.
+at the table|Look at the table on page five.
+as well|He plays the piano as well as the guitar.
+no entry|There is no entry fee.
+for good|They pray for good weather.
+make sense|I can't make sense of this letter.
+last month|The course typically lasts three months.
+king of|The king dreamed of immortality.
+school bus|I go to school by bus.
+arrive in|The queen arrived in a golden carriage.
+callback function|Pass a callback to the function.
+confirmation email|You will receive a confirmation by email.

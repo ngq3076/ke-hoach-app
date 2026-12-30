@@ -1,0 +1,15 @@
+# Dạng bất quy tắc ngoài động từ và số nhiều đã có ở grammar.vi.txt. Mỗi dòng: từ gốc: dạng, dạng
+good: better, best
+well: better, best
+bad: worse, worst
+badly: worse, worst
+far: farther, farthest, further, furthest
+little: less, least
+much: more, most
+many: more, most
+old: elder, eldest
+be: am, is, are, was, were, been
+have: has, had
+do: does, did, done
+can: could
+will: would

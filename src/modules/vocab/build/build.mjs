@@ -22,7 +22,9 @@ if (!SRC) {
   process.exit(1)
 }
 const OUT = resolve(option('out', join(HERE, '..', 'data')))
-const curated = (file) => JSON.parse(readFileSync(join(HERE, file), 'utf8'))
+// Không kế thừa Object: từ "constructor" mà tra trong object thường sẽ ra hàm của JavaScript.
+const plainMap = (data) => (Array.isArray(data) ? data : Object.assign(Object.create(null), data))
+const curated = (file) => plainMap(JSON.parse(readFileSync(join(HERE, file), 'utf8')))
 const source = (...parts) => join(SRC, ...parts)
 
 const TOPICS = {
@@ -46,6 +48,7 @@ const TOPICS = {
   quality: 'Tính chất & miêu tả',
   manner: 'Cách thức & mức độ',
   time: 'Thời gian & số lượng',
+  web: 'Lập trình web',
 }
 const BAND = { A1: 'A', A2: 'A', B1: 'B', B2: 'B', C1: 'C', C2: 'C' }
 const LEVELS = Object.keys(BAND)
@@ -180,7 +183,11 @@ const cut = (text, max) => {
 const overrides = new Map()
 // extra.vi.txt thêm từ mà danh sách nguồn không có, nên có thêm cấp và chủ đề ngay sau từ.
 const extraTopic = new Map()
-const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'core-b1.vi.txt', 'extra.vi.txt'].flatMap((file) => readFileSync(join(HERE, file), 'utf8').split('\n').map((line) => [file, line]))
+const rows = (file) => readFileSync(join(HERE, file), 'utf8').split('\n').filter((line) => line.trim() && !line.startsWith('#')).map((line) => line.trim())
+const curatedLines = ['core.vi.txt', 'core-b.vi.txt', 'core-b1.vi.txt', 'extra.vi.txt'].flatMap((file) => rows(file).map((line) => [file, line]))
+// Chủ đề Lập trình web: từ mới (dấu +) đi vào kho như từ bổ sung; mọi từ đều có mặt trong lap-trinh.json.
+const webLines = rows('lap-trinh.vi.txt')
+for (const line of webLines) if (line[0] === '+') curatedLines.push(['extra.vi.txt', line.slice(1).replace('|', '|B2|web|')])
 for (const [file, line] of curatedLines) {
   if (!line.trim() || line.startsWith('#')) continue
   const [word, ...fields] = line.split('|').map((field) => field.trim())
@@ -204,8 +211,15 @@ for (const [file, line] of curatedLines) {
   for (let i = 0; i < texts.length; i += 2) x.push([texts[i], texts[i + 1]])
   overrides.set(key, { senses, x })
 }
+// Mỗi nghĩa một câu: từ|v1|Anh|Việt|n0|Anh|Việt. Nghĩa duy nhất không ghi là nghĩa mà câu chính đang minh họa.
+const senseLines = new Map()
+for (const line of ['cau-a1.vi.txt', 'cau-a2.vi.txt', 'cau-b1.vi.txt'].flatMap(rows)) {
+  const [word, ...cells] = line.split('|').map((cell) => cell.trim())
+  if (senseLines.has(word) || cells.length % 3) throw new Error(`cau-*.vi.txt: "${word}" lặp hoặc sai mẫu`)
+  senseLines.set(word, Array.from({ length: cells.length / 3 }, (_, i) => cells.slice(3 * i, 3 * i + 3)))
+}
 const cmuPath = pathToFileURL(resolve(source('src-cmu', 'package', 'index.js'))).href
-const pronounce = createPronouncer((await import(cmuPath)).dictionary)
+const pronounce = createPronouncer(plainMap((await import(cmuPath)).dictionary))
 const rankSenses = createRanker(source('src-iwslt', 'txt', 'train.en'), source('src-iwslt', 'txt', 'train.vi'))
 const usableSenses = (word, section) => section.senses
   .map((s) => ({ vi: clean(tidy(s.vi)), examples: s.examples }))
@@ -502,7 +516,7 @@ for (const [keys, text] of Object.entries(curated('notes.vi.json'))) {
 
 const homographs = curated('homographs.json')
 const ipaExtra = curated('ipa-extra.json')
-const checkedIpa = args.includes('--tho') || !existsSync(join(HERE, 'ipa-uk-us.json')) ? {} : curated('ipa-uk-us.json')
+const checkedIpa = args.includes('--tho') || !existsSync(join(HERE, 'ipa-uk-us.json')) ? plainMap({}) : curated('ipa-uk-us.json')
 // Từ phái sinh mà hai nguồn đều thiếu: ghép từ phiên âm của từ gốc với đuôi, tiền tố hoặc từ thứ hai.
 const known = (w) => (homographs[w] ? Object.values(homographs[w])[0] : pronounce(w, lookup(w)?.ipa ?? ''))
 const derivedIpa = (word) => {
@@ -529,6 +543,7 @@ const plainSenses = (list) => {
 }
 
 // ---------- Ghép ----------
+const webWords = new Set(webLines.map((line) => line.replace(/^\+/, '').split('|')[0].toLowerCase()))
 const entries = []
 const skipped = { function: 0, form: 0, missing: 0 }
 const seenWords = new Map()
@@ -595,6 +610,15 @@ for (const [key, item] of words) {
   // Đã có câu soạn tay thì không thêm mảnh ví dụ của từ điển nguồn, chỉ thêm câu tiếng Anh của WordNet.
   const examples = entry.own.length ? [...entry.own, ...found.filter(([, vi]) => !vi)].slice(0, 2) : found.slice(0, 3)
   if (examples.length) record.x = examples
+  const more = senseLines.get(word.toLowerCase())
+  if (more) {
+    const every = meanings.flatMap(([pos, list]) => list.map((_, i) => pos + i)), told = more.map(([sense]) => sense)
+    const left = every.filter((sense) => !told.includes(sense))
+    if (left.length !== 1 || told.some((sense) => !every.includes(sense))) throw new Error(`cau-*.vi.txt: "${word}" có nghĩa ${every}, câu cho ${told}`)
+    record.i = left[0] // nghĩa của câu chính
+    record.y = more
+  }
+  if (webWords.has(word.toLowerCase())) record.it = 1
   const note = [word, key, ...item.variants].map((v) => notes.get(v)).find(Boolean)
   if (note) record.n = note
   // d = nghĩa và ví dụ còn lấy từ từ điển cũ, chưa soạn lại: xếp sau trong cùng cấp.
@@ -602,6 +626,31 @@ for (const [key, item] of words) {
   entries.push(record)
 }
 
+// Họ từ: nghĩa của thành viên lấy từ mục soạn tay của chính nó, không có thì lấy ở ho-tu.vi.txt. Cấp A, B1 mà không có cả hai thì bỏ,
+// vì nghĩa từ từ điển cũ hay sai (boiler "người đun", mugger "cá sấu").
+// Thuật ngữ lập trình không vào họ của từ thường: nghĩa của nó khác hẳn (depend ra dependency "thư viện").
+const PIECES = 'sun side book back work ground water hand head foot bed sea rain snow house room ball pack view store'.split(' ')
+const handGloss = new Map()
+for (const item of rows('ho-tu.vi.txt').join(';').split(';').map((s) => s.trim()).filter(Boolean)) {
+  const [, w, pos, vi] = /^([a-z-]+)\/([vnar])=(.+)$/.exec(item) ?? []
+  if (!w) throw new Error(`ho-tu.vi.txt: sai mẫu "${item}"`)
+  handGloss.set(w, [...(handGloss.get(w) ?? []), [w, pos, vi]])
+}
+const handMade = new Map(entries.filter((e) => !e.d).map((e) => [e.w.toLowerCase(), e]))
+for (const entry of entries) {
+  if (!entry.f) continue
+  const deep = ['A1', 'A2', 'B1'].includes(entry.lv), seen = new Set()
+  entry.f = entry.f.flatMap((member) => {
+    const [w] = member, own = handMade.get(w.toLowerCase())
+    if (own?.t === 'web' && entry.t !== 'web') return []
+    // sunset và sunny, bedside và beside: chỉ chung một mảnh ghép, không phải họ từ.
+    if (PIECES.some((piece) => [entry.w, w].every((x) => x.length > piece.length && x.toLowerCase().includes(piece)))) return []
+    if (own) return [member]
+    if (handGloss.has(w)) return seen.has(w) ? [] : (seen.add(w), handGloss.get(w))
+    return deep ? [] : [member]
+  }).sort((a, b) => POS_ORDER.indexOf(a[1]) - POS_ORDER.indexOf(b[1]))
+  if (!entry.f.length) delete entry.f
+}
 for (const entry of entries) {
   if (!entry.alt) continue
   entry.alt = [...new Set(entry.alt)]
@@ -638,10 +687,57 @@ const starter = Object.keys(TOPICS).flatMap((topic) => entries
   .sort((a, b) => Boolean(b.n) - Boolean(a.n) || rankOf(a.w) - rankOf(b.w))
   .slice(0, 8))
 const starterSize = save('starter.json', starter)
+
+// ---------- Tệp phụ: Lập trình web, từ chức năng, dạng biến đổi ----------
+const byKey = new Map(entries.map((e) => [e.w.toLowerCase(), e]))
+const readLine = (line, kinds, from) => {
+  const cells = line.split('|').map((c) => c.trim()), m = [], texts = [], out = { w: cells[0] }
+  for (const cell of cells.slice(from)) {
+    const sense = cell.match(/^([a-z])=(.+)$/)
+    if (sense && kinds.includes(sense[1])) m.push([sense[1], sense[2].split(';').map((s) => s.trim())])
+    else if (cell.startsWith('k:')) out.k = cell.slice(2).split(';').map((pair) => pair.split(' = ').map((s) => s.trim()))
+    else if (cell.startsWith('n:')) out.n = cell.slice(2)
+    else texts.push(cell)
+  }
+  if (!m.length || !texts.length || texts.length % 2 || out.k?.some((pair) => pair.length !== 2)) throw new Error(`Sai mẫu: ${line.slice(0, 80)}`)
+  return { ...out, m, x: Array.from({ length: texts.length / 2 }, (_, i) => texts.slice(2 * i, 2 * i + 2)) }
+}
+const speak = (word, ready) => {
+  const [uk, us] = checkedIpa[word] ?? []
+  const ipa = uk || ready?.ipa || ipaExtra[word.toLowerCase()] || pronounce(word, lookup(word)?.ipa ?? '')
+  return { ipa, ...(us && us !== ipa ? { us } : {}) }
+}
+const web = webLines.map((line) => {
+  const item = readLine(line.replace(/^\+/, ''), 'vnar', 1), entry = byKey.get(item.w.toLowerCase())
+  if (!entry) throw new Error(`lap-trinh.vi.txt: "${item.w}" không có trong kho, thêm dấu + ở đầu dòng`)
+  return { ...item, ...speak(entry.w, entry), t: entry.t }
+})
+const small = rows('chuc-nang.vi.txt').map((line) => {
+  const item = readLine(line, 'pcodxmi', 2)
+  if (byKey.has(item.w.toLowerCase()) && item.w !== 'I') throw new Error(`chuc-nang.vi.txt: "${item.w}" đã có trong kho`)
+  return { ...item, lv: line.split('|')[1], ...speak(item.w) }
+})
+// Dạng bất quy tắc trỏ về từ gốc. Dạng đều (-s, -ed, -ing, -er, -est) do tim-goc.mjs suy ra.
+const forms = plainMap({})
+const point = (form, base) => {
+  for (const f of form.split(/[,/]/).map((s) => s.trim().toLowerCase())) if (f && f !== base && !(forms[f] ??= []).includes(base)) forms[f].push(base)
+}
+for (const line of rows('grammar.vi.txt')) {
+  const [kind, base, ...rest] = line.split('|').map((s) => s.trim())
+  if (kind === 'dt' || kind === 'sn') for (const form of rest) point(form, base)
+}
+for (const line of rows('bien-doi.vi.txt')) {
+  const [base, list] = line.split(':').map((s) => s.trim())
+  point(list, base)
+}
+const extras = Object.fromEntries([['lap-trinh', web], ['chuc-nang', small], ['bien-doi', forms]].map(([name, data]) => {
+  const { h, gzip } = save(`${name}.json`, data)
+  return [name, { file: `${name}.json`, count: Object.keys(data).length, h, gzip }]
+}))
 // Phiên bản tính từ nội dung: dữ liệu không đổi thì app không tải lại.
-const version = hash(packs.map((p) => p.h).join('') + starterSize.h)
+const version = hash(packs.map((p) => p.h).join('') + starterSize.h + Object.values(extras).map((e) => e.h).join(''))
 const indexSize = save('index.json', {
-  version, topics: TOPICS, words: entries.length, starter: { count: starter.length, h: starterSize.h }, packs,
+  version, topics: TOPICS, words: entries.length, starter: { count: starter.length, h: starterSize.h }, packs, extras,
 })
 
 const share = (test) => `${((100 * entries.filter(test).length) / entries.length).toFixed(1)}%`

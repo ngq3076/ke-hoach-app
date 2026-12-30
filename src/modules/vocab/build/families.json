@@ -725,6 +725,26 @@
   ["terrify", "terrific"],
   ["terrified", "terrible"],
   ["break", "breakfast"],
-  ["hearty", "heartless"]
+  ["hearty", "heartless"],
+    ["actor", "react"],
+    ["actress", "react"],
+    ["activity", "react"],
+    ["race", "racist"],
+    ["race", "racism"],
+    ["race", "racial"],
+    ["busy", "business"],
+    ["busy", "businessman"],
+    ["busy", "businesswoman"],
+    ["nonsense", "sensor"],
+    ["order", "disorderly"],
+    ["elevator", "elevation"],
+    ["unpack", "package"],
+    ["stretch", "stretcher"],
+    ["bat", "batter"],
+    ["condition", "conditioner"],
+    ["destruction", "destroyer"],
+    ["progress", "progression"],
+    ["minute", "minutely"],
+    ["deposit", "deposition"]
  ]
 }

@@ -97,7 +97,6 @@ dt|sink|sank|sunk
 dt|sit|sat|sat
 dt|sleep|slept|slept
 dt|slide|slid|slid
-dt|smell|smelt, smelled|smelt, smelled
 dt|speak|spoke|spoken
 dt|spend|spent|spent
 dt|spill|spilt, spilled|spilt, spilled
@@ -339,7 +338,6 @@ loi|request|request for help (động từ)|request help
 loi|explain|Explain me the rule.|Explain the rule to me.
 loi|suggest|He suggested me to go.|He suggested that I go. He suggested going.
 loi|although|Although it rained, but we went.|Although it rained, we went.
-loi|because|Because I was ill, so I stayed home.|Because I was ill, I stayed home.
 loi|agree|I am agree with you.|I agree with you.
 loi|depend|It depends of you.|It depends on you.
 loi|listen|listen music|listen to music
@@ -386,7 +384,6 @@ loi|almost|Almost students passed.|Almost all students passed. Most students pas
 loi|since|I live here since 2020.|I have lived here since 2020.
 loi|ago|I have met him two days ago.|I met him two days ago.
 loi|can|I can to swim.|I can swim.
-loi|must|You must to go.|You must go.
 loi|medicine|drink medicine|take medicine
 loi|soup|drink soup|eat soup; have soup
 loi|traffic|The traffic is crowded.|The traffic is heavy.
@@ -397,3 +394,28 @@ loi|join|join in the club|join the club
 loi|return|return back|return; go back
 loi|repeat|repeat again|repeat
 loi|remind|remember me to call|remind me to call
+dt|arise|arose|arisen
+dt|awake|awoke|awoken
+dt|bear|bore|borne
+dt|bind|bound|bound
+dt|breed|bred|bred
+dt|broadcast|broadcast|broadcast
+dt|cling|clung|clung
+dt|flee|fled|fled
+dt|grind|ground|ground
+dt|leap|leapt|leapt
+dt|mislead|misled|misled
+dt|overcome|overcame|overcome
+dt|overhear|overheard|overheard
+dt|rebuild|rebuilt|rebuilt
+dt|repay|repaid|repaid
+dt|rewrite|rewrote|rewritten
+dt|shed|shed|shed
+dt|speed|sped|sped
+dt|spring|sprang|sprung
+dt|stride|strode|stridden
+dt|swell|swelled|swollen
+dt|undergo|underwent|undergone
+dt|undo|undid|undone
+dt|weave|wove|woven
+dt|withdraw|withdrew|withdrawn

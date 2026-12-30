@@ -1031,7 +1031,7 @@ businessman|n=doanh nhân (nam)|My uncle is a businessman.|Chú tôi là doanh n
 businesswoman|n=nữ doanh nhân|She is a successful businesswoman.|Bà ấy là nữ doanh nhân thành đạt.
 cab|n=xe taxi|Let's take a cab.|Đi taxi nhé.
 cafeteria|n=căng tin, quán ăn tự phục vụ|We ate in the school cafeteria.|Chúng tôi ăn ở căng tin trường.
-calendar|n=lịch|v=ghi vào lịch|Mark it on your calendar.|Đánh dấu vào lịch nhé.
+calendar|n=lịch|Mark it on your calendar.|Đánh dấu vào lịch nhé.
 camping|n=việc cắm trại|We go camping every summer.|Hè nào chúng tôi cũng đi cắm trại.
 campus|n=khuôn viên trường|I live near the campus.|Tôi ở gần trường.
 capital|n=thủ đô; vốn; chữ hoa|a=chính, quan trọng|Hanoi is the capital of Vietnam.|Hà Nội là thủ đô Việt Nam.
@@ -1395,7 +1395,7 @@ human|a=thuộc con người|n=con người|We all make mistakes; we're human.|A
 hunter|n=thợ săn|The hunter saw a deer.|Người thợ săn thấy con hươu.
 ill|a=ốm, bệnh|He is ill today.|Hôm nay anh ấy ốm.
 illegal|a=bất hợp pháp|It's illegal to park here.|Đỗ xe ở đây là phạm luật.
-image|n=hình ảnh|v=hình dung|Upload an image.|Tải một ảnh lên.
+image|n=hình ảnh|Upload an image.|Tải một ảnh lên.
 imagination|n=trí tưởng tượng|Use your imagination.|Hãy dùng trí tưởng tượng.
 impact|n=tác động|v=tác động mạnh|The internet had a huge impact.|Internet tác động rất lớn.
 impatient|a=thiếu kiên nhẫn|Don't be so impatient.|Đừng nôn nóng thế.
@@ -1639,7 +1639,7 @@ popular|a=phổ biến, được yêu thích|Pho is popular.|Phở được nhi�
 population|n=dân số|The population is growing.|Dân số đang tăng.
 portrait|n=chân dung|She painted my portrait.|Cô ấy vẽ chân dung tôi.
 position|n=vị trí; chức vụ|v=đặt vào vị trí|Change your position.|Đổi tư thế đi.
-possible|a=có thể, khả thi|n=điều có thể|Is it possible to change the date?|Đổi ngày được không?
+possible|a=có thể, khả thi|Is it possible to change the date?|Đổi ngày được không?
 possibly|r=có thể, có lẽ|I can't possibly do that.|Tôi không thể nào làm thế.
 pour|v=rót, đổ; mưa như trút|Pour me some tea.|Rót cho tôi ít trà.
 power|n=sức mạnh, quyền lực; điện|v=cấp điện|The power is off.|Mất điện rồi.

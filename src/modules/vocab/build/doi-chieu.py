@@ -10,6 +10,8 @@ args = argparse.ArgumentParser()
 args.add_argument('--src', required=True)
 SRC = args.parse_args().src
 WORDS = [e for f in sorted(glob.glob(HERE + '/../data/packs/*.json')) for e in json.load(open(f, encoding='utf-8'))]
+# Từ chức năng nằm ở tệp riêng, cũng cần phiên âm.
+WORDS += [e for e in json.load(open(HERE + '/../data/chuc-nang.json', encoding='utf-8'))]
 
 V = 'ɑɒɔəɜɪiʊueæʌaoɚɛ'
 ONSET = set('pr br tr dr kr gr fr θr ʃr pl bl kl gl fl sl sm sn sp st sk sw tw kw dw θw spr str skr spl skw pj bj kj fj mj hj vj tj dj nj sj lj spj stj skj'.split())
@@ -134,6 +136,43 @@ for w in chosen:
         both = [[single.get(x, [uk_clean(uk[x][0], True) if x in uk else '', us_clean(us[x][0]) if x in us else ''])[i] for x in parts] for i in (0, 1)]
         if all(both[0]): chosen[w][0] = ' '.join(both[0])
         if all(both[1]): chosen[w][1] = ' '.join(both[1])
+# Phép so ở trên bỏ qua độ dài nguyên âm nên từng để lọt see /si/, blue /blʊ/, agree /əˈgri/. Sửa lại ở đây.
+NUC = r'[eaɔ]ɪ|[aəo]ʊ|ɪə|eə|ʊə|[%s]ː?' % V
+LONG = {'ɪ': 'iː', 'i': 'iː', 'ʊ': 'uː', 'u': 'uː'}
+def beat(x):
+    """Vị trí nguyên âm mang nhấn chính (từ một âm tiết: nguyên âm duy nhất)."""
+    at = x.index('ˈ') + 1 if 'ˈ' in x else 0
+    m = re.compile(NUC).search(x, at)
+    if not m or ('ˈ' not in x and len(re.findall(NUC, x)) > 1): return None
+    return m
+def lengthen(x):
+    m = beat(x)
+    return x[:m.start()] + LONG[m.group()] + x[m.end():] if m and m.group() in LONG else x
+for w, (u_, a_) in list(chosen.items()):
+    if ' ' in w or not u_: continue
+    # Hai dấu nhấn chính trong một từ (armchair, trainee): giữ một, theo vị trí nhấn của giọng Mỹ.
+    if '-' not in w:
+        first = lambda x: 'ˈ' in x and not re.search(NUC, x[:x.index('ˈ')])
+        for _ in range(2):
+            if u_.count('ˈ') > 1:
+                cut = u_.rindex('ˈ') if first(a_) and a_.count('ˈ') == 1 else u_.index('ˈ')
+                u_ = u_[:cut] + 'ˌ' + u_[cut + 1:]
+            if a_.count('ˈ') > 1:
+                cut = a_.rindex('ˈ') if first(u_) and u_.count('ˈ') == 1 else a_.index('ˈ')
+                a_ = a_[:cut] + 'ˌ' + a_[cut + 1:]
+    m, n = beat(u_), beat(a_) if a_ else None
+    open_end = lambda x, k: k and k.group() in ('i', 'ʊ', 'u') and k.end() == len(x)
+    if open_end(a_, n): a_ = lengthen(a_); n = beat(a_)
+    if m and m.group() in LONG and ((n and n.group() in ('iː', 'uː')) or open_end(u_, m)): u_ = lengthen(u_)
+    # Tiền tố un-, up- và phần brush, sun... mang âm /ʌ/, không phải /ə/.
+    if w.startswith(('un', 'up')):
+        u_ = re.sub(r'^([ˌˈ]?)ə(?=[np])', r'\1ʌ', u_); a_ = re.sub(r'^([ˌˈ]?)ə(?=[np])', r'\1ʌ', a_)
+    if w.endswith('brush'): u_ = u_.replace('brəʃ', 'brʌʃ')
+    a_ = re.sub(r'(ˌ[^%sˈ]*)ər(?=[^ˌˈ%s]|$)' % (V, V), r'\1ɜːr', a_); a_ = re.sub(r'(ˌ[^%sˈ]*)ə(?!r)' % V, r'\1ʌ', a_)
+    chosen[w] = [u_, a_]
+# Soạn tay thắng mọi nguồn: từ ngắn một âm tiết, dạng mạnh của từ chức năng, thuật ngữ lập trình.
+for w, pair in json.load(open(HERE + '/ipa-tay.json', encoding='utf-8')).items():
+    if w in chosen: chosen[w] = pair
 json.dump(chosen, open(HERE + '/ipa-uk-us.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(HERE + '/doi-chieu.tsv', 'w', encoding='utf-8').write('loại\ttừ\tcấp\tbản cũ\tbản chọn\tghi chú\n' + '\n'.join('\t'.join(r) for r in rows) + '\n')
 print(dict(stat), 'có giọng Mỹ:', sum(1 for v in chosen.values() if v[1]))

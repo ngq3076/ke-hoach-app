@@ -1,0 +1,158 @@
+# Từ chức năng: chỉ để tra và học ngữ pháp, không đưa vào "từ mỗi ngày". Soạn 30/12/2026.
+# từ|cấp|loại=nghĩa|...|Anh|Việt|n:lưu ý   (lặp cặp Anh, Việt được)
+# loại: p giới từ, c liên từ, o đại từ, d từ hạn định, x trợ động từ, m số từ, i thán từ
+a|A1|d=một (người, vật bất kỳ)|I have a dog.|Tôi có một con chó.|n:Đứng trước âm phụ âm: a book, a university (đọc /j/). Trước âm nguyên âm thì dùng an.
+an|A1|d=một (trước âm nguyên âm)|She ate an apple.|Cô ấy ăn một quả táo.|n:Xét theo âm đọc chứ không theo chữ: an hour (h câm), a uniform.
+the|A1|d=(người, vật đã xác định)|Close the door, please.|Đóng cửa lại giúp mình.|n:Dùng khi cả hai bên đều biết đang nói tới cái nào.
+this|A1|d=này|o=cái này, đây|This bag is mine.|Cái túi này là của tôi.|n:Số ít, ở gần. Số nhiều là these.
+that|A1|d=đó, kia|o=cái đó|c=rằng, mà|That car is fast.|Chiếc xe kia chạy nhanh.|I think that he is right.|Tôi nghĩ rằng anh ấy đúng.|n:Số nhiều là those.
+these|A1|d=những ... này|o=những cái này|These shoes are new.|Đôi giày này mới.
+those|A1|d=những ... đó|o=những cái đó|Who are those people?|Những người kia là ai?
+some|A1|d=một vài, một ít|I need some help.|Tôi cần một chút giúp đỡ.|n:Dùng trong câu khẳng định và khi mời, xin. Câu hỏi, câu phủ định thường dùng any.
+any|A1|d=bất kỳ; chút nào|Do you have any questions?|Bạn có câu hỏi nào không?|n:Trong câu khẳng định, any nghĩa là "bất kỳ": Any bus will do.
+every|A1|d=mỗi, mọi|I run every day.|Ngày nào tôi cũng chạy bộ.|n:Theo sau là danh từ số ít: every student is.
+each|A1|d=mỗi|o=mỗi người, mỗi cái|Each child got a gift.|Mỗi đứa trẻ được một món quà.|n:each xét từng cái một, every nói cả nhóm.
+all|A1|d=tất cả|o=tất cả|All the shops are closed.|Tất cả cửa hàng đều đóng cửa.
+both|A1|d=cả hai|o=cả hai|Both my parents are teachers.|Cả bố và mẹ tôi đều là giáo viên.
+no|A1|d=không có ... nào|i=không|There is no milk left.|Không còn chút sữa nào.
+none|B1|o=không ai, không cái nào|None of my friends came.|Không ai trong số bạn tôi đến.
+several|A2|d=vài, một số|I called you several times.|Mình đã gọi bạn mấy lần.
+few|A2|d=ít (gần như không có)|Few people know this place.|Ít người biết chỗ này.|n:few: ít, gần như không. a few: một vài. Đi với danh từ đếm được; không đếm được thì dùng little.
+another|A2|d=một ... nữa, một ... khác|Can I have another cup?|Cho tôi thêm một tách nữa được không?|n:Theo sau là danh từ số ít.
+other|A1|d=khác|o=cái kia, người kia|Do you have other colours?|Bạn có màu khác không?|n:other + danh từ số nhiều; another + danh từ số ít.
+such|B1|d=như thế; thật là|It was such a good day.|Hôm đó thật là một ngày tuyệt vời.|n:such + (a) + tính từ + danh từ; so + tính từ.
+my|A1|d=của tôi|My name is Lan.|Tên tôi là Lan.
+your|A1|d=của bạn|Is this your pen?|Đây là bút của bạn à?|n:Đừng nhầm với you're = you are.
+his|A1|d=của anh ấy|o=cái của anh ấy|His sister is a nurse.|Chị anh ấy là y tá.
+her|A1|d=của cô ấy|o=cô ấy (tân ngữ)|I know her brother.|Tôi quen anh trai cô ấy.
+its|A1|d=của nó|The dog hurt its leg.|Con chó bị đau chân.|n:its = của nó. it's = it is hoặc it has.
+our|A1|d=của chúng tôi, của chúng ta|Our house is small.|Nhà chúng tôi nhỏ.
+their|A1|d=của họ|Their car is red.|Xe của họ màu đỏ.|n:Đừng nhầm với there (ở đó) và they're = they are.
+I|A1|o=tôi (chủ ngữ)|I am a student.|Tôi là sinh viên.|n:Luôn viết hoa.
+me|A1|o=tôi (tân ngữ)|Can you help me?|Bạn giúp mình được không?
+you|A1|o=bạn, các bạn|You are right.|Bạn đúng rồi.
+he|A1|o=anh ấy, ông ấy|He lives in Hue.|Anh ấy sống ở Huế.
+him|A1|o=anh ấy (tân ngữ)|I saw him yesterday.|Hôm qua tôi gặp anh ấy.
+she|A1|o=cô ấy, bà ấy|She speaks French.|Cô ấy nói tiếng Pháp.
+it|A1|o=nó|It is raining.|Trời đang mưa.|n:Làm chủ ngữ giả khi nói thời tiết, giờ giấc, khoảng cách.
+we|A1|o=chúng tôi, chúng ta|We are late.|Chúng ta trễ rồi.
+us|A1|o=chúng tôi, chúng ta (tân ngữ)|Come with us.|Đi với chúng tôi đi.
+they|A1|o=họ, chúng|They are playing outside.|Họ đang chơi bên ngoài.
+them|A1|o=họ, chúng (tân ngữ)|I bought them online.|Tôi mua chúng trên mạng.
+yours|A2|o=cái của bạn|Is this seat yours?|Chỗ này của bạn à?
+hers|A2|o=cái của cô ấy|The red bag is hers.|Cái túi đỏ là của cô ấy.
+ours|A2|o=cái của chúng tôi|That table is ours.|Bàn kia là của chúng tôi.
+theirs|A2|o=cái của họ|Our house is older than theirs.|Nhà chúng tôi cũ hơn nhà họ.
+myself|A2|o=chính tôi, tự tôi|I made it myself.|Tôi tự làm đấy.|n:by myself = một mình.
+yourself|A2|o=chính bạn, tự bạn|Take care of yourself.|Giữ gìn sức khỏe nhé.|n:Số nhiều là yourselves.
+himself|A2|o=chính anh ấy|He cut himself while cooking.|Anh ấy bị đứt tay khi nấu ăn.
+herself|A2|o=chính cô ấy|She taught herself English.|Cô ấy tự học tiếng Anh.
+itself|B1|o=chính nó|The door closed by itself.|Cửa tự đóng lại.
+ourselves|B1|o=chính chúng tôi|We enjoyed ourselves at the party.|Chúng tôi rất vui ở bữa tiệc.
+themselves|B1|o=chính họ|They built the house themselves.|Họ tự xây ngôi nhà.
+who|A1|o=ai; người mà|Who is that man?|Người đàn ông kia là ai?|The man who called is my uncle.|Người gọi điện là chú tôi.
+whom|B2|o=ai, người mà (tân ngữ)|To whom should I send this?|Tôi nên gửi cái này cho ai?|n:Trang trọng; khi nói thường dùng who.
+whose|A2|d=của ai|o=của ai; mà ... của người đó|Whose phone is this?|Điện thoại này của ai?|n:Đừng nhầm với who's = who is.
+which|A1|d=nào|o=cái nào; cái mà|Which colour do you want?|Bạn muốn màu nào?|n:Dùng khi chọn trong một số lựa chọn có giới hạn; không giới hạn thì dùng what.
+what|A1|o=gì, cái gì|d=gì, nào|What is your name?|Tên bạn là gì?
+whatever|B1|o=bất cứ cái gì|Eat whatever you like.|Bạn thích gì cứ ăn.
+whoever|B2|o=bất cứ ai|Whoever wins gets a prize.|Ai thắng sẽ được thưởng.
+someone|A2|o=ai đó|Someone is at the door.|Có ai đó ở cửa.|n:Đi với động từ số ít. somebody cùng nghĩa.
+somebody|A2|o=ai đó|Somebody took my umbrella.|Ai đó lấy ô của tôi rồi.
+something|A1|o=cái gì đó|I want something cold.|Tôi muốn thứ gì đó mát.|n:Tính từ đứng sau: something cold.
+anyone|A2|o=ai, bất kỳ ai|Is anyone home?|Có ai ở nhà không?
+anybody|A2|o=ai, bất kỳ ai|I didn't tell anybody.|Mình không nói với ai cả.
+anything|A2|o=gì, bất cứ cái gì|I can't see anything.|Tôi không thấy gì cả.
+everyone|A1|o=mọi người|Everyone is here.|Mọi người đều có mặt.|n:Đi với động từ số ít: everyone is.
+everybody|A1|o=mọi người|Everybody likes her.|Ai cũng thích cô ấy.
+everything|A1|o=mọi thứ|Everything is ready.|Mọi thứ đã sẵn sàng.
+no one|A2|o=không ai|No one knows the answer.|Không ai biết câu trả lời.|n:Đã mang nghĩa phủ định, không thêm not.
+nobody|A2|o=không ai|Nobody came to class.|Không ai đến lớp.
+nothing|A2|o=không có gì|There is nothing in the box.|Trong hộp không có gì.|n:Nói I have nothing hoặc I don't have anything, không nói I don't have nothing.
+each other|A2|o=nhau|They love each other.|Họ yêu nhau.
+and|A1|c=và|Tom and Mai are friends.|Tom và Mai là bạn.
+but|A1|c=nhưng|It's small but nice.|Nó nhỏ nhưng đẹp.
+or|A1|c=hoặc, hay|Tea or coffee?|Trà hay cà phê?
+because|A1|c=bởi vì|I stayed home because I was sick.|Tôi ở nhà vì bị ốm.|n:because + mệnh đề; because of + danh từ. Đã có because thì không thêm so.
+because of|A2|p=vì, do|We were late because of the rain.|Chúng tôi trễ vì mưa.|n:Theo sau là danh từ hoặc V-ing.
+if|A1|c=nếu; liệu có ... không|If it rains, we will stay home.|Nếu trời mưa, chúng ta sẽ ở nhà.|n:Mệnh đề if không dùng will: if it rains, không phải if it will rain.
+than|A1|c=hơn (so sánh)|He is taller than me.|Anh ấy cao hơn tôi.|n:Đừng nhầm với then (sau đó).
+as|A2|c=khi; vì; như|p=với vai trò là|She works as a nurse.|Cô ấy làm y tá.|n:as + tính từ + as: bằng, như. He is as tall as you.
+nor|B2|c=cũng không|He can't read, nor can he write.|Anh ấy không biết đọc, cũng không biết viết.|n:Sau nor phải đảo trợ động từ lên trước.
+provided|B2|c=miễn là, với điều kiện|You can go provided you finish your work.|Bạn được đi miễn là làm xong việc.
+in|A1|p=trong, ở; vào (tháng, năm, buổi)|She lives in Hanoi.|Cô ấy sống ở Hà Nội.|I was born in May.|Tôi sinh vào tháng Năm.|n:in + tháng, năm, mùa, buổi; on + ngày, thứ; at + giờ.
+on|A1|p=trên; vào (ngày, thứ)|The book is on the table.|Cuốn sách ở trên bàn.|See you on Monday.|Hẹn gặp bạn thứ Hai.
+at|A1|p=ở, tại; vào lúc (giờ)|Meet me at the station.|Gặp mình ở nhà ga nhé.|Class starts at seven.|Lớp học bắt đầu lúc bảy giờ.
+to|A1|p=đến, tới; cho|I go to school by bus.|Tôi đi học bằng xe buýt.|n:Không dùng to trước home, here, there: go home.
+for|A1|p=cho; trong (khoảng thời gian)|This gift is for you.|Món quà này dành cho bạn.|I have lived here for ten years.|Tôi đã sống ở đây mười năm.|n:for + khoảng thời gian (ten years); since + mốc (2015).
+from|A1|p=từ|I come from Vietnam.|Tôi đến từ Việt Nam.
+of|A1|p=của; về; trong số|The door of the car is open.|Cửa xe đang mở.
+with|A1|p=với; bằng (dụng cụ)|Come with me.|Đi với tôi.|I cut it with a knife.|Tôi cắt nó bằng dao.
+by|A1|p=bởi; bằng (phương tiện); trước (hạn)|I go to work by bus.|Tôi đi làm bằng xe buýt.|Finish it by Friday.|Làm xong trước thứ Sáu nhé.|n:by Friday: muộn nhất là thứ Sáu. until Friday: kéo dài tới thứ Sáu.
+into|A2|p=vào trong|He walked into the room.|Anh ấy bước vào phòng.|n:into chỉ sự di chuyển vào; in chỉ vị trí.
+onto|B1|p=lên trên|The cat jumped onto the bed.|Con mèo nhảy lên giường.
+upon|B2|p=trên; ngay khi (trang trọng)|Once upon a time, there was a king.|Ngày xửa ngày xưa có một vị vua.
+under|A1|p=dưới|The shoes are under the bed.|Đôi giày ở dưới giường.
+beneath|B2|p=bên dưới|The boat sank beneath the water.|Con thuyền chìm xuống dưới nước.
+beyond|B1|p=bên kia; vượt quá|The village is beyond the hill.|Ngôi làng ở bên kia đồi.
+alongside|B2|p=dọc theo; cùng với|She worked alongside her father.|Cô ấy làm việc cùng cha.
+via|B2|p=qua, bằng đường|Send it to me via email.|Gửi nó cho tôi qua email.
+versus|B2|p=đấu với; so với|It is Vietnam versus Thailand tonight.|Tối nay Việt Nam gặp Thái Lan.|n:Viết tắt: vs.
+per|B1|p=mỗi, trên một|It costs ten dollars per person.|Giá mười đô mỗi người.
+including|A2|p=kể cả, bao gồm|Six people came, including me.|Có sáu người đến, kể cả tôi.
+regarding|B2|p=về việc, liên quan đến|I am writing regarding your order.|Tôi viết thư về đơn hàng của bạn.
+concerning|B2|p=về, liên quan đến|He asked questions concerning safety.|Anh ấy hỏi về vấn đề an toàn.
+considering|B2|p=xét đến, nếu xét|Considering his age, he runs fast.|Xét theo tuổi thì ông ấy chạy nhanh.
+according to|B1|p=theo (nguồn tin, ai đó)|According to Lan, the test is easy.|Theo Lan thì bài kiểm tra dễ.|n:Không dùng cho ý kiến của chính mình: nói In my opinion.
+instead of|A2|p=thay vì|Drink water instead of cola.|Uống nước lọc thay vì nước ngọt.|n:Theo sau là danh từ hoặc V-ing.
+next to|A1|p=bên cạnh|The bank is next to the school.|Ngân hàng ở cạnh trường học.
+out of|A2|p=ra khỏi; hết|He ran out of the house.|Anh ấy chạy ra khỏi nhà.
+due to|B1|p=do, vì|The flight was late due to fog.|Chuyến bay trễ do sương mù.|n:Trang trọng hơn because of.
+in front of|A1|p=phía trước|He stood in front of the door.|Anh ấy đứng trước cửa.|n:Đối diện bên kia đường thì dùng opposite.
+could|A2|x=có thể (quá khứ, hoặc lịch sự hơn can)|Could you open the door?|Bạn mở cửa giúp được không?|She could swim at five.|Lên năm cô ấy đã biết bơi.|n:Theo sau là động từ nguyên mẫu không to.
+should|A2|x=nên|You should see a doctor.|Bạn nên đi khám bác sĩ.|n:Lời khuyên, nhẹ hơn must. Quá khứ: should have + V3 (đáng lẽ nên).
+must|A2|x=phải; chắc hẳn|You must wear a helmet.|Bạn phải đội mũ bảo hiểm.|She must be tired.|Chắc hẳn cô ấy mệt.|n:mustn't = cấm. Không cần thiết thì dùng don't have to. Quá khứ dùng had to.
+might|A2|x=có thể, có lẽ|It might rain later.|Lát nữa có thể mưa.|n:Khả năng thấp hơn may một chút.
+would|A2|x=sẽ (giả định, lịch sự); thường (thói quen cũ)|I would like some tea.|Tôi muốn dùng chút trà.|If I had money, I would travel.|Nếu có tiền, tôi sẽ đi du lịch.
+shall|B1|x=nhé, sẽ (đề nghị)|Shall we go?|Mình đi nhé?|n:Chủ yếu dùng với I và we trong lời đề nghị.
+ought to|B1|x=nên|You ought to apologize.|Bạn nên xin lỗi.|n:Gần như should, ít dùng hơn.
+have to|A1|x=phải|I have to get up early.|Tôi phải dậy sớm.|n:don't have to = không cần, khác với mustn't = không được phép.
+used to|A2|x=đã từng (nay không còn)|I used to live in Hue.|Tôi từng sống ở Huế.|n:used to + V: từng làm. be used to + V-ing: quen với việc làm.
+am|A1|x=là, thì, ở (đi với I)|I am tired.|Tôi mệt.
+is|A1|x=là, thì, ở (đi với he, she, it)|She is a teacher.|Cô ấy là giáo viên.
+are|A1|x=là, thì, ở (đi với you, we, they)|They are at home.|Họ đang ở nhà.
+was|A1|x=đã là, đã ở (I, he, she, it)|He was at school.|Anh ấy đã ở trường.
+were|A1|x=đã là, đã ở (you, we, they)|We were very happy.|Chúng tôi đã rất vui.
+been|A2|x=(dạng V3 của be)|I have been to Japan.|Tôi đã từng đến Nhật.|n:have been to: đã đi và đã về. have gone to: đã đi, chưa về.
+does|A1|x=(trợ động từ cho he, she, it)|Does she like fish?|Cô ấy có thích cá không?|n:Đã có does thì động từ chính trở về nguyên mẫu.
+did|A1|x=(trợ động từ quá khứ)|Did you sleep well?|Bạn ngủ ngon không?|n:Đã có did thì động từ chính trở về nguyên mẫu: Did you go.
+has|A1|x=có; (trợ động từ cho he, she, it)|He has two sons.|Anh ấy có hai con trai.
+had|A2|x=đã có; (trợ động từ quá khứ hoàn thành)|I had a cat.|Tôi từng nuôi một con mèo.
+hi|A1|i=chào|Hi, how are you?|Chào, bạn khỏe không?|n:Thân mật hơn hello.
+hey|A1|i=này, ê|Hey, wait for me!|Này, đợi mình với!
+goodbye|A1|i=tạm biệt|She said goodbye and left.|Cô ấy chào tạm biệt rồi đi.
+one|A1|m=một|I have one brother.|Tôi có một em trai.
+two|A1|m=hai|I speak two languages.|Tôi nói được hai thứ tiếng.
+three|A1|m=ba|We have three cats.|Chúng tôi có ba con mèo.
+four|A1|m=bốn|A table has four legs.|Cái bàn có bốn chân.
+five|A1|m=năm|I get up at five.|Tôi dậy lúc năm giờ.
+six|A1|m=sáu|She is six years old.|Con bé sáu tuổi.
+seven|A1|m=bảy|A week has seven days.|Một tuần có bảy ngày.
+eight|A1|m=tám|Work starts at eight.|Tám giờ bắt đầu làm việc.
+nine|A1|m=chín|The shop opens at nine.|Cửa hàng mở cửa lúc chín giờ.
+ten|A1|m=mười|Count to ten.|Đếm đến mười.
+eleven|A1|m=mười một|He went to bed at eleven.|Anh ấy đi ngủ lúc mười một giờ.
+twelve|A1|m=mười hai|A year has twelve months.|Một năm có mười hai tháng.
+thirteen|A1|m=mười ba|She is thirteen today.|Hôm nay cô bé tròn mười ba tuổi.|n:-teen nhấn ở cuối (thirTEEN), -ty nhấn ở đầu (THIRty).
+fifteen|A1|m=mười lăm|Wait fifteen minutes.|Đợi mười lăm phút.|n:Viết fif-, không viết five-.
+twenty|A1|m=hai mươi|There are twenty chairs.|Có hai mươi cái ghế.
+thirty|A1|m=ba mươi|It takes thirty minutes.|Mất ba mươi phút.
+forty|A1|m=bốn mươi|My father is over forty.|Bố tôi ngoài bốn mươi.|n:Viết forty, không có chữ u.
+fifty|A1|m=năm mươi|The ticket costs fifty dollars.|Vé giá năm mươi đô.
+sixty|A1|m=sáu mươi|An hour has sixty minutes.|Một giờ có sáu mươi phút.
+seventy|A1|m=bảy mươi|Grandpa is seventy.|Ông bảy mươi tuổi.
+eighty|A1|m=tám mươi|Drive at eighty here.|Đoạn này chạy tám mươi thôi.
+ninety|A1|m=chín mươi|The exam lasts ninety minutes.|Bài thi kéo dài chín mươi phút.
+hundred|A1|m=một trăm|Two hundred people came.|Có hai trăm người đến.|n:Sau con số thì không thêm s: two hundred. Nói chung chung mới là hundreds of.
+thousand|A2|m=một nghìn|It costs ten thousand dong.|Giá mười nghìn đồng.
+million|A2|m=một triệu|The city has nine million people.|Thành phố có chín triệu dân.

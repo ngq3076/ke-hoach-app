@@ -1,0 +1,406 @@
+{
+ "me": [
+  "miː",
+  ""
+ ],
+ "he": [
+  "hiː",
+  ""
+ ],
+ "she": [
+  "ʃiː",
+  ""
+ ],
+ "we": [
+  "wiː",
+  ""
+ ],
+ "three": [
+  "θriː",
+  ""
+ ],
+ "you": [
+  "juː",
+  ""
+ ],
+ "to": [
+  "tuː",
+  ""
+ ],
+ "two": [
+  "tuː",
+  ""
+ ],
+ "few": [
+  "fjuː",
+  ""
+ ],
+ "who": [
+  "huː",
+  ""
+ ],
+ "whom": [
+  "huːm",
+  ""
+ ],
+ "whose": [
+  "huːz",
+  ""
+ ],
+ "your": [
+  "jɔː",
+  "jʊr"
+ ],
+ "yours": [
+  "jɔːz",
+  "jʊrz"
+ ],
+ "yourself": [
+  "jɔːˈself",
+  "jʊrˈself"
+ ],
+ "itself": [
+  "ɪtˈself",
+  ""
+ ],
+ "into": [
+  "ˈɪntuː",
+  ""
+ ],
+ "the": [
+  "ðə",
+  ""
+ ],
+ "and": [
+  "ænd",
+  ""
+ ],
+ "per": [
+  "pɜː",
+  "pɜːr"
+ ],
+ "been": [
+  "biːn",
+  "bɪn"
+ ],
+ "used to": [
+  "ˈjuːst tuː",
+  ""
+ ],
+ "have to": [
+  "ˈhæf tuː",
+  ""
+ ],
+ "according to": [
+  "əˈkɔːdɪŋ tuː",
+  "əˈkɔːrdɪŋ tuː"
+ ],
+ "next to": [
+  "ˈnekst tuː",
+  ""
+ ],
+ "due to": [
+  "ˈdjuː tuː",
+  "ˈduː tuː"
+ ],
+ "ought to": [
+  "ˈɔːt tuː",
+  ""
+ ],
+ "face to face": [
+  "feɪs tuː feɪs",
+  ""
+ ],
+ "up-to-date": [
+  "ʌp tuː deɪt",
+  ""
+ ],
+ "beyond": [
+  "bɪˈjɒnd",
+  "biˈjɑːnd"
+ ],
+ "alongside": [
+  "əˌlɒŋˈsaɪd",
+  "əˌlɔːŋˈsaɪd"
+ ],
+ "seven": [
+  "ˈsevən",
+  ""
+ ],
+ "eleven": [
+  "ɪˈlevən",
+  ""
+ ],
+ "nobody": [
+  "ˈnəʊbədi",
+  "ˈnoʊbədi"
+ ],
+ "somebody": [
+  "ˈsʌmbədi",
+  ""
+ ],
+ "everybody": [
+  "ˈevribɒdi",
+  "ˈevribɑːdi"
+ ],
+ "each other": [
+  "iːtʃ ˈʌðə",
+  "iːtʃ ˈʌðər"
+ ],
+ "thirteen": [
+  "ˌθɜːˈtiːn",
+  "ˌθɜːrˈtiːn"
+ ],
+ "fifteen": [
+  "ˌfɪfˈtiːn",
+  ""
+ ],
+ "breakpoint": [
+  "ˈbreɪkpɔɪnt",
+  ""
+ ],
+ "dropdown": [
+  "ˈdrɒpdaʊn",
+  "ˈdrɑːpdaʊn"
+ ],
+ "encapsulation": [
+  "ɪnˌkæpsjʊˈleɪʃən",
+  "ɪnˌkæpsəˈleɪʃən"
+ ],
+ "middleware": [
+  "ˈmɪdəlweə",
+  "ˈmɪdəlwer"
+ ],
+ "placeholder": [
+  "ˈpleɪsˌhəʊldə",
+  "ˈpleɪsˌhoʊldər"
+ ],
+ "recursion": [
+  "rɪˈkɜːʃən",
+  "rɪˈkɜːrʒən"
+ ],
+ "refactor": [
+  "ˌriːˈfæktə",
+  "ˌriːˈfæktər"
+ ],
+ "runtime": [
+  "ˈrʌntaɪm",
+  ""
+ ],
+ "webhook": [
+  "ˈwebhʊk",
+  ""
+ ],
+ "workaround": [
+  "ˈwɜːkəˌraʊnd",
+  "ˈwɜːrkəˌraʊnd"
+ ],
+ "asynchronous": [
+  "eɪˈsɪŋkrənəs",
+  ""
+ ],
+ "boolean": [
+  "ˈbuːliən",
+  ""
+ ],
+ "compiler": [
+  "kəmˈpaɪlə",
+  "kəmˈpaɪlər"
+ ],
+ "configuration": [
+  "kənˌfɪgəˈreɪʃən",
+  "kənˌfɪgjəˈreɪʃən"
+ ],
+ "deprecated": [
+  "ˈdeprəkeɪtɪd",
+  ""
+ ],
+ "initialize": [
+  "ɪˈnɪʃəlaɪz",
+  ""
+ ],
+ "nested": [
+  "ˈnestɪd",
+  ""
+ ],
+ "null": [
+  "nʌl",
+  ""
+ ],
+ "override": [
+  "ˌəʊvəˈraɪd",
+  "ˌoʊvərˈraɪd"
+ ],
+ "polymorphism": [
+  "ˌpɒliˈmɔːfɪzəm",
+  "ˌpɑːliˈmɔːrfɪzəm"
+ ],
+ "reusable": [
+  "ˌriːˈjuːzəbəl",
+  ""
+ ],
+ "template": [
+  "ˈtempleɪt",
+  "ˈtemplət"
+ ],
+ "toggle": [
+  "ˈtɒgəl",
+  "ˈtɑːgəl"
+ ],
+ "undefined": [
+  "ˌʌndɪˈfaɪnd",
+  ""
+ ],
+ "variable": [
+  "ˈveəriəbəl",
+  "ˈveriəbəl"
+ ],
+ "vulnerability": [
+  "ˌvʌlnərəˈbɪləti",
+  ""
+ ],
+ "array": [
+  "əˈreɪ",
+  ""
+ ],
+ "authorization": [
+  "ˌɔːθəraɪˈzeɪʃən",
+  "ˌɔːθərəˈzeɪʃən"
+ ],
+ "documentation": [
+  "ˌdɒkjʊmenˈteɪʃən",
+  "ˌdɑːkjəmenˈteɪʃən"
+ ],
+ "protocol": [
+  "ˈprəʊtəkɒl",
+  "ˈproʊtəkɔːl"
+ ],
+ "callback": [
+  "ˈkɔːlbæk",
+  ""
+ ],
+ "transaction": [
+  "trænˈzækʃən",
+  ""
+ ],
+ "selector": [
+  "sɪˈlektə",
+  "sɪˈlektər"
+ ],
+ "timeout": [
+  "ˈtaɪmaʊt",
+  ""
+ ],
+ "real": [
+  "rɪəl",
+  "ˈriːəl"
+ ],
+ "earring": [
+  "ˈɪərɪŋ",
+  "ˈɪrɪŋ"
+ ],
+ "cruel": [
+  "ˈkruːəl",
+  ""
+ ],
+ "cruelly": [
+  "ˈkruːəli",
+  ""
+ ],
+ "easygoing": [
+  "ˌiːziˈgəʊɪŋ",
+  "ˌiːziˈgoʊɪŋ"
+ ],
+ "naively": [
+  "naɪˈiːvli",
+  "nɑːˈiːvli"
+ ],
+ "policewoman": [
+  "pəˈliːswʊmən",
+  ""
+ ],
+ "individualism": [
+  "ˌɪndɪˈvɪdʒuəlɪzəm",
+  "ˌɪndəˈvɪdʒuəlɪzəm"
+ ],
+ "souvenir": [
+  "ˌsuːvəˈnɪə",
+  "ˌsuːvəˈnɪr"
+ ],
+ "suicide": [
+  "ˈsuːɪsaɪd",
+  "ˈsuːəsaɪd"
+ ],
+ "illegally": [
+  "ɪˈliːgəli",
+  ""
+ ],
+ "room": [
+  "ruːm",
+  ""
+ ],
+ "teammate": [
+  "ˈtiːmmeɪt",
+  ""
+ ],
+ "roommate": [
+  "ˈruːmmeɪt",
+  ""
+ ],
+ "encyclopedia": [
+  "ɪnˌsaɪkləˈpiːdiə",
+  ""
+ ],
+ "unusual": [
+  "ʌnˈjuːʒuəl",
+  ""
+ ],
+ "unusually": [
+  "ʌnˈjuːʒuəli",
+  ""
+ ],
+ "reprint": [
+  "ˌriːˈprɪnt",
+  ""
+ ],
+ "aluminum": [
+  "əˈluːmɪnəm",
+  ""
+ ],
+ "gutsy": [
+  "ˈgʌtsi",
+  ""
+ ],
+ "hitherto": [
+  "ˌhɪðəˈtuː",
+  "ˌhɪðərˈtuː"
+ ],
+ "superficially": [
+  "ˌsuːpəˈfɪʃəli",
+  "ˌsuːpərˈfɪʃəli"
+ ],
+ "elsewhere": [
+  "ˌelsˈweə",
+  "ˈelswer"
+ ],
+ "furthermore": [
+  "ˌfɜːðəˈmɔː",
+  "ˈfɜːrðərmɔːr"
+ ],
+ "inside": [
+  "ˌɪnˈsaɪd",
+  ""
+ ],
+ "differently": [
+  "ˈdɪfrəntli",
+  ""
+ ],
+ "genuinely": [
+  "ˈdʒenjuɪnli",
+  ""
+ ],
+ "genuine": [
+  "ˈdʒenjuɪn",
+  ""
+ ]
+}

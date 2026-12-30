@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { gzipSync } from 'node:zlib'
+import { timGoc } from './tim-goc.mjs'
 
 const DATA = resolve(process.argv[2] ?? join(dirname(fileURLToPath(import.meta.url)), '..', 'data'))
 const BUDGET = { pack: 100 * 1024, packGzip: 35 * 1024, starter: 80 * 1024, index: 20 * 1024, partSize: 200 }
@@ -83,7 +84,14 @@ const starter = JSON.parse(starterText)
 if (Buffer.byteLength(starterText) > BUDGET.starter) fail('starter.json vượt ngân sách')
 if (hash(starterText) !== index.starter.h || starter.length !== index.starter.count) fail('starter.json không khớp index')
 for (const entry of starter) if (JSON.stringify(byWord.get(entry.w)) !== JSON.stringify(entry)) fail(`starter: "${entry.w}" khác bản trong gói`)
-if (hash(index.packs.map((p) => p.h).join('') + index.starter.h) !== index.version) fail('index.version không khớp nội dung')
+const extra = {}
+for (const [name, info] of Object.entries(index.extras)) {
+  const text = read(info.file)
+  if (hash(text) !== info.h) fail(`${info.file}: mã nội dung không khớp index`)
+  if (gzipSync(text).length > 40 * 1024) fail(`${info.file}: vượt 40 KB nén`)
+  extra[name] = JSON.parse(text)
+}
+if (hash(index.packs.map((p) => p.h).join('') + index.starter.h + Object.values(index.extras).map((e) => e.h).join('')) !== index.version) fail('index.version không khớp nội dung')
 
 // Những điều người dùng sẽ để ý ngay nếu sai.
 const posOf = (word) => (byWord.get(word)?.m ?? []).map(([pos]) => pos)
@@ -100,6 +108,26 @@ for (const entry of byWord.values()) if (!entry.d && !(entry.x ?? []).some(([en,
 const basic = [...byWord.values()].filter((e) => e.lv === 'A1' || e.lv === 'A2')
 const noViExample = basic.filter((e) => !(e.x ?? []).some((pair) => pair[1]))
 expect(!noViExample.length, `${noViExample.length} từ cấp A thiếu ví dụ tiếng Việt: ${noViExample.slice(0, 5).map((e) => e.w)}`)
+
+// Mỗi nghĩa một câu ở cấp A, B1: câu chính (nghĩa ghi ở "i") cộng các câu ở "y" phải phủ hết nghĩa.
+for (const e of byWord.values()) {
+  const senses = e.m.flatMap(([pos, list]) => list.map((_, i) => pos + i))
+  const told = [...(e.i ? [e.i] : []), ...(e.y ?? []).map(([sense]) => sense)]
+  if (e.y && (new Set(told).size !== told.length || told.some((s) => !senses.includes(s)))) fail(`"${e.w}": câu theo nghĩa lặp hoặc trỏ sai nghĩa`)
+  for (const [, en, vi] of e.y ?? []) if (!isText(en) || !isText(vi) || !/^["“A-Z].*[.?!]["”]?$/.test(en)) fail(`"${e.w}": câu theo nghĩa lỗi "${en}"`)
+}
+// Nguyên âm nhấn ở cuối từ phải dài: see /siː/, không phải /si/. Lỗi này từng lọt vì phép đối chiếu bỏ qua độ dài.
+for (const e of byWord.values()) for (const ipa of [e.ipa, e.us]) if (ipa && !/[ -]/.test(e.w) && (/ˈ[^ɑɒɔəɜɪiʊuæʌaoeɛ]*[iʊu]$/.test(ipa) || /^[^ɑɒɔəɜɪiʊuæʌaoeɛˈ]*[iʊu]$/.test(ipa))) fail(`"${e.w}": phiên âm "${ipa}" thiếu dấu dài`)
+// Từ chức năng, Lập trình web, dạng biến đổi.
+const small = new Map(extra['chuc-nang'].map((e) => [e.w, e])), web = new Map(extra['lap-trinh'].map((e) => [e.w, e]))
+for (const e of [...small.values(), ...web.values()]) if (!isText(e.ipa) || !e.m.length || !e.x.every((pair) => pair.length === 2 && pair.every(isText))) fail(`"${e.w}": mục phụ thiếu phần`)
+for (const w of ['because', 'should', 'must', 'something', 'if', 'would']) expect(small.has(w), `thiếu từ chức năng "${w}"`)
+for (const w of ['variable', 'array', 'class', 'object', 'constructor', 'token', 'commit']) expect(web.has(w), `thiếu từ lập trình "${w}"`)
+for (const w of web.keys()) expect([...byWord.values()].some((e) => e.w.toLowerCase() === w.toLowerCase() && e.it), `"${w}" chưa có dấu "it" trong gói từ`)
+const inData = (w) => byWord.has(w) || small.has(w)
+for (const [go, goc] of [['went', 'go'], ['bought', 'buy'], ['children', 'child'], ['running', 'run'], ['studies', 'study'], ['bigger', 'big'], ['better', 'good'], ['lying', 'lie'], ['knives', 'knife'], ['happily', 'happy'], ['made', 'make'], ['making', 'make']]) {
+  expect(timGoc(go, extra['bien-doi'], inData).includes(goc), `tra "${go}" phải ra "${goc}"`)
+}
 
 // Phần liên kết: từ dễ nhầm, phrasal verb, collocation (build-links.mjs).
 const linkIndex = JSON.parse(read('links/index.json'))
@@ -118,6 +146,7 @@ for (const item of linkIndex.files) {
       if (!isText(tip) || !list.length) fail(`${name}: nhóm dễ nhầm lỗi`)
       for (const [other, gloss] of list) if (!isText(other) || !isText(gloss) || other === word) fail(`${name}: từ dễ nhầm lỗi "${other}"`)
     }
+    for (const [phrase, pair] of Object.entries(link.kx ?? {})) if (!link.k?.some(([p]) => p === phrase) || pair.length !== 2 || !pair.every(isText)) fail(`${name}: câu của cụm lỗi "${phrase}"`)
     for (const [kind, count] of [['p', 'pn'], ['k', 'kn']]) {
       const list = link[kind] ?? []
       if (list.length && !(link[count] >= 0 && link[count] <= list.length)) fail(`${name}: "${count}" sai`)
@@ -142,6 +171,7 @@ const seenNone = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.
 const none = Object.fromEntries(['k', 'p', 'f'].map((key) => [key, new Set(seenNone[key].split('|'))]))
 const RULES = {
   'nghĩa soạn tay': (e) => !e.d,
+  'mỗi nghĩa một câu': (e) => e.m.reduce((n, [, list]) => n + list.length, 0) === 1 || (e.y?.length ?? 0) + 1 === e.m.reduce((n, [, list]) => n + list.length, 0),
   'ví dụ có dịch': (e) => (e.x ?? []).some((pair) => pair[1]),
   'phiên âm': (e) => isText(e.ipa),
   'chủ đề': (e) => index.topics[e.t] && e.t !== 'general',

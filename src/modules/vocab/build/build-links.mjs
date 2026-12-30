@@ -32,7 +32,7 @@ const IRREGULAR = { made: 'make', took: 'take', taken: 'take', gave: 'give', giv
 const baseOf = (raw) => {
   const w = raw.toLowerCase()
   if (byWord.has(w)) return w
-  if (IRREGULAR[w]) return IRREGULAR[w]
+  if (Object.hasOwn(IRREGULAR, w)) return IRREGULAR[w]
   for (const [end, add] of [['ies', 'y'], ['ied', 'y'], ['es', ''], ['s', ''], ['ing', ''], ['ing', 'e'], ['ed', ''], ['ed', 'e']]) {
     const base = w.endsWith(end) && w.slice(0, -end.length) + add
     if (base && base.length > 2 && byWord.has(base)) return base
@@ -77,7 +77,7 @@ for (const { tip, words } of groups) {
     if (byWord.has(word.toLowerCase())) linkOf(word.toLowerCase()).c.push([tip, words.filter(([w]) => w !== word)])
   }
 }
-for (const line of lines('phrasal.vi.txt')) {
+for (const line of [...lines('phrasal.vi.txt'), ...lines('phrasal-them.vi.txt')]) {
   const [verb, body] = [line.slice(0, line.indexOf(':')).trim(), line.slice(line.indexOf(':') + 1)]
   if (!byWord.has(verb)) {
     outside.add(verb)
@@ -86,9 +86,10 @@ for (const line of lines('phrasal.vi.txt')) {
   for (const [rest, vi] of pairs(body, `phrasal ${verb}`)) if (!addPhrase(verb, 'p', `${verb} ${rest}`, vi)) problems.push(`phrasal: lặp "${verb} ${rest}"`)
 }
 const LIGHT = new Set('be not all more most other same such own very too just now then here there up down out off on in over away back'.split(' '))
-const cross = []
+const cross = [], own = new Set()
 // Cụm nằm ở ba tệp collocations*.vi.txt và ở ô "k:" cuối dòng của các tệp soạn nghĩa.
-const inline = ['core-b1.vi.txt'].flatMap((file) => lines(file)).flatMap((line) => {
+const newWeb = lines('lap-trinh.vi.txt').filter((line) => line[0] === '+').map((line) => line.slice(1))
+const inline = [...lines('core-b1.vi.txt'), ...newWeb].flatMap((line) => {
   const cells = line.split('|'), k = cells.find((c) => c.startsWith('k:'))
   return k ? [`${cells[0]}: ${k.slice(2)}`] : []
 })
@@ -97,7 +98,7 @@ for (const line of [...lines('collocations.vi.txt'), ...lines('collocations-a.vi
   if (!byWord.has(word)) outside.add(word)
   for (const [pattern, vi] of pairs(body, `collocations ${word}`)) {
     const phrase = pattern.replaceAll('~', byWord.get(word)?.w ?? word)
-    if (byWord.has(word)) addPhrase(word, 'k', phrase, vi)
+    if (byWord.has(word)) addPhrase(word, 'k', phrase, vi), own.add(`${word}|${phrase}`)
     cross.push([word, phrase, vi])
   }
 }
@@ -111,7 +112,7 @@ const curated = { groups: groups.length, p: [...links.values()].reduce((n, l) =>
 const PARTICLES = new Set('up down out off on in over away back through about around round along for after into to by with at of from across aside together forward behind apart against under ahead upon without'.split(' '))
 const FIXES = { hây: 'hãy', hoân: 'hoãn', đâ: 'đã', mâi: 'mãi', xâ: 'xã', đọi: 'đợi', ngâ: 'ngã', dâ: 'dã', lâng: 'lãng', giân: 'giãn', nhân: 'nhân' }
 const text = (html) => html.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').replace(/^[\s,;:.]+|[\s,;:.]+$/g, '')
-  .replace(/[\p{L}]+/gu, (w) => FIXES[w] ?? w)
+  .replace(/[\p{L}]+/gu, (w) => (Object.hasOwn(FIXES, w) ? FIXES[w] : w))
 // Bỏ nghĩa chỉ trỏ sang mục khác, và nhãn cổ, tục, lóng, chuyên ngành hẹp.
 const RARE = /\((từ cổ|từ hiếm|xem|như|hàng hải|quân sự|từ lóng|thô tục|đánh bài|sử học|pháp lý|thể dục,thể thao|kỹ thuật|ngành|tôn giáo|săn bắn|đùa cợt|thơ ca|văn học|nghĩa hiếm|ê-cốt|điện học|giải phẫu|sinh vật|hoá học|âm nhạc|rađiô|từ mỹ)/i
 const meaning = (vi) => {
@@ -176,6 +177,7 @@ const probes = (phrase) => {
 }
 for (const list of extraK.values()) for (const [phrase] of list) probes(phrase).forEach(want)
 for (const list of extraP.values()) for (const [phrase] of list) want(phrase)
+for (const link of links.values()) for (const [phrase] of link.k) probes(phrase).forEach(want)
 const baseCache = new Map()
 const cachedBase = (w) => baseCache.get(w) ?? baseCache.set(w, baseOf(w) ?? w).get(w)
 const hit = (key) => wanted.has(key) && wanted.set(key, wanted.get(key) + 1)
@@ -190,6 +192,11 @@ for (const line of readFileSync(source('src-iwslt', 'txt', 'train.en'), 'utf8').
 const usage = (phrase) => Math.min(...probes(phrase).map((key) => wanted.get(key) ?? 0))
 for (const [word, list] of extraK) extraK.set(word, list.filter(([phrase]) => usage(phrase) >= 2).sort((a, b) => usage(b[0]) - usage(a[0])))
 for (const list of extraP.values()) list.sort((a, b) => wanted.get(b[0]) - wanted.get(a[0]))
+// Cụm soạn tay: hay dùng đứng trước, để 5 cụm đầu là 5 cụm đáng học nhất. Cụm soạn riêng cho từ đó được ưu tiên hơn cụm mượn từ từ khác.
+for (const [word, link] of links) {
+  const score = new Map(link.k.map(([phrase], i) => [phrase, Math.log2(1 + usage(phrase)) + (own.has(`${word}|${phrase}`) ? 2 : 0) - i / 1000]))
+  link.k.sort((a, b) => score.get(b[0]) - score.get(a[0]))
+}
 let fromDictP = 0, fromDictK = 0
 for (const [word, list] of extraP) for (const [phrase, vi] of list) if (vi.length <= 90 && addPhrase(word, 'p', phrase, vi)) fromDictP++
 const MAX_K = 40
@@ -203,10 +210,12 @@ for (const [word, list] of extraK) for (const [phrase, vi] of list) {
 const dict = (file) => readFileSync(source('src-wordnet', 'package', 'dict', file), 'latin1')
 const verbData = dict('data.verb')
 let fromWordNet = 0
+// Cấp A, B1 đã dịch xong (phrasal-them.vi.txt): cụm chỉ có nghĩa tiếng Anh còn lại là loại hiếm, bỏ.
+const translated = new Set(['A1', 'A2', 'B1'])
 for (const line of dict('index.verb').split('\n')) {
   const cells = line.split(' ')
   const phrase = cells[0].replaceAll('_', ' '), parts = phrase.split(' ')
-  if (parts.length < 2 || !byWord.has(parts[0]) || !parts.slice(1).every((w) => PARTICLES.has(w))) continue
+  if (parts.length < 2 || !byWord.has(parts[0]) || translated.has(byWord.get(parts[0]).lv) || !parts.slice(1).every((w) => PARTICLES.has(w))) continue
   const offset = Number(cells.find((c) => /^\d{8}$/.test(c)))
   const gloss = verbData.slice(offset, verbData.indexOf('\n', offset)).split(' | ')[1].split(/; "|;/)[0].trim()
   if (addPhrase(parts[0], 'p', phrase, '', gloss)) fromWordNet++
@@ -226,7 +235,7 @@ const link2 = (a, b, tip, kind) => {
   auto[kind]++
 }
 const bySound = new Map()
-for (const w of single) if (cmu[w]) (bySound.get(cmu[w].replace(/\d/g, '')) ?? bySound.set(cmu[w].replace(/\d/g, ''), []).get(cmu[w].replace(/\d/g, ''))).push(w)
+for (const w of single) if (Object.hasOwn(cmu, w)) (bySound.get(cmu[w].replace(/\d/g, '')) ?? bySound.set(cmu[w].replace(/\d/g, ''), []).get(cmu[w].replace(/\d/g, ''))).push(w)
 for (const list of bySound.values()) for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) link2(list[i], list[j], 'Hai từ đọc giống nhau (giọng Mỹ).', 'sound')
 const masks = new Map()
 // Bỏ cặp chỉ vần với nhau (mother, bother) và các đuôi -ing, -ly, -ness, -ed: ít ai nhầm.
@@ -296,6 +305,66 @@ if (problems.length) {
   process.exit(1)
 }
 
+// ---------- Câu cho cụm: lấy từ chính các câu đã soạn trong kho ----------
+const sentences = [], bySlot = new Map()
+const tokensOf = (s) => (s.toLowerCase().match(/[a-z][a-z'-]*/g) ?? []).map(cachedBase)
+const addSentence = ([en, vi]) => {
+  if (!vi) return
+  const tokens = tokensOf(en), at = sentences.push({ en, vi, tokens }) - 1
+  for (const t of new Set(tokens)) (bySlot.get(t) ?? bySlot.set(t, []).get(t)).push(at)
+}
+for (const e of entries) if (!e.d) (e.x ?? []).forEach(addSentence), (e.y ?? []).forEach(([, en, vi]) => addSentence([en, vi]))
+for (const item of JSON.parse(readFileSync(join(DATA, 'lap-trinh.json'), 'utf8'))) item.x.forEach(addSentence)
+for (const line of lines('cau-cum.vi.txt')) addSentence(line.split('|').map((s) => s.trim()))
+// Đã đọc lại và thấy câu không đúng nghĩa của cụm: cau-cum-sai.txt, mỗi dòng cụm|câu.
+const WRONG = new Set(lines('cau-cum-sai.txt'))
+const SLOT = new Set("a an the one's your my his her its our their someone something somebody oneself be to".split(' '))
+const cached = new Map()
+const sentenceFor = (phrase) => {
+  if (cached.has(phrase)) return cached.get(phrase)
+  let need = tokensOf(phrase).filter((t) => !SLOT.has(t))
+  if (need.length < 2) need = tokensOf(phrase).filter((t) => t === 'to' || t === 'be' || !SLOT.has(t)) // connect to, be able to
+  let best = null
+  if (need.length > 1) {
+    const rare = need.reduce((a, b) => ((bySlot.get(a)?.length ?? 0) <= (bySlot.get(b)?.length ?? 0) ? a : b))
+    for (const at of bySlot.get(rare) ?? []) {
+      const { en, vi, tokens } = sentences[at]
+      let pos = -1, gap = 0, ok = true
+      for (const t of need) {
+        const next = tokens.indexOf(t, pos + 1)
+        if (next < 0) { ok = false; break }
+        if (pos >= 0) {
+          const between = tokens.slice(pos + 1, next)
+          gap = Math.max(gap, between.length)
+          if (between.some((w) => w === 'be' || (!SLOT.has(w) && between.length > 1))) { ok = false; break }
+        }
+        pos = next
+      }
+      if (ok && gap <= 2 && (!best || Math.abs(tokens.length - 8) + 4 * gap < best.cost)) best = { cost: Math.abs(tokens.length - 8) + 4 * gap, en, vi }
+    }
+  }
+  // Cụm mở đầu bằng giới từ là cụm cố định (in time, on the dot): phải có nguyên văn trong câu.
+  if (/^(in|on|at|by|for|to|of|from|with|out|under|off|up|as|no|not|the) /.test(phrase)) {
+    const exact = new RegExp(`(^|[^a-z'-])${phrase.replace(/one's|your/g, '(my|your|his|her|its|our|their)')}(?![a-z'-])`, 'i')
+    best = sentences.filter(({ en }) => exact.test(en)).sort((a, b) => Math.abs(a.tokens.length - 8) - Math.abs(b.tokens.length - 8))[0]
+  }
+  if (best && WRONG.has(`${phrase}|${best.en}`)) best = null
+  cached.set(phrase, best ? [best.en, best.vi] : null)
+  return cached.get(phrase)
+}
+const TOP = 5, top = { all: 0, said: 0 }, noSentence = new Map()
+for (const [word, link] of links) {
+  const x = {}
+  for (const [phrase, vi] of link.k.slice(0, Math.min(TOP, link.kn))) {
+    top.all++
+    const found = sentenceFor(phrase)
+    if (found) (x[phrase] = found), top.said++
+    else if (['A1', 'A2', 'B1'].includes(byWord.get(word)?.lv)) noSentence.set(phrase, vi)
+  }
+  if (Object.keys(x).length) link.kx = x
+}
+if (process.argv.includes('--thieu-cau')) writeFileSync(process.argv[process.argv.indexOf('--thieu-cau') + 1], [...noSentence].map(([p, vi]) => `${p} = ${vi}\t${usage(p)}`).join('\n'))
+
 // ---------- Xuất ----------
 rmSync(join(DATA, 'links'), { recursive: true, force: true })
 mkdirSync(join(DATA, 'links'), { recursive: true })
@@ -303,7 +372,7 @@ const hash = (s) => createHash('sha256').update(s).digest('hex').slice(0, 10)
 const out = []
 let bytes = 0, gzip = 0, big = 0
 for (const pack of packs) {
-  const body = {}
+  const body = Object.create(null)
   for (const { w } of pack.list) {
     const l = links.get(w.toLowerCase())
     const more = grammar.get(w.toLowerCase())
@@ -313,6 +382,7 @@ for (const pack of packs) {
     if (l.c.length) item.c = l.c
     if (l.p.length) (item.p = l.p), (item.pn = l.pn ?? 0)
     if (l.k.length) (item.k = l.k), (item.kn = l.kn ?? 0)
+    if (l.kx) item.kx = l.kx
     }
     body[w] = item
   }
@@ -326,6 +396,7 @@ writeFileSync(join(DATA, 'links', 'index.json'), JSON.stringify({ words: index.v
 const has = (test) => entries.filter((e) => test(links.get(e.w.toLowerCase()) ?? { c: [], p: [], k: [] })).length
 if (lost.size) console.log(`Ngữ pháp chưa gắn được (từ không có trong kho): ${[...lost].join(', ')}`)
 console.log(`Ngữ pháp: ${count.dt} động từ bất quy tắc, ${count.sn} số nhiều bất quy tắc, ${count.kd} danh từ không đếm được, ${count.mau} mẫu câu, ${count.loi} lỗi hay mắc; ${opposites} từ có trái nghĩa`)
+console.log(`5 cụm đầu của mỗi từ: ${top.said}/${top.all} cụm có câu; cấp A, B1 còn ${noSentence.size} cụm khác nhau chưa có câu`)
 if (outside.size) console.log(`Không có mục riêng trong kho: ${[...outside].join(', ')}`)
 console.log(`Soạn tay: ${curated.groups} nhóm dễ nhầm, ${curated.p} phrasal verb, ${curated.k} collocation
 Thêm từ nguồn: phrasal verb ${fromDictP} (từ điển) + ${fromWordNet} (WordNet, nghĩa Anh), cụm từ ${fromDictK}, dễ nhầm tự tìm ${auto.sound} cặp đọc giống, ${auto.spell} cặp lệch một chữ

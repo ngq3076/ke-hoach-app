@@ -1,0 +1,410 @@
+# Câu cho các nghĩa chưa có ví dụ, cấp A1. Mỗi dòng: từ|nghĩa|Anh|Việt|nghĩa|Anh|Việt...
+# "v1" là nghĩa thứ hai của động từ (đếm từ 0). Nghĩa duy nhất không ghi ở đây là nghĩa mà câu ví dụ chính đang minh họa.
+have|v1|We have lunch at twelve.|Chúng tôi ăn trưa lúc mười hai giờ.
+get|v1|It gets cold at night.|Ban đêm trời trở lạnh.|v2|What time did you get home?|Bạn về đến nhà lúc mấy giờ?
+go|n0|Can I have a go on your bike?|Cho mình đi thử xe đạp của bạn một lượt nhé?
+find|v1|I find this book very useful.|Tôi thấy cuốn sách này rất có ích.
+stop|n0|I get off at the next stop.|Tôi xuống ở điểm dừng kế tiếp.
+may|n0|My birthday is in May.|Sinh nhật tôi vào tháng Năm.
+move|v0|Don't move, there's a bee on you.|Đừng cử động, có con ong đậu trên người bạn.|n0|That was a smart move.|Đó là một nước đi khôn ngoan.
+open|v0|Can you open the window, please?|Bạn mở cửa sổ giúp mình được không?
+turn|v0|Turn right at the traffic lights.|Rẽ phải ở chỗ đèn giao thông.|v1|The leaves turn yellow in autumn.|Lá cây chuyển vàng vào mùa thu.
+close|a0|My house is close to the school.|Nhà tôi gần trường.|a1|Lan and I are close friends.|Lan và tôi là bạn thân.|r0|Come and sit close to me.|Lại ngồi gần mình này.
+stand|v1|I can't stand this heat.|Tôi không chịu nổi cái nóng này.|n0|She sells juice at a small stand.|Cô ấy bán nước ép ở một quầy nhỏ.
+welcome|v0|They welcomed us at the door.|Họ ra tận cửa chào đón chúng tôi.
+hurry|n0|I can't talk now, I'm in a hurry.|Giờ tôi không nói chuyện được, tôi đang vội.
+touch|n0|The baby woke up at my touch.|Tôi vừa chạm vào là em bé tỉnh giấc.|n1|Let's keep in touch after school.|Ra trường rồi mình vẫn giữ liên lạc nhé.
+drop|v1|The temperature dropped last night.|Nhiệt độ giảm vào đêm qua.|n0|I felt a drop of rain.|Tôi thấy một giọt mưa rơi.|n1|There was a big drop in prices.|Giá đã giảm mạnh.
+step|n1|Be careful, the steps are wet.|Cẩn thận, bậc thang đang ướt.|v0|He stepped into the room quietly.|Anh ấy khẽ bước vào phòng.
+kiss|n0|Give your grandma a kiss.|Hôn bà một cái đi con.
+push|v1|Push this button to start.|Ấn nút này để bắt đầu.
+action|n1|We are responsible for our own actions.|Chúng ta chịu trách nhiệm về việc mình làm.
+build|n0|He has the build of a swimmer.|Anh ấy có vóc dáng của dân bơi lội.
+pardon|n1|The prisoner asked for a pardon.|Người tù xin được ân xá.|v0|Please pardon my bad English.|Xin thứ lỗi cho tiếng Anh kém của tôi.
+shake|n0|He gave the box a shake.|Anh ấy lắc cái hộp một cái.
+role|n0|Parents have an important role in education.|Cha mẹ có vai trò quan trọng trong giáo dục.
+survey|v0|They surveyed two hundred students.|Họ khảo sát hai trăm sinh viên.
+time|n0|I don't have time for games.|Tôi không có thời gian chơi trò chơi.|n1|I've seen this film three times.|Tôi đã xem phim này ba lần.
+need|n0|There is no need to worry.|Không cần phải lo đâu.
+thing|n0|Put your things in this bag.|Để đồ của bạn vào túi này.
+life|n1|City life is too noisy for me.|Đời sống thành phố quá ồn đối với tôi.
+keep|v0|You can keep the pen.|Bạn cứ giữ cây bút đi.
+live|a0|We watched a live football match.|Chúng tôi xem trận bóng đá trực tiếp.
+hold|v1|They hold a meeting every Monday.|Họ tổ chức họp vào mỗi thứ Hai.
+start|n0|It was a good start to the day.|Đó là một khởi đầu ngày mới tốt đẹp.
+change|v0|The weather can change quickly.|Thời tiết có thể thay đổi rất nhanh.|v1|I need to change some money.|Tôi cần đổi một ít tiền.|n0|We made a small change to the plan.|Chúng tôi thay đổi kế hoạch một chút.
+break|v0|Who broke this window?|Ai làm vỡ cửa sổ này?|v1|My old phone broke yesterday.|Chiếc điện thoại cũ của tôi hỏng hôm qua.
+finish|n0|It was exciting from start to finish.|Từ đầu đến cuối đều hấp dẫn.
+share|v0|She shares a room with her sister.|Cô ấy ở chung phòng với chị gái.|n0|Everyone paid their share of the bill.|Ai cũng trả phần của mình trong hóa đơn.|n1|He bought shares in a tech company.|Anh ấy mua cổ phần của một công ty công nghệ.
+grow|v0|Children grow so fast.|Trẻ con lớn nhanh thật.|v2|The number of students is growing.|Số sinh viên đang tăng lên.
+fill|v0|Please fill the bottle with water.|Hãy đổ đầy nước vào chai.
+add|v1|Add these two numbers together.|Cộng hai số này lại với nhau.
+contest|v0|He plans to contest the result.|Anh ấy định phản đối kết quả.
+can|n0|I drank a can of cola.|Tôi uống một lon nước ngọt.
+watch|v1|Can you watch my bag for a minute?|Trông giúp mình cái túi một phút nhé?|n0|My watch is five minutes slow.|Đồng hồ của tôi chậm năm phút.
+order|n0|Put the names in alphabetical order.|Xếp tên theo thứ tự bảng chữ cái.|n1|Your order will arrive tomorrow.|Đơn hàng của bạn sẽ tới vào ngày mai.|n2|Soldiers must follow orders.|Người lính phải tuân lệnh.|v1|The police ordered him to stop.|Cảnh sát ra lệnh cho anh ta dừng lại.
+ring|n0|He gave her a gold ring.|Anh ấy tặng cô ấy một chiếc nhẫn vàng.|v1|I'll ring you after lunch.|Ăn trưa xong mình gọi cho bạn.
+present|n1|Forget the past and live in the present.|Hãy quên quá khứ và sống cho hiện tại.|a0|All the students were present.|Tất cả sinh viên đều có mặt.|a1|What is your present address?|Địa chỉ hiện nay của bạn là gì?|v0|We present our project on Friday.|Thứ Sáu chúng tôi trình bày dự án.
+dress|n1|The guests came in formal dress.|Khách đến trong trang phục trang trọng.|v0|She dressed quickly and left.|Cô ấy mặc đồ thật nhanh rồi đi.
+store|v0|Store the rice in a dry place.|Cất gạo ở nơi khô ráo.
+shop|v0|I usually shop at the market.|Tôi thường mua đồ ở chợ.
+pants|n1|He packed socks and clean pants.|Anh ấy xếp tất và quần lót sạch vào vali.
+sale|n0|The sale of the house took months.|Việc bán căn nhà mất nhiều tháng.
+button|v0|Button your coat, it's cold.|Cài cúc áo khoác vào, trời lạnh đấy.
+cap|n0|He wears a blue cap to school.|Cậu ấy đội mũ lưỡi trai xanh đi học.
+like|a0|She looks like her mother.|Cô ấy trông giống mẹ.
+please|v0|It is hard to please everyone.|Làm hài lòng tất cả mọi người thật khó.
+love|n0|Their love lasted for fifty years.|Tình yêu của họ kéo dài năm mươi năm.
+mean|v1|Sorry, I didn't mean to hurt you.|Xin lỗi, mình không cố ý làm bạn đau.|a0|Don't be mean to your little brother.|Đừng xấu tính với em trai.
+long|r0|I won't stay long.|Tôi sẽ không ở lâu đâu.
+feel|v1|Feel this cloth, it's so soft.|Sờ thử miếng vải này xem, mềm lắm.
+kind|a0|The nurse was very kind to me.|Cô y tá rất tốt với tôi.
+miss|v1|Hurry or we'll miss the bus.|Nhanh lên kẻo lỡ xe buýt.|n0|Miss Brown teaches us music.|Cô Brown dạy nhạc cho chúng tôi.
+hope|n0|Don't lose hope.|Đừng mất hy vọng.
+worry|n0|Money is his biggest worry.|Tiền là nỗi lo lớn nhất của anh ấy.
+easy|r0|Take it easy, we have time.|Cứ từ từ, mình còn thời gian mà.
+wish|v0|I wish you a happy new year.|Chúc bạn một năm mới vui vẻ.
+funny|a1|This milk has a funny smell.|Sữa này có mùi lạ.
+feeling|n1|He never talks about his feelings.|Anh ấy không bao giờ nói về tình cảm của mình.
+dream|n1|My dream is to become a pilot.|Ước mơ của tôi là trở thành phi công.|v0|I dreamed about the sea last night.|Đêm qua tôi mơ thấy biển.
+surprise|v0|The news surprised everyone.|Tin đó làm mọi người ngạc nhiên.
+smart|a1|You look smart in that suit.|Bạn mặc bộ vest đó trông bảnh lắm.
+laugh|n0|She has a loud laugh.|Cô ấy có tiếng cười rất to.
+cry|v1|"Look out!" he cried.|"Coi chừng!" anh ấy kêu lên.
+smile|v0|She smiled and waved at us.|Cô ấy mỉm cười và vẫy tay với chúng tôi.
+use|n0|This knife has many uses.|Con dao này có nhiều công dụng.|n1|The use of phones is not allowed here.|Ở đây không được sử dụng điện thoại.
+water|n0|Drink more water when it's hot.|Trời nóng thì uống nhiều nước hơn.
+drink|v0|I drink coffee every morning.|Sáng nào tôi cũng uống cà phê.
+dinner|n1|The club holds a dinner every year.|Câu lạc bộ năm nào cũng tổ chức một bữa tiệc.
+sweet|a1|What a sweet little girl!|Cô bé dễ thương quá!|n0|Don't eat sweets before dinner.|Đừng ăn kẹo trước bữa tối.
+bar|n1|We met at a bar near the beach.|Chúng tôi gặp nhau ở một quán bar gần biển.|v0|He was barred from the club.|Anh ta bị cấm vào câu lạc bộ.
+fish|n0|There are three fish in the bowl.|Có ba con cá trong bát.|v0|My grandfather fishes every weekend.|Cuối tuần nào ông tôi cũng đi câu.
+smell|n0|I love the smell of fresh bread.|Tôi thích mùi bánh mì mới ra lò.|v0|Come and smell these flowers.|Lại ngửi mấy bông hoa này đi.
+chicken|n0|My aunt keeps chickens in the yard.|Cô tôi nuôi gà trong sân.
+breakfast|v0|We breakfasted early and left.|Chúng tôi ăn sáng sớm rồi lên đường.
+bottle|v0|The juice is bottled in Da Nang.|Nước ép này được đóng chai ở Đà Nẵng.
+cook|n0|My uncle is a cook in a hotel.|Chú tôi là đầu bếp ở một khách sạn.
+milk|v0|The farmer milks the cows at five.|Bác nông dân vắt sữa bò lúc năm giờ.
+cream|n1|Put some cream on your dry hands.|Bôi chút kem lên đôi tay khô của bạn đi.
+rice|n1|She bought ten kilos of rice.|Cô ấy mua mười ký gạo.|n2|Farmers grow rice near the river.|Nông dân trồng lúa gần sông.
+dish|n0|Put the dishes in the sink.|Bỏ chén đĩa vào bồn rửa.
+orange|n1|Orange is my favourite colour.|Màu cam là màu tôi thích nhất.|a0|She wore an orange dress.|Cô ấy mặc váy màu cam.
+back|r1|Step back from the door.|Lùi ra khỏi cửa.|n0|My back hurts today.|Hôm nay lưng tôi đau.|n1|We sat at the back of the room.|Chúng tôi ngồi ở phía sau phòng.|a0|Use the back door, please.|Vui lòng đi cửa sau.|v0|My parents backed my decision.|Bố mẹ ủng hộ quyết định của tôi.|v1|He backed the car into the garage.|Anh ấy lùi xe vào ga ra.
+head|n1|She is the head of our department.|Cô ấy là trưởng khoa của chúng tôi.|v0|We headed home after the film.|Xem phim xong chúng tôi về nhà.
+face|v0|You must face the problem.|Bạn phải đối mặt với vấn đề.
+hand|v0|Please hand me that book.|Đưa giúp mình cuốn sách đó.
+doctor|n1|She is a doctor of history.|Cô ấy là tiến sĩ sử học.
+sleep|n0|I need eight hours of sleep.|Tôi cần ngủ tám tiếng.
+hurt|v0|He hurt his foot playing football.|Anh ấy bị đau chân khi đá bóng.
+sick|a0|She stayed home because she was sick.|Cô ấy ở nhà vì bị ốm.
+hair|n1|There is dog hair on the sofa.|Có lông chó trên ghế sofa.
+wake|v0|I usually wake at six.|Tôi thường thức dậy lúc sáu giờ.
+brain|n1|You have a good brain, so use it.|Bạn có đầu óc tốt, hãy dùng nó.
+blow|n0|He took a blow to the head.|Anh ấy bị đánh một cú vào đầu.|n1|Losing the job was a real blow.|Mất việc là một cú sốc lớn.
+smoke|n0|The room was full of smoke.|Căn phòng đầy khói.
+arm|v0|They armed the guards with guns.|Họ trang bị súng cho lính gác.
+nurse|v0|She nursed her mother for months.|Cô ấy chăm mẹ ốm suốt nhiều tháng.
+medicine|n1|He studies medicine in Hanoi.|Anh ấy học y ở Hà Nội.
+healthy|a0|My grandparents are still healthy.|Ông bà tôi vẫn khỏe mạnh.
+exercise|n0|Do exercise three on page ten.|Làm bài tập ba ở trang mười.|v0|I exercise before breakfast.|Tôi tập thể dục trước bữa sáng.
+haircut|n1|I like your new haircut.|Mình thích kiểu tóc mới của bạn.
+home|n0|Their home is near the sea.|Nhà của họ gần biển.|a0|The team won all its home games.|Đội thắng mọi trận trên sân nhà.
+saw|v0|He sawed the board in half.|Anh ấy cưa tấm ván làm đôi.
+room|n0|This room is very bright.|Căn phòng này rất sáng.
+case|n1|Put your glasses in the case.|Cất kính của bạn vào hộp đi.
+light|n0|Plants need light to grow.|Cây cần ánh sáng để lớn.|a0|This bag is very light.|Cái túi này rất nhẹ.|a1|She wore a light blue shirt.|Cô ấy mặc áo xanh nhạt.|v0|Let's light the candles.|Mình thắp nến lên đi.
+clean|v0|I clean my room on Sundays.|Tôi dọn phòng vào Chủ nhật.
+piece|n1|It is a beautiful piece of music.|Đó là một bản nhạc hay.
+table|n1|Look at the table on page five.|Hãy xem bảng ở trang năm.
+floor|n0|The keys fell on the floor.|Chùm chìa khóa rơi xuống sàn.
+letter|n1|The word "cat" has three letters.|Từ "cat" có ba chữ cái.
+box|v0|He boxes at a gym in the city.|Anh ấy tập đấm bốc ở một phòng tập trong phố.
+paper|n1|I read about it in a science paper.|Tôi đọc về việc đó trong một bài báo khoa học.
+key|n1|Press any key to continue.|Nhấn phím bất kỳ để tiếp tục.|n2|Check your work with the answer key.|Dò bài với đáp án.|a0|Practice is the key factor.|Luyện tập là yếu tố then chốt.
+cover|n0|I like the cover of this book.|Tôi thích bìa cuốn sách này.|n1|Put the cover back on the machine.|Đậy lại tấm che lên máy đi.
+list|v0|List three things you like.|Hãy liệt kê ba thứ bạn thích.
+glass|n1|The table is made of glass.|Cái bàn làm bằng thủy tinh.
+gift|n1|She has a gift for languages.|Cô ấy có năng khiếu ngoại ngữ.
+board|n1|He cut the board into two pieces.|Anh ấy cắt tấm ván làm hai.|n2|The board meets once a month.|Ban điều hành họp mỗi tháng một lần.|v0|Passengers can board the plane now.|Hành khách có thể lên máy bay.
+address|v0|We must address this problem soon.|Ta phải giải quyết vấn đề này sớm.|v1|The principal addressed the students.|Thầy hiệu trưởng phát biểu với học sinh.
+bathroom|n0|Our house has two bathrooms.|Nhà chúng tôi có hai phòng tắm.
+hall|n1|Leave your umbrella in the hall.|Để ô của bạn ở sảnh.
+note|n1|He paid with a fifty-dollar note.|Anh ấy trả bằng tờ năm mươi đô.|n2|She sang the high notes perfectly.|Cô ấy hát những nốt cao rất chuẩn.|v0|I noted down his phone number.|Tôi ghi lại số điện thoại của anh ấy.|v1|Please note that the shop closes at six.|Xin lưu ý cửa hàng đóng cửa lúc sáu giờ.
+cup|n1|Our team won the cup.|Đội chúng tôi giành được cúp.
+chair|n1|The chair opened the meeting.|Chủ tọa khai mạc cuộc họp.
+shower|n0|The shower is broken again.|Vòi sen lại hỏng rồi.|n2|There will be showers this afternoon.|Chiều nay sẽ có mưa rào.|v0|I shower after football.|Đá bóng xong tôi đi tắm.
+fan|n0|I'm a big fan of this band.|Tôi rất hâm mộ ban nhạc này.|v0|She fanned herself with a book.|Cô ấy lấy sách quạt cho mát.
+garden|v0|He gardens at the weekend.|Cuối tuần anh ấy làm vườn.
+flat|a0|The land here is flat.|Đất ở đây bằng phẳng.|a1|My bike has a flat tyre.|Xe đạp của tôi bị xịt lốp.
+block|n0|Cut the cheese into small blocks.|Cắt phô mai thành khối nhỏ.|n1|The bank is two blocks away.|Ngân hàng cách đây hai dãy nhà.
+toilet|n1|Don't put paper in the toilet.|Đừng bỏ giấy vào bồn cầu.
+bath|n1|There is a spider in the bath.|Có con nhện trong bồn tắm.|v0|She bathed the baby in warm water.|Cô ấy tắm cho em bé bằng nước ấm.
+mail|v0|I mailed the letter yesterday.|Hôm qua tôi đã gửi thư.
+yard|n1|The rope is ten yards long.|Sợi dây dài mười thước Anh.
+bowl|v0|We go bowling on Friday nights.|Tối thứ Sáu chúng tôi đi chơi bowling.
+album|n1|The band's new album comes out today.|Album mới của ban nhạc ra mắt hôm nay.
+tube|n0|Water runs through this plastic tube.|Nước chảy qua ống nhựa này.|n2|I take the Tube to work in London.|Ở London tôi đi làm bằng tàu điện ngầm.
+brush|n0|Clean the brush after painting.|Vẽ xong thì rửa cọ.
+item|n0|Each item costs two dollars.|Mỗi món giá hai đô.
+cloth|n0|This bag is made of cloth.|Cái túi này làm bằng vải.
+show|n0|We watched a comedy show.|Chúng tôi xem một chương trình hài.
+run|v1|She runs a small café.|Cô ấy điều hành một quán cà phê nhỏ.|n0|I go for a run after work.|Đi làm về tôi chạy bộ một vòng.
+play|v1|He plays a doctor in the film.|Anh ấy đóng vai bác sĩ trong phim.|v2|Can you play that song again?|Bạn phát lại bài đó được không?|n0|We saw a play at the theatre.|Chúng tôi xem một vở kịch ở nhà hát.
+party|n1|Which party won the election?|Đảng nào thắng cử?
+fun|a0|It was a fun trip.|Đó là một chuyến đi vui.
+word|n1|He left without a word.|Anh ấy bỏ đi không nói lời nào.
+story|n1|They live in a two-story house.|Họ sống trong một ngôi nhà hai tầng.
+game|n1|We lost the game two to one.|Chúng tôi thua trận với tỷ số hai một.
+team|v0|The two schools teamed up for the event.|Hai trường hợp sức làm sự kiện.
+dance|n0|The tango is a difficult dance.|Tango là điệu nhảy khó.|n1|They met at a school dance.|Họ gặp nhau ở buổi khiêu vũ của trường.
+catch|v0|Catch the ball with both hands.|Bắt bóng bằng hai tay.
+throw|n0|That was a great throw!|Cú ném tuyệt vời!
+picture|v0|Picture yourself on a quiet beach.|Hãy hình dung bạn đang ở một bãi biển yên tĩnh.
+ground|n1|The football ground is near here.|Sân bóng đá ở gần đây.
+ball|n1|The princess danced at the ball.|Công chúa khiêu vũ ở buổi vũ hội.
+card|n1|Can I pay by card?|Tôi trả bằng thẻ được không?|n2|Pick a card and don't show me.|Rút một lá bài và đừng cho tôi xem.
+art|n0|Cooking is an art.|Nấu ăn là một nghệ thuật.
+jump|n0|He won with a jump of eight metres.|Anh ấy thắng với cú nhảy tám mét.
+match|n1|He lit the fire with a match.|Anh ấy nhóm lửa bằng que diêm.|v0|Your shoes match your bag.|Giày của bạn hợp với túi.
+stage|n1|The project is in its early stages.|Dự án đang ở giai đoạn đầu.
+kick|n0|His kick hit the post.|Cú đá của anh ấy trúng cột dọc.
+band|n1|She tied her hair with a rubber band.|Cô ấy buộc tóc bằng dây thun.
+pop|v0|The balloon popped loudly.|Quả bóng nổ bốp một tiếng.|v1|I'll pop in and see you later.|Lát nữa mình ghé qua thăm bạn.
+character|n1|Honesty is part of her character.|Trung thực là một phần tính cách của cô ấy.|n2|The password needs eight characters.|Mật khẩu cần tám ký tự.
+program|v0|He programmed the robot to dance.|Anh ấy lập trình cho rô-bốt nhảy múa.
+draw|v1|Draw the curtains, please.|Kéo rèm giúp mình nhé.|n0|The match ended in a draw.|Trận đấu kết thúc với tỷ số hòa.|n1|Our name came first in the draw.|Tên chúng tôi ra đầu tiên trong buổi rút thăm.
+pool|n1|There was a pool of water on the floor.|Có một vũng nước trên sàn.
+paint|v0|She paints pictures of the sea.|Cô ấy vẽ tranh về biển.|n0|The paint is still wet.|Sơn vẫn còn ướt.
+painting|n1|He studied painting in Paris.|Anh ấy học hội họa ở Paris.
+player|n1|My old music player still works.|Máy nghe nhạc cũ của tôi vẫn chạy.
+goal|n0|My goal is to speak English well.|Mục tiêu của tôi là nói tốt tiếng Anh.
+collect|v1|The teacher collected our papers.|Thầy giáo thu bài của chúng tôi.|v2|I'll collect you from the airport.|Mình sẽ đón bạn ở sân bay.
+design|n0|I like the design of this chair.|Tôi thích thiết kế của cái ghế này.|n1|The shirt has a flower design.|Chiếc áo có mẫu hoa văn hình hoa.
+climb|n0|It was a hard climb to the top.|Leo lên tới đỉnh thật vất vả.
+drama|n0|She studies drama at college.|Cô ấy học kịch ở trường cao đẳng.
+collection|n1|Rubbish collection is on Tuesday.|Rác được thu gom vào thứ Ba.
+bat|n1|He hit the ball with a bat.|Anh ấy đánh bóng bằng gậy.|v0|It's your turn to bat.|Đến lượt bạn đánh bóng.
+festival|n1|The film won a prize at the festival.|Bộ phim đoạt giải ở liên hoan.
+fairy|n0|The fairy gave her three wishes.|Nàng tiên cho cô ấy ba điều ước.
+drum|v0|He drummed his fingers on the desk.|Anh ấy gõ ngón tay lên bàn.
+surf|n0|The surf is high today.|Hôm nay sóng vỗ bờ rất cao.|v0|We learned to surf in Da Nang.|Chúng tôi học lướt sóng ở Đà Nẵng.
+cartoon|n1|There is a funny cartoon in the paper.|Có một bức biếm họa vui trên báo.
+just|r0|It's just a small cut.|Chỉ là một vết cắt nhỏ thôi.|a0|It was a just decision.|Đó là một quyết định công bằng.
+out|r0|Let's go out and play.|Mình ra ngoài chơi đi.
+well|a0|I don't feel well today.|Hôm nay tôi thấy không khỏe.|n0|They get water from a deep well.|Họ lấy nước từ một cái giếng sâu.
+too|r1|I like tea, and coffee too.|Tôi thích trà, và cả cà phê nữa.
+down|a0|She has been down since the exam.|Từ hôm thi đến giờ cô ấy cứ buồn.|a1|The website is down again.|Trang web lại ngừng chạy rồi.
+only|r0|I only want to help.|Tôi chỉ muốn giúp thôi.
+off|r1|He got in his car and drove off.|Anh ấy lên xe rồi lái đi.|a0|The lights are off.|Đèn đang tắt.|a1|I'm off on Mondays.|Tôi được nghỉ thứ Hai.
+lot|n0|She has a lot of friends.|Cô ấy có rất nhiều bạn.
+alone|a0|I was alone in the house.|Tôi ở một mình trong nhà.
+inside|a0|The inside pages are in colour.|Các trang bên trong được in màu.|n0|The inside of the car is clean.|Bên trong xe rất sạch.
+outside|a0|Turn off the outside lights.|Tắt đèn bên ngoài đi.|n0|The outside of the house is yellow.|Mặt ngoài ngôi nhà màu vàng.
+above|a0|Look at the above example.|Hãy xem ví dụ ở trên.
+know|v1|I have known Minh for ten years.|Tôi quen Minh đã mười năm.
+will|n0|She has a strong will.|Cô ấy có ý chí mạnh mẽ.|n1|He left the house to her in his will.|Trong di chúc ông để lại căn nhà cho bà ấy.
+see|v0|Can you see that bird?|Bạn có thấy con chim kia không?|v2|I'm seeing my friends tonight.|Tối nay tôi đi gặp bạn.
+look|v0|Look at the board, please.|Hãy nhìn lên bảng.|n0|Have a look at this photo.|Xem tấm ảnh này đi.|n1|I like the look of this place.|Tôi thích vẻ ngoài của chỗ này.
+call|v0|My friends call me Bi.|Bạn bè gọi tôi là Bi.|n0|I missed your call this morning.|Sáng nay mình lỡ cuộc gọi của bạn.
+talk|n0|We had a long talk last night.|Tối qua chúng tôi nói chuyện rất lâu.
+ask|v1|She asked me to close the door.|Cô ấy nhờ tôi đóng cửa.
+mind|n0|My mind is full of ideas.|Đầu óc tôi đầy ý tưởng.
+guess|n0|It was just a lucky guess.|Đó chỉ là đoán may thôi.
+matter|n1|All matter is made of atoms.|Mọi vật chất đều cấu tạo từ nguyên tử.|v0|It doesn't matter if we're late.|Có trễ cũng không sao.
+excuse|n0|That is not a good excuse.|Đó không phải là cái cớ hay.
+check|n0|The car needs a safety check.|Chiếc xe cần được kiểm tra an toàn.|n1|Can we have the check, please?|Cho chúng tôi xin hóa đơn.
+point|n0|Our team scored ten points.|Đội chúng tôi ghi được mười điểm.|v0|He pointed at the map.|Anh ấy chỉ vào bản đồ.
+pick|v1|We picked apples on the farm.|Chúng tôi hái táo ở nông trại.|v2|I'll pick you up at seven.|Bảy giờ mình tới đón bạn.
+type|v0|She types very fast.|Cô ấy gõ phím rất nhanh.
+form|n1|Ice is a form of water.|Băng là một dạng của nước.|v0|The children formed a circle.|Bọn trẻ xếp thành một vòng tròn.
+memory|n1|I have happy memories of that summer.|Tôi có nhiều kỷ niệm vui về mùa hè đó.|n2|This phone has 256 GB of memory.|Điện thoại này có bộ nhớ 256 GB.
+sight|n0|She lost her sight at sixty.|Bà ấy mất thị lực năm sáu mươi tuổi.
+focus|n0|The focus of today's class is grammar.|Trọng tâm của buổi học hôm nay là ngữ pháp.
+spell|n0|The witch put a spell on him.|Mụ phù thủy yểm bùa anh ta.
+fine|a1|It was a fine piece of work.|Đó là một tác phẩm tốt.|n0|He paid a fine for parking there.|Anh ấy nộp tiền phạt vì đỗ xe ở đó.|v0|She was fined for speeding.|Cô ấy bị phạt tiền vì chạy quá tốc độ.
+pay|n0|The work is hard but the pay is good.|Việc vất vả nhưng lương cao.
+save|v0|The doctor saved my life.|Bác sĩ đã cứu mạng tôi.|v1|I'm saving money for a laptop.|Tôi đang để dành tiền mua laptop.
+poor|a0|He comes from a poor family.|Anh ấy xuất thân từ gia đình nghèo.|a2|My eyesight is poor.|Mắt tôi kém.
+spend|v0|She spends a lot on clothes.|Cô ấy tiêu nhiều tiền vào quần áo.
+gold|n0|Gold is very expensive now.|Bây giờ vàng rất đắt.
+bank|n1|We sat on the bank of the river.|Chúng tôi ngồi bên bờ sông.
+sum|n0|The sum of two and three is five.|Tổng của hai và ba là năm.
+fire|n0|Animals are afraid of fire.|Động vật sợ lửa.|v0|The company fired ten workers.|Công ty sa thải mười công nhân.|v1|The soldier fired his gun.|Người lính nổ súng.
+cool|a0|It's cool in the mountains.|Trên núi trời mát mẻ.|v0|Let the soup cool for a minute.|Để súp nguội bớt một phút.
+hot|a1|This curry is too hot for me.|Món cà ri này cay quá với tôi.
+cold|a0|My hands are cold.|Tay tôi lạnh.|n1|He was shaking from the cold.|Anh ấy run lên vì lạnh.
+field|n1|The players ran onto the field.|Các cầu thủ chạy ra sân.|n2|She is an expert in her field.|Cô ấy là chuyên gia trong lĩnh vực của mình.
+bear|n0|We saw a bear in the forest.|Chúng tôi thấy một con gấu trong rừng.|v1|The wall bears the weight of the roof.|Bức tường gánh sức nặng của mái nhà.
+wind|v0|Wind the rope around the tree.|Quấn sợi dây quanh cái cây.|v1|I forgot to wind the old clock.|Tôi quên lên dây chiếc đồng hồ cũ.
+warm|v0|Warm the milk before you drink it.|Hâm ấm sữa trước khi uống.
+rain|n0|The rain stopped at noon.|Đến trưa thì mưa tạnh.
+snow|n0|Children love playing in the snow.|Trẻ con thích chơi trong tuyết.
+spring|n1|There is a spring inside the pen.|Trong bút có một cái lò xo.|n2|This water comes from a mountain spring.|Nước này lấy từ suối trên núi.|v0|The cat sprang onto the wall.|Con mèo phóng lên bờ tường.
+result|v0|The accident resulted in two deaths.|Vụ tai nạn khiến hai người thiệt mạng.
+flower|v0|This plant flowers in March.|Cây này nở hoa vào tháng Ba.
+grass|n0|Cows eat grass.|Bò ăn cỏ.
+man|n1|Early man lived in caves.|Người tiền sử sống trong hang.
+people|n1|The peoples of Asia have different customs.|Các dân tộc châu Á có phong tục khác nhau.
+name|v0|They named the baby Quynh.|Họ đặt tên em bé là Quỳnh.
+care|n0|Old people need good care.|Người già cần được chăm sóc chu đáo.|n1|Drive with care on wet roads.|Đường ướt thì lái xe cẩn thận.|v1|She cares for her sick father.|Cô ấy chăm sóc người cha ốm.
+kid|n0|They have two kids.|Họ có hai đứa con.
+number|n1|A large number of people came.|Có một lượng lớn người đến.|v0|Number the pages from one to ten.|Đánh số trang từ một đến mười.
+child|n1|Their only child lives abroad.|Con một của họ sống ở nước ngoài.
+sign|n0|The sign says "No parking".|Biển báo ghi "Cấm đỗ xe".|n1|Dark clouds are a sign of rain.|Mây đen là dấu hiệu sắp mưa.
+date|n1|They went to the cinema on their first date.|Lần đầu hẹn hò họ đi xem phim.|v0|They have been dating for a year.|Họ hẹn hò được một năm rồi.|v1|The letter is dated 5 May.|Lá thư ghi ngày 5 tháng 5.
+age|n1|We live in the age of the Internet.|Chúng ta sống trong thời đại Internet.
+group|v0|Group the words by topic.|Hãy nhóm các từ theo chủ đề.
+partner|n0|You can bring your partner to the party.|Bạn có thể đưa người yêu đến bữa tiệc.|n1|Japan is an important trade partner.|Nhật Bản là đối tác thương mại quan trọng.
+favorite|n0|This song is my favorite.|Bài hát này là bài tôi thích nhất.
+spy|v0|He was sent to spy on the enemy.|Anh ta được cử đi do thám địch.
+good|n0|She does a lot of good in the village.|Cô ấy làm nhiều việc tốt trong làng.|n1|Do it for your own good.|Hãy làm vì lợi ích của chính bạn.
+sorry|a1|I'm sorry to hear about your dog.|Mình rất tiếc khi nghe chuyện con chó của bạn.
+sure|r0|"Can you help me?" "Sure!"|"Bạn giúp mình được không?" "Tất nhiên rồi!"
+great|a1|He was a great leader.|Ông ấy là một nhà lãnh đạo vĩ đại.
+better|a0|Your idea is better than mine.|Ý của bạn hay hơn ý của mình.|r0|She sings better than I do.|Cô ấy hát hay hơn tôi.|v0|He wants to better himself.|Anh ấy muốn hoàn thiện bản thân.
+old|a1|This is a very old car.|Đây là một chiếc xe rất cũ.
+left|a0|He writes with his left hand.|Anh ấy viết bằng tay trái.|n0|The bank is on the left.|Ngân hàng ở phía bên trái.
+wrong|a0|That is the wrong answer.|Đó là câu trả lời sai.|r0|You spelled my name wrong.|Bạn viết sai tên mình rồi.
+own|v0|They own three restaurants.|Họ sở hữu ba nhà hàng.
+best|r0|Which song do you like best?|Bạn thích bài nào nhất?|n0|I always do my best.|Tôi luôn cố gắng hết sức.
+pretty|a0|What a pretty dress!|Chiếc váy đẹp quá!
+hard|a0|The exam was very hard.|Bài thi rất khó.|a1|This bed is too hard.|Cái giường này cứng quá.|r1|It rained hard all day.|Trời mưa to cả ngày.
+second|a0|This is my second visit to Hue.|Đây là lần thứ hai tôi đến Huế.
+dear|n0|Come here, my dear.|Lại đây nào, con yêu.
+high|r0|The bird flew high in the sky.|Con chim bay cao trên trời.|n0|Prices reached a new high.|Giá lên mức cao mới.
+free|a1|The museum is free on Sundays.|Bảo tàng miễn phí vào Chủ nhật.|a2|You are free to choose.|Bạn được tự do lựa chọn.|v0|They freed the birds from the cage.|Họ thả chim ra khỏi lồng.
+full|a0|The bus was full of students.|Xe buýt đầy sinh viên.
+black|n0|She looks good in black.|Cô ấy mặc màu đen rất đẹp.
+living|a0|All living things need water.|Mọi sinh vật sống đều cần nước.
+white|n0|The bride was dressed in white.|Cô dâu mặc đồ trắng.
+red|n0|Red means "stop".|Màu đỏ nghĩa là "dừng lại".
+past|a0|The past week was very busy.|Tuần vừa qua rất bận.|r0|He walked past without a word.|Anh ấy đi ngang qua mà không nói gì.
+fast|a0|He has a fast car.|Anh ấy có một chiếc xe chạy nhanh.|v0|Some people fast for religious reasons.|Một số người nhịn ăn vì lý do tôn giáo.
+quiet|a1|He is a quiet boy.|Cậu ấy là người ít nói.
+straight|a0|Draw a straight line.|Hãy vẽ một đường thẳng.
+strong|a1|I like strong coffee.|Tôi thích cà phê đậm.
+busy|a1|The market is busy in the morning.|Buổi sáng chợ rất đông.
+dark|a1|He wore a dark suit.|Anh ấy mặc bộ vest sẫm màu.|n0|My son is afraid of the dark.|Con trai tôi sợ bóng tối.
+blue|a1|I feel a bit blue today.|Hôm nay tôi hơi buồn.|n0|Blue is a calm colour.|Màu xanh da trời là màu dịu mắt.
+near|a0|The nearest shop is closed.|Cửa hàng gần nhất đóng cửa rồi.|v0|The project is nearing its end.|Dự án sắp xong rồi.
+lovely|a0|What a lovely baby!|Em bé đáng yêu quá!
+fair|a1|She has fair hair and blue eyes.|Cô ấy có tóc vàng và mắt xanh.|n0|We bought books at the fair.|Chúng tôi mua sách ở hội chợ.
+short|a1|My brother is short for his age.|Em trai tôi thấp so với tuổi.
+green|n0|Green is good for your eyes.|Màu xanh lá tốt cho mắt.
+slow|r0|You are driving too slow.|Bạn lái chậm quá.
+dirty|v0|Don't dirty the clean floor.|Đừng làm bẩn sàn nhà vừa lau.
+fat|a0|Our cat is getting fat.|Con mèo nhà tôi đang béo lên.
+heavy|a1|Heavy rain is coming tonight.|Tối nay sẽ có mưa to.
+due|a1|The train is due at nine.|Tàu dự kiến đến lúc chín giờ.
+correct|v0|Please correct my mistakes.|Hãy sửa lỗi giúp mình.
+tight|a1|Hold the rope tight.|Nắm chặt sợi dây.
+color|v0|The children colored the picture.|Bọn trẻ tô màu bức tranh.
+brown|n0|Brown suits you.|Màu nâu hợp với bạn.
+dry|a0|The clothes are dry now.|Quần áo khô rồi.
+bright|a1|She likes bright colours.|Cô ấy thích màu tươi.|a2|He is a bright student.|Cậu ấy là học sinh sáng dạ.|r0|The stars shone bright last night.|Đêm qua sao sáng rực.
+yellow|n0|Mix yellow and blue to get green.|Trộn màu vàng với màu xanh da trời sẽ ra xanh lá.
+awake|v0|I awoke at five this morning.|Sáng nay tôi thức dậy lúc năm giờ.|v1|The noise awoke the baby.|Tiếng ồn đánh thức em bé.
+circle|n0|We sat in a circle.|Chúng tôi ngồi thành vòng tròn.
+pink|a0|She has a pink bag.|Cô ấy có cái túi màu hồng.
+thin|a0|Cut the bread into thin slices.|Cắt bánh mì thành lát mỏng.
+thick|a1|The soup is thick and creamy.|Món súp đặc và béo.
+gray|n0|He often wears gray.|Anh ấy hay mặc màu xám.
+ideal|n0|He never gave up his ideals.|Ông ấy không bao giờ từ bỏ lý tưởng của mình.
+purple|n0|Purple is the colour of Hue.|Màu tím là màu của Huế.
+blank|a0|Leave this page blank.|Để trống trang này.
+all right|r0|The meeting went all right.|Cuộc họp diễn ra ổn.
+course|n1|We had fish for the main course.|Món chính chúng tôi ăn cá.|n2|The ship changed course.|Con tàu đổi hướng.
+question|v0|The police questioned him for hours.|Cảnh sát hỏi anh ta nhiều giờ liền.
+answer|n0|I'm waiting for your answer.|Mình đang đợi câu trả lời của bạn.|n1|The correct answer is B.|Đáp án đúng là B.
+class|n0|There are forty students in my class.|Lớp tôi có bốn mươi sinh viên.|n2|They are a middle class family.|Họ là gia đình trung lưu.
+test|v0|Test the app before you share it.|Hãy thử app trước khi chia sẻ.
+study|n0|She gave up her studies to work.|Cô ấy bỏ học để đi làm.|n1|A new study shows that sleep helps memory.|Một nghiên cứu mới cho thấy giấc ngủ giúp trí nhớ.
+practice|n1|The idea is good, but hard in practice.|Ý tưởng hay nhưng khó làm trong thực tế.
+subject|n1|Let's change the subject.|Mình đổi chủ đề đi.
+grade|n1|My sister is in the sixth grade.|Em gái tôi học lớp sáu.|v0|The teacher is grading our tests.|Thầy đang chấm bài kiểm tra của chúng tôi.
+sentence|n1|He got a five-year sentence.|Anh ta nhận án năm năm tù.|v0|The judge sentenced him to two years.|Thẩm phán kết án anh ta hai năm.
+review|n0|The film got good reviews.|Bộ phim được đánh giá tốt.|n1|We have a review before the exam.|Chúng tôi có buổi ôn tập trước kỳ thi.|v1|She reviews books for a magazine.|Cô ấy viết đánh giá sách cho một tạp chí.
+notebook|n1|He carries a notebook to class.|Anh ấy mang máy tính xách tay đến lớp.
+ruler|n1|The country had a cruel ruler.|Đất nước đó từng có một nhà cai trị tàn ác.
+right|a1|Raise your right hand.|Giơ tay phải lên.|r0|I'll be right back.|Mình quay lại ngay.|r1|Did I spell it right?|Mình viết đúng chưa?|n0|Everyone has the right to speak.|Ai cũng có quyền lên tiếng.|n1|The shop is on the right.|Cửa hàng ở bên phải.
+take|v1|I'll take you to the station.|Mình sẽ đưa bạn ra ga.|v2|The trip takes two hours.|Chuyến đi mất hai tiếng.
+make|v1|This song makes me happy.|Bài hát này khiến tôi vui.|n0|What make is your car?|Xe của bạn hiệu gì?
+help|n0|Thank you for your help.|Cảm ơn sự giúp đỡ của bạn.
+try|v1|Try this cake, it's delicious.|Ăn thử bánh này đi, ngon lắm.|n0|It's difficult, but give it a try.|Khó đấy, nhưng cứ thử một lần đi.
+problem|n1|I can't solve this maths problem.|Tôi không giải được bài toán này.
+mine|v0|They mine coal in this area.|Người ta khai thác than ở vùng này.
+set|n0|I bought a set of six glasses.|Tôi mua một bộ sáu cái ly.|v0|She set the plates on the table.|Cô ấy đặt đĩa lên bàn.
+fight|v1|They fought for equal pay.|Họ đấu tranh đòi trả lương công bằng.|n0|The two boys had a fight.|Hai cậu bé đánh nhau.
+line|n0|Sign on the dotted line.|Ký vào đường chấm chấm.|n2|Hang the clothes on the line.|Phơi quần áo lên dây.
+join|v1|Join the two ends of the rope.|Nối hai đầu dây lại.
+peace|n1|I need some peace to study.|Tôi cần chút yên tĩnh để học.
+visit|n0|This is my first visit to Japan.|Đây là lần đầu tôi đến Nhật.
+judge|n0|The judge asked him a question.|Thẩm phán hỏi anh ta một câu.|n1|The judges gave her nine points.|Ban giám khảo cho cô ấy chín điểm.
+rule|v0|The king ruled for thirty years.|Nhà vua trị vì ba mươi năm.
+vote|n0|She won by ten votes.|Cô ấy thắng cách biệt mười phiếu.
+social|a0|Poverty is a social problem.|Nghèo đói là vấn đề xã hội.
+interview|v0|They interviewed five people for the job.|Họ phỏng vấn năm người cho công việc đó.
+speech|n1|The accident affected his speech.|Tai nạn ảnh hưởng đến khả năng nói của anh ấy.
+temple|n1|He has grey hair at his temples.|Anh ấy có tóc bạc ở hai bên thái dương.
+article|n1|"The" is a definite article.|"The" là mạo từ xác định.
+phone|v0|Phone me when you arrive.|Đến nơi thì gọi cho mình.
+message|n1|The message of the film is simple.|Thông điệp của bộ phim rất đơn giản.
+code|n1|He writes clean code.|Anh ấy viết mã rất gọn.|n2|The school has a strict dress code.|Trường có quy định trang phục nghiêm ngặt.|v0|She learned to code at twelve.|Cô ấy học lập trình từ năm mười hai tuổi.
+file|n1|The doctor opened my file.|Bác sĩ mở hồ sơ của tôi.|v0|Please file these papers.|Hãy lưu những giấy tờ này vào hồ sơ.|v1|She filed her nails.|Cô ấy giũa móng tay.
+copy|n0|Keep a copy of the letter.|Giữ lại một bản sao của lá thư.|n1|The book sold a million copies.|Cuốn sách bán được một triệu bản.
+mobile|a0|We use a mobile library in the village.|Trong làng chúng tôi dùng thư viện lưu động.
+mouse|n0|The cat caught a mouse.|Con mèo bắt được một con chuột.
+email|n0|I got an email from my teacher.|Tôi nhận được thư điện tử của cô giáo.
+then|r1|I was only six then.|Lúc đó tôi mới sáu tuổi.|r2|If you're tired, then go to bed.|Nếu bạn mệt thì đi ngủ đi.
+first|r0|First, wash your hands.|Trước tiên, hãy rửa tay.
+still|a0|Keep still while I cut your hair.|Ngồi yên để mình cắt tóc cho.
+today|n0|Today's children grow up with phones.|Trẻ em ngày nay lớn lên cùng điện thoại.
+most|r0|This is the most beautiful beach here.|Đây là bãi biển đẹp nhất ở đây.
+tomorrow|n0|Tomorrow is a holiday.|Ngày mai là ngày nghỉ.
+later|a0|We took a later train.|Chúng tôi đi chuyến tàu muộn hơn.
+year|n0|I started school last year.|Tôi vào trường năm ngoái.
+late|r0|He went to bed very late.|Anh ấy đi ngủ rất muộn.
+half|a0|The class lasts a half hour.|Buổi học kéo dài nửa tiếng.|r0|The bottle is half empty.|Cái chai đã vơi một nửa.
+future|a0|She met her future husband at work.|Cô ấy gặp người chồng tương lai ở chỗ làm.
+early|a0|We had an early lunch.|Chúng tôi ăn trưa sớm.
+yesterday|n0|Yesterday was a long day.|Hôm qua là một ngày dài.
+period|n0|It was a difficult period in his life.|Đó là giai đoạn khó khăn trong đời anh ấy.
+march|v0|The soldiers marched through the town.|Đoàn lính diễu hành qua thị trấn.
+quarter|n0|A quarter of the class was absent.|Một phần tư lớp vắng mặt.|n2|Sales rose in the first quarter.|Doanh số tăng trong quý một.
+way|n0|Can you tell me the way to the station?|Bạn chỉ mình đường ra ga được không?
+leave|v1|I left my phone at home.|Tôi để quên điện thoại ở nhà.|n0|She is on leave this week.|Tuần này cô ấy nghỉ phép.
+place|v0|Place the cup on the table.|Đặt cái cốc lên bàn.
+stay|v1|We stayed at a small hotel.|Chúng tôi trọ ở một khách sạn nhỏ.|n0|Enjoy your stay in Hoi An.|Chúc bạn vui trong thời gian ở Hội An.
+end|n0|The end of the story is sad.|Cuối câu chuyện rất buồn.
+side|n1|Write on one side of the paper.|Viết trên một mặt giấy.
+cut|n0|She has a cut on her finger.|Cô ấy có một vết cắt ở ngón tay.|n1|The workers fear pay cuts.|Công nhân sợ bị cắt giảm lương.
+walk|v0|I walk to school every day.|Ngày nào tôi cũng đi bộ đến trường.
+front|a0|He lost his two front teeth.|Cậu ấy rụng hai răng cửa.
+plan|v0|We are planning a trip to Dalat.|Chúng tôi đang lên kế hoạch đi Đà Lạt.
+book|n0|I'm reading a good book.|Tôi đang đọc một cuốn sách hay.
+top|a0|My room is on the top floor.|Phòng tôi ở tầng trên cùng.|a1|It is one of the top schools in Asia.|Đó là một trong những trường hàng đầu châu Á.
+drive|n0|It's a two-hour drive to the beach.|Lái xe ra biển mất hai tiếng.
+ship|v0|We ship books all over the country.|Chúng tôi gửi sách đi khắp cả nước.
+ride|v0|She rides a motorbike to work.|Cô ấy đi xe máy đến chỗ làm.
+train|v0|They train dogs to find people.|Họ huấn luyện chó tìm người.
+middle|a0|He is the middle child.|Cậu ấy là con giữa.
+trip|v0|I tripped over the cable.|Tôi vấp phải dây cáp.
+park|n0|Children are playing in the park.|Trẻ con đang chơi trong công viên.
+fly|n0|There is a fly in my soup.|Có con ruồi trong bát súp của tôi.
+plane|n1|Draw two points on the same plane.|Vẽ hai điểm trên cùng một mặt phẳng.
+spot|n0|The dog has a black spot on its back.|Con chó có một đốm đen trên lưng.|v0|I spotted a mistake on page two.|Tôi phát hiện một lỗi ở trang hai.
+camp|n0|The camp is near the river.|Trại nằm gần sông.
+bottom|a0|It's in the bottom drawer.|Nó ở ngăn kéo dưới cùng.
+coach|n1|We went to Dalat by coach.|Chúng tôi đi Đà Lạt bằng xe khách.|v0|He coaches the school team.|Anh ấy huấn luyện đội của trường.
+travel|n0|Travel is easier than before.|Việc đi lại dễ hơn trước.
+post|n0|Her post got a thousand likes.|Bài đăng của cô ấy được một nghìn lượt thích.|n1|The package came by post.|Gói hàng được gửi qua bưu điện.|n2|The dog was tied to a post.|Con chó bị buộc vào cột.|v1|Can you post this letter for me?|Bạn gửi thư này giúp mình được không?
+bike|n1|He bought a new Honda bike.|Anh ấy mua một chiếc xe máy Honda mới.|v0|I bike to school every day.|Ngày nào tôi cũng đạp xe đến trường.
+site|n1|You can buy tickets on their site.|Bạn có thể mua vé trên trang web của họ.
+holiday|n0|Shops are closed on public holidays.|Các cửa hàng đóng cửa vào ngày lễ.
+row|v0|We rowed across the lake.|Chúng tôi chèo thuyền qua hồ.
+jet|n1|A jet of water hit the wall.|Một tia nước bắn vào tường.
+bicycle|v0|They bicycled along the coast.|Họ đạp xe dọc bờ biển.
+work|v1|The printer doesn't work.|Máy in không hoạt động.|n0|I have a lot of work today.|Hôm nay tôi có nhiều việc.
+business|n1|He is in Hanoi on business.|Anh ấy ra Hà Nội vì công việc.
+officer|n0|He is an officer in the army.|Anh ấy là sĩ quan quân đội.
+writer|n1|The writer of this letter is unknown.|Không rõ người viết lá thư này là ai.

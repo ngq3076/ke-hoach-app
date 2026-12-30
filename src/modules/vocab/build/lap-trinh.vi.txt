@@ -1,0 +1,210 @@
+# Chủ đề Lập trình web, soạn 30/12/2026. Mỗi dòng: từ|từ loại=nghĩa trong lập trình|ví dụ Anh|ví dụ Việt|k:cụm = nghĩa; ...
+# Dấu + ở đầu: từ chưa có trong kho, thêm thành từ mới cấp B2, chủ đề "web". Không có dấu +: chỉ thêm nghĩa lập trình.
++variable|n=biến|Declare a variable before you use it.|Hãy khai báo biến trước khi dùng.|k:declare a variable = khai báo biến; global variable = biến toàn cục; environment variable = biến môi trường
+constant|n=hằng số|Store the tax rate in a constant.|Lưu thuế suất vào một hằng số.|k:define a constant = khai báo hằng
+function|n=hàm|This function returns the total price.|Hàm này trả về tổng tiền.|k:call a function = gọi hàm; define a function = viết hàm; arrow function = hàm mũi tên
+parameter|n=tham số|The function takes two parameters.|Hàm này nhận hai tham số.|k:pass a parameter = truyền tham số; default parameter = tham số mặc định; query parameter = tham số trên đường dẫn
+argument|n=đối số (giá trị truyền vào hàm)|You passed the wrong argument to the function.|Bạn truyền sai đối số vào hàm.|k:pass an argument = truyền đối số; missing argument = thiếu đối số
+return|v=trả về (giá trị)|The method returns true if the user is logged in.|Phương thức trả về true nếu người dùng đã đăng nhập.|k:return value = giá trị trả về; return type = kiểu trả về
++array|n=mảng|Loop through the array and print each item.|Duyệt mảng và in từng phần tử.|k:empty array = mảng rỗng; sort an array = sắp xếp mảng; array index = chỉ số mảng
+string|n=chuỗi ký tự|Convert the number to a string first.|Hãy đổi số sang chuỗi trước.|k:empty string = chuỗi rỗng; connection string = chuỗi kết nối
++integer|n=số nguyên|The age field must be an integer.|Trường tuổi phải là số nguyên.|k:positive integer = số nguyên dương; random integer = số nguyên ngẫu nhiên
++boolean|n=kiểu đúng/sai|The function returns a boolean.|Hàm trả về một giá trị đúng hoặc sai.|k:boolean value = giá trị đúng/sai
+object|n=đối tượng|Create a new object from the Student class.|Tạo một đối tượng mới từ lớp Student.|k:create an object = tạo đối tượng; object-oriented programming = lập trình hướng đối tượng; JSON object = đối tượng JSON
+class|n=lớp (trong lập trình hướng đối tượng)|The Dog class extends the Animal class.|Lớp Dog kế thừa lớp Animal.|k:abstract class = lớp trừu tượng; base class = lớp cha; class name = tên lớp
+method|n=phương thức (hàm thuộc một lớp)|Override this method in the child class.|Hãy ghi đè phương thức này ở lớp con.|k:call a method = gọi phương thức; override a method = ghi đè phương thức; static method = phương thức tĩnh
+property|n=thuộc tính|Each object has a name property.|Mỗi đối tượng có thuộc tính tên.|k:read a property = đọc thuộc tính; private property = thuộc tính riêng tư
+attribute|n=thuộc tính (thẻ HTML, cột dữ liệu)|Add an alt attribute to every image.|Thêm thuộc tính alt cho mọi hình ảnh.|k:HTML attribute = thuộc tính HTML
+instance|n=thể hiện (đối tượng cụ thể của lớp)|Create an instance of the class.|Tạo một thể hiện của lớp.|k:create an instance = tạo thể hiện; instance of = thể hiện của
++constructor|n=hàm khởi tạo|The constructor sets the initial values.|Hàm khởi tạo gán các giá trị ban đầu.|k:default constructor = hàm khởi tạo mặc định
+interface|n=giao diện (khai báo các phương thức phải có)|The class implements two interfaces.|Lớp này cài đặt hai giao diện.|k:implement an interface = cài đặt giao diện; user interface = giao diện người dùng
+inheritance|n=tính kế thừa|Inheritance lets you reuse code.|Kế thừa giúp bạn dùng lại mã.|k:multiple inheritance = đa kế thừa
++encapsulation|n=tính đóng gói|Encapsulation hides the internal data of an object.|Đóng gói che dữ liệu bên trong đối tượng.
++polymorphism|n=tính đa hình|Polymorphism allows different classes to share a method name.|Đa hình cho phép các lớp khác nhau dùng chung tên phương thức.
+abstraction|n=tính trừu tượng|Abstraction hides details the user does not need.|Trừu tượng che đi chi tiết người dùng không cần.|k:layer of abstraction = tầng trừu tượng
++override|v=ghi đè (phương thức của lớp cha)|The child class overrides the print method.|Lớp con ghi đè phương thức in.|k:override a method = ghi đè phương thức
+implement|v=cài đặt, hiện thực|We need to implement the login feature this week.|Tuần này chúng ta cần làm chức năng đăng nhập.|k:implement a feature = làm một chức năng; implement an interface = cài đặt giao diện
++loop|n=vòng lặp|v=lặp|The loop runs ten times.|Vòng lặp chạy mười lần.|k:infinite loop = vòng lặp vô hạn; for loop = vòng lặp for; loop through = duyệt qua
+condition|n=điều kiện|The code runs only if the condition is true.|Mã chỉ chạy nếu điều kiện đúng.|k:check a condition = kiểm tra điều kiện
+statement|n=câu lệnh|Put a semicolon after each statement.|Đặt dấu chấm phẩy sau mỗi câu lệnh.|k:if statement = câu lệnh if; import statement = lệnh import
+expression|n=biểu thức|This expression returns a number.|Biểu thức này trả về một số.|k:regular expression = biểu thức chính quy
+operator|n=toán tử|Use the plus operator to join two strings.|Dùng toán tử cộng để nối hai chuỗi.|k:logical operator = toán tử logic
++syntax|n=cú pháp|There is a syntax error on line 12.|Có lỗi cú pháp ở dòng 12.|k:syntax error = lỗi cú pháp
+semicolon|n=dấu chấm phẩy|You forgot a semicolon at the end of the line.|Bạn quên dấu chấm phẩy ở cuối dòng.|k:missing semicolon = thiếu dấu chấm phẩy
+bracket|n=dấu ngoặc|Close the bracket at the end of the block.|Hãy đóng ngoặc ở cuối khối lệnh.|k:curly bracket = ngoặc nhọn; square bracket = ngoặc vuông
+comment|n=chú thích trong mã|Write a comment to explain this function.|Viết chú thích để giải thích hàm này.|k:add a comment = thêm chú thích; code comment = chú thích mã
+indent|v=thụt đầu dòng|Indent the code inside the loop.|Hãy thụt đầu dòng phần mã trong vòng lặp.
+compile|v=biên dịch|The program does not compile.|Chương trình không biên dịch được.|k:compile the code = biên dịch mã; compile error = lỗi biên dịch
++compiler|n=trình biên dịch|The compiler found three errors.|Trình biên dịch tìm thấy ba lỗi.
++runtime|n=lúc chạy; môi trường chạy|The error only happens at runtime.|Lỗi chỉ xảy ra khi chạy chương trình.|k:runtime error = lỗi khi chạy; at runtime = lúc chạy
+execute|v=chạy, thực thi|The script executes every night.|Đoạn mã này chạy mỗi đêm.|k:execute a query = chạy truy vấn; execute a command = chạy lệnh
+debug|v=gỡ lỗi|I spent two hours debugging this function.|Tôi mất hai tiếng gỡ lỗi hàm này.|k:debug the code = gỡ lỗi mã; debug mode = chế độ gỡ lỗi
+bug|n=lỗi phần mềm|This bug appears only on mobile.|Lỗi này chỉ xuất hiện trên điện thoại.|k:fix a bug = sửa lỗi; report a bug = báo lỗi; bug fix = bản sửa lỗi
+exception|n=ngoại lệ (lỗi được ném ra khi chạy)|The code throws an exception if the file is missing.|Mã ném ngoại lệ nếu thiếu tệp.|k:throw an exception = ném ngoại lệ; catch an exception = bắt ngoại lệ; handle an exception = xử lý ngoại lệ
+throw|v=ném (ngoại lệ)|Throw an error if the input is empty.|Hãy ném lỗi nếu dữ liệu nhập trống.|k:throw an error = ném lỗi
+handle|v=xử lý|This function handles the click event.|Hàm này xử lý sự kiện nhấp chuột.|k:handle an error = xử lý lỗi; event handler = hàm xử lý sự kiện
+crash|v=bị sập, văng ra|The app crashes when I open the camera.|App bị văng khi tôi mở máy ảnh.|k:app crash = app bị văng; crash report = báo cáo lỗi văng app
+log|n=nhật ký hệ thống|v=ghi nhật ký|Check the log to find the error.|Xem nhật ký để tìm lỗi.|k:log file = tệp nhật ký; error log = nhật ký lỗi; log in = đăng nhập
+console|n=bảng điều khiển (của trình duyệt)|Open the console to see the error.|Mở bảng điều khiển để xem lỗi.|k:browser console = bảng điều khiển trình duyệt
++breakpoint|n=điểm dừng (khi gỡ lỗi); mốc đổi bố cục|Set a breakpoint on this line.|Đặt điểm dừng ở dòng này.|k:set a breakpoint = đặt điểm dừng
++null|a=rỗng, không có giá trị|The value is null, so the page breaks.|Giá trị rỗng nên trang bị hỏng.|k:null value = giá trị rỗng; null pointer = con trỏ rỗng
++undefined|a=chưa được định nghĩa|The variable is undefined.|Biến này chưa được định nghĩa.|k:undefined variable = biến chưa định nghĩa
++default|n=mặc định|The default port is 3000.|Cổng mặc định là 3000.|k:by default = theo mặc định; default value = giá trị mặc định; default settings = cài đặt mặc định
+scope|n=phạm vi (của biến)|This variable is out of scope here.|Ở đây biến này nằm ngoài phạm vi.|k:out of scope = ngoài phạm vi; global scope = phạm vi toàn cục
+assign|v=gán|Assign the result to a new variable.|Gán kết quả vào một biến mới.|k:assign a value = gán giá trị
++initialize|v=khởi tạo|Initialize the counter to zero.|Khởi tạo bộ đếm bằng không.|k:initialize a variable = khởi tạo biến
+declare|v=khai báo|Declare the variable with const.|Khai báo biến bằng const.|k:declare a variable = khai báo biến
+import|v=nhập (thư viện, tệp mã)|Import the component at the top of the file.|Nhập thành phần này ở đầu tệp.|k:import a module = nhập mô-đun
+export|v=xuất ra (để tệp khác dùng)|Export the function so other files can use it.|Xuất hàm ra để tệp khác dùng được.|k:default export = xuất mặc định; export data = xuất dữ liệu
++module|n=mô-đun, phần mã độc lập|Each module has its own folder.|Mỗi mô-đun có thư mục riêng.|k:install a module = cài mô-đun
+package|n=gói thư viện|Install the package with npm.|Cài gói này bằng npm.|k:install a package = cài gói; package manager = trình quản lý gói
+library|n=thư viện mã|React is a popular JavaScript library.|React là thư viện JavaScript phổ biến.|k:use a library = dùng thư viện; component library = thư viện thành phần
+framework|n=khung phát triển phần mềm|Which framework do you use for the backend?|Bạn dùng khung nào cho phần máy chủ?|k:web framework = khung phát triển web; CSS framework = khung CSS
++dependency|n=thư viện phụ thuộc|This project has too many dependencies.|Dự án này phụ thuộc quá nhiều thư viện.|k:install dependencies = cài các thư viện phụ thuộc
++plugin|n=phần bổ trợ|The plugin adds a calendar to your site.|Phần bổ trợ này thêm lịch vào trang của bạn.|k:install a plugin = cài phần bổ trợ
+version|n=phiên bản|Update to the latest version of Node.|Cập nhật lên phiên bản Node mới nhất.|k:version control = quản lý phiên bản; latest version = phiên bản mới nhất
+release|n=bản phát hành|v=phát hành|The next release is on Friday.|Bản phát hành tới vào thứ Sáu.|k:release notes = ghi chú phát hành; release a version = phát hành phiên bản
++deprecated|a=không nên dùng nữa, sắp bị bỏ|This method is deprecated.|Phương thức này không nên dùng nữa.|k:deprecated function = hàm sắp bị bỏ
+compatible|a=tương thích|The library is not compatible with React 19.|Thư viện này không tương thích với React 19.|k:compatible with = tương thích với; backward compatible = tương thích ngược
+repository|n=kho mã|Clone the repository to your computer.|Sao chép kho mã về máy bạn.|k:clone a repository = sao chép kho mã; private repository = kho mã riêng tư
+commit|n=một lần lưu thay đổi|v=lưu thay đổi|Write a clear message for each commit.|Viết mô tả rõ cho mỗi lần commit.|k:make a commit = tạo commit; commit message = mô tả commit; commit changes = lưu thay đổi
+branch|n=nhánh mã|Create a new branch for this feature.|Tạo nhánh mới cho chức năng này.|k:create a branch = tạo nhánh; main branch = nhánh chính; switch branches = chuyển nhánh
+merge|v=gộp (nhánh)|Merge your branch into main.|Gộp nhánh của bạn vào nhánh chính.|k:merge a branch = gộp nhánh; merge conflict = xung đột khi gộp
+conflict|n=xung đột mã|Fix the conflict before you merge.|Sửa xung đột trước khi gộp.|k:resolve a conflict = giải quyết xung đột
+push|v=đẩy (mã lên kho)|Push your code before you go home.|Đẩy mã lên trước khi về.|k:push to GitHub = đẩy lên GitHub; push notification = thông báo đẩy
+pull|v=kéo (mã mới về)|Pull the latest code before you start.|Kéo mã mới nhất về trước khi bắt đầu.|k:pull request = yêu cầu gộp mã; pull the code = kéo mã về
+clone|v=sao chép kho mã về máy|Clone the project and run it.|Sao chép dự án về và chạy thử.|k:clone a repo = sao chép kho mã
+fork|n=bản sao kho mã sang tài khoản mình|Make a fork of the project first.|Trước hết hãy tạo một bản fork của dự án.|k:make a fork = tạo bản fork
++rollback|n=việc quay về bản trước|We did a rollback after the crash.|Chúng tôi quay về bản trước sau khi app sập.
+review|v=xem và góp ý mã|Can you review my code?|Bạn xem và góp ý mã giúp mình nhé?|k:code review = việc xem và góp ý mã
++refactor|v=viết lại mã cho gọn, giữ nguyên chức năng|We should refactor this long function.|Ta nên viết lại hàm dài này cho gọn.|k:refactor the code = viết lại mã cho gọn
+deploy|v=đưa lên máy chủ, triển khai|We deploy the site every Monday.|Chúng tôi đưa trang lên mỗi thứ Hai.|k:deploy an app = triển khai ứng dụng; deploy to production = đưa lên bản chạy thật
+production|n=môi trường chạy thật|Never test on production.|Đừng bao giờ thử trên bản chạy thật.|k:in production = ở bản chạy thật; production server = máy chủ chạy thật
++staging|n=môi trường chạy thử trước khi phát hành|Check it on staging first.|Kiểm tra trên bản chạy thử trước đã.|k:staging server = máy chủ chạy thử
+environment|n=môi trường (chạy phần mềm)|Set up your development environment.|Thiết lập môi trường phát triển của bạn.|k:development environment = môi trường phát triển; environment variable = biến môi trường
+build|n=bản dựng|v=dựng (ứng dụng)|The build failed because of a type error.|Bản dựng hỏng vì lỗi kiểu dữ liệu.|k:build the app = dựng ứng dụng; build failed = dựng hỏng
+server|n=máy chủ|The server is not responding.|Máy chủ không phản hồi.|k:start the server = bật máy chủ; web server = máy chủ web; server error = lỗi máy chủ
+client|n=phía người dùng (trình duyệt, app)|The client sends a request to the server.|Phía người dùng gửi yêu cầu tới máy chủ.|k:client side = phía người dùng
+request|n=yêu cầu gửi tới máy chủ|The request failed with error 404.|Yêu cầu thất bại với lỗi 404.|k:send a request = gửi yêu cầu; POST request = yêu cầu POST; bad request = yêu cầu sai
+response|n=phản hồi của máy chủ|The response is in JSON format.|Phản hồi ở định dạng JSON.|k:response time = thời gian phản hồi; response body = nội dung phản hồi
++endpoint|n=địa chỉ API|This endpoint returns a list of users.|Địa chỉ này trả về danh sách người dùng.|k:API endpoint = địa chỉ API; call an endpoint = gọi địa chỉ API
+route|n=đường dẫn trong ứng dụng|Add a route for the login page.|Thêm đường dẫn cho trang đăng nhập.|k:define a route = khai báo đường dẫn; protected route = đường dẫn cần đăng nhập
++header|n=phần đầu (trang, yêu cầu)|Send the token in the header.|Gửi mã xác thực trong phần đầu.|k:request header = phần đầu của yêu cầu; page header = phần đầu trang
++payload|n=phần dữ liệu gửi kèm|The payload is too large.|Dữ liệu gửi kèm quá lớn.|k:request payload = dữ liệu gửi kèm yêu cầu
++timeout|n=hết thời gian chờ|The request ended with a timeout.|Yêu cầu kết thúc vì hết thời gian chờ.|k:set a timeout = đặt thời gian chờ; connection timeout = hết thời gian chờ kết nối
++latency|n=độ trễ|High latency makes the game slow.|Độ trễ cao làm trò chơi chậm.|k:low latency = độ trễ thấp; network latency = độ trễ mạng
++bandwidth|n=băng thông|Large images use a lot of bandwidth.|Ảnh lớn tốn nhiều băng thông.|k:save bandwidth = tiết kiệm băng thông
++domain|n=tên miền|I bought a domain for my portfolio.|Tôi mua tên miền cho trang giới thiệu của mình.|k:domain name = tên miền; buy a domain = mua tên miền
++hosting|n=dịch vụ chứa trang web|The hosting costs five dollars a month.|Dịch vụ chứa web tốn năm đô mỗi tháng.|k:web hosting = dịch vụ chứa web; free hosting = chứa web miễn phí
+port|n=cổng kết nối|The port 3000 is already in use.|Cổng 3000 đang có chương trình khác dùng.|k:port number = số cổng; open a port = mở cổng
++protocol|n=giao thức|HTTPS is a secure protocol.|HTTPS là giao thức an toàn.|k:network protocol = giao thức mạng
++proxy|n=máy chủ trung gian|The request goes through a proxy.|Yêu cầu đi qua máy chủ trung gian.|k:proxy server = máy chủ trung gian
+cache|n=bộ nhớ đệm|v=lưu đệm|Clear the cache and reload the page.|Xóa bộ nhớ đệm rồi tải lại trang.|k:clear the cache = xóa bộ nhớ đệm; browser cache = bộ nhớ đệm trình duyệt
+cookie|n=cookie, mẩu dữ liệu trình duyệt lưu lại|The site stores your language in a cookie.|Trang lưu ngôn ngữ của bạn trong cookie.|k:accept cookies = chấp nhận cookie; session cookie = cookie phiên
+session|n=phiên làm việc|Your session has expired.|Phiên của bạn đã hết hạn.|k:session expired = phiên hết hạn; user session = phiên người dùng
++token|n=mã xác thực|The token expires after one hour.|Mã xác thực hết hạn sau một giờ.|k:access token = mã truy cập; refresh token = mã làm mới; invalid token = mã không hợp lệ
++authentication|n=việc xác thực (bạn là ai)|The app uses Google for authentication.|App dùng Google để xác thực.|k:two-factor authentication = xác thực hai lớp; user authentication = xác thực người dùng
++authorization|n=việc phân quyền (bạn được làm gì)|Authorization decides who can delete a post.|Phân quyền quyết định ai được xóa bài.|k:authorization header = phần đầu chứa mã xác thực
+permission|n=quyền|You don't have permission to edit this file.|Bạn không có quyền sửa tệp này.|k:permission denied = bị từ chối quyền; ask for permission = xin quyền
++encrypt|v=mã hóa|Always encrypt passwords.|Luôn mã hóa mật khẩu.|k:encrypt data = mã hóa dữ liệu; encrypted message = tin nhắn mã hóa
++encryption|n=việc mã hóa|The app uses end-to-end encryption.|App dùng mã hóa đầu cuối.|k:end-to-end encryption = mã hóa đầu cuối
++hash|n=mã băm|Store the hash, not the password.|Hãy lưu mã băm, đừng lưu mật khẩu.|k:hash function = hàm băm
++vulnerability|n=lỗ hổng bảo mật|They found a serious vulnerability in the library.|Họ tìm thấy lỗ hổng nghiêm trọng trong thư viện.|k:security vulnerability = lỗ hổng bảo mật
++validate|v=kiểm tra tính hợp lệ|Validate the email before you save it.|Kiểm tra địa chỉ thư trước khi lưu.|k:validate the input = kiểm tra dữ liệu nhập; form validation = kiểm tra biểu mẫu
+input|n=dữ liệu nhập vào; ô nhập|The input must not be empty.|Dữ liệu nhập không được để trống.|k:user input = dữ liệu người dùng nhập; input field = ô nhập
+output|n=kết quả xuất ra|The output is wrong for negative numbers.|Kết quả sai với số âm.|k:expected output = kết quả mong đợi
+form|n=biểu mẫu trên trang|Submit the form to create an account.|Gửi biểu mẫu để tạo tài khoản.|k:submit a form = gửi biểu mẫu; login form = biểu mẫu đăng nhập
+field|n=trường dữ liệu, ô trong biểu mẫu|This field is required.|Ô này bắt buộc phải điền.|k:required field = ô bắt buộc
+database|n=cơ sở dữ liệu|The app saves users in a database.|App lưu người dùng trong cơ sở dữ liệu.|k:database schema = cấu trúc cơ sở dữ liệu; connect to a database = kết nối cơ sở dữ liệu
+table|n=bảng dữ liệu|Add a column to the users table.|Thêm một cột vào bảng người dùng.|k:create a table = tạo bảng; join two tables = nối hai bảng
+row|n=dòng dữ liệu|The query returned no rows.|Truy vấn không trả về dòng nào.|k:delete a row = xóa một dòng; new row = dòng mới
+column|n=cột dữ liệu|The email column must be unique.|Cột email không được trùng.|k:add a column = thêm cột
+query|n=câu truy vấn|v=truy vấn|This query is very slow.|Câu truy vấn này rất chậm.|k:run a query = chạy truy vấn; SQL query = truy vấn SQL; media query = truy vấn kích thước màn hình
++schema|n=lược đồ, cấu trúc dữ liệu|Change the schema with a migration.|Đổi cấu trúc bằng một bản migration.|k:database schema = cấu trúc cơ sở dữ liệu
+migration|n=bản cập nhật cấu trúc cơ sở dữ liệu|Run the migration before you start the app.|Chạy migration trước khi bật app.|k:run a migration = chạy migration; data migration = chuyển dữ liệu
+index|n=chỉ mục; chỉ số|Add an index to make the search faster.|Thêm chỉ mục để tìm nhanh hơn.|k:array index = chỉ số mảng; create an index = tạo chỉ mục
+key|n=khóa (dữ liệu)|Each row needs a primary key.|Mỗi dòng cần một khóa chính.|k:primary key = khóa chính; foreign key = khóa ngoại; API key = khóa API
+record|n=bản ghi|Delete the old records.|Xóa các bản ghi cũ.|k:create a record = tạo bản ghi
++transaction|n=giao dịch (nhóm lệnh chạy trọn hoặc không)|Put both updates in one transaction.|Đặt cả hai lệnh cập nhật vào một giao dịch.|k:start a transaction = bắt đầu giao dịch
+backup|n=bản sao lưu|Make a backup before you delete anything.|Hãy sao lưu trước khi xóa bất cứ thứ gì.|k:make a backup = sao lưu; restore a backup = khôi phục bản sao lưu
+frontend|n=phần giao diện người dùng thấy|She works on the frontend.|Cô ấy làm phần giao diện.|k:frontend developer = lập trình viên giao diện
+backend|n=phần xử lý phía máy chủ|The backend is written in Java.|Phần máy chủ viết bằng Java.|k:backend developer = lập trình viên phía máy chủ
+component|n=thành phần giao diện|Split the page into small components.|Chia trang thành các thành phần nhỏ.|k:reusable component = thành phần dùng lại được; React component = thành phần React
+render|v=hiển thị, vẽ ra màn hình|The list renders too slowly.|Danh sách hiển thị quá chậm.|k:render a component = hiển thị thành phần; server-side rendering = hiển thị từ máy chủ
+state|n=trạng thái (dữ liệu của giao diện)|Update the state when the user clicks.|Cập nhật trạng thái khi người dùng nhấp.|k:manage state = quản lý trạng thái; initial state = trạng thái ban đầu
+hook|n=hàm móc (trong React)|This hook loads the data once.|Hàm móc này tải dữ liệu một lần.|k:custom hook = hàm móc tự viết
+event|n=sự kiện (nhấp chuột, gõ phím)|Listen for the click event.|Lắng nghe sự kiện nhấp chuột.|k:click event = sự kiện nhấp; event listener = hàm lắng nghe sự kiện
++callback|n=hàm gọi lại|Pass a callback to the function.|Truyền một hàm gọi lại vào hàm.|k:callback function = hàm gọi lại
+promise|n=lời hứa (kết quả sẽ có sau)|The function returns a promise.|Hàm trả về một promise.|k:return a promise = trả về promise
++asynchronous|a=bất đồng bộ|Loading data is an asynchronous task.|Tải dữ liệu là việc bất đồng bộ.|k:asynchronous function = hàm bất đồng bộ
+fetch|v=tải dữ liệu từ máy chủ|Fetch the posts when the page loads.|Tải các bài viết khi trang mở.|k:fetch data = tải dữ liệu
+load|v=tải|n=tải trọng|The page takes five seconds to load.|Trang mất năm giây để tải.|k:page load = lượt tải trang; load balancer = bộ cân bằng tải
++layout|n=bố cục|The layout breaks on small screens.|Bố cục bị vỡ trên màn hình nhỏ.|k:page layout = bố cục trang; responsive layout = bố cục co giãn
+responsive|a=co giãn theo màn hình|Make the page responsive.|Hãy làm trang co giãn theo màn hình.|k:responsive design = thiết kế co giãn
+margin|n=lề ngoài|Add a margin between the cards.|Thêm lề ngoài giữa các thẻ.|k:top margin = lề trên
++padding|n=lề trong|The button needs more padding.|Nút cần thêm lề trong.|k:add padding = thêm lề trong
+border|n=đường viền|Give the box a thin border.|Cho hộp một đường viền mỏng.|k:border radius = độ bo góc
++selector|n=bộ chọn (CSS)|This selector targets every link.|Bộ chọn này áp dụng cho mọi liên kết.|k:CSS selector = bộ chọn CSS
+tag|n=thẻ HTML; nhãn|Close the tag at the end.|Đóng thẻ ở cuối.|k:HTML tag = thẻ HTML; closing tag = thẻ đóng
+element|n=phần tử trên trang|Select the element by its id.|Chọn phần tử theo id.|k:HTML element = phần tử HTML
++nested|a=lồng nhau|Avoid nested loops when you can.|Tránh vòng lặp lồng nhau khi có thể.|k:nested loop = vòng lặp lồng nhau; deeply nested = lồng nhiều tầng
++dropdown|n=danh sách thả xuống|Choose your city from the dropdown.|Chọn thành phố trong danh sách thả xuống.|k:dropdown menu = trình đơn thả xuống
++sidebar|n=thanh bên|The menu is in the sidebar.|Trình đơn nằm ở thanh bên.|k:collapse the sidebar = thu gọn thanh bên
+modal|n=hộp thoại nổi|Close the modal after saving.|Đóng hộp thoại sau khi lưu.|k:open a modal = mở hộp thoại
++placeholder|n=chữ gợi ý trong ô nhập|The placeholder says "Enter your name".|Chữ gợi ý ghi "Nhập tên của bạn".|k:placeholder text = chữ gợi ý
+navigation|n=thanh điều hướng, việc di chuyển giữa các trang|The navigation has five links.|Thanh điều hướng có năm liên kết.|k:navigation bar = thanh điều hướng
+scroll|v=cuộn|Scroll down to see the comments.|Cuộn xuống để xem bình luận.|k:scroll down = cuộn xuống; infinite scroll = cuộn vô tận
++toggle|v=bật tắt|Click the icon to toggle dark mode.|Nhấp biểu tượng để bật tắt chế độ tối.|k:toggle switch = nút gạt
+animation|n=hiệu ứng chuyển động|The animation runs when the page opens.|Hiệu ứng chạy khi trang mở.|k:CSS animation = hiệu ứng CSS
+accessibility|n=khả năng ai cũng dùng được (kể cả người khuyết tật)|Good contrast improves accessibility.|Tương phản tốt giúp nhiều người dùng được hơn.|k:web accessibility = khả năng tiếp cận web
++template|n=mẫu có sẵn|Start from a template to save time.|Bắt đầu từ mẫu có sẵn cho đỡ mất thời gian.|k:email template = mẫu thư
+algorithm|n=thuật toán|This sorting algorithm is fast.|Thuật toán sắp xếp này nhanh.|k:sorting algorithm = thuật toán sắp xếp; search algorithm = thuật toán tìm kiếm
++recursion|n=đệ quy|Recursion needs a stop condition.|Đệ quy cần điều kiện dừng.
+stack|n=ngăn xếp; bộ công nghệ|The last item in the stack comes out first.|Phần tử vào ngăn xếp sau cùng sẽ ra trước.|k:tech stack = bộ công nghệ; stack overflow = tràn ngăn xếp; full-stack developer = lập trình viên làm cả giao diện lẫn máy chủ
+queue|n=hàng đợi|Add the job to the queue.|Thêm công việc vào hàng đợi.|k:message queue = hàng đợi tin nhắn
++node|n=nút (trong cây, mạng)|Each node has two children.|Mỗi nút có hai nút con.|k:root node = nút gốc
+tree|n=cấu trúc cây|The DOM is a tree of elements.|DOM là một cây các phần tử.|k:binary tree = cây nhị phân
++pointer|n=con trỏ|The pointer stores a memory address.|Con trỏ lưu một địa chỉ bộ nhớ.|k:null pointer = con trỏ rỗng
+thread|n=luồng (xử lý)|The task runs on another thread.|Tác vụ chạy trên luồng khác.|k:main thread = luồng chính
+process|n=tiến trình|v=xử lý|Kill the process that uses this port.|Tắt tiến trình đang dùng cổng này.|k:background process = tiến trình chạy nền; process data = xử lý dữ liệu
+memory|n=bộ nhớ|The app uses too much memory.|App dùng quá nhiều bộ nhớ.|k:memory leak = rò rỉ bộ nhớ; out of memory = hết bộ nhớ
++parse|v=phân tích cú pháp, đọc dữ liệu có cấu trúc|Parse the JSON before you use it.|Đọc JSON thành đối tượng trước khi dùng.|k:parse JSON = đọc JSON
+convert|v=chuyển đổi (kiểu)|Convert the text to a number.|Đổi chữ thành số.|k:convert to = chuyển sang
+sort|v=sắp xếp|Sort the users by name.|Sắp xếp người dùng theo tên.|k:sort by date = sắp theo ngày
+filter|v=lọc|Filter the list by price.|Lọc danh sách theo giá.|k:filter the results = lọc kết quả
++iterate|v=lặp qua, duyệt|Iterate over the array with a loop.|Duyệt mảng bằng vòng lặp.|k:iterate over = duyệt qua
++increment|v=tăng thêm một đơn vị|Increment the counter by one.|Tăng bộ đếm thêm một.|k:increment by one = tăng thêm một
++decrement|v=giảm một đơn vị|Decrement the value on each step.|Giảm giá trị ở mỗi bước.
+script|n=đoạn mã, kịch bản lệnh|Run the script to import the data.|Chạy đoạn mã để nhập dữ liệu.|k:run a script = chạy đoạn mã; shell script = kịch bản dòng lệnh
+command|n=lệnh|Type this command in the terminal.|Gõ lệnh này vào cửa sổ dòng lệnh.|k:command line = dòng lệnh; run a command = chạy lệnh
+terminal|n=cửa sổ dòng lệnh|Open the terminal and type npm start.|Mở cửa sổ dòng lệnh và gõ npm start.|k:open the terminal = mở cửa sổ dòng lệnh
++directory|n=thư mục|Create a new directory for images.|Tạo thư mục mới để chứa ảnh.|k:root directory = thư mục gốc; current directory = thư mục hiện tại
+path|n=đường dẫn tệp|The path to the image is wrong.|Đường dẫn tới ảnh bị sai.|k:file path = đường dẫn tệp; relative path = đường dẫn tương đối
+extension|n=phần mở rộng (trình duyệt); đuôi tệp|Install the extension in Chrome.|Cài phần mở rộng vào Chrome.|k:file extension = đuôi tệp; browser extension = phần mở rộng trình duyệt
++configuration|n=cấu hình|The configuration file is missing.|Thiếu tệp cấu hình.|k:configuration file = tệp cấu hình
++configure|v=cấu hình, thiết lập|Configure the server before you deploy.|Cấu hình máy chủ trước khi triển khai.|k:configure the settings = thiết lập cài đặt
+editor|n=trình soạn mã|VS Code is a free code editor.|VS Code là trình soạn mã miễn phí.|k:code editor = trình soạn mã; text editor = trình soạn văn bản
+snippet|n=đoạn mã ngắn|Copy this snippet into your file.|Chép đoạn mã ngắn này vào tệp của bạn.|k:code snippet = đoạn mã ngắn
++documentation|n=tài liệu hướng dẫn|Read the documentation before you ask.|Đọc tài liệu trước khi hỏi.|k:official documentation = tài liệu chính thức; write documentation = viết tài liệu
+requirement|n=yêu cầu của phần mềm|The client changed the requirements again.|Khách hàng lại đổi yêu cầu.|k:software requirements = yêu cầu phần mềm; meet the requirements = đáp ứng yêu cầu
+feature|n=chức năng|The new feature is ready to test.|Chức năng mới đã sẵn sàng để thử.|k:add a feature = thêm chức năng; feature request = đề nghị thêm chức năng
++prototype|n=bản mẫu thử|We built a prototype in two days.|Chúng tôi làm bản mẫu trong hai ngày.|k:build a prototype = làm bản mẫu
+sprint|n=chặng làm việc ngắn (1 đến 4 tuần)|We finished ten tasks in this sprint.|Chặng này chúng tôi xong mười việc.|k:sprint planning = họp lên kế hoạch chặng
+issue|n=vấn đề, lỗi được ghi lại|Open an issue on GitHub.|Tạo một issue trên GitHub.|k:open an issue = tạo vấn đề; close an issue = đóng vấn đề
+patch|n=bản vá|The patch fixes a security problem.|Bản vá sửa một lỗi bảo mật.|k:security patch = bản vá bảo mật
++workaround|n=cách xử lý tạm|There is a simple workaround for this bug.|Có cách xử lý tạm đơn giản cho lỗi này.|k:temporary workaround = cách xử lý tạm thời
+performance|n=hiệu năng, tốc độ|Large images hurt performance.|Ảnh lớn làm giảm hiệu năng.|k:improve performance = tăng hiệu năng; performance test = thử hiệu năng
++optimize|v=tối ưu|Optimize the images before you upload them.|Tối ưu ảnh trước khi tải lên.|k:optimize the code = tối ưu mã; optimize for mobile = tối ưu cho điện thoại
++scalable|a=dễ mở rộng|We need a scalable system.|Ta cần một hệ thống dễ mở rộng.|k:highly scalable = rất dễ mở rộng
+robust|a=vững, ít hỏng|The new version is more robust.|Bản mới vững hơn.
+legacy|n=mã, hệ thống cũ còn phải dùng|Nobody wants to touch the legacy code.|Không ai muốn đụng vào mã cũ.|k:legacy code = mã cũ; legacy system = hệ thống cũ
+redundant|a=thừa, lặp lại|Remove the redundant code.|Xóa phần mã thừa đi.|k:redundant code = mã thừa
+readable|a=dễ đọc|Short functions are more readable.|Hàm ngắn dễ đọc hơn.|k:readable code = mã dễ đọc
++reusable|a=dùng lại được|Write small, reusable functions.|Hãy viết hàm nhỏ, dùng lại được.|k:reusable component = thành phần dùng lại được
+dynamic|a=động, thay đổi theo dữ liệu|The page shows dynamic content.|Trang hiển thị nội dung động.|k:dynamic content = nội dung động
++static|a=tĩnh|This is a static page with no database.|Đây là trang tĩnh, không có cơ sở dữ liệu.|k:static page = trang tĩnh; static method = phương thức tĩnh
++unit test|n=kiểm thử từng phần nhỏ|Write a unit test for this function.|Viết kiểm thử cho hàm này.|k:write a unit test = viết kiểm thử; run unit tests = chạy kiểm thử
++open source|n=mã nguồn mở|The project is open source.|Dự án này là mã nguồn mở.|k:open source project = dự án mã nguồn mở
++middleware|n=lớp xử lý trung gian|The middleware checks the token first.|Lớp trung gian kiểm tra mã xác thực trước.
++webhook|n=lời gọi tự động khi có sự kiện|The webhook runs after each payment.|Webhook chạy sau mỗi lần thanh toán.|k:set up a webhook = thiết lập webhook
+container|n=gói chạy độc lập (Docker)|Run the database in a container.|Chạy cơ sở dữ liệu trong một container.|k:Docker container = container Docker
