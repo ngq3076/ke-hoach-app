@@ -1,28 +1,27 @@
   <!-- Thêm, sửa buổi -->
   <sc-if value="{{ is.eventForm }}" hint-placeholder-val="{{ false }}">
-    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 14px">
-      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Tên<input type="text" value="{{ f.title }}" onChange="{{ set.title }}" placeholder="Ví dụ: Môn A" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
-      <div role="group" aria-label="Vai" style="display: flex; gap: 8px"><sc-for list="{{ roleChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
-      <sc-if value="{{ f.isTeach }}" hint-placeholder-val="{{ false }}"><div role="group" aria-label="Vai trong buổi dạy" style="display: flex; gap: 8px"><sc-for list="{{ teachChips }}" as="c" hint-placeholder-count="2"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div></sc-if>
-      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ f.date }}" onChange="{{ set.date }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Bắt đầu<input type="time" value="{{ f.start }}" onChange="{{ set.start }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Kết thúc<input type="time" value="{{ f.end }}" onChange="{{ set.end }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+    <div style="[[trang-con]]; gap: 16px">
+      <label style="[[nhan]]">Tên<input type="text" autocomplete="off" value="{{ f.title }}" onChange="{{ set.title }}" style="[[o]]"></label>
+      <div role="group" aria-label="Vai" style="[[nhom]]"><sc-for list="{{ roleChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+      <sc-if value="{{ f.isTeach }}" hint-placeholder-val="{{ false }}"><div role="group" aria-label="Vai trong buổi dạy" style="[[nhom]]"><sc-for list="{{ teachChips }}" as="c" hint-placeholder-count="2"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div></sc-if>
+      <label style="[[nhan]]">Ngày<input type="date" value="{{ f.date }}" onChange="{{ set.date }}" style="[[o]]"></label>
+      <div style="[[doi]]">
+        <label style="[[nhan]]">Bắt đầu<input type="time" value="{{ f.start }}" onChange="{{ set.start }}" style="[[o]]"></label>
+        <label style="[[nhan]]">Kết thúc<input type="time" value="{{ f.end }}" onChange="{{ set.end }}" style="[[o]]"></label>
       </div>
-      <sc-if value="{{ formClash }}" hint-placeholder-val="{{ false }}"><div role="status" style="border-radius: 12px; padding: 12px 14px; background: #ffe3c7; color: #6b2f00; font-size: 14px">{{ clashText }}</div></sc-if>
-      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Phòng<input type="text" value="{{ f.room }}" onChange="{{ set.room }}" placeholder="Có thể để trống" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <sc-if value="{{ formClash }}" hint-placeholder-val="{{ false }}"><div role="status" style="[[loi]]">{{ clashText }}</div></sc-if>
+      <label style="[[nhan]]">Phòng<input type="text" autocomplete="off" value="{{ f.room }}" onChange="{{ set.room }}" style="[[o]]"></label>
       <sc-if value="{{ f.canRepeat }}" hint-placeholder-val="{{ true }}">
-        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Lặp lại<select value="{{ f.repeat }}" onChange="{{ set.repeat }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="none">Không lặp</option><option value="week">Hằng tuần</option><option value="month">Hằng tháng</option><option value="year">Hằng năm</option></select></label>
-          <sc-if value="{{ f.repeats }}" hint-placeholder-val="{{ true }}"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Đến ngày<input type="date" value="{{ f.until }}" onChange="{{ set.until }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label></sc-if>
+        <div style="[[doi]]">
+          <label style="[[nhan]]">Lặp lại<select value="{{ f.repeat }}" onChange="{{ set.repeat }}" style="[[o]]"><option value="none">Không lặp</option><option value="week">Hằng tuần</option><option value="month">Hằng tháng</option><option value="year">Hằng năm</option></select></label>
+          <sc-if value="{{ f.repeats }}" hint-placeholder-val="{{ true }}"><label style="[[nhan]]">Đến ngày<input type="date" value="{{ f.until }}" onChange="{{ set.until }}" style="[[o]]"></label></sc-if>
         </div>
-        <sc-if value="{{ shortMonth }}" hint-placeholder-val="{{ false }}"><div style="font-size: 14px; color: #515b73">Tháng nào thiếu ngày này thì lấy ngày cuối tháng.</div></sc-if>
       </sc-if>
-      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Nhắc trên điện thoại<select value="{{ f.remind }}" onChange="{{ set.remind }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="0">Không nhắc</option><option value="15">Trước 15 phút</option><option value="30">Trước 30 phút</option><option value="60">Trước 1 giờ</option></select></label>
+      <label style="[[nhan]]">Nhắc<select value="{{ f.remind }}" onChange="{{ set.remind }}" style="[[o]]"><option value="0">Không nhắc</option><option value="15">Trước 15 phút</option><option value="30">Trước 30 phút</option><option value="60">Trước 1 giờ</option></select></label>
     </div>
-    <div style="padding: 12px 20px 20px; background: #ffffff; border-top: 1px solid #d9deea; display: flex; flex-direction: column; gap: 8px">
-      <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="color: #a11616; font-size: 14px; font-weight: 600">{{ err }}</div></sc-if>
-      <button type="button" onClick="{{ saveEvent }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ saveEventLabel }}</button>
+    <div style="[[day]]">
+      <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="[[loi]]">{{ err }}</div></sc-if>
+      <button type="button" onClick="{{ saveEvent }}" style="[[nut-chinh]]">{{ saveEventLabel }}</button>
     </div>
   </sc-if>
 

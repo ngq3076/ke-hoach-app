@@ -1,20 +1,20 @@
   <!-- Ghi nhanh -->
   <sc-if value="{{ capOpen }}" hint-placeholder-val="{{ false }}">
-    <div style="position: absolute; inset: 0; background: rgba(19, 26, 46, 0.55); display: flex; flex-direction: column">
+    <div style="position: absolute; inset: 0; background: rgba(24, 24, 27, 0.4); display: flex; flex-direction: column">
       <button type="button" onClick="{{ closeCapture }}" aria-label="Đóng ghi nhanh" style="flex: 1; border: 0; background: transparent; cursor: pointer"></button>
-      <section aria-label="Ghi nhanh" style="background: #ffffff; border-radius: 22px 22px 0 0; padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 14px">
-        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 18px; font-weight: 700">Ghi nhanh<input type="text" value="{{ capText }}" onChange="{{ setCap }}" placeholder="thứ 5 tuần sau 14h nộp báo cáo" style="height: 52px; box-sizing: border-box; border: 2px solid #1d4ed8; border-radius: 14px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; font-weight: 400"></label>
+      <section aria-label="Ghi nhanh" style="background: #ffffff; border-radius: 16px 16px 0 0; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+        <input type="text" aria-label="Ghi nhanh" autocomplete="off" value="{{ capText }}" onChange="{{ setCap }}" placeholder="Thứ 5 tuần sau 14h nộp báo cáo…" style="height: 44px; padding: 0; border: 0; background: transparent; color: #18181b; font: inherit; font-size: 17px">
         <sc-if value="{{ capHas }}" hint-placeholder-val="{{ true }}">
-          <div role="group" aria-label="Loại" style="display: flex; gap: 8px"><sc-for list="{{ capChips }}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; padding: 0 4px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; white-space: nowrap; cursor: pointer">{{ c.label }}</button></sc-for></div>
-          <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">App hiểu là<input type="text" value="{{ cap.title }}" onChange="{{ capSet.title }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; font-weight: 600"></label>
+          <div role="group" aria-label="Loại" style="[[nhom]]"><sc-for list="{{ capChips }}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="[[chon]]; padding: 0 4px; background: {{ c.bg }}; color: {{ c.fg }}">{{ c.label }}</button></sc-for></div>
+          <label style="[[nhan]]">Tên<input type="text" autocomplete="off" value="{{ cap.title }}" onChange="{{ capSet.title }}" style="[[o]]"></label>
           <sc-if value="{{ capDated }}" hint-placeholder-val="{{ true }}">
-            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ cap.date }}" onChange="{{ capSet.date }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
-              <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Giờ<input type="time" value="{{ cap.time }}" onChange="{{ capSet.time }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+            <div style="[[doi]]">
+              <label style="[[nhan]]">Ngày<input type="date" value="{{ cap.date }}" onChange="{{ capSet.date }}" style="[[o]]"></label>
+              <label style="[[nhan]]">Giờ<input type="time" value="{{ cap.time }}" onChange="{{ capSet.time }}" style="[[o]]"></label>
             </div>
           </sc-if>
-          <div role="status" style="font-size: 14px; color: #515b73">{{ capHint }}</div>
-          <button type="button" onClick="{{ saveCap }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ capSave }}</button>
+          <sc-if value="{{ capHint }}" hint-placeholder-val="{{ false }}"><div role="status" style="font-size: 13px; color: #62646c">{{ capHint }}</div></sc-if>
+          <button type="button" onClick="{{ saveCap }}" style="[[nut-chinh]]">{{ capSave }}</button>
         </sc-if>
       </section>
     </div>

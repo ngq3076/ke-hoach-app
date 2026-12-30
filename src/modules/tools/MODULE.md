@@ -22,3 +22,4 @@ Tắt một tiện ích rồi mở các màn khác; quyền bị tắt; đăng x
 - 29/12/2026: vẽ bản chi tiết.
 - 30/12/2026: thêm bảng giờ tiết, thùng rác, xuất dữ liệu.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
+- 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.

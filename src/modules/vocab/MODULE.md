@@ -125,3 +125,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 30/12/2026: thêm bảng nhật ký ôn; tách kho từ sang `noi-dung/kho-tu/`, chia tiện ích thành 4 phần con. Lịch sử cũ của kho nằm ở README của kho.
 - 30/12/2026: kho từ chuyển sang repo `dictionary`.
 - 30/12/2026: đổi tên thành Học tiếng Anh, chia hai mục Tiếng Anh và Chuyên ngành CNTT, New Vocab và New IT Vocab; câu ví dụ chỉ tiếng Anh; vẽ lại 5 màn với dữ liệu thật.
+- 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.

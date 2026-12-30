@@ -1,10 +1,8 @@
   <!-- Đăng nhập -->
   <sc-if value="{{ is.login }}" hint-placeholder-val="{{ false }}">
-    <div style="flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 32px 24px 40px; gap: 20px; background: #1d4ed8; color: #ffffff">
-      <h1 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Lịch, hạn và ghi chú ở một chỗ.</h1>
-      <p style="margin: 0; font-size: 16px; color: #e3eaff">Mốc nào cũng có sẵn các bước chuẩn bị. Điện thoại nhắc bạn đúng lúc.</p>
-      <button type="button" onClick="{{ login }}" style="min-height: 54px; border: 0; border-radius: 14px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Tiếp tục với Google</button>
-      <p style="margin: 0; font-size: 13px; color: #e3eaff">Dùng cùng tài khoản này trên web để thấy chung một lịch.</p>
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 32px; padding: 32px 24px">
+      <h1 style="[[h1]]; text-align: center">Kế hoạch</h1>
+      <button type="button" onClick="{{ login }}" style="[[nut-chinh]]">Tiếp tục với Google</button>
     </div>
   </sc-if>
 

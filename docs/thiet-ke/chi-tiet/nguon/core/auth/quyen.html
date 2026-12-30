@@ -1,26 +1,17 @@
   <!-- Quyền nhắc hẹn -->
   <sc-if value="{{ is.perms }}" hint-placeholder-val="{{ false }}">
-    <div style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 28px 20px 24px; gap: 16px">
-      <h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Ba quyền để nhắc đúng giờ</h1>
-      <p style="margin: 0; color: #515b73">Thiếu quyền nào thì máy có thể chặn hoặc làm trễ lời nhắc.</p>
-      <div style="background: #ffffff; border-radius: 14px; padding: 4px 16px; display: flex; flex-direction: column">
-        <sc-for list="{{ permRows }}" as="p" hint-placeholder-count="3">
-          <div style="display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: {{ p.line }}">
-            <div style="flex: 1; min-width: 0"><div style="font-weight: 600">{{ p.name }}</div><div style="font-size: 13px; color: #515b73">{{ p.why }}</div></div>
-            <button type="button" onClick="{{ p.toggle }}" style="min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid {{ p.bd }}; background: {{ p.bg }}; color: {{ p.fg }}; font: inherit; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer">{{ p.label }}</button>
-          </div>
-        </sc-for>
+    <div style="flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; padding: 32px 20px 24px; gap: 24px">
+      <h1 style="[[h1]]">Quyền để nhắc đúng giờ</h1>
+      <div style="[[muc]]">
+        <sc-for list="{{ permRows }}" as="p" hint-placeholder-count="3"><div style="[[hang]]"><span style="[[gian]]">{{ p.name }}</span><button type="button" onClick="{{ p.toggle }}" style="min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: {{ p.bg }}; color: {{ p.fg }}; font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer">{{ p.label }}</button></div></sc-for>
       </div>
-      <div style="background: #dfe8ff; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
-        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Thử một lần cho chắc</h2>
-        <p style="margin: 0; font-size: 14px; color: #2b3757">{{ testText }}</p>
-        <button type="button" onClick="{{ sendTest }}" style="min-height: 46px; border-radius: 12px; border: 1px solid #1d4ed8; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">{{ testLabel }}</button>
-        <sc-if value="{{ testSent }}" hint-placeholder-val="{{ false }}">
-          <button type="button" onClick="{{ seeLock }}" style="min-height: 44px; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer">Xem nhắc trên màn hình khóa</button>
-        </sc-if>
+      <div style="[[muc]]; gap: 8px; align-items: flex-start">
+        <button type="button" onClick="{{ sendTest }}" style="[[nut-chu]]">{{ testLabel }}</button>
+        <sc-if value="{{ testText }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; color: {{ testFg }}">{{ testText }}</p></sc-if>
+        <sc-if value="{{ testSent }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ seeLock }}" style="[[nut-chu]]">Xem nhắc</button></sc-if>
       </div>
       <div style="flex: 1"></div>
-      <button type="button" onClick="{{ enter }}" style="min-height: 52px; flex-shrink: 0; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">{{ enterLabel }}</button>
+      <button type="button" onClick="{{ enter }}" style="[[nut-chinh]]; flex-shrink: 0">{{ enterLabel }}</button>
     </div>
   </sc-if>
 

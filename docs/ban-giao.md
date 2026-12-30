@@ -22,6 +22,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Kho từ nay ở repo công khai `ngq3076/dictionary` (bản chính, `bash dung.sh` dựng và kiểm). `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa.
 - Kho từ có thêm bộ chuyên ngành CNTT (917 từ, `build/it/`); câu ví dụ chỉ xuất tiếng Anh ở cả hai bộ.
 - Tiện ích Từ vựng đổi thành **Học tiếng Anh**, hai mục (New Vocab, New IT Vocab). 5 màn bấm thử ở hàng cuối bảng giao diện, chờ duyệt.
+- Toàn bộ giao diện vẽ lại theo `docs/thiet-ke/QUY-CHUAN.md` (gọn, không chữ giải thích). Kiểu chung ở `nguon/khung/kieu.mjs`, máy kiểm `scripts/kiem-giao-dien.mjs`, skill `giao-dien-gon`.
 - Bản thử nhắc hẹn: mã xong ở `ban-thu/nhac-hen/`, **chưa có bản cài**.
 - Bảng bấm thử giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư). Người dùng có tự lưu trên bảng: xem phiên bản trước khi đăng.
 

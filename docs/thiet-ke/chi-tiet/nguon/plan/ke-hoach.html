@@ -1,26 +1,21 @@
   <!-- Kế hoạch -->
   <sc-if value="{{ is.plan }}" hint-placeholder-val="{{ false }}">
-    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 22px 20px 96px; display: flex; flex-direction: column; gap: 22px">
-      <header style="display: flex; align-items: center; justify-content: space-between"><h1 style="margin: 0; font-size: 30px; font-weight: 700; letter-spacing: -0.02em">Kế hoạch</h1><button type="button" onClick="{{ newMs }}" style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">Tạo mốc</button></header>
-      <section style="display: flex; flex-direction: column; gap: 10px">
-        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Mốc</h2>
+    <div style="[[trang]]">
+      <header style="[[dau]]"><h1 style="[[h1]]">Kế hoạch</h1><button type="button" onClick="{{ newMs }}" style="[[nut-chu]]; min-height: 44px">Tạo mốc</button></header>
+      <section style="[[muc]]">
+        <h2 style="[[h2]]">Mốc</h2>
         <sc-for list="{{ msList }}" as="m" hint-placeholder-count="2">
-          <button type="button" onClick="{{ m.open }}" style="text-align: left; border: 0; border-radius: 16px; padding: 16px; background: #ffffff; color: #131a2e; font: inherit; display: flex; flex-direction: column; gap: 10px; cursor: pointer">
-            <span style="display: flex; justify-content: space-between; gap: 12px"><span style="font-weight: 600">{{ m.title }}</span><span style="font-weight: 600; color: #1d4ed8; white-space: nowrap">{{ m.left }}</span></span>
-            <span style="font-size: 13px; color: #515b73">{{ m.when }}</span>
-            <span aria-hidden="true" style="display: flex; gap: 4px"><sc-for list="{{ m.steps }}" as="s" hint-placeholder-count="5"><span style="flex: 1; height: 6px; border-radius: 3px; background: {{ s.bar }}"></span></sc-for></span>
-            <span style="font-size: 13px; color: #515b73">{{ m.next }}</span>
+          <button type="button" onClick="{{ m.open }}" style="[[hang]]; flex-direction: column; align-items: stretch; gap: 10px; padding: 14px 0; cursor: pointer">
+            <span style="display: flex; justify-content: space-between; gap: 12px"><span style="[[gian]]"><span style="[[ten]]">{{ m.title }}</span><span style="[[phu]]">{{ m.when }}</span></span><span style="font-weight: 600; color: {{ m.leftFg }}; white-space: nowrap">{{ m.left }}</span></span>
+            <span aria-hidden="true" style="display: flex; gap: 3px"><sc-for list="{{ m.steps }}" as="s" hint-placeholder-count="5"><span style="flex: 1; height: 3px; border-radius: 2px; background: {{ s.bar }}"></span></sc-for></span>
           </button>
         </sc-for>
-        <sc-if value="{{ noMs }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; color: #515b73">Chưa có mốc nào. Tạo mốc cho bài nộp, kỳ thi hoặc buổi dạy.</p></sc-if>
+        <sc-if value="{{ noMs }}" hint-placeholder-val="{{ false }}"><p style="[[trong]]">Chưa có mốc</p></sc-if>
       </section>
-      <section style="display: flex; flex-direction: column">
-        <h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">Việc lẻ</h2>
+      <section style="[[muc]]">
+        <h2 style="[[h2]]">Việc</h2>
         <sc-for list="{{ allTasks }}" as="t" hint-placeholder-count="3">
-          <div style="display: flex; align-items: center; gap: 6px; min-height: 54px; border-bottom: 1px solid #d9deea">
-            <label style="width: 40px; height: 44px; display: flex; align-items: center; cursor: pointer"><input type="checkbox" aria-label="{{ t.aria }}" checked="{{ t.done }}" onChange="{{ t.toggle }}" style="width: 22px; height: 22px; margin: 0; accent-color: #1d4ed8"></label>
-            <button type="button" onClick="{{ t.open }}" style="flex: 1; min-width: 0; min-height: 44px; text-align: left; border: 0; background: transparent; padding: 6px 0; color: {{ t.fg }}; font: inherit; text-decoration: {{ t.deco }}; cursor: pointer"><span style="display: block; font-weight: 500">{{ t.title }}</span><span style="display: block; font-size: 13px; color: {{ t.subFg }}">{{ t.sub }}</span></button>
-          </div>
+          <div style="[[hang]]; padding: 0"><label style="width: 32px; height: 48px; display: flex; align-items: center; cursor: pointer"><input type="checkbox" aria-label="{{ t.aria }}" checked="{{ t.done }}" onChange="{{ t.toggle }}" style="[[tick]]"></label><button type="button" onClick="{{ t.open }}" style="[[gian]]; min-height: 48px; padding: 6px 0; border: 0; background: transparent; color: {{ t.fg }}; font: inherit; text-align: left; text-decoration: {{ t.deco }}; cursor: pointer"><span style="display: block">{{ t.title }}</span><sc-if value="{{ t.sub }}" hint-placeholder-val="{{ true }}"><span style="display: block; font-size: 13px; color: {{ t.subFg }}">{{ t.sub }}</span></sc-if></button></div>
         </sc-for>
       </section>
     </div>

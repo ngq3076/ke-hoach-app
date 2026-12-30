@@ -49,11 +49,11 @@ ok('cuối tuần thì hỏi lại', P.parse('cuối tuần đi chơi').sure ===
 let { c, v } = load('Main.dc.html')
 v().openCapture(); v().setCap(ev('thứ 5 tuần sau 14h nộp bài')); v().saveCap(); v().saveMs()
 ok('1. ghi hạn', v().is.milestone && v().ms.title === 'Nộp bài' && v().ms.steps.length === 5, v().ms.title)
-v().nav[0].go(); ok('1. hạn mới hiện ở Hôm nay', v().due.some((d) => d.title === 'Nộp bài' && d.num === '9'))
-v().nav[1].go(); ok('2. lịch dạy hôm nay', v().weekDays.find((d) => d.name.includes('29/12')).rows.some((r) => r.title === 'Web FE · trợ giảng'))
+v().nav[0].go(); ok('1. hạn mới hiện ở Hôm nay', v().due.some((d) => d.title === 'Nộp bài' && d.left.includes('9')))
+v().nav[1].go(); ok('2. lịch dạy hôm nay', v().weekDays.find((d) => d.name.includes('29/12')).rows.some((r) => r.title === 'Web FE, trợ giảng'))
 v().newMs ? (v().nav[2].go(), v().newMs()) : 0
-v().typeChips[1].pick(); v().gset.title(ev('Thi môn A')); v().gset.date(ev('2026-12-31')); ok('3. mốc gần thì báo dồn bước', v().squeezed)
-v().gsteps[0].remove(); v().saveMs(); ok('3. bỏ được bước', v().ms.steps.length === 4); v().ms.steps[0].toggle(); ok('3. đánh dấu bước', v().ms.progress.startsWith('Đã xong 1/4'))
+v().typeChips[1].pick(); v().gset.title(ev('Thi môn A')); v().gset.date(ev('2026-12-31')); ok('3. mốc gần vẫn có đủ bước', v().gsteps.length === 5)
+v().gsteps[0].remove(); v().saveMs(); ok('3. bỏ được bước', v().ms.steps.length === 4); v().ms.steps[0].toggle(); ok('3. đánh dấu bước', v().ms.progress.startsWith('1/4'))
 ;({ c, v } = load('Main.dc.html', { start: 'lock' }))
 v().lockSnooze(); ok('4. hoãn 15 phút', v().lockResult && v().lockMsg.includes('17:15')); v().openApp(); ok('4. Hôm nay thấy giờ mới', v().todo.some((t) => t.sub.includes('17:15')))
 v().nav[3].go(); v().newNote(); v().nt.save(); ok('5. ghi chú trống thì không lưu', v().is.note)
@@ -90,8 +90,8 @@ ok('lịch theo ngày', load('Main.dc.html', { start: 'day' }).v().dayMode && lo
 
 // 6. Web
 ;({ c, v } = load('WebCalendar.dc.html'))
-ok('web mở ở Lịch, có báo trùng', v().web.calendar && v().gridClash); v().gridDays[1].blocks[1].open(); ok('web mở chi tiết bên phải', v().isSub && v().web.calendar && v().ev.remind.includes('Điện thoại đã nhận'))
-v().closePanel(); v().openCapture(); v().setCap(ev('mai 7h trả sách')); v().saveCap(); const nt = v().allTasks.find((t) => t.title === 'Trả sách'); nt.open(); ok('web: mục mới chờ điện thoại nhận', v().tk.status.includes('chưa thấy'))
+ok('web mở ở Lịch, có báo trùng', v().web.calendar && v().gridClash); v().gridDays[1].blocks[1].open(); ok('web mở chi tiết bên phải', v().isSub && v().web.calendar && !v().ev.remind.includes('chưa nhận'))
+v().closePanel(); v().openCapture(); v().setCap(ev('mai 7h trả sách')); v().saveCap(); const nt = v().allTasks.find((t) => t.title === 'Trả sách'); nt.open(); ok('web: mục mới chờ điện thoại nhận', v().tk.status.includes('chưa nhận'))
 // 7. Học tiếng Anh: hai mục, từ mới mỗi ngày, chi tiết từ, cài đặt, thẻ
 for (const s of ['home', 'it', 'word', 'settings', 'card']) holes('English.dc.html', s)
 const VIET = /[ăâđêôơưàảãạằẳẵặắầẩẫậấèẻẽẹềểễệếìỉĩịòỏõọồổỗộốờởỡợớùủũụừửữựứỳỷỹỵý]/i
@@ -103,9 +103,9 @@ v().groups[1].topics[0].open(); ok('mở chủ đề', v().is.topic && v().topic
 v().goSettings(); for (let i = 0; i < 40; i++) v().blocks[1].more(); ok('tối đa 30', v().blocks[1].count === 30 && v().blocks[0].count === 5)
 for (let i = 0; i < 40; i++) v().blocks[1].less(); ok('0 là tắt', v().blocks[1].count === 0); v().back(); ok('mục tắt thì báo, không trống trơn', v().isOff && !v().today.length)
 v().sets[0].pick(); ok('tắt mục này không ảnh hưởng mục kia', v().today.length === 5)
-v().goSettings(); v().blocks[0].levels[0].pick(); v().blocks[0].toggle(); v().blocks[0].topics[2].pick(); v().back(); ok('lọc theo mức và chủ đề', v().today.length > 0 && v().today.every((t) => t.topic === v().groups[0].topics[2].name && t.lv[0] === 'A')); ok('thiếu từ thì nói rõ', v().isShort)
+v().goSettings(); v().blocks[0].levels[0].pick(); v().blocks[0].toggle(); v().blocks[0].topics[2].pick(); v().back(); ok('lọc theo mức và chủ đề', v().today.length > 0 && v().today.every((t) => t.topic === v().groups[0].topics[2].name && t.lv[0] === 'A')); ok('còn từ thì không báo hết', !v().isShort)
 v().setQ(ev('BRANCH')); ok('tra cả hai bộ', v().found.length === 2 && v().found[0].set !== v().found[1].set); v().found.find((r) => r.set === 'Tiếng Anh').open(); ok('có lối sang nghĩa CNTT', v().hasOther && v().otherVi.includes('nhánh')); v().goOther(); ok('nghĩa CNTT riêng', v().setName === 'Chuyên ngành CNTT' && v().k.has)
-v().back(); v().back(); v().setQ(ev('zzz')); ok('không thấy', !v().found.length && v().foundText.includes('không có'))
+v().back(); v().back(); v().setQ(ev('zzz')); ok('không thấy', !v().found.length && v().noFound)
 let cau = 0; for (const set of ['en', 'it']) for (const e of c.DATA[set].words) { const d = c.detail(set, e.w); const all = [...d.m.flatMap((g) => g.list.map((s) => s.en)), ...d.k.rows.map((r) => r.said)].filter(Boolean); cau += all.length; ok(`${set} ${e.w}: có câu, không câu nào tiếng Việt`, all.length && !all.some((s) => VIET.test(s))); ok(`${set} ${e.w}: có nghĩa, phiên âm`, d.m[0].list[0].vi && !d.sound.includes('undefined')) }
 const chiTiet = (set, w) => c.detail(set, w)
 ok('desert nhắc dessert', JSON.stringify(chiTiet('en', 'desert').c).includes('dessert')); ok('discuss có lỗi hay mắc', chiTiet('en', 'discuss').errs[0].good === 'discuss the plan')

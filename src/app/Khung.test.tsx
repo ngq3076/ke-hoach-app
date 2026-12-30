@@ -41,7 +41,7 @@ test('một trang hỏng thì menu và trang khác vẫn chạy', async () => {
   const Loi = () => { if (hong) throw new Error('thử'); return <h1>Lành rồi</h1> }
   const muc = that.map((m) => (m.id === 'plan' ? { ...m, tai: async () => ({ default: Loi }) } : m))
   await mo('#/plan', muc)
-  expect(goc.querySelector('[role=alert]')?.textContent).toContain('Các mục khác vẫn dùng được')
+  expect(goc.querySelector('[role=alert]')?.textContent).toContain('Trang này bị lỗi')
   await sang('#/notes')
   expect(tieuDe()).toBe('Ghi chú')
   await sang('#/plan'); hong = false

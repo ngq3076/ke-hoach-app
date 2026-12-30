@@ -10,7 +10,7 @@
     "build": "vite build && node scripts/do-nang.mjs",
     "xem": "vite build --mode xem && node scripts/dong-goi-xem.mjs",
     "test": "vitest run",
-    "kiem": "node scripts/check.mjs && tsc --noEmit && vitest run && node --test --experimental-strip-types src/core/reminders/*.test.ts",
+    "kiem": "node scripts/check.mjs && node scripts/kiem-giao-dien.mjs && tsc --noEmit && vitest run && node --test --experimental-strip-types src/core/reminders/*.test.ts",
     "bang": "node scripts/bang.mjs",
     "prepare": "git config core.hooksPath .githooks || exit 0"
   },

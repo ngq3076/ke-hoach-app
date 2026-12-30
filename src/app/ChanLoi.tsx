@@ -15,7 +15,7 @@ export class ChanLoi extends Component<{ ten: string; children: ComponentChildre
 export const TrangLoi = ({ ten, thuLai }: { ten: string; thuLai: () => void }) => (
   <div class="trang" role="alert">
     <h1>{ten}</h1>
-    <p>Trang này đang bị lỗi. Các mục khác vẫn dùng được.</p>
+    <p>Trang này bị lỗi</p>
     <button type="button" class="nut" onClick={thuLai}>Thử lại</button>
   </div>
 )

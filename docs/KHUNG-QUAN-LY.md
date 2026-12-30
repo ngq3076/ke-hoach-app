@@ -18,6 +18,7 @@ Chiều gọi nhau: khung đọc danh sách đăng ký; tính năng gọi phần
 ## Làm một việc
 1. **Xác định phần.** Tìm trong `docs/BANG.md`. Không rõ thuộc phần nào thì hỏi người dùng.
 2. **Đọc ít thôi:** `MODULE.md` hoặc `README.md` của phần đó. Tính năng thì thêm `src/core/CONTRACT.md`. Không mở phần khác.
+   Có giao diện thì đọc `docs/thiet-ke/QUY-CHUAN.md`.
 3. **Xem đang ở bước nào**, làm bước kế tiếp, không nhảy bước:
 
 | Bước | Có gì khi xong | Trạng thái | Ai chốt |
@@ -46,6 +47,7 @@ Tên phần trong `docs/BANG.md`, cộng: `docs` (tài liệu), `quan-ly` (scrip
 |---|---|
 | `npm run dev` | mở app tại máy |
 | `npm run kiem` | luật, kiểu dữ liệu, toàn bộ test |
+| `node scripts/kiem-giao-dien.mjs` | giao diện có theo quy chuẩn không (đã nằm trong `npm run kiem`) |
 | `npm run build` | dựng, đo dung lượng |
 | `npm run xem` | ra một tệp HTML để người dùng bấm thử |
 | `npm run bang` | cập nhật bảng tình trạng |

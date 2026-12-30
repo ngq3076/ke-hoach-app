@@ -25,3 +25,4 @@ Mốc ngày mai; mốc ngay hôm nay; dời mốc sớm hơn; xóa mốc còn vi
 - 29/12/2026: vẽ bản chi tiết.
 - 30/12/2026: gắn mốc với môn.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
+- 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.

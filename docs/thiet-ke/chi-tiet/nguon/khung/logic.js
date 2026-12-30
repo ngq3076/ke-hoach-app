@@ -38,7 +38,7 @@ class Component extends DCLogic {
   // Ngày, giờ
   TODAY = '2026-12-29'; NOW = '16:20';
   DOW = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
-  ROLE = { hoc: { n: 'Học', bg: '#dfe8ff', fg: '#1e3a8a' }, day: { n: 'Dạy', bg: '#ffd9b0', fg: '#6b2f00' }, duan: { n: 'Dự án', bg: '#cdeedd', fg: '#0e4d33' } };
+  ROLE = { hoc: { n: 'Học', bg: '#e9effe', fg: '#1e3a8a', dot: '#1d4ed8' }, day: { n: 'Dạy', bg: '#fdeeda', fg: '#6b2f00', dot: '#d97706' }, duan: { n: 'Dự án', bg: '#e0f3e8', fg: '#0e4d33', dot: '#15803d' } };
   TYPE = { nop: 'Nộp bài', thi: 'Thi', day: 'Buổi dạy' };
   ok(iso) { return /^\d{4}-\d{2}-\d{2}$/.test(iso || '') && !isNaN(new Date(iso + 'T00:00:00Z')); }
   d(iso) { return new Date(iso + 'T00:00:00Z'); }
@@ -65,10 +65,10 @@ class Component extends DCLogic {
     const list = events.filter((e) => this.hits(e, date)).map((e) => ({ ...e, ...((e.ex || {})[date] || {}), on: date })).filter((e) => !e.off).sort((a, b) => a.start.localeCompare(b.start));
     return list.map((e) => ({ ...e, clash: list.find((o) => o.id !== e.id && o.start < e.end && e.start < o.end) }));
   }
-  evName(e) { return e.title + (e.role === 'day' ? (e.kind === 'chinh' ? ' · đứng chính' : ' · trợ giảng') : ''); }
+  evName(e) { return e.title + (e.role === 'day' ? (e.kind === 'chinh' ? ', đứng chính' : ', trợ giảng') : ''); }
   evRow(e) {
     const r = this.ROLE[e.role];
-    return { start: e.start, title: this.evName(e), meta: `${r.n} · đến ${e.end}${e.room ? ' · ' + e.room : ''}`, clash: e.clash ? `Trùng giờ với ${this.evName(e.clash)}` : '', bg: r.bg, fg: r.fg, open: () => this.go('event', { evId: e.id, evDate: e.on }) };
+    return { start: e.start, end: e.end, dot: r.dot, ink: '#18181b', title: this.evName(e), meta: `${r.n}${e.room ? ', ' + e.room : ''}`, clash: e.clash ? `Trùng giờ với ${this.evName(e.clash)}` : '', bg: r.bg, fg: r.fg, open: () => this.go('event', { evId: e.id, evDate: e.on }) };
   }
 
   // Mốc
@@ -76,11 +76,11 @@ class Component extends DCLogic {
   msView(m) {
     const steps = [...m.steps].map((s, i) => ({ ...s, i })).sort((a, b) => b.off - a.off).map((s) => {
       const on = this.stepDate(m, s), late = !s.done && on < this.TODAY;
-      return { ...s, on, dm: this.dm(on), bar: s.done ? '#1d4ed8' : '#d3daea', dot: s.done ? '#ffffff' : '#1d4ed8', deco: s.done ? 'line-through' : 'none', fg: s.done ? '#515b73' : '#131a2e', subFg: late ? '#a11616' : '#515b73',
-        when: (s.off ? `${s.off} ngày trước · ` : 'Đúng ngày · ') + this.full(on) + (on === this.TODAY ? ' · hôm nay' : ''), toggle: () => this.put('ms', m.id, { steps: m.steps.map((x, k) => k === s.i ? { ...x, done: !x.done } : x) }) };
+      return { ...s, on, dm: this.dm(on), bar: s.done ? '#1d4ed8' : '#e3e3e7', deco: s.done ? 'line-through' : 'none', fg: s.done ? '#62646c' : '#18181b', subFg: late ? '#b42318' : '#62646c',
+        when: on === this.TODAY ? 'Hôm nay' : this.full(on), toggle: () => this.put('ms', m.id, { steps: m.steps.map((x, k) => k === s.i ? { ...x, done: !x.done } : x) }) };
     });
-    const n = steps.filter((s) => s.done).length, nx = steps.find((s) => !s.done);
-    return { id: m.id, title: m.title, when: `${this.full(m.date)}${m.time ? ' · ' + m.time : ''}`, left: this.left(m.date), steps, progress: `Đã xong ${n}/${steps.length} bước`, next: nx ? `Tiếp theo: ${nx.t}` : 'Đã xong hết các bước', open: () => this.go('milestone', { msId: m.id }) };
+    const n = steps.filter((s) => s.done).length;
+    return { id: m.id, title: m.title, when: `${this.full(m.date)}${m.time ? ', ' + m.time : ''}`, left: this.left(m.date), steps, leftFg: this.diff(this.TODAY, m.date) <= 3 ? '#b42318' : '#62646c', progress: `${n}/${steps.length} bước`, open: () => this.go('milestone', { msId: m.id }) };
   }
 
   // Đổi dữ liệu và điều hướng
@@ -92,8 +92,8 @@ class Component extends DCLogic {
   change(key, list, text, more = {}) { this.setState({ data: { ...this.state.data, [key]: list }, toast: { text, prev: this.state.data }, err: '', ...more }); }
   id(p) { return p + '-' + this.state.data[{ e: 'events', m: 'ms', t: 'tasks', n: 'notes', i: 'ideas' }[p]].length + '-' + Math.random().toString(36).slice(2, 7); }
 
-  chips(items, cur, pick, tint) {
-    return items.map(([k, label]) => { const on = k === cur, c = tint && this.ROLE[k]; return { label, on, bg: on ? (c ? c.bg : '#1d4ed8') : '#ffffff', fg: on ? (c ? c.fg : '#ffffff') : '#131a2e', bd: on ? (c ? c.fg : '#1d4ed8') : '#c5cde2', pick: () => pick(k) }; });
+  chips(items, cur, pick) {
+    return items.map(([k, label]) => { const on = k === cur; return { label, on, bg: on ? '#ffffff' : 'transparent', fg: on ? '#18181b' : '#62646c', pick: () => pick(k) }; });
   }
 
   // Đọc một câu gõ nhanh. Không chắc thì để trống.
@@ -144,8 +144,8 @@ class Component extends DCLogic {
     const done = { screen: 'calendar', hist: [], form: null, day: f.date };
     if (mode === 'only' && f.date === from) return this.change('events', D.events.map((x) => x.id === f.id ? { ...x, ex: { ...(x.ex || {}), [from]: { start: f.start, end: f.end, room: f.room } } } : x), `Đã đổi riêng buổi ${this.dm(from)}.`, done);
     if (mode === 'only') return this.change('events', [...D.events.map((x) => x.id === f.id ? { ...x, ex: { ...(x.ex || {}), [from]: { off: true } } } : x), { ...e, ex: undefined, id: this.id('e'), repeat: 'none' }], `Đã dời buổi ${this.dm(from)} sang ${this.dm(f.date)}.`, done);
-    if (mode === 'edit') return this.change('events', D.events.map((x) => x.id === f.id ? { ...x, ...e } : x), 'Đã lưu thay đổi.', done);
-    this.change('events', [...D.events, { ...e, ex: undefined, id: this.id('e') }], mode === 'makeup' ? 'Đã thêm buổi bù.' : 'Đã thêm vào lịch.', done);
+    if (mode === 'edit') return this.change('events', D.events.map((x) => x.id === f.id ? { ...x, ...e } : x), 'Đã lưu thay đổi', done);
+    this.change('events', [...D.events, { ...e, ex: undefined, id: this.id('e') }], mode === 'makeup' ? 'Đã thêm buổi bù' : 'Đã thêm vào lịch', done);
   }
   saveMs(g) {
     const D = this.state.data;
@@ -153,7 +153,7 @@ class Component extends DCLogic {
     if (!this.ok(g.date)) return this.setState({ err: 'Chọn ngày của mốc đã nhé.' });
     if (g.date < this.TODAY) return this.setState({ err: 'Ngày này đã qua. Chọn từ hôm nay trở đi.' });
     const steps = g.steps.filter((s) => s.t.trim()), id = g.id || this.id('m'), item = { ...g, id, title: g.title.trim(), steps };
-    this.change('ms', g.id ? D.ms.map((x) => x.id === id ? item : x) : [...D.ms, item], g.id ? 'Đã lưu. Bước chưa xong đã dời theo.' : `Đã lưu mốc, ${steps.length} bước.`, { screen: 'milestone', msId: id, mform: null, hist: ['plan'] });
+    this.change('ms', g.id ? D.ms.map((x) => x.id === id ? item : x) : [...D.ms, item], g.id ? 'Đã lưu. Bước chưa xong đã dời theo' : `Đã lưu mốc, ${steps.length} bước.`, { screen: 'milestone', msId: id, mform: null, hist: ['plan'] });
   }
 
   renderVals() {
@@ -167,37 +167,36 @@ class Component extends DCLogic {
     // Quyền
     const q0 = this.props.quyen ?? 'du';
     const perms = S.perms ?? { noti: q0 !== 'chan-thong-bao', exact: q0 !== 'thieu-bao-thuc', pin: true };
-    const P = [['noti', 'Thông báo', 'Để lời nhắc hiện ra'], ['exact', 'Báo thức chính xác', 'Android 14 thường tắt sẵn'], ['pin', 'Không giới hạn pin', 'Để máy không tắt app chạy nền']];
+    const P = [['noti', 'Thông báo'], ['exact', 'Báo thức chính xác'], ['pin', 'Không giới hạn pin']];
     const nOk = P.filter(([k]) => perms[k]).length;
 
     // Hôm nay
     const taskRow = (t) => {
       const late = !t.done && t.due && t.due < T;
-      return { title: t.title, done: t.done, aria: 'Xong: ' + t.title, fg: t.done ? '#515b73' : '#131a2e', deco: t.done ? 'line-through' : 'none', subFg: late ? '#a11616' : '#515b73',
-        sub: (late ? `Quá hạn từ ${this.dm(t.due)}` : t.due ? (t.due === T ? 'Hôm nay' : this.full(t.due)) : 'Chưa đặt hạn') + (t.time && !late ? ` · nhắc ${t.time}` : '') + (t.web ? ' · thêm từ web' : ''),
+      return { title: t.title, done: t.done, aria: 'Xong: ' + t.title, fg: t.done ? '#62646c' : '#18181b', deco: t.done ? 'line-through' : 'none', subFg: late ? '#b42318' : '#62646c',
+        sub: late ? `Quá hạn ${this.dm(t.due)}` : t.due ? (t.due === T ? 'Hôm nay' : this.full(t.due)) + (t.time ? `, ${t.time}` : '') : '',
         toggle: () => this.put('tasks', t.id, { done: !t.done }), open: () => this.go('task', { taskId: t.id }) };
     };
     const msv = [...D.ms].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)).map((m) => this.msView(m));
     const dueSoon = msv.filter((m) => { const n = this.diff(T, D.ms.find((x) => x.id === m.id).date); return n >= 0 && n <= 14; });
-    const due = dueSoon.map((m, i) => { const n = this.diff(T, D.ms.find((x) => x.id === m.id).date); return { ...m, num: n === 0 ? 'Nay' : String(n), numSize: n === 0 ? '24px' : '38px', unit: n === 0 ? '' : 'ngày nữa', bg: i ? '#ffffff' : '#1d4ed8', fg: i ? '#131a2e' : '#ffffff', sub: i ? '#515b73' : '#e3eaff' }; });
-    const stepTodo = msv.flatMap((m) => m.steps.filter((s) => s.on === T && (!s.done || s.off === this.diff(T, D.ms.find((x) => x.id === m.id).date))).map((s) => ({ title: s.t, done: s.done, aria: 'Xong: ' + s.t, sub: m.title, subFg: '#515b73', fg: s.fg, deco: s.deco, toggle: s.toggle, open: m.open })));
+    const due = dueSoon;
+    const stepTodo = msv.flatMap((m) => m.steps.filter((s) => s.on === T && (!s.done || s.off === this.diff(T, D.ms.find((x) => x.id === m.id).date))).map((s) => ({ title: s.t, done: s.done, aria: 'Xong: ' + s.t, sub: m.title, subFg: '#62646c', fg: s.fg, deco: s.deco, toggle: s.toggle, open: m.open })));
     const tasks = [...D.tasks].sort((a, b) => ((a.due || '9') + a.time).localeCompare((b.due || '9') + b.time));
     const todo = [...tasks.filter((t) => t.due && t.due <= T).map(taskRow), ...stepTodo];
-    const nowOcc = this.occ(T), dayRows = nowOcc.map((e) => { const r = this.evRow(e); return e.end <= this.NOW ? { ...r, bg: '#e8ebf3', fg: '#515b73', meta: 'Đã qua · ' + r.meta } : r; });
-    const nLeft = nowOcc.filter((e) => e.end > this.NOW).length, nTodo = todo.filter((t) => !t.done).length;
+    const nowOcc = this.occ(T), dayRows = nowOcc.map((e) => { const r = this.evRow(e); return e.end <= this.NOW ? { ...r, ink: '#62646c', dot: '#d3d4d9' } : r; });
 
     // Lịch
     const mon = this.add(S.day, -this.dow(S.day)), week = [0, 1, 2, 3, 4, 5, 6].map((i) => this.add(mon, i));
-    const weekDays = week.map((x) => ({ name: this.full(x) + (x === T ? ' · hôm nay' : ''), fg: x === T ? '#1d4ed8' : '#515b73', rows: this.occ(x).map((e) => this.evRow(e)) })).filter((x) => x.rows.length);
+    const weekDays = week.map((x) => ({ name: x === T ? 'Hôm nay, ' + this.dm(x) : this.full(x), fg: x === T ? '#1d4ed8' : '#62646c', rows: this.occ(x).map((e) => this.evRow(e)) })).filter((x) => x.rows.length);
     const dayOcc = this.occ(S.day), H = 50;
-    const blocks = dayOcc.map((e) => { const second = e.clash && (e.clash.start < e.start || (e.clash.start === e.start && e.clash.id < e.id)); return { ...this.evRow(e), title: this.evName(e), meta: `${e.start}–${e.end}${e.clash ? ' · trùng giờ' : ''}`, top: `${(this.min(e.start) - 360) / 60 * H}px`, height: `${Math.max(44, (this.min(e.end) - this.min(e.start)) / 60 * H)}px`, left: second ? '204px' : '56px', width: e.clash ? '146px' : '294px' }; });
+    const blocks = dayOcc.map((e) => { const second = e.clash && (e.clash.start < e.start || (e.clash.start === e.start && e.clash.id < e.id)); return { ...this.evRow(e), title: this.evName(e), meta: `${e.start}–${e.end}${e.clash ? ', trùng giờ' : ''}`, top: `${(this.min(e.start) - 360) / 60 * H}px`, height: `${Math.max(44, (this.min(e.end) - this.min(e.start)) / 60 * H)}px`, left: second ? '204px' : '56px', width: e.clash ? '146px' : '294px' }; });
 
     // Chi tiết buổi
     const src = D.events.find((e) => e.id === S.evId) || D.events[0] || { id: '', title: '', role: 'hoc', start: '00:00', end: '00:00', date: T, repeat: 'none', remind: '0' };
     const one = this.occ(S.evDate).find((e) => e.id === src.id) || { ...src, on: S.evDate };
     const rep = { none: 'Không lặp', week: 'Hằng tuần', month: 'Hằng tháng', year: 'Hằng năm' };
     const rmText = (e) => +e.remind ? `${this.hm(this.min(e.start) - +e.remind)}, trước ${+e.remind === 60 ? '1 giờ' : e.remind + ' phút'}` : 'Không nhắc';
-    const ev = { title: this.evName(one), when: `${this.full(one.on)} · ${one.start}–${one.end}`, place: one.room || 'Chưa ghi phòng', bg: this.ROLE[one.role].bg, fg: this.ROLE[one.role].fg, repeat: rep[src.repeat] + (src.repeat !== 'none' && src.until ? `, đến ${this.full(src.until)}` : ''), remind: rmText(one), series: src.repeat !== 'none', short: this.dm(one.on), allLabel: src.repeat !== 'none' ? 'Cả chuỗi' : 'Buổi này', hasClash: !!one.clash, clash: one.clash ? `Trùng giờ với ${this.evName(one.clash)}, ${one.clash.start}–${one.clash.end}.` : '' };
+    const ev = { title: this.evName(one), when: `${this.full(one.on)}, ${one.start}–${one.end}`, place: one.room || '', repeat: rep[src.repeat] + (src.repeat !== 'none' && src.until ? `, đến ${this.full(src.until)}` : ''), remind: rmText(one), series: src.repeat !== 'none', short: this.dm(one.on), allLabel: src.repeat !== 'none' ? 'Cả chuỗi' : 'Buổi này', hasClash: !!one.clash, clash: one.clash ? `Trùng giờ với ${this.evName(one.clash)}, ${one.clash.start}–${one.clash.end}` : '' };
 
     // Form buổi
     const f0 = S.form ?? this.mkForm(), setF = (k) => evt((v) => this.setState({ form: { ...f0, [k]: v }, err: '' }));
@@ -207,28 +206,28 @@ class Component extends DCLogic {
     // Form mốc
     const g = S.mform ?? this.mkMs(), setG = (k) => evt((v) => this.setState({ mform: { ...g, [k]: v }, err: '' }));
     const gOk = this.ok(g.date);
-    const gsteps = g.steps.map((s, i) => ({ ...s, aria: `Bước ${i + 1}`, rm: `Bỏ bước ${s.t}`, when: gOk ? this.DOW[this.dow(this.stepDate(g, s))].replace('Thứ ', 'T.').replace('Chủ nhật', 'CN') + ' ' + this.dm(this.stepDate(g, s)) : '', edit: evt((v) => this.setState({ mform: { ...g, steps: g.steps.map((x, k) => k === i ? { ...x, t: v } : x) } })), remove: () => this.setState({ mform: { ...g, steps: g.steps.filter((_, k) => k !== i) } }) }));
+    const gsteps = g.steps.map((s, i) => ({ ...s, aria: `Bước ${i + 1}`, rm: `Bỏ bước ${s.t}`, when: gOk ? ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'][this.dow(this.stepDate(g, s))] + ' ' + this.dm(this.stepDate(g, s)) : '', edit: evt((v) => this.setState({ mform: { ...g, steps: g.steps.map((x, k) => k === i ? { ...x, t: v } : x) } })), remove: () => this.setState({ mform: { ...g, steps: g.steps.filter((_, k) => k !== i) } }) }));
 
     // Việc
     const t = D.tasks.find((x) => x.id === S.taskId) || { title: '', due: '', time: '' };
     const tk = { ...t, setTitle: evt((v) => this.put('tasks', t.id, { title: v })), setDue: evt((v) => this.put('tasks', t.id, { due: v })), setTime: evt((v) => this.put('tasks', t.id, { time: v })),
-      status: t.done ? 'Việc đã xong, không nhắc nữa.' : !t.time || !t.due ? 'Có đủ ngày và giờ thì app mới nhắc.' : !perms.noti ? 'Máy đang chặn thông báo nên sẽ không nhắc được.' : t.web ? 'Thêm từ web. Máy này đã nhận và đặt nhắc.' : 'Máy này đã đặt nhắc.',
-      doneLabel: t.done ? 'Đánh dấu chưa xong' : 'Đánh dấu đã xong', toggle: () => this.put('tasks', t.id, { done: !t.done }), del: () => this.change('tasks', D.tasks.filter((x) => x.id !== t.id), 'Đã xóa việc.', { screen: 'plan', hist: [] }) };
+      status: !t.done && t.time && !t.due ? 'Chọn hạn để được nhắc' : !t.done && t.time && !perms.noti ? 'Máy đang chặn thông báo' : '',
+      doneLabel: t.done ? 'Chưa xong' : 'Đã xong', toggle: () => this.put('tasks', t.id, { done: !t.done }), del: () => this.change('tasks', D.tasks.filter((x) => x.id !== t.id), 'Đã xóa việc', { screen: 'plan', hist: [] }) };
 
     // Ghi chú
     const RC = [['hoc', 'Học'], ['day', 'Dạy'], ['duan', 'Dự án']], nf = this.fold(S.nq).trim();
-    const noteList = D.notes.filter((n) => (S.nrole === 'all' || n.role === S.nrole) && (!nf || this.fold(n.title + ' ' + n.body).includes(nf))).map((n) => { const m = D.ms.find((x) => x.id === n.ms), b = n.body.split('\n')[0]; return { title: n.title || 'Chưa có tiêu đề', preview: b.length > 62 ? b.slice(0, 60) + '…' : b, meta: this.ROLE[n.role].n + (m ? ' · ' + m.title : ''), tagFg: this.ROLE[n.role].fg, open: () => this.go('note', { noteForm: { ...n } }) }; });
+    const noteList = D.notes.filter((n) => (S.nrole === 'all' || n.role === S.nrole) && (!nf || this.fold(n.title + ' ' + n.body).includes(nf))).map((n) => { const m = D.ms.find((x) => x.id === n.ms), b = n.body.split('\n')[0]; return { title: n.title || 'Chưa có tiêu đề', preview: b.length > 62 ? b.slice(0, 60) + '…' : b, meta: this.ROLE[n.role].n + (m ? ', ' + m.title : ''), dot: this.ROLE[n.role].dot, open: () => this.go('note', { noteForm: { ...n } }) }; });
     const nt0 = S.noteForm ?? { title: '', body: '', role: 'hoc', ms: '' }, setN = (k) => evt((v) => this.setState({ noteForm: { ...nt0, [k]: v } }));
-    const nt = { ...nt0, setTitle: setN('title'), setBody: setN('body'), setMs: setN('ms'), chips: this.chips(RC, nt0.role, (k) => this.setState({ noteForm: { ...nt0, role: k } }), true), opts: D.ms, delLabel: nt0.id ? 'Xóa' : 'Bỏ',
-      del: () => nt0.id ? this.change('notes', D.notes.filter((n) => n.id !== nt0.id), 'Đã xóa ghi chú.', { screen: 'notes', hist: [], noteForm: null }) : this.setState({ screen: 'notes', hist: [], noteForm: null }),
-      save: () => !nt0.title.trim() && !nt0.body.trim() ? this.setState({ toast: { text: 'Ghi chú còn trống.' } }) : this.change('notes', nt0.id ? D.notes.map((n) => n.id === nt0.id ? nt0 : n) : [{ ...nt0, id: this.id('n') }, ...D.notes], 'Đã lưu ghi chú.', { screen: 'notes', hist: [], noteForm: null, nrole: 'all', nq: '' }) };
+    const nt = { ...nt0, setTitle: setN('title'), setBody: setN('body'), setMs: setN('ms'), chips: this.chips(RC, nt0.role, (k) => this.setState({ noteForm: { ...nt0, role: k } })), opts: D.ms, delLabel: nt0.id ? 'Xóa' : 'Bỏ',
+      del: () => nt0.id ? this.change('notes', D.notes.filter((n) => n.id !== nt0.id), 'Đã xóa ghi chú', { screen: 'notes', hist: [], noteForm: null }) : this.setState({ screen: 'notes', hist: [], noteForm: null }),
+      save: () => !nt0.title.trim() && !nt0.body.trim() ? this.setState({ toast: { text: 'Ghi chú còn trống.' } }) : this.change('notes', nt0.id ? D.notes.map((n) => n.id === nt0.id ? nt0 : n) : [{ ...nt0, id: this.id('n') }, ...D.notes], 'Đã lưu ghi chú', { screen: 'notes', hist: [], noteForm: null, nrole: 'all', nq: '' }) };
 
     // Tìm
     const qf = this.fold(S.q).trim(), match = (s) => qf && this.fold(s).includes(qf);
-    const found = [...D.events.filter((e) => match(this.evName(e) + ' ' + e.room)).map((e) => { let x = e.date; for (let i = 0; i < 370; i++) { const c = this.add(T, i); if (this.occ(c).some((o) => o.id === e.id)) { x = c; break; } } return { title: this.evName(e), sub: `Lịch · ${this.full(x)} · ${e.start}`, open: () => this.go('event', { evId: e.id, evDate: x }) }; }),
-      ...msv.filter((m) => match(m.title + ' ' + m.steps.map((s) => s.t).join(' '))).map((m) => ({ title: m.title, sub: `Mốc · ${m.when}`, open: m.open })),
-      ...D.tasks.filter((x) => match(x.title)).map((x) => ({ title: x.title, sub: 'Việc · ' + taskRow(x).sub, open: () => this.go('task', { taskId: x.id }) })),
-      ...D.notes.filter((n) => match(n.title + ' ' + n.body)).map((n) => ({ title: n.title, sub: 'Ghi chú · ' + this.ROLE[n.role].n, open: () => this.go('note', { noteForm: { ...n } }) }))];
+    const found = [...D.events.filter((e) => match(this.evName(e) + ' ' + e.room)).map((e) => { let x = e.date; for (let i = 0; i < 370; i++) { const c = this.add(T, i); if (this.occ(c).some((o) => o.id === e.id)) { x = c; break; } } return { title: this.evName(e), sub: `Lịch, ${this.full(x)}, ${e.start}`, open: () => this.go('event', { evId: e.id, evDate: x }) }; }),
+      ...msv.filter((m) => match(m.title + ' ' + m.steps.map((s) => s.t).join(' '))).map((m) => ({ title: m.title, sub: `Mốc, ${m.when}`, open: m.open })),
+      ...D.tasks.filter((x) => match(x.title)).map((x) => ({ title: x.title, sub: 'Việc, ' + taskRow(x).sub, open: () => this.go('task', { taskId: x.id }) })),
+      ...D.notes.filter((n) => match(n.title + ' ' + n.body)).map((n) => ({ title: n.title, sub: 'Ghi chú, ' + this.ROLE[n.role].n, open: () => this.go('note', { noteForm: { ...n } }) }))];
 
     // Mẫu
     const tpl = D.tpl[S.tplType], setTpl = (list) => this.setState({ data: { ...D, tpl: { ...D.tpl, [S.tplType]: list } } });
@@ -242,10 +241,10 @@ class Component extends DCLogic {
       if (cap.type === 'ms') return this.setState({ ...capClosed, hist: [...S.hist, scr], screen: 'msForm', toast: null, err: '', mform: this.mkMs({ title: cap.title, date: cap.date || this.add(T, 7), time: cap.time, ...(/\bthi\b/.test(this.fold(cap.title)) ? { type: 'thi' } : {}) }) });
       if (cap.type === 'event') return this.setState({ ...capClosed, hist: [...S.hist, scr], screen: 'eventForm', toast: null, err: '', form: this.mkForm({ title: cap.title, role: /\bday\b/.test(this.fold(cap.title)) ? 'day' : 'hoc', date: cap.date || T, start: cap.time || '07:00', end: this.hm(this.min(cap.time || '07:00') + 60) }) });
       if (!cap.title.trim()) return this.setState({ capOv: { ...S.capOv, title: '' } });
-      if (cap.type === 'note') return this.change('notes', [{ id: this.id('n'), title: cap.title, body: '', role: 'hoc', ms: '' }, ...D.notes], 'Đã lưu vào Ghi chú.', capClosed);
-      this.change('tasks', [...D.tasks, { id: this.id('t'), title: cap.title, due: cap.date, time: cap.time, done: false }], cap.date ? `Đã lưu việc, ${this.full(cap.date)}.` : 'Đã lưu vào Việc lẻ.', capClosed);
+      if (cap.type === 'note') return this.change('notes', [{ id: this.id('n'), title: cap.title, body: '', role: 'hoc', ms: '' }, ...D.notes], 'Đã lưu vào Ghi chú', capClosed);
+      this.change('tasks', [...D.tasks, { id: this.id('t'), title: cap.title, due: cap.date, time: cap.time, done: false }], cap.date ? `Đã lưu, ${this.full(cap.date)}` : 'Đã lưu vào Việc', capClosed);
     };
-    const capHint = !cap.title.trim() ? 'Chưa thấy tên việc.' : cap.type === 'note' ? 'Lưu vào Ghi chú, không nhắc.' : !cap.date && !cap.time ? 'Chưa thấy ngày giờ. Chọn thêm hoặc để trống.' : !cp.sure && !S.capOv.date ? `Mình đoán là ${this.full(cap.date)}. Kiểm tra lại nhé.` : !this.ok(cap.date) ? 'Chưa rõ ngày nào.' : !cap.time ? `${this.full(cap.date)}. Chưa rõ giờ, bạn chọn hoặc để trống.` : `${this.full(cap.date)}, ${cap.time}.`;
+    const capHint = !cap.title.trim() ? 'Chưa có tên' : cap.type === 'note' ? '' : cap.date && !cp.sure && !S.capOv.date ? `Đoán là ${this.full(cap.date)}, kiểm tra lại` : cap.date && !this.ok(cap.date) ? 'Ngày chưa đúng' : '';
 
     // Màn khóa
     const nightScr = raw0 === 'night' || S.lockNight === true, T1 = this.add(T, 1);
@@ -253,43 +252,44 @@ class Component extends DCLogic {
     const setT1 = (patch, msg) => this.setState({ data: { ...D, tasks: D.tasks.map((x) => x.id === 't1' ? { ...x, ...patch } : x) }, lockStep: 'result', lockMsg: msg });
     const ico = { today: 'M12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5', calendar: 'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M3 10h18M8 3v4M16 3v4', plan: 'M5 21V4h13l-3 4.5 3 4.5H5', notes: 'M6 3h9l4 4v14H6zM9 12h7M9 16h7', tools: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' };
     const label = { today: 'Hôm nay', calendar: 'Lịch', plan: 'Kế hoạch', notes: 'Ghi chú', tools: 'Tiện ích' };
-    const formTitle = { new: 'Thêm vào lịch', edit: src.repeat !== 'none' ? 'Sửa cả chuỗi' : 'Sửa buổi', only: 'Đổi riêng một buổi', makeup: 'Thêm buổi bù' };
-    const sub = { event: 'Chi tiết buổi', eventForm: formTitle[f0.mode], milestone: 'Mốc', msForm: g.id ? 'Sửa mốc' : 'Tạo mốc', task: 'Chi tiết việc', note: nt0.id ? 'Sửa ghi chú' : 'Ghi chú mới', search: 'Tìm', templates: 'Mẫu checklist' };
+    const formTitle = { new: 'Thêm buổi', edit: src.repeat !== 'none' ? 'Sửa cả chuỗi' : 'Sửa buổi', only: 'Đổi riêng một buổi', makeup: 'Thêm buổi bù' };
+    const sub = { event: 'Buổi', eventForm: formTitle[f0.mode], milestone: 'Mốc', msForm: g.id ? 'Sửa mốc' : 'Tạo mốc', task: 'Việc', note: nt0.id ? 'Sửa ghi chú' : 'Ghi chú mới', search: 'Tìm', templates: 'Mẫu checklist' };
 
+    const addIdea = () => S.idea.trim() && this.setState({ data: { ...D, ideas: [...D.ideas, { id: this.id('i'), t: S.idea.trim() }] }, idea: '' });
     return {
       is, isTab, isSub: scr in sub, subTitle: sub[scr] || '', offline, back: () => this.back(),
       login: () => this.setState({ screen: 'perms', onboard: true, hist: [], perms: { noti: false, exact: false, pin: false }, testSent: false }),
-      permRows: P.map(([k, name, why], i) => ({ name, why, line: i ? '1px solid #d9deea' : '0', label: perms[k] ? 'Đã cấp' : 'Cấp quyền', bg: perms[k] ? '#d6f0e3' : '#1d4ed8', fg: perms[k] ? '#0e4d33' : '#ffffff', bd: perms[k] ? '#d6f0e3' : '#1d4ed8', toggle: () => this.setState({ perms: { ...perms, [k]: !perms[k] }, testSent: false }) })),
-      testText: !S.testSent ? 'Bấm nút rồi tắt màn hình. Một phút sau máy phải báo.' : perms.noti ? 'Đã đặt lúc 16:21. Tắt màn hình và đợi máy báo.' : 'Máy đang chặn thông báo, nên lời nhắc này sẽ không hiện. Cấp quyền Thông báo rồi thử lại.',
-      testLabel: S.testSent ? 'Gửi lại' : 'Gửi nhắc thử sau 1 phút', testSent: S.testSent && perms.noti, sendTest: () => this.setState({ testSent: true }), seeLock: () => this.go('lock', { lockStep: 'open', lockNight: false }),
-      enter: () => S.onboard ? this.setState({ screen: 'today', onboard: false, hist: [] }) : this.back(), enterLabel: S.onboard ? (nOk === 3 ? 'Vào app' : 'Để sau, vào app') : 'Xong',
-      warn: nOk < 3, warnBg: perms.noti ? '#ffe3c7' : '#fde2e2', warnFg: perms.noti ? '#6b2f00' : '#7f1d1d', warnTitle: perms.noti ? 'Nhắc có thể trễ' : 'Máy đang chặn thông báo', warnText: perms.noti ? 'Còn thiếu quyền. Bấm để bật.' : 'Lời nhắc sẽ không hiện. Bấm để bật lại.',
-      goPerms: () => this.go('perms', { onboard: false }), permText: nOk === 3 ? 'Đủ 3 quyền' : `Thiếu ${3 - nOk} quyền`, permFg: nOk === 3 ? '#0e4d33' : '#a11616',
+      permRows: P.map(([k, name]) => ({ name, label: perms[k] ? 'Đã bật' : 'Bật', bg: perms[k] ? 'transparent' : '#f3f3f5', fg: perms[k] ? '#62646c' : '#1d4ed8', toggle: () => this.setState({ perms: { ...perms, [k]: !perms[k] }, testSent: false }) })),
+      testText: !S.testSent ? '' : perms.noti ? 'Sẽ báo lúc 16:21' : 'Máy đang chặn thông báo', testFg: perms.noti ? '#62646c' : '#b42318',
+      testLabel: S.testSent ? 'Thử lại' : 'Thử nhắc sau 1 phút', testSent: S.testSent && perms.noti, sendTest: () => this.setState({ testSent: true }), seeLock: () => this.go('lock', { lockStep: 'open', lockNight: false }),
+      enter: () => S.onboard ? this.setState({ screen: 'today', onboard: false, hist: [] }) : this.back(), enterLabel: S.onboard ? (nOk === 3 ? 'Vào app' : 'Để sau') : 'Xong',
+      warn: nOk < 3, warnTitle: perms.noti ? 'Nhắc có thể trễ' : 'Máy đang chặn thông báo',
+      goPerms: () => this.go('perms', { onboard: false }), permText: nOk === 3 ? 'Đủ' : `Thiếu ${3 - nOk}`, permFg: nOk === 3 ? '#62646c' : '#b42318',
       lockTime: nightScr ? S.nightTime : '17:00', lockDay: !nightScr, lockNight: nightScr, lockOpen: S.lockStep === 'open', lockMoving: S.lockStep === 'move', lockResult: S.lockStep === 'result', lockMsg: S.lockMsg,
-      lockDone: () => setT1({ done: true }, 'Đã xong. Không nhắc nữa.'), lockSnooze: () => setT1({ time: '17:15' }, 'Sẽ nhắc lại lúc 17:15.'), lockMove: () => this.setState({ lockStep: 'move' }),
-      moveOpts: [{ label: 'Tối nay, 21:00', pick: () => setT1({ time: '21:00' }, 'Đã dời sang 21:00 tối nay.') }, { label: 'Sáng mai, 07:00', pick: () => setT1({ due: T1, time: '07:00' }, 'Đã dời sang 07:00 sáng mai.') }, { label: 'Chọn giờ khác trong app', pick: () => this.setState({ screen: 'task', taskId: 't1', hist: ['today'] }) }],
+      lockDone: () => setT1({ done: true }, 'Đã xong'), lockSnooze: () => setT1({ time: '17:15' }, 'Nhắc lại lúc 17:15'), lockMove: () => this.setState({ lockStep: 'move' }),
+      moveOpts: [{ label: 'Tối nay, 21:00', pick: () => setT1({ time: '21:00' }, 'Đã dời sang 21:00 tối nay') }, { label: 'Sáng mai, 07:00', pick: () => setT1({ due: T1, time: '07:00' }, 'Đã dời sang 07:00 sáng mai') }, { label: 'Chọn giờ khác trong app', pick: () => this.setState({ screen: 'task', taskId: 't1', hist: ['today'] }) }],
       nightRows, nightCount: nightRows.length ? `${nightRows.length} mục` : 'không có gì', nightMissed: D.tasks.some((x) => x.id === 't2' && !x.done && x.due < T), missDone: () => this.put('tasks', 't2', { done: true }), missMove: () => this.put('tasks', 't2', { due: T1 }),
       openApp: () => this.setState({ screen: 'today', hist: [], lockNight: false, lockStep: 'open' }),
-      todaySum: `${nLeft ? `Còn ${nLeft} buổi` : 'Không còn buổi nào'}, ${nTodo ? `${nTodo} việc cần làm` : 'xong hết việc'}`, goSearch: () => this.go('search'), due, noDue: !due.length, todo, noTodo: !todo.length, dayRows, noDay: !dayRows.length,
-      modes: [['week', 'Tuần'], ['day', 'Ngày']].map(([k, l]) => ({ label: l, on: mode === k, bg: mode === k ? '#ffffff' : 'transparent', pick: () => this.setState({ mode: k }) })), weekMode: mode === 'week', dayMode: mode === 'day',
+      goSearch: () => this.go('search'), due, noDue: !due.length, todo, noTodo: !todo.length, dayRows, noDay: !dayRows.length,
+      modes: [['week', 'Tuần'], ['day', 'Ngày']].map(([k, l]) => ({ label: l, on: mode === k, bg: mode === k ? '#ffffff' : 'transparent', fg: mode === k ? '#18181b' : '#62646c', pick: () => this.setState({ mode: k }) })), weekMode: mode === 'week', dayMode: mode === 'day',
       prevWeek: () => this.setState({ day: this.add(S.day, -7) }), nextWeek: () => this.setState({ day: this.add(S.day, 7) }), thisWeek: () => this.setState({ day: T }), weekLabel: `${this.dm(week[0])} – ${this.dm(week[6])}/${week[6].slice(0, 4)}`,
-      strip: week.map((x, i) => ({ dow: i < 6 ? 'T' + (i + 2) : 'CN', num: String(+x.slice(8)), aria: this.full(x), bg: x === S.day ? '#1d4ed8' : x === T ? '#dfe8ff' : 'transparent', fg: x === S.day ? '#ffffff' : '#131a2e', pick: () => this.setState({ day: x, mode: 'day' }) })), weekDays, noWeek: !weekDays.length,
+      strip: week.map((x, i) => ({ dow: i < 6 ? 'T' + (i + 2) : 'CN', num: String(+x.slice(8)), aria: this.full(x), bg: x === S.day ? '#1d4ed8' : 'transparent', fg: x === S.day ? '#ffffff' : x === T ? '#1d4ed8' : '#18181b', pick: () => this.setState({ day: x, mode: 'day' }) })), weekDays, noWeek: !weekDays.length,
       hours: Array.from({ length: 17 }, (_, i) => ({ top: `${i * H}px`, label: String(i + 6).padStart(2, '0') + ':00' })), blocks, newEvent: () => this.go('eventForm', { form: this.mkForm({ repeat: 'week' }) }),
       ev, evOnly: () => this.go('eventForm', { form: this.mkForm({ ...one, mode: 'only', from: one.on, date: one.on }) }), evMakeup: () => this.go('eventForm', { form: this.mkForm({ ...one, id: undefined, ex: undefined, mode: 'makeup', repeat: 'none', title: src.title + ' (bù)', date: this.add(one.on, 1) }) }), evEdit: () => this.go('eventForm', { form: this.mkForm({ ...src, mode: 'edit' }) }),
-      evOff: () => this.change('events', D.events.map((e) => e.id === src.id ? { ...e, ex: { ...(e.ex || {}), [one.on]: { off: true } } } : e), `Đã cho nghỉ buổi ${this.dm(one.on)}. Các buổi khác giữ nguyên.`, { screen: 'calendar', hist: [], day: one.on }),
-      evDelete: () => this.change('events', D.events.filter((e) => e.id !== src.id), src.repeat !== 'none' ? 'Đã xóa cả chuỗi.' : 'Đã xóa buổi.', { screen: 'calendar', hist: [], day: one.on }),
-      f, set: { title: setF('title'), date: setF('date'), start: setF('start'), end: setF('end'), room: setF('room'), repeat: setF('repeat'), until: setF('until'), remind: setF('remind') }, roleChips: this.chips(RC, f0.role, (k) => this.setState({ form: { ...f0, role: k } }), true), teachChips: this.chips([['chinh', 'Đứng chính'], ['tro', 'Trợ giảng']], f0.kind, (k) => this.setState({ form: { ...f0, kind: k } })),
-      formClash: !!hit, clashText: hit ? `Trùng giờ với ${this.evName(hit)}, ${hit.start}–${hit.end}. Vẫn lưu được.` : '', shortMonth: f0.repeat === 'month' && +(f0.date || '').slice(8) > 28, hasErr: !!S.err, err: S.err, saveEvent: () => this.saveEvent(f0), saveEventLabel: f0.mode === 'only' ? 'Lưu riêng buổi này' : f0.mode === 'makeup' ? 'Thêm buổi bù' : f0.mode === 'edit' ? 'Lưu thay đổi' : 'Thêm vào lịch',
-      msList: msv, noMs: !msv.length, allTasks: tasks.map(taskRow), newMs: () => this.go('msForm', { mform: this.mkMs() }), ms: msv.find((m) => m.id === S.msId) || msv[0] || { steps: [] }, msEdit: () => this.go('msForm', { mform: { ...(D.ms.find((m) => m.id === S.msId) || D.ms[0]) } }), msDelete: () => this.change('ms', D.ms.filter((m) => m.id !== S.msId), 'Đã xóa mốc và các bước.', { screen: 'plan', hist: [] }),
-      g, gset: { title: setG('title'), date: setG('date'), time: setG('time') }, typeChips: this.chips(Object.entries(this.TYPE), g.type, (k) => this.setState({ mform: { ...g, type: k, steps: D.tpl[k].map((s) => ({ ...s, done: false })) } })), gsteps, squeezed: gOk && g.date >= T && g.steps.some((s) => !s.done && this.add(g.date, -s.off) < T), saveMs: () => this.saveMs(g),
+      evOff: () => this.change('events', D.events.map((e) => e.id === src.id ? { ...e, ex: { ...(e.ex || {}), [one.on]: { off: true } } } : e), `Đã nghỉ buổi ${this.dm(one.on)}`, { screen: 'calendar', hist: [], day: one.on }),
+      evDelete: () => this.change('events', D.events.filter((e) => e.id !== src.id), src.repeat !== 'none' ? 'Đã xóa cả chuỗi' : 'Đã xóa buổi', { screen: 'calendar', hist: [], day: one.on }),
+      f, set: { title: setF('title'), date: setF('date'), start: setF('start'), end: setF('end'), room: setF('room'), repeat: setF('repeat'), until: setF('until'), remind: setF('remind') }, roleChips: this.chips(RC, f0.role, (k) => this.setState({ form: { ...f0, role: k } })), teachChips: this.chips([['chinh', 'Đứng chính'], ['tro', 'Trợ giảng']], f0.kind, (k) => this.setState({ form: { ...f0, kind: k } })),
+      formClash: !!hit, clashText: hit ? `Trùng giờ với ${this.evName(hit)}, ${hit.start}–${hit.end}` : '', hasErr: !!S.err, err: S.err, saveEvent: () => this.saveEvent(f0), saveEventLabel: f0.mode === 'only' ? 'Lưu riêng buổi này' : f0.mode === 'edit' && src.repeat !== 'none' ? 'Lưu cả chuỗi' : 'Lưu',
+      msList: msv, noMs: !msv.length, allTasks: tasks.map(taskRow), newMs: () => this.go('msForm', { mform: this.mkMs() }), ms: msv.find((m) => m.id === S.msId) || msv[0] || { steps: [] }, msEdit: () => this.go('msForm', { mform: { ...(D.ms.find((m) => m.id === S.msId) || D.ms[0]) } }), msDelete: () => this.change('ms', D.ms.filter((m) => m.id !== S.msId), 'Đã xóa mốc và các bước', { screen: 'plan', hist: [] }),
+      g, gset: { title: setG('title'), date: setG('date'), time: setG('time') }, typeChips: this.chips(Object.entries(this.TYPE), g.type, (k) => this.setState({ mform: { ...g, type: k, steps: D.tpl[k].map((s) => ({ ...s, done: false })) } })), gsteps, saveMs: () => this.saveMs(g),
       tk, nq: S.nq, setNq: evt((v) => this.setState({ nq: v })), noteChips: this.chips([['all', 'Tất cả'], ...RC], S.nrole, (k) => this.setState({ nrole: k })), noteList, noNotes: !noteList.length, newNote: () => this.go('note', { noteForm: null }), nt,
-      ideaList: D.ideas.map((i) => ({ t: i.t, make: () => this.setState({ data: { ...D, ideas: D.ideas.filter((x) => x.id !== i.id), tasks: [...D.tasks, { id: this.id('t'), title: i.t, due: '', time: '', done: false }] }, toast: { text: 'Đã chuyển sang Việc lẻ.', prev: D } }) })), idea: S.idea, setIdea: evt((v) => this.setState({ idea: v })), addIdea: () => S.idea.trim() && this.setState({ data: { ...D, ideas: [...D.ideas, { id: this.id('i'), t: S.idea.trim() }] }, idea: '' }),
-      q: S.q, setQ: evt((v) => this.setState({ q: v })), found, foundText: !qf ? 'Gõ không dấu cũng ra, ví dụ “bao cao”.' : found.length ? '' : 'Không thấy gì khớp.',
-      night: S.night, toggleNight: () => this.setState({ night: !S.night }), nightTime: S.nightTime, setNight: evt((v) => this.setState({ nightTime: v || '21:00' })), seeNight: () => this.go('lock', { lockNight: true }), goTemplates: () => this.go('templates'), syncText: offline ? 'Chờ có mạng để đồng bộ' : 'Đã đồng bộ', logout: () => this.setState({ screen: 'login', hist: [], toast: null }),
+      ideaList: D.ideas.map((i) => ({ t: i.t, make: () => this.setState({ data: { ...D, ideas: D.ideas.filter((x) => x.id !== i.id), tasks: [...D.tasks, { id: this.id('t'), title: i.t, due: '', time: '', done: false }] }, toast: { text: 'Đã chuyển sang Việc', prev: D } }) })), idea: S.idea, setIdea: evt((v) => this.setState({ idea: v })), ideaKey: (e) => { if (e.key === 'Enter') addIdea(); }, addIdea,
+      q: S.q, setQ: evt((v) => this.setState({ q: v })), found, foundText: qf && !found.length ? 'Không thấy' : '',
+      night: S.night, toggleNight: () => this.setState({ night: !S.night }), nightTime: S.nightTime, setNight: evt((v) => this.setState({ nightTime: v || '21:00' })), seeNight: () => this.go('lock', { lockNight: true }), goTemplates: () => this.go('templates'), logout: () => this.setState({ screen: 'login', hist: [], toast: null }),
       tplChips: this.chips(Object.entries(this.TYPE), S.tplType, (k) => this.setState({ tplType: k })), tplSteps, addTpl: () => setTpl([...tpl, { t: 'Bước mới', off: 0 }]),
-      nav: tabs.map((k) => ({ label: label[k], d: ico[k], fg: k === scr ? '#1d4ed8' : '#515b73', fw: k === scr ? '700' : '500', cur: k === scr ? 'page' : undefined, go: () => this.tab(k) })),
-      openCapture: () => this.setState({ capOpen: true, capText: '', capOv: {}, toast: null }), closeCapture: () => this.setState(capClosed), capOpen, capText, setCap: evt((v) => this.setState({ capText: v, capOv: S.capOv.type ? { type: S.capOv.type } : {} })), capHas: !!capText.trim(), cap, capSet: { title: setC('title'), date: setC('date'), time: setC('time') }, capChips: this.chips([['ms', 'Mốc'], ['task', 'Việc'], ['event', 'Lịch'], ['note', 'Ghi chú']], cap.type, (k) => this.setState({ capOv: { ...S.capOv, type: k } })), capDated: cap.type !== 'note', capHint, saveCap, capSave: cap.type === 'ms' ? 'Tiếp: xem checklist' : cap.type === 'event' ? 'Tiếp: xem giờ học, dạy' : cap.type === 'note' ? 'Lưu ghi chú' : 'Lưu việc',
-      hasToast: !!S.toast && scr !== 'lock', toastText: S.toast ? S.toast.text : '', canUndo: !!(S.toast && S.toast.prev), undo: () => this.setState({ data: S.toast.prev, toast: null, screen: { milestone: 'plan', task: 'plan', event: 'calendar' }[scr] || scr }), closeToast: () => this.setState({ toast: null }), toastBottom: isTab ? '84px' : '90px'
+      nav: tabs.map((k) => ({ label: label[k], d: ico[k], fg: k === scr ? '#1d4ed8' : '#62646c', fw: k === scr ? '600' : '400', cur: k === scr ? 'page' : undefined, go: () => this.tab(k) })),
+      openCapture: () => this.setState({ capOpen: true, capText: '', capOv: {}, toast: null }), closeCapture: () => this.setState(capClosed), capOpen, capText, setCap: evt((v) => this.setState({ capText: v, capOv: S.capOv.type ? { type: S.capOv.type } : {} })), capHas: !!capText.trim(), cap, capSet: { title: setC('title'), date: setC('date'), time: setC('time') }, capChips: this.chips([['ms', 'Mốc'], ['task', 'Việc'], ['event', 'Lịch'], ['note', 'Ghi chú']], cap.type, (k) => this.setState({ capOv: { ...S.capOv, type: k } })), capDated: cap.type !== 'note', capHint, saveCap, capSave: cap.type === 'ms' ? 'Tiếp' : cap.type === 'event' ? 'Tiếp' : 'Lưu',
+      hasToast: !!S.toast && scr !== 'lock', toastText: S.toast ? S.toast.text : '', canUndo: !!(S.toast && S.toast.prev), undo: () => this.setState({ data: S.toast.prev, toast: null, screen: { milestone: 'plan', task: 'plan', event: 'calendar' }[scr] || scr }), closeToast: () => this.setState({ toast: null }), toastBottom: isTab ? '84px' : '90px', toastRight: isTab ? '84px' : '20px'
     };
   }
 }

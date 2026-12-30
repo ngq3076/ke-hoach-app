@@ -27,3 +27,4 @@ Tuần vắt qua hai tháng; tuần nghỉ Tết; môn học hai buổi một tu
 - 29/12/2026: thêm A, B, C; vẽ bản chi tiết.
 - 30/12/2026: thêm học kỳ, môn, nhập theo tiết (đã duyệt, chưa vẽ màn).
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
+- 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.

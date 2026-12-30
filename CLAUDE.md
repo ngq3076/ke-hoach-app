@@ -18,6 +18,8 @@ Phiên nào cũng chỉ bắt đầu từ file này, rồi mở đúng phần c�
 | Sửa kho từ điển | **repo khác**: `ngq3076/dictionary`, đọc `README.md` ở đó | cả repo này; `noi-dung/kho-tu/` chỉ là bản lưu |
 | Sửa một màn thiết kế | `docs/thiet-ke/chi-tiet/nguon/<phần>/`, rồi chạy `dung-khung.mjs` | các màn khác, `Main.dc.html` (tệp dựng ra) |
 
+**Đụng tới giao diện (vẽ hoặc viết mã) thì đọc thêm `docs/thiet-ke/QUY-CHUAN.md`**: đơn giản, sạch, không chữ giải thích. Skill `giao-dien-gon` nhắc các bước.
+
 Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trước khi sửa.
 
 ## Tiện ích (`src/modules/`)

@@ -21,3 +21,4 @@ Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc 
 - 25/12/2026: tạo từ khung sườn đã duyệt.
 - 29/12/2026: vẽ bản chi tiết.
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
+- 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.

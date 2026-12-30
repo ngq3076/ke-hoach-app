@@ -1,24 +1,24 @@
-/* Màu, chữ, thành phần dùng chung. Đổi ở đây là đổi cả app; tiện ích chỉ dùng biến, không tự đặt màu. */
+/* Màu, chữ, thành phần dùng chung, theo docs/thiet-ke/QUY-CHUAN.md. Đổi ở đây là đổi cả app; tiện ích chỉ dùng biến, không tự đặt màu. */
 :root {
-  --nen: #f4f6fb;
-  --mat: #ffffff;
-  --chu: #131a2e;
-  --chu-phu: #515b73;
-  --vien: #d9deea;
+  --nen: #ffffff;
+  --nen-phu: #f3f3f5;
+  --nen-ben: #fafafa;
+  --chu: #18181b;
+  --chu-phu: #62646c;
+  --vien: #e9e9ec;
+  --vien-o: #d3d4d9;
   --nhan: #1d4ed8;
   --tren-nhan: #ffffff;
-  --nhan-nhat: #dfe8ff;
-  --nhan-dam: #1e3a8a;
+  --loi: #b42318;
   color-scheme: light;
 }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--nen); color: var(--chu); font: 400 1rem/1.45 'Be Vietnam Pro', system-ui, sans-serif; }
-h1 { margin: 0; font-size: 1.875rem; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
-h2 { margin: 0; font-size: 1.0625rem; font-weight: 600; }
+body { margin: 0; background: var(--nen); color: var(--chu); font: 400 0.9375rem/1.45 'Be Vietnam Pro', system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+h1 { margin: 0; min-height: 44px; display: flex; align-items: center; font-size: 1.5rem; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; }
+h2 { margin: 0; font-size: 0.9375rem; font-weight: 600; }
 p { margin: 0; }
 a { color: var(--nhan); }
-:focus-visible { outline: 3px solid var(--nhan); outline-offset: 2px; }
-.trang { padding: 24px 20px 32px; max-width: 680px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
-.trang > p { color: var(--chu-phu); max-width: 34em; }
-.nut { min-height: 48px; padding: 0 18px; border: 0; border-radius: 12px; background: var(--nhan); color: var(--tren-nhan); font: inherit; font-weight: 600; cursor: pointer; }
-.dong { width: 100%; min-height: 56px; display: flex; align-items: center; padding: 0 18px; border-radius: 14px; background: var(--mat); color: var(--chu); font-weight: 600; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--nhan); outline-offset: 2px; }
+.trang { padding: 24px 20px 32px; max-width: 640px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.nut { min-height: 48px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--nhan); color: var(--tren-nhan); font: inherit; font-weight: 600; cursor: pointer; }
+.dong { width: 100%; min-height: 60px; display: flex; align-items: center; border-bottom: 1px solid var(--vien); color: var(--chu); text-decoration: none; }

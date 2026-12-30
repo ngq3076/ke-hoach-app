@@ -39,4 +39,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Tiếng Anh chuyên ngành CNTT là bộ riêng, tách khỏi bộ thường, thay chủ đề "Lập trình web" | người dùng yêu cầu |
 | 30/12/2026 | Tiện ích đổi tên thành Học tiếng Anh, hai mục Tiếng Anh và Chuyên ngành CNTT; từ mới mỗi ngày chia New Vocab và New IT Vocab, số từ chỉnh riêng (0 là tắt) | người dùng yêu cầu |
 | 30/12/2026 | Câu ví dụ chỉ hiện tiếng Anh ở cả hai bộ; nghĩa từ và cụm vẫn tiếng Việt. Bản dịch câu giữ trong tệp soạn tay | người dùng yêu cầu |
+| 30/12/2026 | Giao diện đơn giản, sạch: bỏ chữ giải thích, bỏ thẻ, một nút xanh mỗi màn; theo `thiet-ke/QUY-CHUAN.md`, máy tự kiểm | người dùng yêu cầu, thấy chữ giải thích trông như AI làm |
 | 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |

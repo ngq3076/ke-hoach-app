@@ -8,12 +8,12 @@
 <body>
 <x-dc>
 <helmet>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
-<style>body{margin:0}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<style>body{margin:0}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}</style>
 </helmet>
-<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #f4f6fb; color: #131a2e; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; line-height: 1.4">
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; display: flex; flex-direction: column; background: #ffffff; color: #18181b; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: 15px; line-height: 1.45; font-variant-numeric: tabular-nums">
 
   <sc-if value="{{ offline }}" hint-placeholder-val="{{ false }}">
-    <div role="status" style="background: #131a2e; color: #ffffff; font-size: 13px; padding: 10px 20px">Đang ngoại tuyến. Thay đổi lưu trên máy, có mạng sẽ đồng bộ.</div>
+    <div role="status" style="padding: 8px 20px; background: #f3f3f5; color: #62646c; font-size: 13px">Ngoại tuyến</div>
   </sc-if>
 

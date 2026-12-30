@@ -4,6 +4,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { thay } from './nguon/khung/kieu.mjs'
 const here = dirname(fileURLToPath(import.meta.url)), at = process.argv.indexOf('--kho')
 const dir = at > 0 ? process.argv[at + 1] : null
 if (dir && !existsSync(join(dir, 'moi-nhat.json'))) throw new Error(`Không thấy moi-nhat.json trong ${dir}`)
@@ -38,8 +39,8 @@ const page = (title, body, code) => `<!doctype html>
 <body>
 <x-dc>
 <helmet>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
-<style>body{margin:0}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<style>body{margin:0}button:focus-visible,input:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}</style>
 </helmet>
 ${body.trim()}
 </x-dc>
@@ -50,7 +51,7 @@ ${code.trim()}
 </html>
 `
 const src = (f) => readFileSync(join(here, 'nguon/vocab', f), 'utf8')
-writeFileSync(join(here, 'English.dc.html'), page('Học tiếng Anh', src('man-hinh.html'), src('logic.js').replace('__DATA__', () => JSON.stringify(data).replace(/</g, '\\u003c'))))
+writeFileSync(join(here, 'English.dc.html'), page('Học tiếng Anh', thay(src('man-hinh.html')), src('logic.js').replace('__DATA__', () => JSON.stringify(data).replace(/</g, '\\u003c'))))
 for (const [file, start, title] of [['EnglishIT', 'it', 'Học tiếng Anh, mục Chuyên ngành CNTT'], ['VocabWord', 'word', 'Chi tiết một từ'], ['EnglishSettings', 'settings', 'Từ mới mỗi ngày'], ['EnglishCard', 'card', 'Thẻ Học tiếng Anh trên Hôm nay']])
-  writeFileSync(join(here, `${file}.dc.html`), page(title, `<div style="width: 390px; height: 844px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #131a2e"><dc-import name="English" start="${start}" hint-size="390px,844px"></dc-import></div>`, 'class Component extends DCLogic {\n  renderVals() { return {}; }\n}'))
+  writeFileSync(join(here, `${file}.dc.html`), page(title, `<div style="width: 390px; height: 844px; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #18181b"><dc-import name="English" start="${start}" hint-size="390px,844px"></dc-import></div>`, 'class Component extends DCLogic {\n  renderVals() { return {}; }\n}'))
 console.log(`Đã dựng 5 khung Học tiếng Anh: ${en.length} từ thường, ${it.length} từ CNTT, kho ${index.v}`)
