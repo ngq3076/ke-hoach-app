@@ -8,7 +8,7 @@ Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.m
 | Khung sườn 22 màn (web, Android, Từ vựng) | `thiet-ke/man-hinh/` |
 | Bộ quy tắc, cấu trúc module, script kiểm tra | `../CLAUDE.md`, `WORKFLOW.md`, `../scripts/` |
 | Đặc tả đợt 1 theo từng phần | `../src/core/`, `../src/modules/` |
-| Kho từ 8.230 từ, 75 gói; cấp A và B1 (4.215 từ) đủ mọi tiêu chí, B2 và C còn 2.206 từ chưa soạn; đặc tả Từ vựng | `../src/modules/vocab/` |
+| Kho từ 8.306 từ, 76 gói; cấp A và B1 (4.215 từ) đủ mọi tiêu chí, mỗi nghĩa một câu; 208 từ Lập trình web; đặc tả Từ vựng | `../src/modules/vocab/` |
 | PRD, lộ trình, kế hoạch đợt 1 | `PRD-dot-1.md`, `ROADMAP.md`, `KE-HOACH-DOT-1.md` |
 | Giao diện chi tiết đợt 1, 19 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
 

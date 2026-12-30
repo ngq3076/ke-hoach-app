@@ -96,7 +96,11 @@ v().closePanel(); v().openCapture(); v().setCap(ev('mai 7h trả sách')); v().s
 holes('VocabWord.dc.html', '')
 ;({ c, v } = load('VocabWord.dc.html'))
 ok('desert nhắc dessert', v().c[0].words[0].w === 'dessert'); v().c[0].words[0].open(); ok('bấm từ dễ nhầm thì mở từ đó', v().w === 'dessert')
-v().tabs.find((t) => t.w === 'look').pick(); const few = v().p.rows.length; v().p.toggle(); ok('xem tất cả phrasal verb của look', few === 8 && v().p.rows.length > 25 && v().p.label === 'Thu gọn')
+// Mỗi nghĩa có câu riêng; nghĩa lập trình tách khỏi nghĩa thường; cụm hiện 5 dòng đầu
+c.setState({ w: 'run', open: {} }); ok('run: nghĩa nào cũng có câu và bản dịch', v().m.every((g) => g.list.every((x) => x.vi && x.en && x.tr))); ok('run không có mục lập trình', !v().hasIt)
+c.setState({ w: 'class', open: {} }); ok('class có nghĩa lập trình riêng', v().hasIt && /lớp/.test(v().it[0].vi) && !v().m.some((g) => g.list.some((x) => /hướng đối tượng/.test(x.vi))))
+c.setState({ w: 'decision', open: {} }); ok('cụm hiện 5 dòng, có câu', v().k.rows.length === 5 && v().k.rows[0].said.length > 5)
+v().tabs.find((t) => t.w === 'look').pick(); const few = v().p.rows.length; v().p.toggle(); ok('xem tất cả phrasal verb của look', few === 5 && v().p.rows.length > 25 && v().p.label === 'Thu gọn')
 v().tabs.find((t) => t.w === 'discuss').pick(); ok('hiện lỗi hay mắc của discuss', v().hasG && v().errs[0].good === 'discuss the plan')
 v().tabs.find((t) => t.w === 'evolution').pick(); ok('evolution hiện revolution và hai giọng đọc', JSON.stringify(v().c).includes('revolution') && v().sound.includes('Mỹ'))
 v().tabs.find((t) => t.w === 'go').pick(); ok('hiện went, gone', v().facts[0].t === 'went · gone')

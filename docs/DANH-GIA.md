@@ -30,3 +30,16 @@
 | 10 | Chưa ai ngoài người soạn kiểm tra | nhờ giảng viên soát 200 từ chọn ngẫu nhiên |
 
 Quá nhiều từ: 5 từ mỗi ngày thì cấp A và B1 (4.215 từ) đã hết 2 năm 4 tháng. Đề xuất dừng soạn thêm B2 và C, làm sâu cấp A và B1.
+
+## Đã làm tới đâu (30/12)
+| Mục từ vựng | Tình trạng |
+|---|---|
+| 1 nhật ký ôn | xong đặc tả |
+| 2 mỗi nghĩa một câu | xong cấp A, B1 |
+| 3 câu dài dần theo cấp | câu mới soạn theo hướng này; 6.024 câu cũ chưa viết lại |
+| 4 cụm hay dùng kèm câu | xếp xong thứ tự; 2.766 trên 10.565 lượt cụm có câu |
+| 5, 6, 7 dạng biến đổi, từ chức năng, Lập trình web | xong |
+| 8, 9 phrasal verb, họ từ | xong cấp A, B1 |
+| 10 người ngoài soát 200 từ | chưa, cần nhờ giảng viên |
+
+App: mục 1 đã viết mã bản thử nhưng chưa dựng được bản cài (GitHub chặn vì thanh toán). Mục 2 đến 9 mới xong đặc tả, chưa có mã.

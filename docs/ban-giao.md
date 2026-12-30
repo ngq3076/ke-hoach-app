@@ -11,33 +11,32 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Trường là IUH (người dùng xác nhận 29/12). Quy chế cho F: https://pdt.iuh.edu.vn/quy-che-dao-tao.
 - Bản cài Android dựng qua GitHub.
 
-## Mới làm
-- Từ vựng: người dùng bắt buộc kho phải đủ mọi tiêu chí (`src/modules/vocab/MODULE.md`, mục Tiêu chí bắt buộc). Cấp A và B1 đã đủ (4.215 từ). Còn 2.206 từ B2, C chưa soạn: làm B2 trước, theo mẫu `build/core-b1.vi.txt`. Chưa viết mã app.
-- Đánh giá chỗ yếu của app và kho từ, đề xuất chờ duyệt: `docs/DANH-GIA.md`.
-- Kế hoạch tối ưu: `docs/TOI-UU.md`. Kho từ đã đóng gói để đặt trên mạng (nhánh `kho-tu`), chờ duyệt repo công khai.
-- Giao diện chi tiết đợt 1: `docs/thiet-ke/chi-tiet/`, 19 khung, chờ duyệt. Bảng bấm thử: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư).
-- Chỉ sửa `Main.dc.html`, rồi chạy `dung-khung.mjs` để dựng lại các khung khác và bản web.
+## Mới làm (30/12, đã duyệt 5 việc trong `docs/DANH-GIA.md`)
+- Bản thử nhắc hẹn: mã ở `ban-thu/nhac-hen/`, cách cài và thử ở README cùng chỗ. **Chưa có bản cài.**
+- Đặc tả lõi: đồng bộ bằng `rev`, dấu xóa và thùng rác, sao lưu, học kỳ và môn, đăng nhập Google gốc. Chưa có mã.
+- Từ vựng cấp A, B1 làm sâu, thêm 208 từ Lập trình web. Dừng soạn B2, C. Chi tiết: `src/modules/vocab/MODULE.md`.
+- Bảng bấm thử giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư). Người dùng có tự lưu trên bảng: xem phiên bản trước khi đăng.
+- Chỉ sửa `Main.dc.html` rồi chạy `dung-khung.mjs`; riêng màn từ vựng chạy `dung-tu-vung.mjs`.
+
+## Đang kẹt
+GitHub Actions không khởi động: "recent account payments have failed or your spending limit needs to be increased" (hai lần chạy ngày 30/12). Người dùng tự xử lý ở GitHub, Settings, Billing & plans. Không mua hay đổi hộ.
 
 ## Còn lại
-1. Người dùng bấm thử 5 việc: ghi một hạn, xem lịch dạy, lập checklist, hoãn một nhắc, thêm ghi chú. Xong khi giao diện được duyệt và ghi vào `DECISIONS.md`.
-2. Bản thử nhắc hẹn tối giản (chặng 1a trong `KE-HOACH-DOT-1.md`). Chỉ viết mã khi được duyệt. Xong khi nhắc nổ trên điện thoại thật lúc app đóng và sau khi khởi động lại.
-3. Viết mã theo chặng trong `KE-HOACH-DOT-1.md`.
+1. Hết kẹt thì chạy lại workflow "Bản thử nhắc hẹn", xem kết quả máy ảo, sửa lỗi, đưa người dùng link tải. Xong khi nhắc nổ trên điện thoại thật lúc app đóng và sau khi khởi động lại.
+2. Người dùng bấm thử 5 việc trên bảng rồi duyệt giao diện. Màn học kỳ, môn, thùng rác, xuất dữ liệu chưa vẽ.
+3. Viết mã theo chặng trong `docs/KE-HOACH-DOT-1.md`.
+4. Từ vựng, khi rảnh: câu cho 5.478 cụm cấp A, B1 (`build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ.
 
-## Chạy và kiểm tra
-- `node scripts/check.mjs`: đạt, 6 tiện ích (29/12).
-- `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`: đạt (29/12). Thử logic bản mẫu, không phải app.
-- `node src/modules/vocab/build/check-data.mjs`: đạt, 8230 từ, 75 gói, 4994 từ có liên kết; A1, A2, B1 đủ tiêu chí (29/12).
-- Chưa có mã app nên chưa có lệnh chạy hay test app.
+## Chạy và kiểm tra (đều đạt ngày 30/12)
+- `node scripts/check.mjs`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`; `node src/modules/vocab/build/check-data.mjs`.
+- Trong `ban-thu/nhac-hen` (Node 24): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (plugin giả, chạy trong Chrome).
 
 ## Chưa kiểm chứng
-- Nhắc hẹn, thông báo, phát âm, tải gói trên điện thoại thật.
+- Phần Java của bản thử chưa từng biên dịch; nhắc hẹn chưa chạy trên máy ảo hay máy thật.
 - Nhắc cho mục thêm trên web khi chưa mở app: cách làm và độ trễ chưa thử.
-- Môi trường cloud ngày 29/12 không tải được Android SDK, nên bản cài dựng bằng GitHub Actions; chưa thử.
 - Giấy phép nghĩa tiếng Việt (`src/modules/vocab/build/SOURCES.md`): repo để riêng tư.
-- Persona và empathy map là giả định; người dùng định ghi lịch thật một tuần.
 
 ## Chờ người dùng trả lời
 - Tạo repo công khai cho kho từ? Dùng Preact thay React? (`docs/TOI-UU.md`)
-- Duyệt giao diện? Có cho làm bản thử nhắc hẹn (1a) ngay không?
-- Web hiện trạng thái "điện thoại đã nhận" cho từng lời nhắc? (đề xuất có, đã vẽ)
+- Duyệt giao diện? Web hiện trạng thái "điện thoại đã nhận" cho từng lời nhắc?
 - E mẫu ghi chú sau buổi dạy có vào đợt nào không?

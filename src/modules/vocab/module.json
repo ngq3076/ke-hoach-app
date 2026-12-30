@@ -12,7 +12,8 @@
   "tables": [
     "vocab_settings",
     "vocab_days",
-    "vocab_words"
+    "vocab_words",
+    "vocab_reviews"
   ],
   "screens": [
     "VocabToday.dc.html",
