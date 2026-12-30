@@ -125,9 +125,18 @@ for (const w of ['because', 'should', 'must', 'something', 'if', 'would']) expec
 for (const w of ['variable', 'array', 'class', 'object', 'constructor', 'token', 'commit']) expect(web.has(w), `thiếu từ lập trình "${w}"`)
 for (const w of web.keys()) expect([...byWord.values()].some((e) => e.w.toLowerCase() === w.toLowerCase() && e.it), `"${w}" chưa có dấu "it" trong gói từ`)
 const inData = (w) => byWord.has(w) || small.has(w)
-for (const [go, goc] of [['went', 'go'], ['bought', 'buy'], ['children', 'child'], ['running', 'run'], ['studies', 'study'], ['bigger', 'big'], ['better', 'good'], ['lying', 'lie'], ['knives', 'knife'], ['happily', 'happy'], ['made', 'make'], ['making', 'make']]) {
+const mainPos = new Map()
+for (const e of byWord.values()) mainPos.set(e.w.toLowerCase(), new Set([...(mainPos.get(e.w.toLowerCase()) ?? []), ...e.m.map(([pos]) => pos)]))
+const traGoc = (go) => timGoc(go, extra['bien-doi'], inData, (w) => mainPos.get(w))
+for (const [go, goc] of [['went', 'go'], ['bought', 'buy'], ['children', 'child'], ['running', 'run'], ['studies', 'study'], ['bigger', 'big'], ['better', 'good'], ['lying', 'lie'], ['knives', 'knife'], ['happily', 'happy'], ['made', 'make'], ['making', 'make'],
+  ['lay', 'lie'], ['lain', 'lie'], ['undertook', 'undertake'], ['theses', 'thesis'], ['hoping', 'hope'], ['stopped', 'stop'], ['panicked', 'panic'], ['leaves', 'leaf'], ['leaves', 'leave'], ['dyed', 'dye']]) {
   expect(timGoc(go, extra['bien-doi'], inData).includes(goc), `tra "${go}" phải ra "${goc}"`)
+  expect(traGoc(go).includes(goc), `tra "${go}" (có từ loại) phải ra "${goc}"`)
 }
+// Gợi ý sai từng có trước khi chặn (đo bằng doi-chieu-dang.mjs ngày 30/12/2026).
+for (const [go, sai] of [['hoping', 'hop'], ['hated', 'hat'], ['notes', 'not'], ['james', 'jam'], ['dying', 'dye'], ['believes', 'belief'], ['added', 'ad'], ['using', 'us'], ['miller', 'mill'], ['caves', 'cafe']])
+  expect(!traGoc(go).includes(sai), `tra "${go}" không được ra "${sai}"`)
+for (const key of Object.keys(extra['bien-doi'])) if (!/^[a-z]+$/.test(key)) fail(`bien-doi: khóa hỏng "${key}"`)
 
 // Phần liên kết: từ dễ nhầm, phrasal verb, collocation (build-links.mjs).
 const linkIndex = JSON.parse(read('links/index.json'))

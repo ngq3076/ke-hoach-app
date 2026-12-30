@@ -40,6 +40,8 @@ Ba tệp phụ:
 
 Tra từ dùng `build/tim-goc.mjs`: tìm nguyên dạng, rồi `bien-doi.json`, rồi bỏ đuôi (-s, -ed, -ing, -er, -est, -ly). Tra từ trong dữ liệu phải dùng `Map` hoặc `Object.hasOwn`: từ `constructor` trùng tên có sẵn của JavaScript.
 
+App truyền thêm từ loại (tham số `loai`) để luật đuôi không đoán bừa: so sánh hơn, nhất chỉ về tính từ, trạng từ (miller không về mill); gốc một âm tiết phải gấp phụ âm (hoping về hope, không về hop); -es chỉ sau s, x, z, ch, sh, o (notes không về not); không đoán về từ chức năng (using không về us). Đối chiếu 30/12/2026 bằng `build/doi-chieu-dang.mjs` với MorphyNet và SCOWL: luật ra 99,8% dạng đều MorphyNet ghi (10.788 trên 10.811, phần thiếu là từ hiếm như hyphened); bảng ra 8.729 trên 8.737 cặp cả hai nguồn cùng ghi (thiếu blest, shod, landslid là dạng cổ hoặc hiếm). Trên 39.208 từ hay gặp không có trong kho, luật gợi ý 7.962 lần; 398 lần không nguồn nào ghi, đọc lướt thấy khoảng 20 cái sai và đều là tên riêng hay từ hiếm (homer, easter).
+
 **Phần liên kết** nằm riêng ở `data/links/`, mỗi tệp đi cùng một gói từ, tải khi mở chi tiết từ:
 
 | Khóa | Là gì | Số lượng |
@@ -137,7 +139,7 @@ Không nên làm: bảng xếp hạng, chuỗi ngày bắt buộc, AI sinh ví d
 **Vì sao ôn lại đứng đầu:** tổng hợp 48 thí nghiệm (Kim và Webb, 2022, tạp chí Language Learning) cho thấy học giãn cách giúp học ngoại ngữ ở mức trung bình đến lớn; giãn dài hơn thì nhớ lâu hơn. Chỉ đưa từ mới mỗi ngày mà không ôn là thiếu phần này.
 
 ## Kiểm thử
-Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Đối chiếu phiên âm lại từ đầu: `bash build/fetch-doi-chieu.sh <thư mục 2>`, `build.mjs --tho`, `python3 build/doi-chieu.py --src <thư mục 2>`, rồi dựng lại như trên. Xuất kho lên mạng: `node build/xuat-kho.mjs --out <thư mục>`. Thêm từ dễ nhầm hay cụm mới: sửa các tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
+Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Đối chiếu phiên âm lại từ đầu: `bash build/fetch-doi-chieu.sh <thư mục 2>`, `build.mjs --tho`, `python3 build/doi-chieu.py --src <thư mục 2>`, rồi dựng lại như trên. Đối chiếu phần tra dạng biến đổi: `node build/doi-chieu-dang.mjs --src <thư mục nguồn>` (chỉ in, không sửa tệp). Xuất kho lên mạng: `node build/xuat-kho.mjs --out <thư mục>`. Thêm từ dễ nhầm hay cụm mới: sửa các tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
 
 Khi có mã, thử trên điện thoại thật:
 - bình thường; chưa chọn chủ đề; chọn 1 từ và 30 từ;
@@ -156,3 +158,4 @@ Khi có mã, thử trên điện thoại thật:
 - 29/12/2026: soạn đủ cấp B1 (914 từ), thêm collocation cho cấp A và B1, 73 nhóm dễ nhầm, phrasal verb, phiên âm còn thiếu; chia chủ đề "Từ thông dụng" thành 6 nhóm; đặt tiêu chí bắt buộc trong `check-data.mjs`. Khung `VocabSettings` ở `docs/thiet-ke/man-hinh/` còn ghi 15 chủ đề.
 - 30/12/2026: so phiên âm với ba nguồn và sửa 817 từ, thêm giọng Mỹ; thêm 391 nhóm từ gần giống (evolution/revolution...); viết bộ xuất kho để đặt trên mạng.
 - 30/12/2026: mỗi nghĩa một câu cho cấp A, B1; chủ đề Lập trình web; từ chức năng; bảng dạng biến đổi; 5 cụm hay dùng đứng đầu; dịch phrasal verb; soát họ từ; sửa phiên âm thiếu dấu dài; thêm bảng nhật ký ôn.
+- 30/12/2026: đối chiếu phần tra dạng biến đổi với MorphyNet và SCOWL: sửa khóa hỏng do ghi chú trong ngoặc (tra lay, lain không ra lie); thêm 20 động từ, 8 số nhiều bất quy tắc và 19 dạng chỉ để tra; chặn khoảng 630 gợi ý sai của luật đuôi; thêm `doi-chieu-dang.mjs` và ca mẫu trong `check-data.mjs`.

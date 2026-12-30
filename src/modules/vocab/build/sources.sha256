@@ -7,3 +7,5 @@ b274112802dd3eb10086c957277631fab0ce00adfe2bc4d260170878b67ab9eb  src-evdict/EVD
 c26dfeed74b6bf3752f5ca552f2412456f0de153f7c804df8717931fb3a5c78a  src-iwslt/txt/train.en
 707206edf2dc0280273952c7b70544ea8a1363aa69aaeb9d70514b888dc3067d  src-iwslt/txt/train.vi
 ca16ac157e95277ffe1ca105a5ca2c833a15626024f15711c2a425da367b68ce  src-cmu/cmu-pronouncing-dictionary-3.0.0.tgz
+6295cd9a0e72e260298d8d80dc1e512e5d37ea44617dd2df6fbeef02f50bcc3f  src-morph/repo/eng/eng.inflectional.v1.tsv
+a5fe3f11682a6ab9d31f2ea2a185833b1a01be7af83409c671bd0756a870f6c7  src-scowl/data/scowl-pre.txt

@@ -720,7 +720,8 @@ const small = rows('chuc-nang.vi.txt').map((line) => {
 // Dạng bất quy tắc trỏ về từ gốc. Dạng đều (-s, -ed, -ing, -er, -est) do tim-goc.mjs suy ra.
 const forms = plainMap({})
 const point = (form, base) => {
-  for (const f of form.split(/[,/]/).map((s) => s.trim().toLowerCase())) if (f && f !== base && !(forms[f] ??= []).includes(base)) forms[f].push(base)
+  // Bỏ ghi chú trong ngoặc trước khi tách: "lay (nằm), lied (nói dối)" từng sinh khóa hỏng "lay (nằm)", "read (đọc là".
+  for (const f of form.replace(/\([^)]*\)/g, '').split(/[,/]/).map((s) => s.trim().toLowerCase())) if (f && f !== base && !(forms[f] ??= []).includes(base)) forms[f].push(base)
 }
 for (const line of rows('grammar.vi.txt')) {
   const [kind, base, ...rest] = line.split('|').map((s) => s.trim())

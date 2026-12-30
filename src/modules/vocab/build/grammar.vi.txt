@@ -157,6 +157,14 @@ sn|potato|potatoes
 sn|tomato|tomatoes
 sn|hero|heroes
 sn|photo|photos
+sn|antithesis|antitheses
+sn|emphasis|emphases
+sn|neurosis|neuroses
+sn|synopsis|synopses
+sn|thesis|theses
+sn|axis|axes
+sn|ox|oxen
+sn|nucleus|nuclei
 
 kd|advice, information, furniture, luggage, baggage, equipment, homework, housework, knowledge, news, money, music, weather, traffic, research, progress, evidence, software, hardware, machinery, scenery, clothing, jewelry, cash, bread, rice, butter, cheese, meat, milk, water, sugar, salt, electricity, pollution, violence, happiness, health, luck, fun, laughter, applause, permission, behavior, accommodation, transport, rubbish, trash, garbage, stationery, dairy, courage, patience, honesty, safety, privacy, wealth, poverty, education, intelligence, nature, sunshine, thunder, lightning, dirt, dust, mud, sand, grass, hair, soil, fuel, petrol, wood, plastic, steel, feedback, vocabulary, wifi, biodiversity, plagiarism, burnout, congestion
 
@@ -419,3 +427,23 @@ dt|undergo|underwent|undergone
 dt|undo|undid|undone
 dt|weave|wove|woven
 dt|withdraw|withdrew|withdrawn
+dt|foresee|foresaw|foreseen
+dt|interweave|interwove|interwoven
+dt|mistake|mistook|mistaken
+dt|misunderstand|misunderstood|misunderstood
+dt|outdo|outdid|outdone
+dt|outgrow|outgrew|outgrown
+dt|outshine|outshone|outshone
+dt|overlay|overlaid|overlaid
+dt|oversee|oversaw|overseen
+dt|overtake|overtook|overtaken
+dt|overthrow|overthrew|overthrown
+dt|redo|redid|redone
+dt|retell|retold|retold
+dt|undertake|undertook|undertaken
+dt|stink|stank, stunk|stunk
+dt|strive|strove, strived|striven, strived
+dt|tread|trod|trodden
+dt|babysit|babysat|babysat
+dt|string|strung|strung
+dt|override|overrode|overridden

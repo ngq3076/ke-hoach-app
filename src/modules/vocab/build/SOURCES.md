@@ -8,7 +8,8 @@ Kho từ trong `../data/` được dựng từ các nguồn dưới đây bằng
 | Octanove Vocabulary Profile C1/C2 (cùng kho trên) | Danh sách từ cấp C | CC BY-SA 4.0 |
 | [EVDictionaryGUI](https://github.com/meokisama/EVDictionaryGUI), tệp `EVDatabase.db` | Nghĩa tiếng Việt, phiên âm, một số ví dụ | **Chưa rõ.** Kho mã ghi UNLICENSE, nhưng dữ liệu có vẻ là từ điển FVDP (Hồ Ngọc Đức): trang FVDP ghi GPL và "chỉ dùng cá nhân, phi thương mại" |
 | [WordNet 3.1](https://wordnet.princeton.edu/) (gói npm `wordnet-db`) | Câu ví dụ tiếng Anh, từ cùng gốc | Giấy phép Princeton WordNet (dùng tự do, giữ thông báo bản quyền) |
-| [MorphyNet](https://github.com/kbatsuren/MorphyNet) | Từ phái sinh | CC BY-SA 3.0 |
+| [MorphyNet](https://github.com/kbatsuren/MorphyNet) | Từ phái sinh; dạng biến đổi (chỉ để đối chiếu) | CC BY-SA 3.0 |
+| [SCOWL](https://github.com/en-wl/wordlist) (Kevin Atkinson) | Dạng bất quy tắc, chỉ để đối chiếu trong `doi-chieu-dang.mjs` | giấy phép kiểu MIT, giữ thông báo bản quyền |
 | [CMUdict](https://github.com/words/cmu-pronouncing-dictionary) (gói npm `cmu-pronouncing-dictionary`) | Phiên âm giọng Mỹ cho từ mà từ điển Anh - Việt ghi sai hoặc thiếu | Gói npm: ISC; dữ liệu CMUdict dùng tự do, giữ thông báo bản quyền |
 | [Britfone](https://github.com/JoseLlarena/Britfone) | Đối chiếu phiên âm giọng Anh | MIT |
 | [ipa-dict](https://github.com/open-dict-data/ipa-dict) | Đối chiếu phiên âm giọng Anh, lấy giọng Mỹ | MIT |

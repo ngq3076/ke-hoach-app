@@ -15,6 +15,7 @@ clone() { # <url> <commit> <thư mục>
 clone https://github.com/openlanguageprofiles/olp-en-cefrj d4e45b75b38f27b30dfc5c44d8c571aec7e7092f src-cefrj
 clone https://github.com/meokisama/EVDictionaryGUI 39fccbed7148e93b501eddedda944a2b23ee7914 src-evdict
 clone https://github.com/kbatsuren/MorphyNet 378144f64df58c78db5245af19d16a511ccecf3a src-morph/repo
+clone https://github.com/en-wl/wordlist 92f7c7b7943e0f51d29a267cb5f402d5ed78f28b src-scowl
 clone https://github.com/stefan-it/nmt-en-vi 93193ddf269449c98495e3455b2bb261b4851234 src-iwslt/repo
 
 mkdir -p src-iwslt/txt src-freq src-wordnet src-cmu

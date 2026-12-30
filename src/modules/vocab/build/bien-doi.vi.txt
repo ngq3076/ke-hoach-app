@@ -13,3 +13,24 @@ have: has, had
 do: does, did, done
 can: could
 will: would
+# Thêm 30/12/2026 sau khi đối chiếu với MorphyNet và SCOWL (doi-chieu-dang.mjs): chỉ để tra, không hiện là số nhiều bất quy tắc
+# vì dạng đều vẫn hay dùng hơn (stadiums, formulas, syllabuses).
+bear: born
+smell: smelt
+saw: sawn
+sneak: snuck
+dive: dove
+medium: media
+curriculum: curricula
+formula: formulae
+stadium: stadia
+syllabus: syllabi
+vortex: vortices
+equilibrium: equilibria
+focus: foci
+corpus: corpora
+aquarium: aquaria
+penny: pence
+die: dice
+brother: brethren
+daydream: daydreamt
