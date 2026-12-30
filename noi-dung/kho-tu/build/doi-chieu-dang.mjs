@@ -5,7 +5,7 @@
 //   1. Dạng đều MorphyNet ghi mà luật không ra (bỏ các dòng rác đã biết của MorphyNet như "go countable").
 //   2. Dạng bất quy tắc cả hai nguồn cùng ghi mà bảng chưa có: thêm vào grammar.vi.txt hoặc bien-doi.vi.txt.
 //   3. Gợi ý mà luật đưa ra cho 50.000 từ hay gặp không có trong kho, nhưng không nguồn nào ghi: đọc lướt để tìm gợi ý sai.
-// Không sửa tệp nào. Lần chạy 30/12/2026: xem "Tra dạng biến đổi" trong MODULE.md.
+// Không sửa tệp nào. Lần chạy 30/12/2026: xem "Tra dạng biến đổi" trong README.md.
 import { readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'

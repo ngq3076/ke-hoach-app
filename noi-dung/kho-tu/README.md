@@ -1,4 +1,6 @@
 # Kho từ điển Anh - Việt
+> **Đừng sửa ở đây.** Từ 30/12/2026 bản chính là repo công khai https://github.com/ngq3076/dictionary (sửa từ, dựng, phát hành đều ở đó). Thư mục này là bản lưu lúc tách, giữ lại vì bản vẽ và script đo còn đọc `data/`; phần này có nghĩa chưa rõ giấy phép nên chỉ để ở repo riêng tư.
+
 Phần nội dung, tách khỏi mã app. Sửa từ ở đây, dựng lại, đưa bản mới lên mạng; app tự tải gói đã đổi, không phải cài lại.
 
 ## Sửa một từ
@@ -22,7 +24,7 @@ Phần nội dung, tách khỏi mã app. Sửa từ ở đây, dựng lại, đ�
 Nguồn từ điển không nằm trong repo: `bash build/fetch-sources.sh <thư mục>`.
 
 ## Phát hành
-`node build/xuat-kho.mjs --out <thư mục>` chỉ xuất từ tự soạn và nguồn mở. Nơi đặt đã duyệt 30/12: repo công khai `ngq3076/ke-hoach-app-kho-tu` (chỉ dữ liệu, không mã app, không lịch hay ghi chú). Trước đó bản xuất nằm ở nhánh `kho-tu` của repo này.
+`node build/xuat-kho.mjs --out <thư mục>` chỉ xuất từ tự soạn và nguồn mở. Nơi đặt đã duyệt 30/12: repo công khai `ngq3076/dictionary`, thư mục `kho/`. Nhánh `kho-tu` của repo này là bản xuất cũ, không dùng nữa.
 
 Đổi định dạng (thêm, bỏ, đổi nghĩa một trường) là việc phải xin duyệt, vì app đang đọc nó.
 
@@ -99,3 +101,4 @@ Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, 
 - 30/12/2026: đối chiếu phần tra dạng biến đổi với MorphyNet và SCOWL: sửa khóa hỏng do ghi chú trong ngoặc (tra lay, lain không ra lie); thêm 20 động từ, 8 số nhiều bất quy tắc và 19 dạng chỉ để tra; chặn khoảng 630 gợi ý sai của luật đuôi; thêm `doi-chieu-dang.mjs` và ca mẫu trong `check-data.mjs`.
 - 30/12/2026: câu cho cụm hay dùng: sửa lỗi một câu bị đánh dấu sai làm cả cụm mất câu; khớp dạng bất quy tắc (had, came) khi tìm câu; soạn 333 câu mới cho các cụm hay gặp nhất. 5 cụm đầu của mỗi từ có câu: 3.317 trên 10.565 (trước là 2.766); cấp A, B1 còn 5.085 cụm chưa có câu.
 - 30/12/2026: chuyển từ `src/modules/vocab/` sang đây, thành phần riêng `kho-tu`.
+- 30/12/2026: chép sang repo `dictionary`, bản chính nằm ở đó; đổi một câu ví dụ có tên trường.

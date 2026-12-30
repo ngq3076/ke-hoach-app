@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Tải nguồn đối chiếu phiên âm. Dùng: bash fetch-doi-chieu.sh <thư mục mới>
-# Dựng lại từ đầu: build.mjs --tho, doi-chieu.py, build.mjs, build-links.mjs (các bước ở MODULE.md, mục Kiểm thử).
+# Dựng lại từ đầu: build.mjs --tho, doi-chieu.py, build.mjs, build-links.mjs (các bước ở README.md, mục Kiểm thử).
 set -euo pipefail
 mkdir -p "${1:?thiếu thư mục}" && cd "$1"
 get() { git clone --quiet "https://github.com/$1" "$3" && git -C "$3" -c advice.detachedHead=false checkout --quiet "$2"; }

@@ -15,7 +15,7 @@ Phiên nào cũng chỉ bắt đầu từ file này, rồi mở đúng phần c�
 | Thêm tiện ích | `docs/WORKFLOW.md` mục 1, `src/core/CONTRACT.md` | mã của tiện ích khác |
 | Sửa khung (menu, chuyển trang) | `src/app/` | tiện ích |
 | Sửa một dịch vụ lõi | `src/core/<dịch vụ>/`, `src/core/CONTRACT.md` | tiện ích không dùng dịch vụ đó |
-| Sửa kho từ điển | `noi-dung/kho-tu/README.md` và tệp soạn tay của mục cần sửa | `src/` |
+| Sửa kho từ điển | **repo khác**: `ngq3076/dictionary`, đọc `README.md` ở đó | cả repo này; `noi-dung/kho-tu/` chỉ là bản lưu |
 | Sửa một màn thiết kế | `docs/thiet-ke/chi-tiet/nguon/<phần>/`, rồi chạy `dung-khung.mjs` | các màn khác, `Main.dc.html` (tệp dựng ra) |
 
 Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trước khi sửa.

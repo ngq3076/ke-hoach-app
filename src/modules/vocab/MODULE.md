@@ -26,9 +26,9 @@ Bảng riêng, đồng bộ qua Supabase:
 | `vocab_words` | từ đã gặp: đang học, đã biết, đã lưu, báo sai |
 | `vocab_reviews` | nhật ký ôn, chỉ thêm không sửa: từ, lúc ôn, nhớ hay quên. Lịch ôn tính lại từ nhật ký, nên hai máy ôn lúc mất mạng vẫn gộp được |
 
-**Kho từ** là phần riêng (`noi-dung/kho-tu/`, đọc README ở đó), không nằm trong mã tiện ích. Sửa nghĩa, câu, phiên âm thì không đụng thư mục này. Tiện ích chỉ biết định dạng ghi ở mục "Định dạng" của README đó.
+**Kho từ** là repo riêng (`ngq3076/dictionary`, đọc README ở đó; app tải `kho/moi-nhat.json` qua jsDelivr), không nằm trong mã tiện ích. Sửa nghĩa, câu, phiên âm thì không đụng thư mục này. Tiện ích chỉ biết định dạng ghi ở mục "Định dạng" của README đó.
 
-**Giữ app nhẹ:** kho nằm trên mạng, app tải nền một lần rồi đọc trên máy. Bản xuất do `noi-dung/kho-tu/build/xuat-kho.mjs` tạo: 6.100 từ đã soạn, 14 gói và ba tệp phụ, khoảng 0,77 MB nén, mỗi gói đã gộp sẵn phần liên kết. Số đo, thứ tự tải, nơi đặt: `docs/TOI-UU.md`.
+**Giữ app nhẹ:** kho nằm trên mạng, app tải nền một lần rồi đọc trên máy. Bản xuất là thư mục `kho/` của repo `ngq3076/dictionary`: 6.100 từ đã soạn, 14 gói và ba tệp phụ, khoảng 0,77 MB nén, mỗi gói đã gộp sẵn phần liên kết. Số đo, thứ tự tải, nơi đặt: `docs/TOI-UU.md`.
 
 - App chỉ mang theo 120 từ mẫu (khoảng 18 KB) để dùng được ngay khi chưa có mạng.
 - Tên gói có mã nội dung: kho được sửa thì chỉ tải lại gói đã đổi, không phải cài lại app.
@@ -108,3 +108,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 27/12/2026: tạo, viết đặc tả, vẽ màn.
 - 29/12/2026: vẽ lại màn chi tiết từ; duyệt đặc tả.
 - 30/12/2026: thêm bảng nhật ký ôn; tách kho từ sang `noi-dung/kho-tu/`, chia tiện ích thành 4 phần con. Lịch sử cũ của kho nằm ở README của kho.
+- 30/12/2026: kho từ chuyển sang repo `dictionary`.

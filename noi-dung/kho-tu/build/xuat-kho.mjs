@@ -3,7 +3,7 @@
 // Chỉ xuất phần tự soạn và nguồn mở: bỏ từ mang dấu d, và bỏ nghĩa, cụm lấy từ từ điển Anh - Việt chưa rõ giấy phép.
 //   moi-nhat.json        mục lục nhỏ, app hỏi lại mỗi lần có mạng
 //   k/<tên>.<mã>.json    gói từ, tên có mã nội dung nên giữ được mãi trên máy
-//   lap-trinh, chuc-nang, bien-doi .<mã>.json   ba tệp phụ (xem MODULE.md)
+//   lap-trinh, chuc-nang, bien-doi .<mã>.json   ba tệp phụ (xem README.md)
 //   tra.<mã>.json        mọi từ kèm nghĩa ngắn và gói chứa nó, để tìm kiếm ngay cả khi chưa mở gói
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
@@ -13,7 +13,7 @@ import { brotliCompressSync } from 'node:zlib'
 
 const HERE = dirname(fileURLToPath(import.meta.url)), DATA = join(HERE, '..', 'data')
 const option = (name, fallback) => (process.argv.includes(`--${name}`) ? process.argv[process.argv.indexOf(`--${name}`) + 1] : fallback)
-const OUT = resolve(option('out', join(HERE, '..', '..', '..', '..', 'kho-online'))), SIZE = Number(option('size', 500))
+const OUT = resolve(option('out', join(HERE, '..', 'kho'))), SIZE = Number(option('size', 500))
 const read = (path) => JSON.parse(readFileSync(join(DATA, path), 'utf8'))
 const index = read('index.json')
 const links = Object.create(null)

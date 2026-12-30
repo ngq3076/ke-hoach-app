@@ -9,7 +9,7 @@ Dự án chia thành các phần. Mỗi việc thuộc một phần, và chỉ �
 | 1. Khung | menu, chuyển trang, chặn lỗi | `src/app/` | không đụng tính năng nào |
 | 2. Tính năng | Hôm nay, Lịch, Kế hoạch, Ghi chú, Từ vựng... | `src/modules/<id>/` | chỉ sửa thư mục đó |
 | 3. Dùng chung | dữ liệu, nhắc hẹn, màu chữ, tìm kiếm... | `src/core/<id>/` | **hỏi trước**, vì ảnh hưởng nhiều tính năng |
-| 4. Nội dung | kho từ điển | `noi-dung/kho-tu/` | không đụng mã app |
+| 4. Nội dung | kho từ điển | repo `ngq3076/dictionary` (`noi-dung/kho-tu/` là bản lưu) | không đụng mã app |
 
 Chiều gọi nhau: khung đọc danh sách đăng ký; tính năng gọi phần dùng chung; phần dùng chung không gọi tính năng; hai tính năng không gọi nhau.
 

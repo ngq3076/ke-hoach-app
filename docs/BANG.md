@@ -29,7 +29,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Nội dung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `kho-tu` | Kho từ điển | Đang làm | Người dùng tạo repo công khai rồi đẩy lên; soạn câu cho cụm còn thiếu | `noi-dung/kho-tu/` |
+| `kho-tu` | Kho từ điển | Đang làm | Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; soạn câu cho cụm còn thiếu | `noi-dung/kho-tu/` |
 
 ## Thử riêng
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |

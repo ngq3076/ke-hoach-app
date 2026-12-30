@@ -35,4 +35,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Đổi thứ tự: khung, dữ liệu trên máy, từng tính năng, đồng bộ, Từ vựng. Đồng bộ lùi lại sau các tính năng | có thứ dùng thử sớm; vẫn ghi sẵn trường cần cho đồng bộ |
 | 30/12/2026 | Dùng Preact 11 thay React | nhẹ hơn khoảng 59 KB, cách viết gần như giống |
 | 30/12/2026 | Tạo repo công khai `ke-hoach-app-kho-tu`, chỉ chứa từ tự soạn và nguồn mở | app tải kho từ trên mạng; sửa từ không phải cài lại app |
+| 30/12/2026 | Repo công khai của kho từ là `ngq3076/dictionary` (thay tên `ke-hoach-app-kho-tu`), và là bản chính để sửa từ; phần chưa rõ giấy phép không đưa lên | người dùng tạo repo và yêu cầu chép sang |
 | 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |

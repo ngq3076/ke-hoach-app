@@ -24,7 +24,7 @@ Cách chia phần và cách bắt đầu một việc: `docs/KHUNG-QUAN-LY.md`. 
 Đọc `src/app/README.md`. Khung lo menu và chuyển trang; thấy mình đang viết tính năng ở đây là sai chỗ. Xong chạy `npm run kiem` và `npm run build`.
 
 ## 5. Sửa kho từ
-Đọc `noi-dung/kho-tu/README.md`, làm theo mục "Sửa một từ". Không mở mã app.
+Làm ở repo `ngq3076/dictionary`: đọc `README.md` ở đó, mục "Sửa một từ". Không sửa `noi-dung/kho-tu/` ở repo này.
 
 ## Thử thế nào là đủ
 Chọn nhiều kiểu tình huống khác nhau, không lặp một kiểu nhiều lần:

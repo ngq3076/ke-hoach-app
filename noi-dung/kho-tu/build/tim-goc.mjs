@@ -3,7 +3,7 @@
 //   bang: bien-doi.json; co: (từ) => có trong kho không (kể cả từ chức năng)
 //   loai (không bắt buộc): (từ) => tập từ loại 'v','n','a','r' của từ trong các gói chính; không có thì undefined.
 //   Có loai thì luật đuôi chỉ trỏ về từ trong gói chính: từ chức năng không biến đổi, nên using không về us, hissing không về his.
-// Các chặn dưới đây bỏ gợi ý sai mà không mất gợi ý đúng; đo lại bằng doi-chieu-dang.mjs (xem MODULE.md).
+// Các chặn dưới đây bỏ gợi ý sai mà không mất gợi ý đúng; đo lại bằng doi-chieu-dang.mjs (xem README.md).
 const VOWEL = /[aeiou]/
 // Gốc một âm tiết dạng phụ âm, nguyên âm, phụ âm thì phải gấp đôi (hop -> hopping), nên "hoping" không về "hop".
 const PHAI_GAP = /^[^aeiou]*[aeiou][bdgklmnprtv]$/

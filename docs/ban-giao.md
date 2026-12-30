@@ -19,31 +19,30 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Khung app `src/app/`: menu, 5 trang trống, chặn lỗi từng trang, đo dung lượng. Bước 1, chờ người dùng bấm thử.
 - Khung quản lý: `docs/KHUNG-QUAN-LY.md`, bảng tự sinh `docs/BANG.md`, `scripts/pham-vi.mjs` và hook chặn sửa lan.
 - Bản vẽ tách theo phần ở `docs/thiet-ke/chi-tiet/nguon/`; `Main.dc.html` nay là tệp dựng ra, không sửa tay. Phần logic bấm thử vẫn chung một tệp (`nguon/khung/logic.js`), bỏ đi khi có app thật.
-- Kho từ chuyển sang `noi-dung/kho-tu/`, thành phần riêng.
+- Kho từ nay ở repo công khai `ngq3076/dictionary` (bản chính, `bash dung.sh` dựng và kiểm). `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa.
 - Bản thử nhắc hẹn: mã xong ở `ban-thu/nhac-hen/`, **chưa có bản cài**.
 - Bảng bấm thử giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư). Người dùng có tự lưu trên bảng: xem phiên bản trước khi đăng.
 
 ## Đang kẹt
 GitHub Actions không khởi động: "recent account payments have failed or your spending limit needs to be increased" (hai lần chạy ngày 30/12). Người dùng tự xử lý ở GitHub, Settings, Billing & plans. Không mua hay đổi hộ.
 
-- Repo `ngq3076/ke-hoach-app-kho-tu`: đã duyệt nhưng phiên cloud không được tạo repo mới. Người dùng tạo (Public, không thêm README), rồi đẩy nhánh `kho-tu` sang đó.
-
 ## Còn lại
 1. Người dùng bấm thử khung và duyệt bước 1.
 2. Bước 2: `data` lưu trên máy, theo `src/core/data/README.md`. Sửa lõi nên trình cách làm trước khi viết.
 3. Người dùng duyệt giao diện Lịch (tính năng đầu tiên). Màn học kỳ, môn, thùng rác, xuất dữ liệu chưa vẽ.
 4. Hết kẹt GitHub: chạy lại "Bản thử nhắc hẹn", đưa người dùng link tải.
-5. Khi rảnh: câu cho 5.085 cụm cấp A, B1 (`noi-dung/kho-tu/build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ.
+5. Khi rảnh: câu cho 5.085 cụm cấp A, B1 (repo `ngq3076/dictionary`, `build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ.
 
 ## Chạy và kiểm tra (đạt ngày 30/12)
-- `npm run kiem`, `npm run build`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`; `node noi-dung/kho-tu/build/check-data.mjs`.
+- `npm run kiem`, `npm run build`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`.
 - Trong `ban-thu/nhac-hen` (Node 24): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome).
 
 ## Chưa kiểm chứng
 - Phần Java của bản thử chưa từng biên dịch; nhắc hẹn chưa chạy trên máy ảo hay máy thật.
 - Nhắc cho mục thêm trên web khi chưa mở app: cách làm và độ trễ chưa thử.
-- Giấy phép nghĩa tiếng Việt (`noi-dung/kho-tu/build/SOURCES.md`): repo để riêng tư.
+- Giấy phép nghĩa tiếng Việt của 2.206 từ: chỉ còn ở `noi-dung/kho-tu/data/` của repo riêng tư này, không có ở repo công khai.
 
 ## Chờ người dùng trả lời
 - Duyệt giao diện? Web hiện trạng thái "điện thoại đã nhận" cho từng lời nhắc?
+- Xóa bản lưu `noi-dung/kho-tu/` và nhánh `kho-tu` khỏi repo này không? (muốn xóa phải đổi `dung-tu-vung.mjs`, `may-chu.mjs` sang đọc kho mới)
 - E mẫu ghi chú sau buổi dạy có vào đợt nào không?
