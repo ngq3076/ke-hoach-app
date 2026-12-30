@@ -60,7 +60,7 @@ Không đọc bảng nào của tiện ích khác.
 **Hiện từ**
 - Mỗi ngày một thông báo lúc giờ đã chọn (mặc định 07:00), thấy ở màn khoá. Ghi tối đa 5 từ, còn lại là "và N từ nữa". Chạm để mở.
 - Có tùy chọn ẩn nghĩa ở màn khoá để tự đoán.
-- Từ dễ nhầm luôn hiện ngay dưới nghĩa, kèm mẹo; bấm vào từ đó thì mở từ đó.
+- Từ dễ nhầm luôn hiện ngay dưới nghĩa, kèm mẹo; nằm ở nhiều nhóm thì hiện ở cả các nhóm (người dùng muốn gặp lại cho dễ nhớ); bấm vào từ đó thì mở từ đó.
 - Mục "Cách dùng": dạng bất quy tắc, không đếm được, mẫu câu, trái nghĩa, lỗi hay mắc (ghi rõ Sai và Đúng, không chỉ dùng màu).
 - Phrasal verb và collocation: hiện phần hay gặp trước, "Xem tất cả" mở phần còn lại. Cụm chỉ có nghĩa tiếng Anh thì ghi nghĩa tiếng Anh.
 - Mở app: thẻ "Từ vựng hôm nay" trên màn Hôm nay.

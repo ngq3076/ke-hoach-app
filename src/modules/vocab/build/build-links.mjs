@@ -73,11 +73,8 @@ for (const line of lines('confusables.vi.txt')) {
 for (const { tip, words } of groups) {
   if (new Set(words.map(([w]) => w)).size !== words.length || words.length < 2) problems.push(`confusables: nhóm lỗi ${words.map(([w]) => w)}`)
   for (const [word] of words) {
-    if (!byWord.has(word.toLowerCase())) continue
-    // Từ đã hiện ở nhóm trước thì không lặp lại ở nhóm sau.
-    const c = linkOf(word.toLowerCase()).c, shown = new Set(c.flatMap(([, list]) => list.map(([w]) => w)))
-    const rest = words.filter(([w]) => w !== word && !shown.has(w))
-    if (rest.length) c.push([tip, rest])
+    // Một từ nằm ở nhiều nhóm thì hiện ở cả các nhóm đó: người dùng muốn vậy, gặp lại thì dễ nhớ.
+    if (byWord.has(word.toLowerCase())) linkOf(word.toLowerCase()).c.push([tip, words.filter(([w]) => w !== word)])
   }
 }
 for (const line of lines('phrasal.vi.txt')) {
