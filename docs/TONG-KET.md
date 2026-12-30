@@ -21,6 +21,7 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 | Việc | Mình đề xuất |
 |---|---|
 | Giao diện chi tiết đợt 1 (`thiet-ke/chi-tiet/`) | bấm thử 5 việc rồi duyệt |
+| Repo công khai cho kho từ; Preact thay React (`TOI-UU.md`) | cả hai |
 | Bản thử nhắc hẹn tối giản, làm trước khi duyệt hết giao diện (chặng 1a) | làm ngay |
 | Web hiện "điện thoại đã nhận" hay "chưa thấy điện thoại nhận" cho từng lời nhắc | đưa vào đợt 1 |
 | E mẫu ghi chú sau buổi dạy | chưa đề xuất đợt |

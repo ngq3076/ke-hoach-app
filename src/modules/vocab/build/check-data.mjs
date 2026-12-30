@@ -160,6 +160,8 @@ for (const [name, ok] of Object.entries(RULES)) {
 }
 const confusedWith = (word) => (linked.get(word)?.c ?? []).flatMap(([, list]) => list.map(([other]) => other))
 const phrasesOf = (word, kind) => (linked.get(word)?.[kind] ?? []).map(([phrase]) => phrase)
+expect(confusedWith('evolution').includes('revolution') && confusedWith('stimulate').includes('simulate'), 'evolution/revolution, stimulate/simulate phải trỏ tới nhau')
+expect(byWord.get('model')?.ipa === 'ˈmɒdəl' && byWord.get('water')?.us === 'ˈwɔːtər', 'phiên âm đã đối chiếu: model, water')
 expect(confusedWith('desert').includes('dessert') && confusedWith('dessert').includes('desert'), 'desert và dessert phải trỏ tới nhau')
 expect(confusedWith('accept').includes('except') && confusedWith('access').includes('excess'), 'accept/except, access/excess')
 for (const rest of ['after', 'for', 'up', 'forward to', 'into']) expect(phrasesOf('look', 'p').includes(`look ${rest}`), `thiếu "look ${rest}"`)

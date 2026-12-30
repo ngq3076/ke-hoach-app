@@ -31,26 +31,18 @@ Bảng riêng, đồng bộ qua Supabase:
 
 | Khóa | Là gì | Số lượng |
 |---|---|---|
-| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.120 từ |
+| `c` | từ dễ nhầm: mẹo, rồi từng từ kèm nghĩa | 1.995 từ |
 | `v`, `s`, `u` | động từ bất quy tắc, số nhiều bất quy tắc, danh từ không đếm được | 120, 30, 82 từ |
 | `g`, `e` | mẫu câu và giới từ đi kèm; lỗi người Việt hay mắc | 164, 69 mục |
 | `o` | từ trái nghĩa | 663 từ |
 | `p`, `pn` | phrasal verb; `pn` cụm đầu là hay gặp | 924 động từ |
 | `k`, `kn` | collocation; `kn` cụm đầu là hay gặp | 4.193 từ |
 
-**Giữ app nhẹ** (số đo trên bản kho hiện tại):
+**Giữ app nhẹ:** kho nằm trên mạng, app tải nền một lần rồi đọc trên máy. Bản xuất do `build/xuat-kho.mjs` tạo: 6.024 từ đã soạn, 14 gói, khoảng 0,65 MB nén, mỗi gói đã gộp sẵn phần liên kết. Số đo, thứ tự tải, nơi đặt: `docs/TOI-UU.md`.
 
-| Phần | Dung lượng (đã nén) |
-|---|---|
-| Đi kèm app: 120 từ khởi đầu và mục lục | khoảng 16 KB |
-| Một gói tải thêm (tối đa 200 từ) | khoảng 13 KB, lớn nhất 30 KB |
-| Nếu tải hết 75 gói | khoảng 0,8 MB (2,5 MB trên máy) |
-| Phần liên kết | khoảng 0,4 MB cho cả kho, tệp lớn nhất 23 KB |
-
-- Gói để ở Supabase Storage (bucket công khai `vocab`, tạo trong file migration). Chỉ tải gói sắp dùng, giữ lại trên máy, xóa được trong cài đặt.
-- Mục lục có mã nội dung từng gói: kho được sửa thì app chỉ tải lại gói đã đổi, không phải cài lại.
-- Mã và màn của tiện ích chỉ nạp khi mở.
-- Phương án đơn giản hơn: gói sẵn cả kho vào app, nặng thêm khoảng 0,8 MB, không cần mạng.
+- App chỉ mang theo 120 từ mẫu (khoảng 18 KB) để dùng được ngay khi chưa có mạng.
+- Tên gói có mã nội dung: kho được sửa thì chỉ tải lại gói đã đổi, không phải cài lại app.
+- Mã và màn của tiện ích chỉ nạp khi mở. Xóa kho trên máy được trong cài đặt.
 
 Không đọc bảng nào của tiện ích khác.
 
@@ -104,8 +96,9 @@ Người dùng yêu cầu ngày 29/12/2026: từ nào cũng phải đủ. `build
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: đã chặn hơn 180 cặp trông giống nhưng khác nghĩa (let/letter, take/mistake) ở `families.json`; 59% số từ có (số còn lại dữ liệu không nối được từ nào). Lưu ý riêng: 366 từ, phần lớn là cặp dễ nhầm.
 - Từ đọc khác nhau theo từ loại (desert, record, close...): 48 từ có phiên âm soạn tay trong `build/homographs.json`; trường `ip` giữ cách đọc từng từ loại.
-- Phiên âm: 100% số từ (56 từ soạn tay ở `build/ipa-extra.json`, một số ghép từ từ gốc). Phần từ điển nguồn ghi sai hoặc thiếu lấy từ CMUdict (giọng Mỹ), nên có chỗ kiểu Anh, có chỗ kiểu Mỹ.
-- Liên kết: 464 nhóm dễ nhầm, khoảng 1.190 phrasal verb và 8.159 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (640 phrasal verb, 2.289 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 732 phrasal verb chỉ có nghĩa tiếng Anh.
+- Phiên âm: 100% số từ, giọng Anh là chính (`ipa`), giọng Mỹ kèm theo (`us`) khi khác. `build/doi-chieu.py` so bản cũ với Britfone và ipa-dict (Anh, Mỹ) rồi bỏ phiếu: 6.767 từ khớp, 817 từ đã sửa (vd. `model`, `silence`, `lab` trước đây sai hẳn), 327 từ chỉ có một nguồn. Danh sách: `build/doi-chieu.tsv`.
+- Nghĩa tự soạn đã so với từ điển Anh - Việt: 91% trùng từ khóa; 635 nghĩa không trùng đã đọc lại, đều là cách nói hiện nay, không phải nghĩa sai. Cấp độ khớp chiều giảm dần của tần suất (`wordfreq`).
+- Liên kết: 855 nhóm dễ nhầm, khoảng 1.190 phrasal verb và 8.159 collocation soạn tay, chưa có người bản ngữ soát. Phần lấy từ từ điển (640 phrasal verb, 2.289 cụm) đã bỏ cụm không ai dùng, nhưng khoảng 1 trên 10 cụm nghĩa còn cũ hoặc gượng. 732 phrasal verb chỉ có nghĩa tiếng Anh.
 - Không có danh sách nào là "đủ hết": từ chưa có collocation nghĩa là chưa có dữ liệu, không phải là không có.
 - Nghĩa tiếng Việt lấy một phần từ từ điển chưa rõ giấy phép: dùng riêng thì được, phát hành công khai phải thay. Chi tiết ở `build/SOURCES.md`.
 
@@ -128,7 +121,7 @@ Không nên làm: bảng xếp hạng, chuỗi ngày bắt buộc, AI sinh ví d
 **Vì sao ôn lại đứng đầu:** tổng hợp 48 thí nghiệm (Kim và Webb, 2022, tạp chí Language Learning) cho thấy học giãn cách giúp học ngoại ngữ ở mức trung bình đến lớn; giãn dài hơn thì nhớ lâu hơn. Chỉ đưa từ mới mỗi ngày mà không ôn là thiếu phần này.
 
 ## Kiểm thử
-Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Thêm từ dễ nhầm hay cụm mới: sửa các tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
+Kho từ: `node build/check-data.mjs` (cấu trúc, trùng từ, dung lượng, ca mẫu `hard`/`hardly`). Dựng lại: `bash build/fetch-sources.sh <thư mục mới>` rồi `node build/build.mjs --src <thư mục đó>`, rồi `node build/build-links.mjs --src <thư mục đó>`. Đối chiếu phiên âm lại từ đầu: `bash build/fetch-doi-chieu.sh <thư mục 2>`, `build.mjs --tho`, `python3 build/doi-chieu.py --src <thư mục 2>`, rồi dựng lại như trên. Xuất kho lên mạng: `node build/xuat-kho.mjs --out <thư mục>`. Thêm từ dễ nhầm hay cụm mới: sửa các tệp `*.vi.txt` trong `build/` rồi chạy lại bước cuối.
 
 Khi có mã, thử trên điện thoại thật:
 - bình thường; chưa chọn chủ đề; chọn 1 từ và 30 từ;
@@ -145,3 +138,4 @@ Khi có mã, thử trên điện thoại thật:
 - 29/12/2026: thêm từ dễ nhầm, phrasal verb, collocation (`data/links/`); vẽ lại màn chi tiết từ; sửa phiên âm các từ có hai cách đọc.
 - 29/12/2026: duyệt kho theo góc nhìn dạy học: soạn lại từ cấp B hay gặp, thêm 90 từ thiếu, thêm mục Cách dùng, bỏ nghĩa cổ, ví dụ lỗi thời và họ từ sai.
 - 29/12/2026: soạn đủ cấp B1 (914 từ), thêm collocation cho cấp A và B1, 73 nhóm dễ nhầm, phrasal verb, phiên âm còn thiếu; chia chủ đề "Từ thông dụng" thành 6 nhóm; đặt tiêu chí bắt buộc trong `check-data.mjs`. Khung `VocabSettings` ở `docs/thiet-ke/man-hinh/` còn ghi 15 chủ đề.
+- 30/12/2026: so phiên âm với ba nguồn và sửa 817 từ, thêm giọng Mỹ; thêm 391 nhóm từ gần giống (evolution/revolution...); viết bộ xuất kho để đặt trên mạng.

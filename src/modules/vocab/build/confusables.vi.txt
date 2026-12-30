@@ -468,3 +468,396 @@ degree = bằng đại học; certificate = chứng chỉ | Khóa ngắn cấp c
 upload = tải lên; download = tải xuống | Up là lên máy chủ, down là về máy mình.
 delete = xóa; remove = gỡ, lấy ra | Delete là mất hẳn, remove là đưa ra khỏi chỗ đó.
 import = nhập khẩu; export = xuất khẩu | Im- vào, ex- ra.
+
+## Viết gần giống, thêm ngày 30/12/2026
+evolution = sự tiến hóa (dần dần); revolution = cuộc cách mạng (đột ngột); resolution = nghị quyết, độ phân giải; solution = giải pháp | E- là tiến ra từ từ, re- là đảo ngược lại.
+evolve = tiến hóa; revolve = xoay quanh; resolve = giải quyết; involve = liên quan, bao gồm | Gốc -volve là cuộn: re-volve cuộn vòng lại, in-volve cuốn vào trong.
+reservation = đặt chỗ; preservation = sự giữ gìn; conservation = sự bảo tồn; conversation = cuộc trò chuyện | Conversation có -vers- như reverse, conservation có -serv- như serve.
+reference = tham khảo; preference = sự ưa thích; difference = sự khác biệt; conference = hội nghị | Prefer thích hơn, refer nhắc tới, differ khác, confer họp bàn.
+interference = sự can thiệp; inference = sự suy luận | Infer là suy ra, interfere là xen vào.
+election = cuộc bầu cử; selection = sự lựa chọn; section = phần, mục | Selection có s như select.
+elect = bầu; select = chọn; collect = thu thập | Elect dùng phiếu bầu.
+resident = cư dân; president = tổng thống, chủ tịch | President đứng trước (pre-) mọi người.
+residence = nơi cư trú; evidence = bằng chứng; presidency = chức tổng thống | Residence có reside là cư trú.
+reduction = sự giảm; production = sự sản xuất; introduction = sự giới thiệu; deduction = sự khấu trừ, suy luận | Re- lùi, pro- ra phía trước, intro- vào trong, de- trừ đi.
+instruction = lời hướng dẫn; construction = sự xây dựng; destruction = sự phá hủy; obstruction = sự cản trở | De- là phá xuống, con- là dựng cùng nhau.
+expression = cách diễn đạt, nét mặt; impression = ấn tượng; depression = trầm cảm, suy thoái; oppression = sự áp bức | Ex- ép ra ngoài, im- in vào trong, de- ép xuống.
+express = bày tỏ; impress = gây ấn tượng; depress = làm chán nản; oppress = áp bức; suppress = đàn áp, nén lại | Gốc press là ép, tiền tố cho biết ép về đâu.
+compression = sự nén; comprehension = sự hiểu | Comprehension đi với comprehend là hiểu.
+description = sự mô tả; prescription = đơn thuốc; inscription = chữ khắc; subscription = sự đăng ký dài hạn | De- tả lại, pre- viết trước cho bệnh nhân, in- khắc vào, sub- ký ở dưới.
+describe = mô tả; prescribe = kê đơn; subscribe = đăng ký theo dõi; inscribe = khắc chữ | Gốc -scribe là viết.
+attention = sự chú ý; intention = ý định; retention = sự giữ lại; tension = sự căng thẳng | Pay attention, have the intention.
+intention = ý định; invention = phát minh; infection = sự nhiễm trùng; injection = mũi tiêm | Inject tiêm vào, infect lây nhiễm, invent sáng chế.
+objection = sự phản đối; rejection = sự từ chối; projection = sự trình chiếu, dự báo; injection = mũi tiêm | Gốc -ject là ném: re- ném trả, pro- ném ra trước, in- đưa vào.
+reject = từ chối; object = phản đối; inject = tiêm; project = dự án, chiếu lên; subject = môn học, chủ đề | Gốc -ject là ném.
+reception = lễ tân, tiệc chiêu đãi; exception = ngoại lệ; perception = sự nhận thức; conception = quan niệm, sự thụ thai; deception = sự lừa dối | Đổi về động từ là rõ: receive, except, perceive, conceive, deceive.
+receive = nhận; deceive = lừa dối; perceive = nhận thấy; conceive = nghĩ ra, thụ thai | Đều viết -ceive: sau c là ei.
+connection = sự kết nối; collection = bộ sưu tập; correction = sự sửa lỗi; conviction = sự kết tội, niềm tin chắc | Connect nối, collect gom, correct sửa, convict kết án.
+convention = quy ước, hội nghị; conversion = sự chuyển đổi; invention = phát minh | Convert là chuyển đổi, invent là phát minh.
+corruption = tham nhũng; correction = sự sửa lỗi; interruption = sự ngắt lời; eruption = sự phun trào | Gốc -rupt là vỡ: inter- phá ngang, e- vỡ ra ngoài.
+composition = bài luận, thành phần; competition = cuộc thi; opposition = sự phản đối; position = vị trí | Compete thi đấu, compose sáng tác, oppose chống lại.
+compete = cạnh tranh; complete = hoàn thành; compute = tính toán; commute = đi làm hằng ngày | Complete có l, compute có u như computer.
+component = bộ phận; opponent = đối thủ; competent = có năng lực | Opponent là người chống lại (oppose).
+confusion = sự nhầm lẫn; conclusion = kết luận; inclusion = sự bao gồm; exclusion = sự loại trừ | Confuse gây rối, conclude kết lại.
+confession = lời thú tội; concession = sự nhượng bộ; profession = nghề nghiệp; procession = đám rước | Confess thú nhận, concede nhượng bộ.
+mission = nhiệm vụ; permission = sự cho phép; admission = sự nhận vào; commission = hoa hồng, ủy ban; emission = khí thải; omission = sự bỏ sót | Gốc -mit là gửi: ad- vào, e- ra, per- cho qua, o- bỏ qua.
+permit = cho phép; admit = thừa nhận, nhận vào; submit = nộp; commit = phạm, cam kết; omit = bỏ sót; emit = phát ra | Gốc -mit là gửi, tiền tố cho biết hướng.
+transmission = sự truyền; transition = sự chuyển tiếp; translation = bản dịch; transaction = giao dịch | Transmit truyền tín hiệu, translate dịch, transact giao dịch.
+transfer = chuyển; transform = biến đổi; transport = vận chuyển; translate = dịch | Trans- là qua bên kia: form là hình dạng, port là mang.
+transportation = giao thông vận tải; transformation = sự biến đổi | Port là mang, form là hình dạng.
+traditional = truyền thống; transitional = chuyển tiếp; additional = thêm vào; conditional = có điều kiện | Tradition truyền thống, transition chuyển tiếp, addition thêm.
+addition = sự thêm vào; edition = ấn bản; audition = buổi thử vai; addiction = chứng nghiện | Add thêm, edit biên tập, audi- nghe, addict nghiện.
+condition = điều kiện, tình trạng; coalition = liên minh; tradition = truyền thống | Coalition là các đảng liên minh.
+medication = thuốc men; meditation = thiền; dedication = sự tận tụy; mediation = sự hòa giải | Medic- thuốc, medit- thiền, dedic- cống hiến, medi- ở giữa.
+dedicate = cống hiến; medicate = cho dùng thuốc; meditate = thiền; mediate = hòa giải; delicate = mong manh | Delicate là tính từ.
+imitation = sự bắt chước; limitation = sự hạn chế; invitation = lời mời; irritation = sự khó chịu | Imitate, limit, invite, irritate: nhìn động từ gốc.
+hesitation = sự do dự; meditation = thiền; recitation = sự đọc thuộc lòng | Hesitate, meditate, recite.
+population = dân số; pollution = ô nhiễm; solution = giải pháp | Pollution có hai chữ l.
+evaluation = sự đánh giá; evacuation = sự sơ tán; evolution = sự tiến hóa | Value giá trị nằm trong evaluation, vacu- trống nằm trong evacuation.
+vacation = kỳ nghỉ; location = vị trí; donation = tiền quyên góp; allocation = sự phân bổ | Donate quyên góp, locate định vị.
+occupation = nghề nghiệp, sự chiếm đóng; accusation = lời buộc tội; accommodation = chỗ ở | Accommodation có hai c và hai m.
+reputation = danh tiếng; repetition = sự lặp lại; regulation = quy định; revelation = sự tiết lộ | Repeat lặp, regulate quản, reveal tiết lộ.
+relation = mối quan hệ; religion = tôn giáo; region = vùng miền; legion = quân đoàn | Region là vùng, religion là đạo.
+relationship = mối quan hệ; relaxation = sự thư giãn | Relax là thư giãn.
+related = có liên quan; relaxed = thư thái; released = được phát hành, thả ra | Relate, relax, release.
+inspection = sự kiểm tra; infection = sự nhiễm trùng; inspiration = nguồn cảm hứng | Inspect kiểm tra, infect lây, inspire truyền cảm hứng.
+inspire = truyền cảm hứng; expire = hết hạn; aspire = khao khát; conspire = âm mưu; empire = đế chế | Gốc -spire là thở: in- thổi vào, ex- thở ra hết.
+respect = tôn trọng; suspect = nghi ngờ; inspect = kiểm tra; expect = mong đợi; aspect = khía cạnh | Gốc -spect là nhìn: re- nhìn lại, in- nhìn vào, su- nhìn lén.
+prospect = triển vọng; protect = bảo vệ; project = dự án; protest = phản đối | Protect che chở, prospect nhìn về phía trước.
+prospective = tương lai, tiềm năng; protective = bảo vệ; productive = năng suất; persuasive = thuyết phục | Protect, produce, persuade.
+effective = có hiệu quả; efficient = có hiệu suất; affective = thuộc cảm xúc; sufficient = đủ | Effective đạt kết quả, efficient ít tốn sức.
+deficient = thiếu hụt; efficient = có hiệu suất; sufficient = đủ; proficient = thành thạo | De- thiếu, suf- đủ, pro- giỏi.
+extensive = rộng lớn; intensive = chuyên sâu, cấp tốc; expensive = đắt; excessive = quá mức; exclusive = độc quyền | Extend mở rộng, expense chi phí, excess dư thừa, exclude loại trừ.
+expressive = giàu biểu cảm; impressive = ấn tượng; excessive = quá mức; aggressive = hung hăng | Express, impress, excess: nhìn từ gốc.
+explosion = vụ nổ; expansion = sự mở rộng; extension = sự gia hạn; exposure = sự phơi nhiễm | Explode nổ, expand nở, extend kéo dài, expose phơi ra.
+exploration = sự thám hiểm; explanation = lời giải thích; exploitation = sự khai thác, bóc lột; expectation = sự kỳ vọng | Explore, explain, exploit, expect.
+division = sự chia, phòng ban; decision = quyết định; provision = sự cung cấp; revision = sự ôn tập, sửa đổi; precision = độ chính xác | Divide, decide, provide, revise, precise.
+institution = tổ chức, cơ quan; constitution = hiến pháp; destination = điểm đến; distinction = sự khác biệt | Destination là đích, distinction là phân biệt.
+constitute = cấu thành; institute = viện; substitute = thay thế | Sub- là thế chỗ.
+contribution = sự đóng góp; distribution = sự phân phối; constitution = hiến pháp | Con- góp lại, dis- chia ra.
+consumption = sự tiêu thụ; assumption = giả định; consultation = sự tư vấn | Consume tiêu thụ, assume cho là, consult hỏi ý kiến.
+consideration = sự cân nhắc; concentration = sự tập trung; conservation = sự bảo tồn | Consider, concentrate, conserve.
+communication = sự giao tiếp; community = cộng đồng; commodity = hàng hóa; committee = ủy ban | Committee có hai m, hai t, hai e.
+commendation = lời khen; recommendation = lời giới thiệu, khuyên | Recommend có một c, hai m.
+cooperation = sự hợp tác; corporation = tập đoàn; operation = ca mổ, hoạt động | Co-operate là cùng vận hành.
+inflation = lạm phát; infection = sự nhiễm trùng; isolation = sự cô lập; insulation = sự cách nhiệt | Inflate thổi phồng, isolate cô lập, insulate cách nhiệt.
+intersection = giao lộ; interaction = sự tương tác; interruption = sự ngắt quãng | Inter- là giữa: section cắt, action hành động.
+interact = tương tác; interrupt = ngắt lời; interpret = phiên dịch, giải thích; interfere = can thiệp | Interpret có pret, người phiên dịch là interpreter.
+participation = sự tham gia; anticipation = sự mong chờ; precipitation = lượng mưa | Participate tham gia, anticipate đón trước.
+participate = tham gia; anticipate = đoán trước; precipitate = gây ra đột ngột; participle = phân từ | Part- là một phần, anti- ở đây là trước.
+satisfaction = sự hài lòng; distraction = sự xao nhãng; attraction = sự thu hút; destruction = sự phá hủy; abstraction = sự trừu tượng | Gốc -tract là kéo: at- kéo lại gần, dis- kéo ra xa.
+attract = thu hút; distract = làm xao nhãng; extract = chiết xuất; subtract = trừ đi; contract = hợp đồng; abstract = trừu tượng | Gốc -tract là kéo.
+stimulate = kích thích; simulate = mô phỏng; stipulate = quy định | Simulate bỏ chữ t là giả lập.
+nomination = sự đề cử; domination = sự thống trị; donation = sự quyên góp | Name đề tên là nominate, dominate thống trị.
+declaration = lời tuyên bố; decoration = sự trang trí | Declare tuyên bố, decorate trang trí.
+desperation = sự tuyệt vọng; separation = sự chia tách; preparation = sự chuẩn bị | Separate viết a sau p: sep-a-rate.
+appreciation = sự trân trọng; application = đơn xin, ứng dụng; approximation = sự ước chừng | Appreciate, apply, approximate.
+publication = ấn phẩm; duplication = sự sao chép; implication = hàm ý; complication = biến chứng, rắc rối | Imply, complicate, duplicate, publish.
+certification = chứng nhận; identification = giấy tờ tùy thân; notification = thông báo; modification = sự sửa đổi; justification = lý do chính đáng | Đổi về -ify: certify, identify, notify, modify, justify.
+generation = thế hệ; germination = sự nảy mầm; graduation = lễ tốt nghiệp; gradation = sự chuyển dần | Generate sinh ra, graduate tốt nghiệp.
+radiation = bức xạ; variation = sự biến đổi; mediation = sự hòa giải | Ray tia là radiation, vary là variation.
+starvation = nạn chết đói; salvation = sự cứu rỗi | Starve đói lả, save cứu.
+sensation = cảm giác; cessation = sự chấm dứt; session = phiên, buổi | Sense cảm nhận, cease chấm dứt.
+recession = suy thoái kinh tế; reception = tiệc chiêu đãi; repression = sự đàn áp; session = phiên | Recede lùi lại là recession.
+possession = tài sản, sự sở hữu; obsession = nỗi ám ảnh; procession = đám rước | Possess có hai cặp ss.
+emotion = cảm xúc; motion = chuyển động; promotion = sự thăng chức, khuyến mãi; notion = ý niệm; portion = phần | Pro-motion là tiến lên phía trước.
+proportion = tỷ lệ; portion = khẩu phần; proposition = lời đề nghị; preposition = giới từ | Preposition đứng trước (pre-) danh từ.
+emergency = trường hợp khẩn cấp; emergence = sự xuất hiện; urgency = sự cấp bách | Gọi số khẩn cấp là emergency.
+insurance = bảo hiểm; assurance = sự bảo đảm; endurance = sức bền; entrance = lối vào | Insure bảo hiểm, endure chịu đựng, enter vào.
+assistance = sự trợ giúp; resistance = sự kháng cự; insistence = sự khăng khăng; existence = sự tồn tại | Assist giúp, resist chống, insist đòi, exist tồn tại.
+assistant = trợ lý; assistance = sự trợ giúp | Assistant là người, assistance là việc.
+instance = ví dụ; instant = ngay lập tức; constant = liên tục; distant = xa xôi | For instance là ví dụ, instant noodles là mì ăn liền.
+consonant = phụ âm; constant = liên tục; consultant = nhà tư vấn | Consult hỏi ý kiến.
+consent = sự đồng ý; content = nội dung; contest = cuộc thi; context = ngữ cảnh | Sent cảm nhận, tent chứa, test thi, text văn bản.
+contact = liên hệ; contract = hợp đồng; contrast = sự tương phản; contrary = trái ngược | Contract có tract là kéo hai bên lại.
+independent = độc lập; dependent = phụ thuộc; dependant = người phụ thuộc | Dependant có a là người.
+continent = lục địa; confident = tự tin; convenient = thuận tiện; content = nội dung | Confident có fid là tin.
+confidence = sự tự tin; conference = hội nghị; coincidence = sự trùng hợp; consequence = hậu quả | Coincide trùng nhau, confer họp bàn.
+influence = ảnh hưởng; influenza = bệnh cúm; affluence = sự giàu có | Cúm viết tắt là flu.
+violence = bạo lực; silence = sự im lặng; violin = đàn vĩ cầm; violet = màu tím | Violent là hung bạo, silent là im lặng.
+sentence = câu, bản án; sequence = trình tự; essence = bản chất | Sequence nối tiếp nhau.
+science = khoa học; conscience = lương tâm; silence = sự im lặng | Conscience có science bên trong nhưng đọc khác hẳn.
+patent = bằng sáng chế; patient = bệnh nhân, kiên nhẫn; parent = cha mẹ; apparent = rõ ràng | Patient có i.
+accident = tai nạn; ancient = cổ xưa; incident = sự việc; accent = giọng nói | Ancient đọc /ˈeɪnʃənt/.
+resident = cư dân; resilient = kiên cường; president = chủ tịch | Resilient bật lại sau khó khăn.
+present = quà, hiện tại; resent = bực tức; recent = gần đây; percent = phần trăm | Recent có c, resent có s.
+represent = đại diện; present = trình bày; resent = bực tức | Represent là đứng thay.
+president = tổng thống; precedent = tiền lệ | Precedent là việc đi trước (precede).
+priority = ưu tiên; property = tài sản; prosperity = sự thịnh vượng; poverty = sự nghèo đói; propriety = sự đúng mực | Prosper phát đạt, proper đúng mực.
+properly = đúng cách; property = tài sản; probably = có lẽ | Properly là trạng từ của proper.
+popularity = sự nổi tiếng; population = dân số; similarity = sự giống nhau | Popular được ưa thích.
+personality = tính cách; personnel = nhân sự; personal = cá nhân; person = người | Personnel hai n, một l, nhấn cuối.
+reality = thực tế; realty = bất động sản; royalty = hoàng gia, tiền bản quyền; loyalty = lòng trung thành | Real thật, royal hoàng gia, loyal trung thành.
+royal = thuộc hoàng gia; loyal = trung thành; local = địa phương; legal = hợp pháp | R như reign, l như loyal friend.
+majority = đa số; minority = thiểu số; maturity = sự trưởng thành; authority = quyền lực | Major lớn, minor nhỏ, mature trưởng thành.
+mature = trưởng thành; nature = thiên nhiên; moisture = độ ẩm; mixture = hỗn hợp | Mature nhấn cuối, đọc /məˈtʃʊə/.
+capacity = sức chứa; capability = khả năng; ability = năng lực; agility = sự nhanh nhẹn | Capacity nói về dung lượng.
+stability = sự ổn định; ability = khả năng; mobility = sự di động; nobility = giới quý tộc | Stable ổn định, mobile di động, noble quý tộc.
+facility = cơ sở vật chất; faculty = khoa, giảng viên; difficulty = khó khăn | Faculty ở trường đại học.
+university = trường đại học; universe = vũ trụ; diversity = sự đa dạng; adversity = nghịch cảnh | Diverse đa dạng, adverse bất lợi.
+diverse = đa dạng; adverse = bất lợi; reverse = đảo ngược; inverse = nghịch đảo | Gốc -verse là quay.
+equality = sự bình đẳng; quality = chất lượng; equity = sự công bằng, vốn chủ sở hữu; qualify = đủ điều kiện | Equal bằng nhau.
+security = an ninh; secretary = thư ký; secondary = thứ cấp; secrecy = sự bí mật | Secretary có secret bên trong.
+necessary = cần thiết; accessory = phụ kiện; necessity = nhu cầu thiết yếu | Necessary một c, hai s: một cổ áo, hai tay áo.
+temporary = tạm thời; contemporary = đương đại; temperature = nhiệt độ; temperament = khí chất | Con-temporary là cùng thời.
+literary = thuộc văn học; library = thư viện; literally = theo nghĩa đen; literacy = khả năng đọc viết | Library có hai chữ r.
+military = quân đội; militant = hiếu chiến; millionaire = triệu phú | Millionaire có một n.
+monument = đài tưởng niệm; moment = khoảnh khắc; movement = sự chuyển động; document = tài liệu | Move chuyển động nằm trong movement.
+momentum = đà, động lượng; moment = khoảnh khắc | Gain momentum là lấy đà.
+apartment = căn hộ; department = phòng ban, khoa; compartment = ngăn, khoang | Department store là cửa hàng bách hóa.
+employer = người thuê; employee = nhân viên; employment = việc làm; deployment = sự triển khai | -er người làm, -ee người nhận.
+interviewer = người phỏng vấn; interviewee = người được phỏng vấn | -er hỏi, -ee trả lời.
+requirement = yêu cầu; retirement = sự nghỉ hưu; recruitment = sự tuyển dụng; equipment = thiết bị | Require, retire, recruit, equip.
+require = yêu cầu; retire = nghỉ hưu; request = đề nghị; acquire = có được | Request lịch sự hơn require.
+appointment = cuộc hẹn; disappointment = sự thất vọng; assignment = bài tập được giao; alignment = sự căn chỉnh | Disappoint một s, hai p.
+argument = cuộc tranh cãi; agreement = sự đồng ý; arrangement = sự sắp xếp; achievement = thành tựu | Argument bỏ chữ e của argue.
+improvement = sự cải thiện; involvement = sự tham gia; environment = môi trường | Environment có n trước m.
+commitment = sự cam kết; comment = lời bình luận; compliment = lời khen; complaint = lời phàn nàn | Complaint bỏ e, đi với complain.
+complain = phàn nàn; explain = giải thích; compliant = tuân thủ; complaint = lời phàn nàn | Compliant đi với comply.
+entertainment = sự giải trí; environment = môi trường; enrollment = sự ghi danh | Entertain làm vui.
+statement = lời tuyên bố; settlement = sự dàn xếp; treatment = sự điều trị; segment = đoạn, phân khúc | State phát biểu, settle dàn xếp, treat điều trị.
+experience = kinh nghiệm; expertise = chuyên môn; exercise = bài tập; expense = chi phí | Expert chuyên gia nằm trong expertise.
+exercise = bài tập, tập thể dục; excess = sự dư thừa; exorcise = trừ tà | Exercise có -er-.
+excellent = xuất sắc; excited = hào hứng; exact = chính xác; except = ngoại trừ | Excellent hai l.
+example = ví dụ; sample = mẫu; simple = đơn giản; ample = dồi dào | Free sample là hàng mẫu.
+examine = kiểm tra; imagine = tưởng tượng; exam = kỳ thi | Imagine có image là hình ảnh.
+magazine = tạp chí; imagine = tưởng tượng; magician = ảo thuật gia; machine = máy móc | Machine đọc /məˈʃiːn/.
+musician = nhạc sĩ, nhạc công; magician = ảo thuật gia; physician = bác sĩ; politician = chính trị gia; technician = kỹ thuật viên | Đuôi -cian là người làm nghề.
+mechanic = thợ máy; mechanical = thuộc cơ khí; medical = thuộc y tế; chemical = hóa chất | Medicine là medical.
+critical = then chốt, chỉ trích; clinical = lâm sàng; criminal = tội phạm; typical = điển hình | Clinic phòng khám, crime tội ác.
+physical = thuộc thể chất; psychological = thuộc tâm lý; physiological = thuộc sinh lý | Psych- tâm lý, physio- cơ thể.
+psychology = tâm lý học; physiology = sinh lý học; philosophy = triết học; psychiatry = tâm thần học | Psych- đọc /saɪk/.
+biology = sinh học; ecology = sinh thái học; geology = địa chất học; geography = địa lý; biography = tiểu sử | -logy môn học, -graphy viết về; bio- sự sống, geo- trái đất, eco- môi trường.
+meteorology = khí tượng học; methodology = phương pháp luận; metrology = đo lường học | Method là phương pháp, meteor là sao băng.
+astronomy = thiên văn học; astrology = chiêm tinh học; astronaut = phi hành gia | Astronomy là khoa học, astrology là bói sao.
+technology = công nghệ; terminology = thuật ngữ; technique = kỹ thuật, thủ pháp | Term là thuật ngữ.
+economy = nền kinh tế; economics = kinh tế học; autonomy = quyền tự chủ; anatomy = giải phẫu học | Auto- tự mình.
+geographic = thuộc địa lý; demographic = thuộc nhân khẩu; graphic = đồ họa | Demo- là dân.
+tropical = nhiệt đới; typical = điển hình; topical = thời sự; tactical = thuộc chiến thuật | Topic chủ đề, type loại, tactic chiến thuật.
+historical = thuộc lịch sử; hysterical = cuồng loạn, cười ngất | Hysterical có y.
+practical = thực tế; tactical = chiến thuật; particular = cụ thể | Practice thực hành.
+particle = hạt; article = bài báo; participle = phân từ; partial = một phần | An article là một bài báo.
+vertical = dọc; vehicle = xe cộ; article = bài báo | Vehicle đọc /ˈviːəkl/.
+obstacle = trở ngại; miracle = phép màu; vehicle = xe cộ; spectacle = cảnh tượng | Miracle có mira- là kinh ngạc.
+vegetable = rau củ; vegetarian = người ăn chay; veterinarian = bác sĩ thú y; veteran = cựu binh | Vet là bác sĩ thú y.
+suitable = phù hợp; stable = ổn định; sustainable = bền vững; susceptible = dễ bị ảnh hưởng | Sustain duy trì.
+portable = dễ mang theo; potable = uống được; notable = đáng chú ý; profitable = có lãi | Port là mang.
+available = có sẵn; valuable = quý giá; variable = biến số; viable = khả thi | Value giá trị, vary thay đổi.
+unbelievable = không thể tin; unbearable = không chịu nổi; unbeatable = không thể đánh bại | Believe tin, bear chịu, beat thắng.
+reasonable = hợp lý; seasonal = theo mùa; personal = cá nhân; national = quốc gia | Reason lý do, season mùa.
+reason = lý do; season = mùa; prison = nhà tù; poison = chất độc | Poison độc, prison giam.
+countless = vô số; pointless = vô ích; careless = bất cẩn; priceless = vô giá | -less là không có.
+serious = nghiêm trọng; series = loạt; curious = tò mò; furious = giận dữ; various = đa dạng | Fury cơn giận, curiosity sự tò mò, vary đa dạng.
+seriously = nghiêm túc; curiously = tò mò; furiously = giận dữ; previously = trước đây | Nhìn tính từ gốc.
+precious = quý giá; previous = trước đó; precise = chính xác | Pre-vious là đi trước.
+conscious = có ý thức; cautious = thận trọng; conscientious = tận tâm; curious = tò mò | Caution là cẩn trọng.
+subconscious = tiềm thức; unconscious = bất tỉnh | Sub- là bên dưới ý thức.
+ambiguous = mơ hồ; ambitious = tham vọng | Ambition là tham vọng.
+delicious = ngon; religious = sùng đạo; malicious = ác ý; suspicious = đáng ngờ | Mal- là xấu.
+courageous = can đảm; outrageous = thái quá; contagious = hay lây | Courage can đảm, outrage phẫn nộ.
+religious = thuộc tôn giáo; prestigious = danh giá; rigorous = nghiêm ngặt; vigorous = mạnh mẽ | Prestige uy tín, vigor sức sống.
+generous = hào phóng; gorgeous = lộng lẫy; dangerous = nguy hiểm; general = chung, tướng | Gorgeous nói về vẻ đẹp.
+general = chung; generate = tạo ra; genetic = di truyền; generic = chung loại; genuine = thật | Gene là genetic.
+federal = liên bang; general = chung; funeral = đám tang; mineral = khoáng chất | Funeral không có fun.
+eternal = vĩnh cửu; external = bên ngoài; internal = bên trong; maternal = thuộc người mẹ; paternal = thuộc người bố | Ex- ngoài, in- trong, mater mẹ, pater bố.
+exterior = bên ngoài; interior = nội thất; inferior = kém hơn; superior = vượt trội; ulterior = ngầm, ẩn | Super trên, infer dưới.
+mental = thuộc tinh thần; metal = kim loại; dental = thuộc răng; rental = việc cho thuê | Dentist nha sĩ, rent thuê.
+moral = đạo đức; mortal = có thể chết; oral = bằng miệng; floral = có hoa | Immortal là bất tử.
+normal = bình thường; formal = trang trọng; formerly = trước đây; formally = trang trọng | Form phép tắc, former trước đây.
+informal = thân mật; information = thông tin; formation = sự hình thành | In- ở đây là không.
+facial = thuộc mặt; racial = thuộc chủng tộc; racist = phân biệt chủng tộc | Face mặt, race chủng tộc.
+social = thuộc xã hội; special = đặc biệt; specific = cụ thể; pacific = thái bình | Special đọc /ˈspeʃəl/.
+initial = ban đầu; essential = thiết yếu; potential = tiềm năng; influential = có ảnh hưởng | Đuôi -tial đọc /ʃəl/.
+residential = thuộc khu dân cư; presidential = thuộc tổng thống; confidential = bí mật | Reside cư trú, confide tâm sự.
+artificial = nhân tạo; official = chính thức; superficial = hời hợt; beneficial = có lợi | Super-ficial chỉ ở bề mặt.
+regional = theo vùng; original = gốc; rational = hợp lý; optional = tùy chọn | Option lựa chọn, region vùng.
+fictional = hư cấu; functional = có chức năng; fractional = thuộc phân số | Fiction, function, fraction.
+fiction = truyện hư cấu; function = chức năng; fraction = phân số; friction = ma sát; faction = phe phái | Friction có r như rub là cọ xát.
+nation = quốc gia; notion = ý niệm; ration = khẩu phần; ratio = tỷ lệ; station = nhà ga | Ratio không có n.
+passion = niềm đam mê; passenger = hành khách; compassion = lòng trắc ẩn; companion = bạn đồng hành | Com-passion là cùng đau.
+passive = bị động; massive = khổng lồ; massage = xoa bóp; message = tin nhắn; passage = đoạn văn | Message gửi đi, massage thư giãn.
+massage = xoa bóp; message = tin nhắn | Text message có e.
+package = gói hàng; passage = đoạn văn, lối đi; packet = gói nhỏ; pocket = túi áo | Pocket có o.
+packet = gói nhỏ; jacket = áo khoác; racket = vợt; rocket = tên lửa; bracket = dấu ngoặc | Rocket có o.
+percentage = tỷ lệ phần trăm; passage = đoạn văn; heritage = di sản; heretic = kẻ dị giáo | Inherit thừa kế, heritage di sản.
+storage = nơi lưu trữ; shortage = sự thiếu hụt; sausage = xúc xích | Store cất, short thiếu.
+courage = lòng can đảm; coverage = phạm vi đưa tin; average = trung bình | Cover bao phủ.
+marriage = hôn nhân; carriage = toa tàu; garage = ga-ra | Marry cưới, carry chở.
+village = làng; villain = kẻ phản diện; villa = biệt thự | Villain trong phim.
+bandage = băng gạc; bondage = cảnh nô lệ; baggage = hành lý; garbage = rác | Band dải băng.
+damage = thiệt hại; manage = quản lý; image = hình ảnh; dam = đập nước | Manager là người quản lý.
+advantage = lợi thế; adventure = cuộc phiêu lưu; advance = tiến bộ; advent = sự xuất hiện | Venture mạo hiểm.
+creature = sinh vật; creative = sáng tạo; feature = đặc điểm; future = tương lai | Create tạo ra, creature là vật được tạo ra.
+culture = văn hóa; agriculture = nông nghiệp; sculpture = điêu khắc; structure = cấu trúc | Agri- ruộng đất, sculpt tạc tượng.
+picture = bức tranh; pitcher = bình nước, người ném bóng; mixture = hỗn hợp | Picture đọc /ˈpɪktʃə/.
+lecture = bài giảng; literature = văn học; leisure = sự rảnh rỗi | Lecturer là giảng viên.
+furniture = đồ đạc; fracture = chỗ gãy xương; future = tương lai | Furniture không đếm được.
+pressure = áp lực; pleasure = niềm vui; treasure = kho báu; measure = đo lường | Press ép, please làm vui.
+procedure = thủ tục; producer = nhà sản xuất; proceed = tiếp tục | Producer là người produce.
+departure = sự khởi hành; department = phòng ban | Depart khởi hành.
+electric = chạy điện; electron = hạt electron; election = cuộc bầu cử | Electron là hạt mang điện.
+manufacture = sản xuất; manufacturer = nhà sản xuất | Đuôi -er là người, công ty.
+messenger = người đưa tin; passenger = hành khách; stranger = người lạ; ranger = kiểm lâm | Message tin, pass đi qua.
+danger = mối nguy; anger = cơn giận; hanger = móc áo; ginger = gừng; finger = ngón tay | Danger có d như dangerous.
+singer = ca sĩ; ginger = gừng; finger = ngón tay; linger = nán lại | Singer không đọc âm /g/.
+monster = quái vật; minister = bộ trưởng; monastery = tu viện; master = bậc thầy | Minister ở trong chính phủ.
+mystery = điều bí ẩn; mastery = sự thành thạo; misery = sự khổ sở; ministry = bộ (chính phủ) | Master là mastery, minister là ministry.
+history = lịch sử; mystery = điều bí ẩn; story = câu chuyện | His-story là lịch sử.
+factory = nhà máy; victory = chiến thắng; factor = nhân tố; territory = lãnh thổ | Victor người thắng.
+laboratory = phòng thí nghiệm; lavatory = nhà vệ sinh | Lab là phòng thí nghiệm.
+fountain = đài phun nước; mountain = núi; maintain = duy trì; contain = chứa | M mountain như hai đỉnh núi.
+certain = chắc chắn; curtain = rèm; captain = đội trưởng; caption = chú thích ảnh | Curtain có u như treo rũ xuống.
+caution = sự thận trọng; caption = chú thích; auction = buổi đấu giá; action = hành động | Auction bán cho người trả cao nhất.
+button = cái nút; bottom = đáy; bottle = chai; cotton = vải bông | Press the button, at the bottom.
+battle = trận chiến; bottle = chai; cattle = gia súc; kettle = ấm đun nước; settle = ổn định | Bottle có o như miệng chai.
+slaughter = tàn sát; laughter = tiếng cười; daughter = con gái | Laughter đọc /ˈlɑːftə/, daughter đọc /ˈdɔːtə/.
+weather = thời tiết; leather = da thuộc; feather = lông vũ; whether = liệu có | Whether là câu hỏi như what, when.
+healthy = khỏe mạnh; wealthy = giàu có; stealthy = lén lút | H là health, w là wealth.
+health = sức khỏe; wealth = sự giàu có; wreath = vòng hoa | Health is wealth.
+weight = cân nặng; height = chiều cao; eight = tám; freight = hàng vận chuyển | Height đọc /haɪt/, weight đọc /weɪt/.
+length = chiều dài; strength = sức mạnh; depth = độ sâu; width = chiều rộng | Danh từ của long, strong, deep, wide.
+fight = đánh nhau; flight = chuyến bay; fright = nỗi sợ; freight = hàng hóa; slight = nhẹ | Fly bay là flight.
+bright = sáng; bride = cô dâu; bribe = hối lộ; bridge = cây cầu | Bribe là đút lót.
+slightly = hơi; tightly = chặt; lightly = nhẹ nhàng; rightly = đúng | Slight một chút, tight chặt.
+fairy = nàng tiên; fairly = khá; ferry = phà; furry = nhiều lông | Fairy tale là truyện cổ tích.
+lovely = đáng yêu; lively = sôi nổi; lonely = cô đơn; likely = có khả năng | Love, life, lone, like.
+costly = tốn kém; mostly = chủ yếu; ghostly = như ma | Cost chi phí.
+daily = hằng ngày; dairy = sản phẩm sữa; early = sớm; yearly = hằng năm | Day là daily.
+clear = rõ ràng; clean = sạch; clever = thông minh; clearly = rõ ràng | Clean tay, clear nước trong.
+strange = lạ; strong = mạnh; string = sợi dây; spring = mùa xuân, lò xo | Spring bật lên như lò xo.
+stripe = sọc; strike = đình công, đánh; strive = phấn đấu; stride = sải bước | Zebra có stripes.
+bridge = cây cầu; fridge = tủ lạnh; ridge = sống núi; bride = cô dâu | F là food trong fridge.
+freeze = đóng băng; breeze = gió nhẹ; sneeze = hắt hơi; squeeze = vắt, ép | B breeze là blow thổi.
+borrow = mượn; sorrow = nỗi buồn; narrow = hẹp; arrow = mũi tên; tomorrow = ngày mai | Sorrow gần với sorry.
+follow = theo; fellow = bạn, đồng nghiệp; hollow = rỗng; yellow = màu vàng | Hollow có hole là lỗ.
+shallow = nông; swallow = nuốt, chim én; hallow = tôn thờ | Swallow có w như cổ họng.
+pillow = cái gối; willow = cây liễu; billow = cuồn cuộn | Pillow để kê đầu.
+shoulder = vai; soldier = người lính; solder = hàn (thiếc) | Soldier đọc /ˈsəʊldʒə/.
+sailor = thủy thủ; tailor = thợ may; trailer = đoạn giới thiệu phim, xe moóc | Sail buồm, tailor may đo.
+actor = diễn viên; factor = nhân tố; doctor = bác sĩ; author = tác giả | Act là diễn.
+carrier = hãng vận chuyển; barrier = rào cản; career = sự nghiệp | Bar là chắn.
+cancer = ung thư; dancer = vũ công; cancel = hủy | Cancel là động từ.
+murder = giết người; burden = gánh nặng; border = biên giới | Border là đường biên.
+diving = môn lặn; driving = việc lái xe; dividing = đang chia | Drive có r như road.
+desert = sa mạc; deserve = xứng đáng; dessert = tráng miệng; deserter = lính đào ngũ | Deserve có v.
+observe = quan sát; preserve = giữ gìn; reverse = đảo ngược; conserve = bảo tồn | Reverse có -verse, preserve có -serve.
+reveal = tiết lộ; revenge = trả thù; revenue = doanh thu; review = đánh giá | Revenue là tiền thu về.
+revenue = doanh thu; avenue = đại lộ; venue = địa điểm tổ chức | Venue là nơi tổ chức sự kiện.
+restore = khôi phục; explore = khám phá; ignore = phớt lờ; adore = yêu quý | Store lại là restore.
+remove = gỡ bỏ; improve = cải thiện; remote = từ xa; removal = sự gỡ bỏ | Remote control là điều khiển từ xa.
+promise = lời hứa; premise = tiền đề; premises = khuôn viên; compromise = thỏa hiệp | Keep a promise.
+promote = quảng bá; prompt = nhanh chóng, gợi ý; propose = đề xuất; provoke = khiêu khích | Prompt trong AI là câu lệnh gợi ý.
+propose = đề xuất; purpose = mục đích; suppose = cho là; oppose = phản đối; expose = phơi bày | Purpose có pur-, nhấn đầu.
+compose = sáng tác; expose = phơi bày; impose = áp đặt; dispose = vứt bỏ; oppose = phản đối | Gốc -pose là đặt: ex- đặt ra ngoài, im- đè lên.
+compass = la bàn; compress = nén; campus = khuôn viên trường; encompass = bao gồm | Campus là trường.
+process = quá trình; progress = tiến bộ; princess = công chúa; possess = sở hữu | Princess đi với prince.
+success = thành công; access = truy cập; excess = dư thừa; process = quá trình | Success hai c, hai s.
+succeed = thành công; exceed = vượt quá; proceed = tiếp tục; precede = đi trước; recede = lùi lại | Chỉ ba từ -ceed: succeed, exceed, proceed.
+incident = sự việc; accident = tai nạn; indecent = khiếm nhã; innocent = vô tội | Decent là đàng hoàng.
+diligent = chăm chỉ; intelligent = thông minh; negligent = cẩu thả; delinquent = phạm pháp | Neglect bỏ bê.
+elegant = thanh lịch; elephant = con voi; relevant = có liên quan; eloquent = hùng biện | Relevant có v.
+relevant = liên quan; reluctant = miễn cưỡng; resilient = kiên cường; reliant = phụ thuộc | Rely phụ thuộc là reliant.
+permanent = vĩnh viễn; prominent = nổi bật; preeminent = kiệt xuất; pertinent = thích đáng | Permanent là ở lại mãi.
+frequent = thường xuyên; fluent = lưu loát; fragrant = thơm; flagrant = trắng trợn | Fluent chảy trôi như flow.
+urgent = khẩn cấp; argument = tranh cãi; emergent = mới nổi | Urge thúc giục.
+absolute = tuyệt đối; obsolete = lỗi thời; resolute = kiên quyết; dissolute = phóng đãng | Obsolete là đồ cũ không dùng nữa.
+absorb = hấp thụ; absurd = vô lý; observe = quan sát | Absurd là phi lý.
+adequate = đủ; accurate = chính xác; appropriate = phù hợp; approximate = xấp xỉ | Accurate có hai c.
+appropriate = phù hợp; appreciate = trân trọng; approximate = xấp xỉ; proprietor = chủ sở hữu | Appropriate là tính từ.
+estimate = ước tính; ultimate = cuối cùng; intimate = thân thiết; imitate = bắt chước; climate = khí hậu | Intimate thân thiết, imitate bắt chước.
+indicate = chỉ ra; dedicate = cống hiến; vindicate = minh oan; indict = truy tố | Indict đọc /ɪnˈdaɪt/.
+duplicate = bản sao; delicate = mong manh; complicate = làm phức tạp; implicate = làm liên lụy | Du- là hai.
+deliberate = cố ý; liberate = giải phóng; literate = biết chữ; elaborate = công phu | Liberty tự do là liberate.
+desperate = tuyệt vọng; separate = tách riêng; operate = vận hành; temperate = ôn hòa | Desperate có e ở giữa, separate có a.
+educate = giáo dục; evacuate = sơ tán; evaluate = đánh giá; elevate = nâng lên | Value nằm trong evaluate.
+associate = liên kết; appreciate = trân trọng; negotiate = đàm phán; initiate = khởi xướng | Negotiate đi với negotiation.
+hesitate = do dự; heritage = di sản; hibernate = ngủ đông; irritate = làm bực | Hibernate là gấu ngủ đông.
+penetrate = xuyên qua; generate = tạo ra; perpetrate = gây ra tội; perpetuate = duy trì mãi | Generator là máy phát.
+communicate = giao tiếp; commute = đi làm; compute = tính toán; excommunicate = rút phép thông công | Commute là đi về mỗi ngày.
+simulate = mô phỏng; stimulate = kích thích; assimilate = đồng hóa; similar = giống | Simulate gần với similar.
+eligible = đủ điều kiện; illegible = khó đọc; negligible = không đáng kể; intelligible = dễ hiểu | Illegible là chữ quá xấu.
+elicit = khơi ra; solicit = nài xin; explicit = rõ ràng; implicit = ngầm | Ex- nói ra, im- để bên trong.
+magnificent = tráng lệ; significant = đáng kể; insignificant = không đáng kể; magnitude = độ lớn | Sign dấu hiệu nằm trong significant.
+inhabit = cư trú; inhibit = kìm hãm; prohibit = cấm; exhibit = trưng bày | Habitat là nơi sống.
+inherent = vốn có; inherit = thừa kế; coherent = mạch lạc; adherent = người ủng hộ | Inherit có i, thừa kế tài sản.
+hospitable = hiếu khách; hospital = bệnh viện; hostile = thù địch; hostel = nhà trọ; hotel = khách sạn | Hostile tính từ, hostel nơi ở.
+hostage = con tin; hostess = nữ chủ nhà; heritage = di sản | Hostage bị bắt giữ.
+sympathetic = thông cảm; synthetic = tổng hợp nhân tạo; symptomatic = có triệu chứng | Synthetic là vải nhân tạo.
+symptom = triệu chứng; symbol = biểu tượng; system = hệ thống; sympathy = sự thông cảm | Symptom có p câm nhẹ.
+strategy = chiến lược; tragedy = bi kịch; strategic = thuộc chiến lược | Tragic là bi thảm.
+comedy = hài kịch; comet = sao chổi; commodity = hàng hóa; remedy = phương thuốc | Remedy chữa lành.
+melody = giai điệu; malady = căn bệnh; parody = tác phẩm nhại | Melody nghe hay, malady ốm.
+celebrity = người nổi tiếng; celebrate = ăn mừng; celibate = sống độc thân; calibrate = hiệu chỉnh | Celebrate có r.
+ceremony = buổi lễ; cemetery = nghĩa trang; century = thế kỷ | Cemetery toàn chữ e.
+category = hạng mục; catalogue = danh mục; catastrophe = thảm họa | Catastrophe kết thúc bằng -phe.
+character = tính cách, nhân vật; charter = hiến chương; chapter = chương; charity = từ thiện | Chapter ở trong sách.
+charity = từ thiện; clarity = sự rõ ràng; cherry = quả anh đào | Clear rõ là clarity.
+detail = chi tiết; retail = bán lẻ; detain = giam giữ; retain = giữ lại | Retail bán lẻ, wholesale bán sỉ.
+device = thiết bị; divide = chia; divine = thần thánh; devise = nghĩ ra | Device có ice như lạnh, danh từ.
+survive = sống sót; surprise = ngạc nhiên; survey = khảo sát; surface = bề mặt | Survivor là người sống sót.
+surgeon = bác sĩ phẫu thuật; sergeant = trung sĩ; surge = tăng vọt | Surgery là ca mổ.
+prayer = lời cầu nguyện; player = người chơi; layer = lớp; lawyer = luật sư | Law luật là lawyer.
+lawyer = luật sư; layer = lớp; liar = kẻ nói dối | Liar đi với lie.
+breath = hơi thở; bread = bánh mì; breadth = bề rộng; beard = râu | Broad rộng là breadth.
+beard = râu; bread = bánh mì; bear = gấu; bird = chim | Beard có ear ở giữa.
+bride = cô dâu; bread = bánh mì; braid = bím tóc; breed = giống | Bride and groom.
+broad = rộng; board = tấm bảng; abroad = nước ngoài; aboard = lên tàu | Go abroad, get on board.
+quite = khá; quote = trích dẫn; quiet = yên lặng; quiz = câu đố | Quiet có hai âm tiết.
+scared = sợ; sacred = thiêng liêng; scarred = có sẹo | Sacred đảo chữ c và a.
+angel = thiên thần; angle = góc; ankle = mắt cá chân; uncle = chú | Angel đọc /ˈeɪndʒəl/.
+trail = đường mòn; trial = phiên tòa, thử nghiệm; trait = đặc điểm; train = tàu hỏa | Trial đi với try.
+crown = vương miện; crowd = đám đông; clown = chú hề; brown = màu nâu | Clown ở rạp xiếc.
+cloud = mây; loud = to tiếng; could = có thể; clout = thế lực | Cloud có c như che trời.
+county = hạt (đơn vị hành chính); country = đất nước; counter = quầy; count = đếm | Country có r.
+court = tòa án; count = đếm; course = khóa học; coat = áo khoác | Court có r như trial.
+curse = nguyền rủa; course = khóa học; nurse = y tá; purse = ví; cause = gây ra | Cause đọc /kɔːz/.
+clause = mệnh đề; cause = nguyên nhân; pause = tạm dừng; close = đóng | Clause là phần của câu.
+phase = giai đoạn; phrase = cụm từ; praise = khen ngợi; face = mặt | Phrase có r, gồm nhiều từ.
+grave = mộ; grace = duyên dáng; grade = điểm; brave = dũng cảm; gravel = sỏi | Brave là gan dạ.
+trash = rác; crash = đâm va; thrash = đánh đập; flash = lóe sáng | Trash can là thùng rác.
+shift = ca làm; shirt = áo sơ mi; short = ngắn; skirt = váy | Night shift là ca đêm.
+stable = ổn định; staple = lương thực chính, ghim giấy; table = bàn | Stapler là cái dập ghim.
+threat = mối đe dọa; treat = đối xử; thread = sợi chỉ; tread = giẫm; throat = cổ họng | Trick or treat: cho kẹo hay bị ghẹo.
+steam = hơi nước; stream = dòng suối; scream = la hét; cream = kem | Stream có r như river.
+stem = thân cây; steam = hơi nước; steal = ăn cắp; steel = thép | Steel thép có hai e.
+widow = góa phụ; window = cửa sổ; shadow = bóng; meadow = đồng cỏ | Window có n.
+salon = tiệm làm tóc; salmon = cá hồi; saloon = quán rượu | Salmon có l câm.
+muscle = cơ bắp; mussel = con vẹm; missile = tên lửa | Muscle có c câm.
+noise = tiếng ồn; nose = mũi; noose = thòng lọng; news = tin tức | Noisy ồn ào.
+soul = linh hồn; soil = đất; sour = chua; soup = súp | Soil là đất trồng.
+pilot = phi công; plot = cốt truyện; polite = lịch sự; pivot = xoay trục | Pilot lái máy bay.
+planet = hành tinh; plant = cây; plan = kế hoạch; plate = đĩa | Planet có net.
+palace = cung điện; place = nơi chốn; plaza = quảng trường; police = cảnh sát | Palace có vua ở.
+pepper = hạt tiêu; paper = giấy; proper = đúng đắn; prepare = chuẩn bị | Pepper có ba chữ p.
+crime = tội ác; prime = chính; cream = kem; climb = leo | Climb có b câm.
+garden = khu vườn; guardian = người giám hộ; guard = bảo vệ | Guard canh gác.
+glove = găng tay; globe = quả địa cầu; glow = tỏa sáng; clove = tép tỏi | Clove of garlic là tép tỏi.
+grateful = biết ơn; graceful = duyên dáng; great = tuyệt vời; gratitude = lòng biết ơn | Grateful không viết là greatful.
+hunger = cơn đói; hunter = thợ săn; anger = cơn giận; hanger = móc áo | Hungry đói, angry giận.
+hostile = thù địch; fertile = màu mỡ; futile = vô ích; fragile = dễ vỡ | Futile là uổng công.
+jealous = ghen tị; zealous = sốt sắng; jewel = viên ngọc | Zealous có z như nhiệt.
+marble = đá cẩm thạch; marvel = kỳ quan; marvellous = tuyệt diệu | Marble là đá lát sàn.
+modest = khiêm tốn; moderate = vừa phải; modern = hiện đại; model = mẫu | Modest nói về con người.
+nervous = hồi hộp; nerve = dây thần kinh; never = không bao giờ | Nervous có nerve.
+opinion = ý kiến; option = lựa chọn; onion = củ hành; union = liên minh | Union có uni là một.
+paralysis = sự tê liệt; analysis = sự phân tích; hypothesis = giả thuyết; emphasis = sự nhấn mạnh | Số nhiều đổi -is thành -es.
+period = khoảng thời gian; permit = giấy phép; pyramid = kim tự tháp | Period cũng là dấu chấm.
+pointless = vô nghĩa; painless = không đau; painful = đau | Pain là đau.
+potion = thuốc nước; portion = khẩu phần; poison = chất độc; lotion = kem dưỡng | Magic potion trong truyện.
+random = ngẫu nhiên; ransom = tiền chuộc; tandem = xe đạp đôi | Ransom là tiền chuộc con tin.
+refugee = người tị nạn; refuge = nơi trú ẩn; refute = bác bỏ; refuse = từ chối | -ee là người.
+rumor = tin đồn; humor = sự hài hước; tumor = khối u; tutor = gia sư | Tutor dạy kèm.
+sensitive = nhạy cảm; sensible = biết điều; sentimental = ủy mị; sensational = giật gân | Sensitive skin là da nhạy cảm.
+simple = đơn giản; symbol = biểu tượng; cymbal = chũm chọe | Symbol có y.
+sincere = chân thành; severe = nghiêm trọng; serene = thanh bình; since = từ khi | Yours sincerely ở cuối thư.
+social = xã hội; sociable = hòa đồng; society = xã hội | Sociable nói về người dễ gần.
+tablet = viên thuốc, máy tính bảng; toilet = nhà vệ sinh; template = mẫu có sẵn; temple = đền | Template để điền vào.
+thrill = sự hồi hộp thích thú; drill = khoan, luyện tập; trill = tiếng láy; shrill = chói tai | Fire drill là diễn tập chữa cháy.
+tour = chuyến tham quan; tower = tòa tháp; towel = khăn tắm; trowel = cái bay | Towel lau khô, tower cao.
+trouble = rắc rối; double = gấp đôi; stubble = râu lởm chởm; rubble = gạch vụn | In trouble là gặp rắc rối.
+urban = thuộc đô thị; rural = thuộc nông thôn; turban = khăn quấn đầu | Rural có hai r.
+vision = tầm nhìn; version = phiên bản; division = sự chia; television = tivi | Latest version là phiên bản mới nhất.
+volume = âm lượng; column = cột; volunteer = tình nguyện viên; voluntary = tự nguyện | Column có n câm.
+wage = tiền lương; wedge = cái nêm; edge = cạnh; badge = huy hiệu | Minimum wage là lương tối thiểu.
+witness = nhân chứng; fitness = thể lực; wilderness = vùng hoang dã; business = kinh doanh | Eye witness là người tận mắt thấy.
+worthy = xứng đáng; worth = đáng giá; worthwhile = đáng công; wealthy = giàu | Be worth + V-ing.

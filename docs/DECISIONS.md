@@ -24,3 +24,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 29/12/2026 | Đặt repo ở GitHub riêng tư | khỏi chuyển zip; nghĩa tiếng Việt chưa rõ giấy phép nên không để công khai |
 | 29/12/2026 | Bản cài Android dựng qua GitHub | khỏi cài bộ công cụ Android trên máy; môi trường cloud không tải được bộ này |
 | 29/12/2026 | Từ vựng: mỗi từ kèm từ dễ nhầm, và phrasal verb, collocation liên quan | người dùng yêu cầu; hay nhầm các cặp như desert, dessert |
+| 30/12/2026 | Kho từ đặt trên mạng, không gói vào app; app phải nhẹ và không bắt chờ tải | người dùng yêu cầu; cách làm ở `TOI-UU.md`, nơi đặt còn chờ duyệt |
+| 30/12/2026 | Nghĩa, phiên âm phải so nhiều nguồn trước khi dùng | người dùng yêu cầu |

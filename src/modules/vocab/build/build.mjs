@@ -2,7 +2,7 @@
 //   node build.mjs --src <thư mục nguồn> [--out <thư mục xuất>]
 // Cách tải nguồn: fetch-sources.sh. Giấy phép: SOURCES.md.
 import { createHash } from 'node:crypto'
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -502,6 +502,7 @@ for (const [keys, text] of Object.entries(curated('notes.vi.json'))) {
 
 const homographs = curated('homographs.json')
 const ipaExtra = curated('ipa-extra.json')
+const checkedIpa = args.includes('--tho') || !existsSync(join(HERE, 'ipa-uk-us.json')) ? {} : curated('ipa-uk-us.json')
 // Từ phái sinh mà hai nguồn đều thiếu: ghép từ phiên âm của từ gốc với đuôi, tiền tố hoặc từ thứ hai.
 const known = (w) => (homographs[w] ? Object.values(homographs[w])[0] : pronounce(w, lookup(w)?.ipa ?? ''))
 const derivedIpa = (word) => {
@@ -579,7 +580,10 @@ for (const [key, item] of words) {
   const ipa = pronounce(word, entry.ipa) || ipaExtra[word.toLowerCase()] || derivedIpa(word.toLowerCase())
   // Từ đọc khác nhau theo từ loại: phiên âm chính theo nghĩa đứng đầu, kèm cách đọc của từng từ loại.
   const readings = homographs[word.toLowerCase()]
-  if (readings?.[posList[0]] ?? ipa) record.ipa = readings?.[posList[0]] ?? ipa
+  // Phiên âm đã đối chiếu ở doi-chieu.py: giọng Anh và giọng Mỹ. --tho: dựng thô để đối chiếu lại từ đầu.
+  const [british, american] = checkedIpa[word] ?? []
+  if (british || readings?.[posList[0]] || ipa) record.ipa = british || readings?.[posList[0]] || ipa
+  if (american && american !== record.ipa) record.us = american
   const byPos = posList.filter((pos) => readings?.[pos]).map((pos) => [pos, readings[pos]])
   if (new Set(byPos.map(([, r]) => r)).size > 1) record.ip = byPos
   record.lv = item.level
