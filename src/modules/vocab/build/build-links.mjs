@@ -307,7 +307,11 @@ if (problems.length) {
 
 // ---------- Câu cho cụm: lấy từ chính các câu đã soạn trong kho ----------
 const sentences = [], bySlot = new Map()
-const tokensOf = (s) => (s.toLowerCase().match(/[a-z][a-z'-]*/g) ?? []).map(cachedBase)
+// Dạng bất quy tắc (had, came, was) về gốc theo bien-doi.json, để "She had a talk" khớp cụm "have a talk".
+const IRR = JSON.parse(readFileSync(join(DATA, 'bien-doi.json'), 'utf8'))
+// Dạng của be giữ nguyên: cụm như "wish you were here" cần đúng chữ "were", và luật khớp coi "be" là chỗ trống.
+const sentenceBase = (w) => (byWord.has(w) || !Object.hasOwn(IRR, w) || IRR[w][0] === 'be' ? cachedBase(w) : IRR[w][0])
+const tokensOf = (s) => (s.toLowerCase().match(/[a-z][a-z'-]*/g) ?? []).map(sentenceBase)
 const addSentence = ([en, vi]) => {
   if (!vi) return
   const tokens = tokensOf(en), at = sentences.push({ en, vi, tokens }) - 1
@@ -329,6 +333,7 @@ const sentenceFor = (phrase) => {
     const rare = need.reduce((a, b) => ((bySlot.get(a)?.length ?? 0) <= (bySlot.get(b)?.length ?? 0) ? a : b))
     for (const at of bySlot.get(rare) ?? []) {
       const { en, vi, tokens } = sentences[at]
+      if (WRONG.has(`${phrase}|${en}`)) continue // câu đã đọc lại là sai nghĩa: xét câu khác, đừng bỏ cả cụm
       let pos = -1, gap = 0, ok = true
       for (const t of need) {
         const next = tokens.indexOf(t, pos + 1)
@@ -346,9 +351,8 @@ const sentenceFor = (phrase) => {
   // Cụm mở đầu bằng giới từ là cụm cố định (in time, on the dot): phải có nguyên văn trong câu.
   if (/^(in|on|at|by|for|to|of|from|with|out|under|off|up|as|no|not|the) /.test(phrase)) {
     const exact = new RegExp(`(^|[^a-z'-])${phrase.replace(/one's|your/g, '(my|your|his|her|its|our|their)')}(?![a-z'-])`, 'i')
-    best = sentences.filter(({ en }) => exact.test(en)).sort((a, b) => Math.abs(a.tokens.length - 8) - Math.abs(b.tokens.length - 8))[0]
+    best = sentences.filter(({ en }) => exact.test(en) && !WRONG.has(`${phrase}|${en}`)).sort((a, b) => Math.abs(a.tokens.length - 8) - Math.abs(b.tokens.length - 8))[0]
   }
-  if (best && WRONG.has(`${phrase}|${best.en}`)) best = null
   cached.set(phrase, best ? [best.en, best.vi] : null)
   return cached.get(phrase)
 }

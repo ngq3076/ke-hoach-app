@@ -316,3 +316,327 @@ If you work hard, you will pass.|Nếu học chăm, bạn sẽ đỗ.
 Pay attention to the road signs.|Hãy chú ý đến biển báo trên đường.
 He explained the rules to me.|Anh ấy giải thích luật cho tôi.
 I have an idea for the party.|Tôi có một ý tưởng cho bữa tiệc.
+# Thêm 30/12/2026 (phiên chạy nền): câu cho các cụm hay gặp nhất còn thiếu câu.
+"Can I sit here?" "Of course you can."|"Tôi ngồi đây được không?" "Tất nhiên là được."
+I get up early in order to catch the first bus.|Tôi dậy sớm để kịp chuyến xe buýt đầu tiên.
+It began to rain after lunch.|Trời bắt đầu mưa sau bữa trưa.
+We arrived just in time for the film.|Chúng tôi đến vừa kịp giờ chiếu phim.
+My laptop can't connect to the Wi-Fi.|Máy tính xách tay của tôi không kết nối được với Wi-Fi.
+Everything is in place for the party.|Mọi thứ cho bữa tiệc đã sẵn sàng.
+Many people associate summer with the beach.|Nhiều người gắn mùa hè với biển.
+She did well in her final exams.|Cô ấy làm bài thi cuối kỳ tốt.
+Social media has a big impact on young people.|Mạng xã hội có tác động lớn đến giới trẻ.
+The teacher has the power to change the rules.|Giáo viên có quyền thay đổi nội quy.
+Can you translate it into English?|Bạn dịch nó sang tiếng Anh được không?
+We can afford a small flat in the city.|Chúng tôi đủ tiền mua một căn hộ nhỏ ở thành phố.
+The old factory was transformed into a museum.|Nhà máy cũ được biến thành bảo tàng.
+Something went wrong with the printer.|Máy in bị trục trặc gì đó.
+I had a long talk with my mother last night.|Tối qua tôi nói chuyện lâu với mẹ.
+She came up with an idea for the project.|Cô ấy nghĩ ra một ý tưởng cho dự án.
+I asked her to help me, and she said yes.|Tôi nhờ cô ấy giúp, và cô ấy đồng ý.
+The delay was caused in part by the bad weather.|Việc chậm trễ một phần là do thời tiết xấu.
+We had a conversation about music.|Chúng tôi trò chuyện về âm nhạc.
+Lack of sleep has a bad effect on your memory.|Thiếu ngủ có tác động xấu đến trí nhớ.
+Please take it seriously, this is important.|Hãy coi trọng chuyện này, nó quan trọng đấy.
+Good health is precious, so don't take it for granted.|Sức khỏe tốt rất quý, nên đừng coi đó là điều đương nhiên.
+You did a good job on this report.|Bạn làm bản báo cáo này tốt lắm.
+I had an opportunity to study abroad.|Tôi đã có cơ hội đi du học.
+We found a solution to the problem.|Chúng tôi đã tìm ra giải pháp cho vấn đề.
+I prefer tea, as opposed to coffee.|Tôi thích trà, chứ không phải cà phê.
+You will be used to the noise after a week.|Sau một tuần bạn sẽ quen với tiếng ồn.
+She is a graduate student at the university.|Cô ấy là học viên cao học ở trường đại học.
+The museum has many places of interest.|Bảo tàng có nhiều chỗ đáng quan tâm.
+I don't agree with the notion that money brings happiness.|Tôi không đồng ý với quan niệm rằng tiền mang lại hạnh phúc.
+This dish is characteristic of the south.|Món này là đặc trưng của miền Nam.
+My grandfather had a heart attack last year.|Năm ngoái ông tôi bị đau tim.
+The company has a relationship with many local farms.|Công ty có quan hệ với nhiều trang trại địa phương.
+Children shouldn't be exposed to loud music.|Trẻ em không nên tiếp xúc với nhạc quá to.
+She made a point about the cost in the meeting.|Trong cuộc họp, cô ấy nêu một ý về chi phí.
+Today we will do an experiment with water.|Hôm nay chúng ta sẽ làm thí nghiệm với nước.
+The new rule is in effect from Monday.|Quy định mới có hiệu lực từ thứ Hai.
+The notes are made available online after class.|Sau buổi học, tài liệu được đưa lên mạng.
+Add salt to the soup.|Cho muối vào súp.
+He wants to lose weight before summer.|Anh ấy muốn giảm cân trước mùa hè.
+Darwin explained natural selection.|Darwin giải thích thuyết chọn lọc tự nhiên.
+I spend time doing my homework every evening.|Tối nào tôi cũng dành thời gian làm bài tập về nhà.
+Kindness is the essence of good teaching.|Lòng tốt là cốt lõi của việc dạy học tốt.
+Nothing can break the laws of physics.|Không gì có thể phá vỡ các định luật vật lý.
+We use a technique called spaced repetition to remember words.|Chúng tôi dùng một kỹ thuật gọi là lặp lại ngắt quãng để nhớ từ.
+Whales are the largest members of the animal kingdom.|Cá voi là thành viên lớn nhất của giới động vật.
+The weather may change, so take it into account.|Thời tiết có thể thay đổi, nên hãy tính đến điều đó.
+Her drawings bring to life the old streets of Hanoi.|Tranh của cô ấy làm sống động những con phố cổ Hà Nội.
+The program gives an opportunity to young artists.|Chương trình cho các nghệ sĩ trẻ một cơ hội.
+I bought a jar of spaghetti sauce.|Tôi mua một lọ xốt mì Ý.
+To conclude, I want to thank everyone.|Để kết lại, tôi muốn cảm ơn mọi người.
+People around the globe watch the World Cup.|Người dân khắp địa cầu xem World Cup.
+He is engaged in a new research project.|Anh ấy đang bận một dự án nghiên cứu mới.
+Digital technology has changed the way we learn.|Công nghệ số đã thay đổi cách chúng ta học.
+I made this cake especially for you.|Tôi làm chiếc bánh này dành riêng cho bạn.
+I have trouble sleeping before exams.|Trước kỳ thi tôi khó ngủ.
+The river reached a very high level after the storm.|Sau cơn bão, nước sông lên rất cao.
+Hold your breath and jump into the water.|Nín thở rồi nhảy xuống nước.
+I have a question in relation to the homework.|Tôi có một câu hỏi liên quan đến bài tập về nhà.
+They did it in the name of science.|Họ làm việc đó nhân danh khoa học.
+Each student will speak in turn.|Từng học sinh sẽ lần lượt phát biểu.
+More often than not, the bus is late.|Xe buýt thường là đến muộn.
+Let's meet on Friday, or perhaps Saturday.|Mình gặp nhau thứ Sáu nhé, hoặc có lẽ thứ Bảy.
+As a matter of fact, I've never been to Hanoi.|Thật ra tôi chưa bao giờ ra Hà Nội.
+Body language can show how you feel.|Ngôn ngữ cơ thể có thể cho thấy bạn cảm thấy thế nào.
+She is dedicated to her students.|Cô ấy tận tâm với học trò.
+We need a different approach to this problem.|Chúng ta cần một cách làm khác cho vấn đề này.
+It is hard to do business without trust.|Khó mà làm ăn nếu không có lòng tin.
+We have done business with them for ten years.|Chúng tôi đã làm ăn với họ mười năm rồi.
+Every new teacher faces a challenge in the first year.|Giáo viên mới nào cũng đối mặt thử thách trong năm đầu.
+Your letter gave me hope.|Lá thư của bạn đem lại cho tôi hy vọng.
+I found a grain of sand in my shoe.|Tôi thấy một hạt cát trong giày.
+The lion is called the king of the jungle.|Sư tử được gọi là vua của rừng xanh.
+Smoking can cause lung cancer.|Hút thuốc có thể gây ung thư phổi.
+Please make it clear that the meeting starts at nine.|Hãy nói rõ là cuộc họp bắt đầu lúc chín giờ.
+The shop is closed, so we may as well go home.|Cửa hàng đóng cửa rồi, nên chúng ta cũng nên về nhà thôi.
+The website has a new look.|Trang web có diện mạo mới.
+Some countries still use nuclear power.|Một số nước vẫn dùng năng lượng hạt nhân.
+This old road is now out of use.|Con đường cũ này giờ không còn dùng nữa.
+They play music in the park on Sundays.|Chủ nhật họ chơi nhạc trong công viên.
+Please give your seat to the pregnant woman.|Hãy nhường ghế cho phụ nữ mang thai.
+A recent study shows that walking helps memory.|Một nghiên cứu gần đây cho thấy đi bộ giúp trí nhớ.
+I thought he would be late, and sure enough, he was.|Tôi đoán anh ấy sẽ muộn, và đúng như dự đoán, anh ấy muộn thật.
+Can I take a photograph of you?|Tôi chụp ảnh bạn được không?
+Conventional wisdom says breakfast is the most important meal.|Quan niệm phổ biến cho rằng bữa sáng là bữa quan trọng nhất.
+Our team dealt with the problem quickly.|Nhóm chúng tôi xử lý vấn đề rất nhanh.
+She does research on climate change.|Cô ấy nghiên cứu về biến đổi khí hậu.
+We must find a solution before Friday.|Chúng ta phải tìm ra giải pháp trước thứ Sáu.
+Fold up your clothes and put them away.|Gấp gọn quần áo rồi cất đi.
+Get ready, we leave in ten minutes.|Chuẩn bị đi, mười phút nữa mình đi.
+Sorry, I already have plans for tonight.|Xin lỗi, tối nay tôi có hẹn rồi.
+He wrote a letter in response to her email.|Anh ấy viết thư để đáp lại email của cô ấy.
+It takes time to learn a language.|Học một ngôn ngữ cần thời gian.
+I didn't know the answer, not until the teacher explained it.|Tôi không biết đáp án, mãi đến khi thầy giải thích.
+I'm prepared to help if you need me.|Tôi sẵn lòng giúp nếu bạn cần.
+I chose this school simply because it is near my home.|Tôi chọn trường này đơn giản là vì nó gần nhà.
+The army took control of the city.|Quân đội nắm quyền kiểm soát thành phố.
+You must take responsibility for your mistakes.|Bạn phải chịu trách nhiệm về lỗi của mình.
+The gap between the rich and the poor is growing.|Khoảng cách giữa người giàu và người nghèo ngày càng lớn.
+The Cold War ended in 1991.|Chiến tranh lạnh kết thúc năm 1991.
+Prices here are low compared with the city.|Giá ở đây thấp so với thành phố.
+There is a big debate about school uniforms.|Có một cuộc tranh luận lớn về đồng phục học sinh.
+Our room has a view of the sea.|Phòng chúng tôi nhìn ra biển.
+The party has been in power for ten years.|Đảng đó đã cầm quyền mười năm.
+Don't be angry with him, he's just a kid.|Đừng giận nó, nó chỉ là đứa trẻ thôi.
+I made contact with an old friend online.|Tôi liên hệ được với một người bạn cũ trên mạng.
+Don't make fun of other students.|Đừng chế giễu bạn học khác.
+It will most likely rain tomorrow.|Nhiều khả năng mai trời sẽ mưa.
+It's no use crying about it now.|Giờ khóc vì chuyện đó cũng vô ích.
+Life in a rural area is quiet.|Cuộc sống ở vùng nông thôn yên tĩnh.
+She succeeded in passing the driving test.|Cô ấy đã thi đỗ bằng lái xe.
+That reminds me, I need to buy milk.|À, nhắc mới nhớ, tôi cần mua sữa.
+The invention of the printing press changed the world.|Sự phát minh ra máy in đã thay đổi thế giới.
+Please turn on the light, it's dark in here.|Bật đèn lên giúp với, trong này tối quá.
+The beach is beautiful, I wish you were here.|Bãi biển đẹp lắm, ước gì bạn ở đây.
+The school must address the issue of bullying.|Nhà trường phải giải quyết vấn đề bắt nạt.
+The central bank raised interest rates.|Ngân hàng trung ương đã tăng lãi suất.
+The holiday came to an end too soon.|Kỳ nghỉ kết thúc quá nhanh.
+We will do a test on Friday.|Thứ Sáu chúng ta sẽ làm bài kiểm tra.
+The coach gave a chance to the young player.|Huấn luyện viên cho cầu thủ trẻ một cơ hội.
+This is a good example of teamwork.|Đây là một ví dụ hay về làm việc nhóm.
+Can I have a word with you after class?|Sau giờ học tôi nói riêng với bạn một chút được không?
+The patient is still in intensive care.|Bệnh nhân vẫn đang ở khoa chăm sóc đặc biệt.
+We studied the life cycle of a butterfly.|Chúng tôi học về vòng đời của con bướm.
+My grandmother is still active in her old age.|Về già bà tôi vẫn còn năng động.
+The rocket flew into outer space.|Tên lửa bay ra ngoài vũ trụ.
+Every participant in the race got a T-shirt.|Mỗi người tham gia cuộc đua đều được một chiếc áo phông.
+I stayed home, partly because it was raining.|Tôi ở nhà, một phần vì trời mưa.
+Thousands of people live in the refugee camp.|Hàng nghìn người sống trong trại tị nạn.
+The apartment is sixty square meters.|Căn hộ rộng sáu mươi mét vuông.
+Can you tell the difference between these two colours?|Bạn có phân biệt được hai màu này không?
+London is the capital of the United Kingdom.|London là thủ đô của Vương quốc Anh.
+Could you possibly lend me your pen?|Bạn có thể vui lòng cho tôi mượn cây bút không?
+He spends an enormous amount of money on games.|Anh ấy tiêu một lượng tiền khổng lồ vào trò chơi.
+Make eye contact when you speak to people.|Hãy nhìn vào mắt người khác khi nói chuyện.
+He works for a big fast food chain.|Anh ấy làm cho một chuỗi đồ ăn nhanh lớn.
+Cars must give way to people on the crossing.|Ô tô phải nhường đường cho người đi bộ qua vạch.
+Parents have an influence on their children.|Cha mẹ có ảnh hưởng đến con cái.
+The bus didn't come, so I had no choice but to walk.|Xe buýt không đến, nên tôi không còn cách nào ngoài đi bộ.
+In my view, the plan is too expensive.|Theo tôi, kế hoạch này quá tốn kém.
+Saving money now will help you in the long run.|Tiết kiệm tiền bây giờ sẽ giúp bạn về lâu dài.
+Washing your hands helps stop infectious diseases.|Rửa tay giúp ngăn bệnh truyền nhiễm.
+Every living organism needs water.|Mọi sinh vật sống đều cần nước.
+We camped in a national park.|Chúng tôi cắm trại trong một vườn quốc gia.
+The flood was the worst natural disaster in years.|Trận lũ là thiên tai tồi tệ nhất trong nhiều năm.
+The room is small, not to mention very hot.|Căn phòng nhỏ, chưa kể là rất nóng.
+Their house is on the edge of the forest.|Nhà họ nằm ở bìa rừng.
+I quite often eat lunch at my desk.|Tôi khá thường xuyên ăn trưa ở bàn làm việc.
+My older sister is my role model.|Chị gái tôi là hình mẫu của tôi.
+Air pollution is a serious problem in big cities.|Ô nhiễm không khí là vấn đề nghiêm trọng ở các thành phố lớn.
+Learn the new words step by step.|Hãy học từ mới từng bước một.
+Until recently, I lived with my parents.|Cho đến gần đây tôi vẫn sống với bố mẹ.
+I will probably be late tonight.|Tối nay có lẽ tôi sẽ về muộn.
+Don't translate the text word by word.|Đừng dịch bài từng chữ một.
+Write your name on a sheet of paper.|Viết tên bạn lên một tờ giấy.
+"Can I borrow your car?" "Absolutely not!"|"Cho tôi mượn xe được không?" "Tuyệt đối không!"
+The two teams are at the same level.|Hai đội ở cùng trình độ.
+He behaves like a child when he is tired.|Lúc mệt anh ấy cư xử như trẻ con.
+We came up with a solution after a long meeting.|Sau cuộc họp dài, chúng tôi nghĩ ra giải pháp.
+Small shops can't compete with big supermarkets.|Cửa hàng nhỏ không cạnh tranh nổi với siêu thị lớn.
+She wants to be a computer scientist.|Cô ấy muốn trở thành nhà khoa học máy tính.
+The discovery of oil made the town rich.|Việc khám phá ra dầu mỏ làm thị trấn giàu lên.
+I usually go to sleep at eleven.|Tôi thường đi ngủ lúc mười một giờ.
+The nurse took the medicine and injected it into his arm.|Y tá lấy thuốc rồi tiêm vào tay anh ấy.
+I use an app to keep track of my spending.|Tôi dùng một ứng dụng để theo dõi chi tiêu.
+I need to make a call, please wait a moment.|Tôi cần gọi điện, chờ tôi một chút nhé.
+He became the mayor of the city last year.|Năm ngoái ông ấy trở thành thị trưởng của thành phố.
+We must protect our natural resources.|Chúng ta phải bảo vệ tài nguyên thiên nhiên.
+This phone is the cheapest one on the market.|Đây là chiếc điện thoại rẻ nhất trên thị trường.
+Sorry, my mum is on the phone right now.|Xin lỗi, mẹ tôi đang nói điện thoại.
+Dry your hands with a paper towel.|Lau khô tay bằng khăn giấy.
+Solar power is a kind of renewable energy.|Điện mặt trời là một loại năng lượng tái tạo.
+I typed the question into a search engine.|Tôi gõ câu hỏi vào công cụ tìm kiếm.
+He called me shortly after the meeting.|Anh ấy gọi cho tôi ngay sau cuộc họp.
+Please tidy up your room before dinner.|Dọn dẹp phòng con trước bữa tối nhé.
+We have a tremendous amount of work this week.|Tuần này chúng tôi có rất nhiều việc.
+The storm showed the power of Mother Nature.|Cơn bão cho thấy sức mạnh của mẹ thiên nhiên.
+The campaign raised awareness of the problem.|Chiến dịch nâng cao nhận thức về vấn đề này.
+I became aware of the noise outside.|Tôi nhận ra có tiếng ồn bên ngoài.
+Moving to a new city was a big challenge for me.|Chuyển đến thành phố mới là thử thách lớn với tôi.
+A triangle, by definition, has three sides.|Theo định nghĩa, tam giác có ba cạnh.
+A tourist is defined as a person who travels for fun.|Khách du lịch được định nghĩa là người đi chơi xa.
+We are having a dinner party on Saturday.|Thứ Bảy chúng tôi tổ chức tiệc tối.
+They live on the east coast.|Họ sống ở bờ biển phía đông.
+She is a famous fashion designer.|Cô ấy là nhà thiết kế thời trang nổi tiếng.
+Please stop smoking, for the sake of your children.|Hãy bỏ thuốc lá, vì con cái của bạn.
+There is no hot water this morning.|Sáng nay không có nước nóng.
+The patient is on life support.|Bệnh nhân đang được duy trì sự sống bằng máy.
+Bus or train, it makes no difference to me.|Xe buýt hay tàu hỏa thì với tôi cũng không khác gì.
+Ten chairs are not nearly enough for the party.|Mười cái ghế còn lâu mới đủ cho bữa tiệc.
+Hospitals provide an important public service.|Bệnh viện cung cấp một dịch vụ công quan trọng.
+The teacher showed us a slide show about Japan.|Cô giáo cho chúng tôi xem trình chiếu về Nhật Bản.
+The fire is now under control.|Đám cháy giờ đã trong tầm kiểm soát.
+The film is famous for its visual effects.|Bộ phim nổi tiếng nhờ hiệu ứng hình ảnh.
+They want to build a house near the river.|Họ muốn xây nhà gần con sông.
+It was raining, but nevertheless we went out.|Trời mưa, nhưng dù vậy chúng tôi vẫn ra ngoài.
+She is shy by nature.|Cô ấy vốn nhút nhát.
+The class was divided into four groups.|Lớp được chia thành bốn nhóm.
+Tourism helps the economic development of the region.|Du lịch giúp phát triển kinh tế của vùng.
+Tigers are an endangered species.|Hổ là loài có nguy cơ tuyệt chủng.
+I find history interesting.|Tôi thấy môn lịch sử thú vị.
+Students should have a voice in school decisions.|Học sinh nên có tiếng nói trong các quyết định của trường.
+The meeting is in progress, please wait outside.|Cuộc họp đang diễn ra, vui lòng chờ bên ngoài.
+Breakfast is included in the price.|Giá đã bao gồm bữa sáng.
+That's an interesting idea, tell me more.|Ý tưởng hay đấy, kể thêm đi.
+He joined the army at eighteen.|Anh ấy nhập ngũ năm mười tám tuổi.
+Don't make a noise, the baby is sleeping.|Đừng làm ồn, em bé đang ngủ.
+The town gets electricity from a power station nearby.|Thị trấn lấy điện từ một nhà máy điện gần đó.
+The factory buys raw materials from abroad.|Nhà máy mua nguyên liệu thô từ nước ngoài.
+Smoking is a risk factor for heart disease.|Hút thuốc là yếu tố rủi ro gây bệnh tim.
+I can't see clearly without my glasses.|Không đeo kính thì tôi không nhìn rõ.
+My father and I don't always see eye to eye.|Bố và tôi không phải lúc nào cũng đồng quan điểm.
+Her parents run a small business.|Bố mẹ cô ấy điều hành một doanh nghiệp nhỏ.
+He likes to solve a puzzle every morning.|Sáng nào anh ấy cũng thích giải một câu đố.
+Please tell the truth.|Làm ơn nói thật đi.
+I have nothing to add with respect to the budget.|Về vấn đề ngân sách, tôi không có gì thêm.
+The trip was long, but it was worth it.|Chuyến đi dài, nhưng rất đáng.
+I think we're going the wrong way.|Tôi nghĩ chúng ta đi sai đường rồi.
+Do they want pizza? You bet they do!|Họ có muốn ăn pizza không? Chắc chắn rồi!
+The ticket costs a mere five dollars.|Vé chỉ vẻn vẹn năm đô la.
+She started playing the piano at an early age.|Cô ấy bắt đầu chơi piano từ nhỏ.
+Red blood cells carry oxygen.|Tế bào hồng cầu mang ô-xi.
+You need a business plan before you open a shop.|Bạn cần kế hoạch kinh doanh trước khi mở cửa hàng.
+I fell asleep in front of the TV.|Tôi ngủ thiếp đi trước tivi.
+We couldn't find a place to park.|Chúng tôi không tìm được chỗ đỗ xe.
+She works in the food industry.|Cô ấy làm trong ngành thực phẩm.
+Let's stop at the next gas station.|Mình dừng ở trạm xăng tới nhé.
+It's hard to get out of bed on cold mornings.|Sáng lạnh thì khó mà ra khỏi giường.
+He gave his word that he would come.|Anh ấy đã hứa là sẽ đến.
+The concert was a great success.|Buổi hòa nhạc thành công lớn.
+We usually have dinner at seven.|Chúng tôi thường ăn tối lúc bảy giờ.
+My brother is a high school student.|Em trai tôi là học sinh cấp ba.
+Please be honest with me.|Hãy thành thật với tôi.
+He studies information technology at university.|Anh ấy học ngành công nghệ thông tin ở đại học.
+He insisted that he was right.|Anh ấy khẳng định rằng mình đúng.
+The offer is limited to new customers.|Ưu đãi chỉ giới hạn cho khách hàng mới.
+This airline offers flights at a low cost.|Hãng bay này có vé giá rẻ.
+More recently, she has started running.|Gần đây hơn, cô ấy bắt đầu chạy bộ.
+"Is he coming?" "Obviously not."|"Anh ấy có đến không?" "Rõ ràng là không."
+She works in an office building downtown.|Cô ấy làm việc ở một tòa nhà văn phòng trong trung tâm.
+Everyone can play a part in saving water.|Ai cũng có thể góp phần tiết kiệm nước.
+I'm pretty sure I locked the door.|Tôi khá chắc là mình đã khóa cửa.
+Her shop is a real success story.|Cửa hàng của cô ấy là một câu chuyện thành công thật sự.
+The worst thing is that I lost my phone too.|Điều tệ nhất là tôi cũng làm mất điện thoại.
+That's a useful piece of information.|Đó là một thông tin hữu ích.
+There is absolutely nothing in the fridge.|Trong tủ lạnh tuyệt nhiên không có gì.
+The song became popular across the continent.|Bài hát trở nên nổi tiếng khắp lục địa.
+I was born in Da Nang.|Tôi sinh ra ở Đà Nẵng.
+The report brought to light many problems.|Bản báo cáo đưa nhiều vấn đề ra ánh sáng.
+We will continue to do our best.|Chúng tôi sẽ tiếp tục cố gắng hết sức.
+The end result was better than we expected.|Kết quả cuối cùng tốt hơn chúng tôi mong đợi.
+She is experienced in teaching young children.|Cô ấy có kinh nghiệm dạy trẻ nhỏ.
+I can't find time to exercise.|Tôi không thu xếp được thời gian để tập thể dục.
+Rain is important for food production.|Mưa rất quan trọng cho sản xuất lương thực.
+The country depends on foreign aid.|Đất nước đó phụ thuộc vào viện trợ nước ngoài.
+The recipe was passed from generation to generation.|Công thức này được truyền từ đời này sang đời khác.
+He wants to get rich quickly.|Anh ấy muốn giàu nhanh.
+I'm glad that you came.|Tôi mừng là bạn đã đến.
+She wants to go to university next year.|Cô ấy muốn vào đại học năm sau.
+My sister had a baby last month.|Tháng trước chị tôi sinh em bé.
+Send your CV to human resources.|Gửi hồ sơ xin việc cho phòng nhân sự.
+They are identical twins, so it's hard to tell them apart.|Họ là sinh đôi cùng trứng, nên khó phân biệt.
+I agree with the idea in principle.|Về nguyên tắc tôi đồng ý với ý tưởng này.
+There is a good school in the neighborhood.|Trong khu phố có một trường tốt.
+The results indicate that the plan works.|Kết quả cho thấy rằng kế hoạch có hiệu quả.
+Please leave me alone, I'm busy.|Làm ơn để tôi yên, tôi đang bận.
+You look great in that dress.|Bạn mặc chiếc váy đó trông tuyệt lắm.
+Scientists made a discovery about the moon.|Các nhà khoa học có một phát hiện về mặt trăng.
+I made an error in the last question.|Tôi mắc lỗi ở câu cuối.
+He is an office worker in the city.|Anh ấy là nhân viên văn phòng ở thành phố.
+I heard the news on the radio.|Tôi nghe tin trên đài.
+The decorations were a bit over the top.|Đồ trang trí hơi quá lố.
+"Should we call him?" "Perhaps not."|"Mình có nên gọi anh ấy không?" "Có lẽ không."
+She joined a political party.|Cô ấy gia nhập một đảng chính trị.
+Please print out two copies.|Vui lòng in ra hai bản.
+The bank provides a service for students.|Ngân hàng cung cấp một dịch vụ cho sinh viên.
+See you tonight at the cinema.|Hẹn gặp tối nay ở rạp chiếu phim nhé.
+Doctors share information about patients carefully.|Bác sĩ chia sẻ thông tin về bệnh nhân rất cẩn thận.
+The driver signalled to me to cross.|Người lái xe ra hiệu cho tôi qua đường.
+Social interaction is important for children.|Tương tác xã hội rất quan trọng với trẻ em.
+Let's take a walk after dinner.|Ăn tối xong mình đi dạo nhé.
+We want the best possible result.|Chúng tôi muốn kết quả tốt nhất có thể.
+The doctor treats each patient with care.|Bác sĩ điều trị từng bệnh nhân rất chu đáo.
+Many old buildings are under threat.|Nhiều tòa nhà cũ đang bị đe dọa.
+We don't know the result yet, so let's wait and see.|Chưa biết kết quả, nên cứ chờ xem.
+People from every walk of life came to the festival.|Người thuộc đủ mọi tầng lớp đến lễ hội.
+After the storm, life slowly got back to normal.|Sau cơn bão, cuộc sống dần trở lại bình thường.
+The room is small by design.|Căn phòng nhỏ là có chủ ý.
+He wrote a computer program to sort the files.|Anh ấy viết một chương trình máy tính để sắp xếp tệp.
+The orchestra played in a big concert hall.|Dàn nhạc chơi trong một phòng hòa nhạc lớn.
+A judge must avoid any conflict of interest.|Thẩm phán phải tránh mọi xung đột lợi ích.
+Strange fish live in the deep ocean.|Những loài cá lạ sống ở biển sâu.
+City life is entirely different from village life.|Cuộc sống thành phố hoàn toàn khác cuộc sống làng quê.
+Their marriage fell apart after two years.|Cuộc hôn nhân của họ tan vỡ sau hai năm.
+Some birds feed on insects.|Một số loài chim ăn côn trùng.
+I find old maps fascinating.|Tôi thấy bản đồ cổ rất cuốn hút.
+We play football just for fun.|Chúng tôi đá bóng chỉ cho vui.
+Their house is for sale.|Nhà họ đang được rao bán.
+I gained weight during the holidays.|Tôi tăng cân trong kỳ nghỉ.
+I don't have time to go into detail now.|Giờ tôi không có thời gian đi vào chi tiết.
+He has a tendency to talk too much.|Anh ấy có xu hướng nói quá nhiều.
+The husband and wife run a small café.|Đôi vợ chồng điều hành một quán cà phê nhỏ.
+Most people are in favor of the new park.|Phần lớn mọi người ủng hộ công viên mới.
+My grandparents are in good health.|Ông bà tôi khỏe mạnh.
+Can you keep an eye on my bag?|Bạn để mắt đến túi của tôi giúp được không?
+She always wants to have the last word.|Cô ấy lúc nào cũng muốn nói câu cuối cùng.
+I learned a lesson from that mistake.|Tôi rút ra bài học từ lỗi đó.
+I was lucky enough to get a ticket.|Tôi đủ may mắn để mua được vé.
+It's easy to make friends at university.|Ở đại học dễ kết bạn.
+"I forgot your book." "Never mind."|"Tôi quên mang sách của bạn rồi." "Không sao."
+I had a dream about my grandmother.|Tôi nằm mơ thấy bà tôi.
+The rent is cheap relative to the city centre.|Tiền thuê nhà rẻ so với trung tâm thành phố.
+He was the first in his family to be born in the city.|Anh ấy là người đầu tiên trong nhà được sinh ra ở thành phố.
+This is only a short term plan.|Đây chỉ là kế hoạch ngắn hạn.
+Don't put pressure on your children.|Đừng gây áp lực lên con cái.
+This map is out of date.|Tấm bản đồ này đã lỗi thời.
+I made a mistake, but I will put it right.|Tôi đã mắc lỗi, nhưng tôi sẽ sửa cho đúng.
+Your name sounds familiar.|Tên bạn nghe quen quen.
+She wants to publish a book about her travels.|Cô ấy muốn xuất bản một cuốn sách về những chuyến đi của mình.
+The bakery is next door to the bank.|Tiệm bánh ở ngay cạnh ngân hàng.
+Tea is a good alternative to coffee.|Trà là thứ thay thế tốt cho cà phê.
+Can I have a taste of your soup?|Cho tôi nếm thử súp của bạn được không?
+They talked behind a closed door.|Họ nói chuyện sau cánh cửa đóng kín.

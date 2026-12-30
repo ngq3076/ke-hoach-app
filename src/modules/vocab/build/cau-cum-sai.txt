@@ -37,3 +37,12 @@ school bus|I go to school by bus.
 arrive in|The queen arrived in a golden carriage.
 callback function|Pass a callback to the function.
 confirmation email|You will receive a confirmation by email.
+patient with|The doctor treats each patient with care.
+of interest|A judge must avoid any conflict of interest.
+break the law|Nothing can break the laws of physics.
+build a house|They live in a newly built house.
+closed door|He gently closed the door.
+next door to|There was a sudden burst of laughter from next door.
+have the power to|They believed the king had divine power.
+have a taste|She has good taste in clothes.
+alternative to|We took an alternative route to avoid the traffic.

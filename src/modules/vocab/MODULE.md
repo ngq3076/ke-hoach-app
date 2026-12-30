@@ -109,7 +109,7 @@ Người dùng yêu cầu ngày 29/12/2026: từ nào cũng phải đủ. `build
 - Đã soạn tay 6.100 từ, từ nào cũng có câu ví dụ trọn vẹn kèm dịch: toàn bộ cấp A và B1, 1.150 từ B2, 735 từ C.
 - Còn 2.206 từ (dấu `d`) dùng nghĩa từ điển cũ: ví dụ thường là mảnh câu, văn phong cổ. Nếu soạn tiếp thì làm B2 trước, theo mẫu `build/core-b1.vi.txt`.
 - 1.988 câu theo nghĩa (`cau-a1`, `cau-a2`, `cau-b1`) do AI soạn, máy kiểm đủ nghĩa và mẫu câu, chưa có người thứ hai soát.
-- Câu của cụm (`kx`) máy ghép từ các câu đã soạn; các câu khớp không nguyên văn và thành ngữ đã đọc lại, 38 câu sai nghĩa bị loại (`cau-cum-sai.txt`). Cấp A, B1 còn 5.478 cụm chưa có câu.
+- Câu của cụm (`kx`) máy ghép từ các câu đã soạn; các câu khớp không nguyên văn và thành ngữ đã đọc lại, 47 câu sai nghĩa bị loại (`cau-cum-sai.txt`). Cấp A, B1 còn 5.085 cụm chưa có câu.
 - Từ nào cũng có ví dụ; 89% có kèm câu dịch tiếng Việt.
 - Nghĩa còn cũ, lệch hoặc khó đọc (lấy mẫu ngẫu nhiên): cấp B khoảng 3 đến 5 trên 100 từ, cấp C khoảng 1 trên 20.
 - Họ từ: đã chặn hơn 180 cặp trông giống nhưng khác nghĩa (let/letter, take/mistake) ở `families.json`; 57% số từ có. Cấp A, B1 chỉ giữ thành viên có nghĩa soạn tay (`ho-tu.vi.txt`), đã bỏ cặp sai như mug/mugger, mistake/taker. Lưu ý riêng: 366 từ, phần lớn là cặp dễ nhầm.
@@ -159,3 +159,4 @@ Khi có mã, thử trên điện thoại thật:
 - 30/12/2026: so phiên âm với ba nguồn và sửa 817 từ, thêm giọng Mỹ; thêm 391 nhóm từ gần giống (evolution/revolution...); viết bộ xuất kho để đặt trên mạng.
 - 30/12/2026: mỗi nghĩa một câu cho cấp A, B1; chủ đề Lập trình web; từ chức năng; bảng dạng biến đổi; 5 cụm hay dùng đứng đầu; dịch phrasal verb; soát họ từ; sửa phiên âm thiếu dấu dài; thêm bảng nhật ký ôn.
 - 30/12/2026: đối chiếu phần tra dạng biến đổi với MorphyNet và SCOWL: sửa khóa hỏng do ghi chú trong ngoặc (tra lay, lain không ra lie); thêm 20 động từ, 8 số nhiều bất quy tắc và 19 dạng chỉ để tra; chặn khoảng 630 gợi ý sai của luật đuôi; thêm `doi-chieu-dang.mjs` và ca mẫu trong `check-data.mjs`.
+- 30/12/2026: câu cho cụm hay dùng: sửa lỗi một câu bị đánh dấu sai làm cả cụm mất câu; khớp dạng bất quy tắc (had, came) khi tìm câu; soạn 333 câu mới cho các cụm hay gặp nhất. 5 cụm đầu của mỗi từ có câu: 3.317 trên 10.565 (trước là 2.766); cấp A, B1 còn 5.085 cụm chưa có câu.
