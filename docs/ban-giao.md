@@ -13,6 +13,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 
 ## Mới làm
 - Từ vựng: người dùng bắt buộc kho phải đủ mọi tiêu chí (`src/modules/vocab/MODULE.md`, mục Tiêu chí bắt buộc). Cấp A và B1 đã đủ (4.215 từ). Còn 2.206 từ B2, C chưa soạn: làm B2 trước, theo mẫu `build/core-b1.vi.txt`. Chưa viết mã app.
+- Đánh giá chỗ yếu của app và kho từ, đề xuất chờ duyệt: `docs/DANH-GIA.md`.
 - Kế hoạch tối ưu: `docs/TOI-UU.md`. Kho từ đã đóng gói để đặt trên mạng (nhánh `kho-tu`), chờ duyệt repo công khai.
 - Giao diện chi tiết đợt 1: `docs/thiet-ke/chi-tiet/`, 19 khung, chờ duyệt. Bảng bấm thử: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư).
 - Chỉ sửa `Main.dc.html`, rồi chạy `dung-khung.mjs` để dựng lại các khung khác và bản web.

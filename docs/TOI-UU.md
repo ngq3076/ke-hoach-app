@@ -41,7 +41,7 @@ Dung lượng đo được, đã nén gzip:
 
 ## 3. Dữ liệu và đồng bộ
 - Ghi vào máy trước, màn đổi ngay, rồi đẩy lên máy chủ sau. Mất mạng thì xếp hàng chờ.
-- Kéo về chỉ những dòng có `updated_at` mới hơn lần trước. Không giữ kết nối thời gian thực ở đợt 1.
+- Kéo về chỉ những dòng mới hơn lần trước, theo số thứ tự do máy chủ đánh. Không dùng `updated_at` của máy: sửa lúc mất mạng rồi đẩy muộn sẽ bị bỏ sót. Không giữ kết nối thời gian thực ở đợt 1.
 - Chỉ đọc khoảng ngày đang xem (tuần này, tuần trước, tuần sau).
 - Danh sách dài chỉ vẽ phần đang thấy.
 
