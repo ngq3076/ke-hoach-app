@@ -11,35 +11,38 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Trường là IUH (người dùng xác nhận 29/12). Quy chế cho F: https://pdt.iuh.edu.vn/quy-che-dao-tao.
 - Bản cài Android dựng qua GitHub.
 
-## Mới làm (30/12, đã duyệt 5 việc trong `docs/DANH-GIA.md`)
-- Bản thử nhắc hẹn: mã ở `ban-thu/nhac-hen/`, cách cài và thử ở README cùng chỗ. **Chưa có bản cài.**
-- Đặc tả lõi: đồng bộ bằng `rev`, dấu xóa và thùng rác, sao lưu, học kỳ và môn, đăng nhập Google gốc. Chưa có mã.
-- Từ vựng cấp A, B1 làm sâu, thêm 208 từ Lập trình web. Dừng soạn B2, C. Chi tiết: `src/modules/vocab/MODULE.md`.
+- Chia dự án thành phần, làm theo `docs/KHUNG-QUAN-LY.md`; thứ tự mới ở `docs/KE-HOACH-DOT-1.md` (duyệt 30/12).
+- Preact thay React; repo công khai cho kho từ.
+
+## Mới làm (30/12)
+- Khung app `src/app/`: menu, 5 trang trống, chặn lỗi từng trang, đo dung lượng. Bước 1, chờ người dùng bấm thử.
+- Khung quản lý: `docs/KHUNG-QUAN-LY.md`, bảng tự sinh `docs/BANG.md`, `scripts/pham-vi.mjs` và hook chặn sửa lan.
+- Bản vẽ tách theo phần ở `docs/thiet-ke/chi-tiet/nguon/`; `Main.dc.html` nay là tệp dựng ra, không sửa tay. Phần logic bấm thử vẫn chung một tệp (`nguon/khung/logic.js`), bỏ đi khi có app thật.
+- Kho từ chuyển sang `noi-dung/kho-tu/`, thành phần riêng.
+- Bản thử nhắc hẹn: mã xong ở `ban-thu/nhac-hen/`, **chưa có bản cài**.
 - Bảng bấm thử giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj (riêng tư). Người dùng có tự lưu trên bảng: xem phiên bản trước khi đăng.
-- Chỉ sửa `Main.dc.html` rồi chạy `dung-khung.mjs`; riêng màn từ vựng chạy `dung-tu-vung.mjs`.
-- Phiên chạy nền chiều 30/12 (máy người dùng tắt): đối chiếu tra dạng biến đổi với MorphyNet và SCOWL (`build/doi-chieu-dang.mjs`), sửa khóa hỏng lay, lain, read, thêm 47 dạng, chặn khoảng 630 gợi ý sai; thêm câu cho 551 cụm hay dùng. Đã xuất lại kho lên nhánh `kho-tu`.
 
 ## Đang kẹt
 GitHub Actions không khởi động: "recent account payments have failed or your spending limit needs to be increased" (hai lần chạy ngày 30/12). Người dùng tự xử lý ở GitHub, Settings, Billing & plans. Không mua hay đổi hộ.
 
-## Còn lại
-1. Hết kẹt thì chạy lại workflow "Bản thử nhắc hẹn", xem kết quả máy ảo, sửa lỗi, đưa người dùng link tải. Xong khi nhắc nổ trên điện thoại thật lúc app đóng và sau khi khởi động lại.
-2. Người dùng bấm thử 5 việc trên bảng rồi duyệt giao diện. Màn học kỳ, môn, thùng rác, xuất dữ liệu chưa vẽ.
-3. Viết mã theo chặng trong `docs/KE-HOACH-DOT-1.md`.
-4. Từ vựng, khi rảnh: câu cho 5.085 cụm cấp A, B1 còn thiếu (`build/cau-cum.vi.txt`; danh sách: `node build/build-links.mjs --src <nguồn> --thieu-cau <tệp>`, cột cuối là độ hay gặp); nhờ giảng viên soát 200 từ.
+- Repo `ngq3076/ke-hoach-app-kho-tu`: đã duyệt nhưng phiên cloud không được tạo repo mới. Người dùng tạo (Public, không thêm README), rồi đẩy nhánh `kho-tu` sang đó.
 
-## Chạy và kiểm tra (đều đạt ngày 30/12)
-- `node scripts/check.mjs`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`; `node src/modules/vocab/build/check-data.mjs`.
-- Đối chiếu tra từ: `node src/modules/vocab/build/doi-chieu-dang.mjs --src <nguồn>` (nguồn tải bằng `fetch-sources.sh`, nay có thêm SCOWL).
-- Phiên chạy nền 30/12 chạy lại được: `check.mjs`, `check-data.mjs`, `npm test` và `npx tsc` trong `ban-thu/nhac-hen` (Node 22). Không chạy được `thu-giao-dien.py` (môi trường cloud không có Chrome, Playwright); không dựng được bản cài (cloud chặn tải Android SDK).
-- Trong `ban-thu/nhac-hen` (Node 24): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (plugin giả, chạy trong Chrome).
+## Còn lại
+1. Người dùng bấm thử khung và duyệt bước 1.
+2. Bước 2: `data` lưu trên máy, theo `src/core/data/README.md`. Sửa lõi nên trình cách làm trước khi viết.
+3. Người dùng duyệt giao diện Lịch (tính năng đầu tiên). Màn học kỳ, môn, thùng rác, xuất dữ liệu chưa vẽ.
+4. Hết kẹt GitHub: chạy lại "Bản thử nhắc hẹn", đưa người dùng link tải.
+5. Khi rảnh: câu cho 5.085 cụm cấp A, B1 (`noi-dung/kho-tu/build/cau-cum.vi.txt`); nhờ giảng viên soát 200 từ.
+
+## Chạy và kiểm tra (đạt ngày 30/12)
+- `npm run kiem`, `npm run build`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`; `node noi-dung/kho-tu/build/check-data.mjs`.
+- Trong `ban-thu/nhac-hen` (Node 24): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome).
 
 ## Chưa kiểm chứng
 - Phần Java của bản thử chưa từng biên dịch; nhắc hẹn chưa chạy trên máy ảo hay máy thật.
 - Nhắc cho mục thêm trên web khi chưa mở app: cách làm và độ trễ chưa thử.
-- Giấy phép nghĩa tiếng Việt (`src/modules/vocab/build/SOURCES.md`): repo để riêng tư.
+- Giấy phép nghĩa tiếng Việt (`noi-dung/kho-tu/build/SOURCES.md`): repo để riêng tư.
 
 ## Chờ người dùng trả lời
-- Tạo repo công khai cho kho từ? Dùng Preact thay React? (`docs/TOI-UU.md`)
 - Duyệt giao diện? Web hiện trạng thái "điện thoại đã nhận" cho từng lời nhắc?
 - E mẫu ghi chú sau buổi dạy có vào đợt nào không?

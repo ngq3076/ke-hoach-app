@@ -1,0 +1,28 @@
+{
+  "name": "ke-hoach-app",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/do-nang.mjs",
+    "xem": "vite build --mode xem && node scripts/dong-goi-xem.mjs",
+    "test": "vitest run",
+    "kiem": "node scripts/check.mjs && tsc --noEmit && vitest run && node --test --experimental-strip-types src/core/reminders/*.test.ts",
+    "bang": "node scripts/bang.mjs",
+    "prepare": "git config core.hooksPath .githooks || exit 0"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

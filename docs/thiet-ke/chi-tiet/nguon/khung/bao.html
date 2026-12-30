@@ -1,0 +1,4 @@
+  <!-- Báo đã làm gì, kèm Hoàn tác -->
+  <sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
+    <div role="status" style="position: absolute; left: 16px; right: 16px; bottom: {{ toastBottom }}; background: #131a2e; color: #ffffff; border-radius: 14px; padding: 6px 6px 6px 16px; min-height: 44px; display: flex; align-items: center; gap: 8px"><span style="flex: 1; font-size: 14px">{{ toastText }}</span><sc-if value="{{ canUndo }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ undo }}" style="min-height: 44px; padding: 0 10px; border: 0; background: transparent; color: #b9cbff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Hoàn tác</button></sc-if><button type="button" onClick="{{ closeToast }}" aria-label="Đóng thông báo" style="width: 44px; height: 44px; border: 0; background: transparent; color: #ffffff; font: inherit; font-size: 20px; cursor: pointer">×</button></div>
+  </sc-if>

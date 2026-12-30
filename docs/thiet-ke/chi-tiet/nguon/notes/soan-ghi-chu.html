@@ -1,0 +1,14 @@
+  <!-- Soạn ghi chú -->
+  <sc-if value="{{ is.note }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; padding: 8px 20px 16px; display: flex; flex-direction: column; gap: 12px">
+      <input type="text" aria-label="Tiêu đề" placeholder="Tiêu đề" value="{{ nt.title }}" onChange="{{ nt.setTitle }}" style="height: 48px; border: 0; background: transparent; color: #131a2e; font: inherit; font-size: 22px; font-weight: 700">
+      <textarea aria-label="Nội dung" placeholder="Viết ở đây" value="{{ nt.body }}" onChange="{{ nt.setBody }}" style="flex: 1; min-height: 0; resize: none; box-sizing: border-box; border: 0; border-radius: 16px; padding: 16px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px; line-height: 1.55"></textarea>
+      <div role="group" aria-label="Vai" style="display: flex; gap: 8px"><sc-for list="{{ nt.chips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Gắn với mốc<select value="{{ nt.ms }}" onChange="{{ nt.setMs }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"><option value="">Không gắn</option><sc-for list="{{ nt.opts }}" as="o" hint-placeholder-count="2"><option value="{{ o.id }}">{{ o.title }}</option></sc-for></select></label>
+      <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 10px">
+        <button type="button" onClick="{{ nt.del }}" style="min-height: 52px; border: 1px solid #c5cde2; border-radius: 14px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">{{ nt.delLabel }}</button>
+        <button type="button" onClick="{{ nt.save }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Lưu ghi chú</button>
+      </div>
+    </div>
+  </sc-if>
+

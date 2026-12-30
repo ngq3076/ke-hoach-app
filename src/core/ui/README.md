@@ -12,3 +12,4 @@ Màn hẹp, chữ phóng to, tên môn rất dài.
 ## Lịch sử
 - 25/12/2026: tạo từ thiết kế đã duyệt.
 - 29/12/2026: vẽ bản chi tiết đợt 1.
+- 30/12/2026: viết `nen.css` (màu, chữ, nút, dòng danh sách). Phông nằm trong app, hai độ đậm 400 và 600.

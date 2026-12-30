@@ -2,8 +2,9 @@
   "id": "notes",
   "name": "Ghi chú",
   "phase": 1,
-  "status": "planned",
+  "status": "designed",
   "nav": "main",
+  "icon": "M6 3h9l4 4v14H6zM9 12h7M9 16h7",
   "routes": [
     "/notes"
   ],

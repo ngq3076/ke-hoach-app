@@ -2,8 +2,9 @@
   "id": "plan",
   "name": "Kế hoạch",
   "phase": 1,
-  "status": "planned",
+  "status": "designed",
   "nav": "main",
+  "icon": "M5 21V4h13l-3 4.5 3 4.5H5",
   "routes": [
     "/plan"
   ],

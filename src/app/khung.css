@@ -1,0 +1,17 @@
+/* Chỉ bố cục khung và menu. Nội dung trang do từng tiện ích lo. */
+.khung { height: 100dvh; display: flex; flex-direction: column; }
+.khung > main { flex: 1; min-height: 0; overflow-y: auto; padding-top: env(safe-area-inset-top); }
+.khung > nav { flex-shrink: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); background: var(--mat); border-top: 1px solid var(--vien); padding-bottom: env(safe-area-inset-bottom); }
+.khung > nav a { min-height: 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: var(--chu-phu); font-size: 0.75rem; text-align: center; text-decoration: none; }
+.khung > nav a:focus-visible { outline-offset: -4px; border-radius: 12px; }
+.khung > nav a[aria-current] { color: var(--nhan); font-weight: 600; }
+.khung > nav svg { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (min-width: 800px) {
+  .khung { flex-direction: row-reverse; }
+  .khung > main { padding: 12px 20px; }
+  .khung > nav { width: 220px; grid-auto-flow: row; grid-auto-rows: 48px; align-content: start; gap: 6px; padding: 32px 14px; border-top: 0; border-right: 1px solid var(--vien); }
+  .khung > nav a { min-height: 48px; flex-direction: row; justify-content: flex-start; gap: 12px; padding: 0 14px; border-radius: 12px; color: var(--chu); font-size: 1rem; }
+  .khung > nav a:hover { background: var(--nen); }
+  .khung > nav a[aria-current] { background: var(--nhan-nhat); color: var(--nhan-dam); }
+}

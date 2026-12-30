@@ -5,15 +5,18 @@ Web và Android: lịch tuần, ghi chú, mốc có checklist, nhắc hẹn. M�
 Phiên nào cũng chỉ bắt đầu từ file này, rồi mở đúng phần cần sửa.
 
 ## Bắt đầu một phiên
-1. Đọc `docs/ban-giao.md`: đang ở đâu, việc số 1 là gì.
-2. Tra bảng dưới, chỉ mở những gì ở cột "Đọc".
+1. Đọc `docs/KHUNG-QUAN-LY.md`: dự án chia phần thế nào, làm một việc theo các bước nào. **Phiên nào cũng theo khung này.**
+2. Đọc `docs/ban-giao.md`: đang ở đâu, việc số 1 là gì. Tình trạng từng phần: `docs/BANG.md`.
+3. Tra bảng dưới, chỉ mở những gì ở cột "Đọc".
 
 | Việc | Đọc | Không đọc |
 |---|---|---|
-| Sửa một tiện ích | `src/modules/<id>/` | tiện ích khác, ruột lõi |
+| Sửa một tiện ích | `src/modules/<id>/`, `src/core/CONTRACT.md` | tiện ích khác, ruột lõi, khung |
 | Thêm tiện ích | `docs/WORKFLOW.md` mục 1, `src/core/CONTRACT.md` | mã của tiện ích khác |
+| Sửa khung (menu, chuyển trang) | `src/app/` | tiện ích |
 | Sửa một dịch vụ lõi | `src/core/<dịch vụ>/`, `src/core/CONTRACT.md` | tiện ích không dùng dịch vụ đó |
-| Sửa một màn thiết kế | tên artboard ở `module.json` hoặc README của lõi | các artboard khác |
+| Sửa kho từ điển | `noi-dung/kho-tu/README.md` và tệp soạn tay của mục cần sửa | `src/` |
+| Sửa một màn thiết kế | `docs/thiet-ke/chi-tiet/nguon/<phần>/`, rồi chạy `dung-khung.mjs` | các màn khác, `Main.dc.html` (tệp dựng ra) |
 
 Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trước khi sửa.
 
@@ -47,7 +50,8 @@ Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập t
 3. Thêm tiện ích chỉ chạm ngoài thư mục của nó ở 3 chỗ: 1 dòng trong `src/modules/registry.ts`, 1 dòng ở bảng trên, file migration mang id của nó.
 4. Đổi phần nào thì sửa luôn `MODULE.md` hoặc `README.md` của phần đó.
 5. Khóa bí mật không nằm trong mã hay repo. AI chỉ gọi qua hàm máy chủ.
-6. Commit mở đầu bằng tên phần, ví dụ `[notes] thêm lọc theo thẻ`.
+6. Commit mở đầu bằng tên phần, ví dụ `[notes] thêm lọc theo thẻ`, và chỉ chứa tệp của phần đó. Git tự chặn nếu sửa lan.
+7. Khung (`src/app/`) không chứa tính năng và không gọi thẳng tiện ích nào.
 
 ## Phải xin duyệt trước khi làm
 - Tiện ích mới, hoặc đổi phạm vi một đợt.
@@ -57,8 +61,8 @@ Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập t
 Còn lại (sửa lỗi, đổi chữ, chỉnh giao diện trong một tiện ích) thì làm rồi báo.
 
 ## Trước khi báo xong
-- Sửa một tiện ích: `node scripts/check.mjs <id>` và test của tiện ích đó.
-- Sửa lõi: `node scripts/check.mjs` và toàn bộ test.
+- Mọi việc: `node scripts/pham-vi.mjs <phần>`, rồi `npm run kiem` (lần đầu cần `npm install`).
+- Sửa khung hoặc lõi: thêm `npm run build` để đo dung lượng.
 - Ghi một dòng "Lịch sử" ở phần đã sửa.
 - Dừng phiên thì ghi đè `docs/ban-giao.md`, tối đa 60 dòng.
 
@@ -67,7 +71,7 @@ Còn lại (sửa lỗi, đổi chữ, chỉnh giao diện trong một tiện í
 - Tổng kết (đã làm, dự định, chờ duyệt, không làm): `docs/TONG-KET.md`
 - Kế hoạch đã duyệt: `docs/PRD-dot-1.md`, `docs/ROADMAP.md`, `docs/KE-HOACH-DOT-1.md`
 - Báo cáo thiết kế: `docs/thiet-ke/bao-cao.md`, sơ đồ: `docs/thiet-ke/so-do.md`
-- Giao diện chi tiết đợt 1 (chờ duyệt): `docs/thiet-ke/chi-tiet/`, sửa `Main.dc.html` rồi chạy `dung-khung.mjs`
+- Giao diện chi tiết đợt 1 (chờ duyệt): `docs/thiet-ke/chi-tiet/`, sửa trong `nguon/` rồi chạy `dung-khung.mjs`
 - Khung sườn màn hình: `docs/thiet-ke/man-hinh/` (bản chép ngày 27/12; `canvas.json` ghi vị trí các khung)
 
 ## Cách làm việc với người dùng

@@ -1,0 +1,17 @@
+{
+  "khung": { "ten": "Khung app", "lop": "Khung", "trangThai": "building", "viec": "Bạn bấm thử khung, rồi thêm màn cài đặt chung khi có tính năng cần" },
+  "ui": { "ten": "Màu, chữ, thành phần", "lop": "Dùng chung", "trangThai": "building", "viec": "Thêm thành phần khi tính năng đầu tiên cần" },
+  "data": { "ten": "Dữ liệu", "lop": "Dùng chung", "trangThai": "planned", "viec": "Bước 2: lưu trên máy, đủ trường để đồng bộ sau" },
+  "reminders": { "ten": "Nhắc hẹn", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chờ GitHub hết chặn để dựng bản thử" },
+  "auth": { "ten": "Đăng nhập, xin quyền", "lop": "Dùng chung", "trangThai": "planned", "viec": "Bước 4, cùng đồng bộ" },
+  "capture": { "ten": "Ghi nhanh", "lop": "Dùng chung", "trangThai": "planned", "viec": "Sau Kế hoạch" },
+  "search": { "ten": "Tìm kiếm", "lop": "Dùng chung", "trangThai": "planned", "viec": "Sau Ghi chú" },
+  "today": { "viec": "Bước 3, sau Lịch" },
+  "calendar": { "viec": "Bước 3, tính năng làm đầu tiên" },
+  "plan": { "viec": "Bước 3, sau Hôm nay" },
+  "notes": { "viec": "Bước 3, sau Kế hoạch" },
+  "tools": { "viec": "Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu" },
+  "vocab": { "viec": "Bước 5: màn học trước, lịch ôn sau" },
+  "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Người dùng tạo repo công khai rồi đẩy lên; soạn câu cho cụm còn thiếu" },
+  "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Chờ GitHub hết chặn, dựng bản cài" }
+}

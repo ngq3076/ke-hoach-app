@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-const here = dirname(fileURLToPath(import.meta.url)), data = join(here, '../../../src/modules/vocab/data')
+const here = dirname(fileURLToPath(import.meta.url)), data = join(here, '../../../noi-dung/kho-tu/data')
 const read = (f) => JSON.parse(readFileSync(join(data, f), 'utf8'))
 const pick = ['desert', 'dessert', 'evolution', 'accept', 'access', 'look', 'decision', 'enjoy', 'discuss', 'go', 'advice', 'run', 'class']
 const words = {}

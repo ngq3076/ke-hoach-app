@@ -1,12 +1,13 @@
 # Lộ trình
-Cập nhật: 29/12/2026. Dạng Now / Next / Later, không đặt ngày vì chưa biết quỹ thời gian.
+Cập nhật: 30/12/2026. Dạng Now / Next / Later, không đặt ngày vì chưa biết quỹ thời gian.
 
 ## Now
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
 | Chốt phạm vi đợt 1 (`PRD-dot-1.md`) | xong 29/12 | |
 | Thiết kế chi tiết đợt 1 | đã vẽ, chờ duyệt | phạm vi đã chốt |
-| Code đợt 1 | chưa bắt đầu | thiết kế được duyệt |
+| Bước 1: khung app, 5 trang trống | đã viết, chờ bấm thử | |
+| Bước 2 đến 4: dữ liệu trên máy, từng tính năng, đồng bộ | chưa bắt đầu | duyệt khung; thiết kế của từng tính năng được duyệt |
 
 ## Next
 | Mục | Phụ thuộc |
@@ -31,3 +32,4 @@ Cập nhật: 29/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 ## Thay đổi
 - 27/12/2026: tạo mới.
 - 29/12/2026: chốt phạm vi, đã vẽ chi tiết đợt 1.
+- 30/12/2026: chia theo phần, mỗi tính năng làm trọn rồi mới sang cái kế; đồng bộ sau các tính năng.

@@ -1,11 +1,15 @@
-// Dựng các khung còn lại từ Main.dc.html, để điện thoại và web dùng chung một bộ logic thử.
-// Chạy: node docs/thiet-ke/chi-tiet/dung-khung.mjs   (sửa Main.dc.html xong thì chạy lại)
+// Dựng mọi khung từ thư mục nguon/, để điện thoại và web dùng chung một bộ logic thử.
+// Chạy: node docs/thiet-ke/chi-tiet/dung-khung.mjs   (sửa nguon/ xong thì chạy lại)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const here = dirname(fileURLToPath(import.meta.url))
 const dir = process.argv[2] || (existsSync(join(here, 'Main.dc.html')) ? here : join(here, '../project'))
-const main = readFileSync(join(dir, 'Main.dc.html'), 'utf8')
+// Main ghép từ thư mục nguon/: mỗi phần của app một thư mục, sửa màn nào thì chỉ mở tệp của màn đó. Đừng sửa thẳng Main.dc.html.
+const source = (file) => readFileSync(join(here, 'nguon', file), 'utf8')
+const ORDER = ['core/auth/dang-nhap', 'core/auth/quyen', 'core/reminders/man-khoa', 'khung/thanh-tren', 'today/hom-nay', 'calendar/lich', 'calendar/chi-tiet-buoi', 'calendar/them-sua-buoi', 'plan/ke-hoach', 'plan/chi-tiet-moc', 'plan/tao-sua-moc', 'plan/chi-tiet-viec', 'notes/ghi-chu', 'notes/soan-ghi-chu', 'core/search/tim-kiem', 'tools/tien-ich', 'plan/mau-checklist', 'khung/muc-chinh', 'core/capture/ghi-nhanh', 'khung/bao']
+const main = source('khung/dau.html') + ORDER.map((file) => source(`${file}.html`)).join('') + source('khung/cuoi.html').replace('@@LOGIC@@', () => source('khung/logic.js'))
+writeFileSync(join(dir, 'Main.dc.html'), main)
 const font = main.match(/<link rel="stylesheet"[^>]*>/)[0]
 const page = (title, body, script) => `<!doctype html>
 <html lang="vi">

@@ -1,0 +1,23 @@
+  <!-- Tạo, sửa mốc -->
+  <sc-if value="{{ is.msForm }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 14px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Tên mốc<input type="text" value="{{ g.title }}" onChange="{{ gset.title }}" placeholder="Ví dụ: Nộp báo cáo" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div role="group" aria-label="Mẫu checklist" style="display: flex; gap: 8px"><sc-for list="{{ typeChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Ngày<input type="date" value="{{ g.date }}" onChange="{{ gset.date }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Giờ<input type="time" value="{{ g.time }}" onChange="{{ gset.time }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      </div>
+      <section style="display: flex; flex-direction: column">
+        <h2 style="margin: 4px 0; font-size: 16px; font-weight: 600">Các bước chuẩn bị</h2>
+        <sc-if value="{{ squeezed }}" hint-placeholder-val="{{ false }}"><div style="border-radius: 12px; padding: 12px 14px; background: #ffe3c7; color: #6b2f00; font-size: 14px">Mốc khá gần, nên các bước đầu dồn vào hôm nay.</div></sc-if>
+        <sc-for list="{{ gsteps }}" as="s" hint-placeholder-count="5">
+          <div style="display: flex; align-items: center; gap: 10px; min-height: 56px; border-bottom: 1px solid #d9deea"><span style="width: 78px; font-size: 13px; color: #515b73">{{ s.when }}</span><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.edit }}" style="flex: 1; min-width: 0; height: 44px; border: 0; background: transparent; color: #131a2e; font: inherit; font-weight: 500"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #515b73; font: inherit; font-size: 20px; cursor: pointer">×</button></div>
+        </sc-for>
+      </section>
+    </div>
+    <div style="padding: 12px 20px 20px; background: #ffffff; border-top: 1px solid #d9deea; display: flex; flex-direction: column; gap: 8px">
+      <sc-if value="{{ hasErr }}" hint-placeholder-val="{{ false }}"><div role="alert" style="color: #a11616; font-size: 14px; font-weight: 600">{{ err }}</div></sc-if>
+      <button type="button" onClick="{{ saveMs }}" style="min-height: 52px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Lưu mốc và đặt nhắc</button>
+    </div>
+  </sc-if>
+

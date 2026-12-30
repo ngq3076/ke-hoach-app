@@ -30,3 +30,9 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Dừng soạn thêm từ B2, C | 5 từ mỗi ngày thì A và B1 đã đủ hơn 2 năm |
 | 30/12/2026 | Nhắc quan trọng đặt trước 60 ngày, không phải 7 ngày như đề xuất đầu; 7 ngày chỉ áp cho từ vựng | nếu chỉ 7 ngày thì lâu không mở app là mất nhắc hạn nộp |
 | 30/12/2026 | Từ dễ nhầm nằm ở nhiều nhóm thì hiện ở cả các nhóm | người dùng thấy dễ nhớ hơn |
+| 30/12/2026 | Chia dự án thành 4 lớp: khung, tính năng, dùng chung, nội dung; sửa phần nào chỉ đổi tệp phần đó, git tự chặn sửa lan | người dùng yêu cầu, để sửa một tính năng không động cả app |
+| 30/12/2026 | Mọi phiên làm theo `docs/KHUNG-QUAN-LY.md` | người dùng yêu cầu có khung quản lý chung, dùng được cả ở Claude Code |
+| 30/12/2026 | Đổi thứ tự: khung, dữ liệu trên máy, từng tính năng, đồng bộ, Từ vựng. Đồng bộ lùi lại sau các tính năng | có thứ dùng thử sớm; vẫn ghi sẵn trường cần cho đồng bộ |
+| 30/12/2026 | Dùng Preact 11 thay React | nhẹ hơn khoảng 59 KB, cách viết gần như giống |
+| 30/12/2026 | Tạo repo công khai `ke-hoach-app-kho-tu`, chỉ chứa từ tự soạn và nguồn mở | app tải kho từ trên mạng; sửa từ không phải cài lại app |
+| 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |

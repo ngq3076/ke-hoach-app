@@ -10,6 +10,7 @@ Làm hay sửa tiện ích chỉ cần đọc file này, không cần đọc ru�
 | `phase` | 1, 2, 3 hoặc `"later"` |
 | `status` | `planned`, `designed`, `building`, `live`, `off` |
 | `nav` | `main` (5 mục chính) hoặc `tools` (nằm trong mục Tiện ích) |
+| `icon` | nét vẽ SVG 24x24, bắt buộc với `nav: "main"` |
 | `routes` | đường dẫn của tiện ích, không trùng nhau |
 | `tables` | bảng riêng, tiền tố là id (`timetable-photo` thành `timetable_photo_`) |
 | `screens` | tên artboard trong bản thiết kế |
@@ -29,8 +30,13 @@ Làm hay sửa tiện ích chỉ cần đọc file này, không cần đọc ru�
 - `reminders`: đặt, hoãn, hủy lời nhắc, và phải khai loại `quan-trong` hay `tu-vung`.
 - `ui`: màu, chữ, thành phần dùng chung.
 
+## Trang
+- Mỗi tiện ích có `Trang.tsx`, xuất mặc định một component Preact. Khung tải nó khi người dùng mở.
+- Trang nhận `TrangProps` (`src/core/tien-ich.ts`): `thamSo` là phần `:ten` trong đường dẫn; `tienIch` chỉ mục Tiện ích dùng.
+- Trang lỗi thì khung tự chặn, không cần tự bắt.
+
 ## Quy ước
 - Đăng ký ở `src/modules/registry.ts`, mỗi tiện ích một dòng.
-- Lõi không gọi tên riêng tiện ích nào, chỉ đọc danh sách đó rồi đưa cho mục Tiện ích.
+- Khung (`src/app/`) và lõi không gọi tên riêng tiện ích nào, chỉ đọc danh sách đó rồi đưa cho mục Tiện ích.
 - Tắt một tiện ích không được làm hỏng phần khác.
 - Hai tiện ích cần chung thứ gì thì đưa xuống lõi, theo mục 3 của `docs/WORKFLOW.md`.

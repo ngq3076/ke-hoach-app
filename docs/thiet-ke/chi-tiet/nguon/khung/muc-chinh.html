@@ -1,0 +1,8 @@
+  <!-- Nút ghi nhanh và 5 mục chính -->
+  <sc-if value="{{ isTab }}" hint-placeholder-val="{{ true }}">
+    <button type="button" onClick="{{ openCapture }}" aria-label="Ghi nhanh" style="position: absolute; right: 20px; bottom: 88px; width: 58px; height: 58px; border: 0; border-radius: 18px; background: #1d4ed8; color: #ffffff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(19, 26, 46, 0.28); cursor: pointer"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    <nav aria-label="Mục chính" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); height: 72px; flex-shrink: 0; background: #ffffff; border-top: 1px solid #d9deea">
+      <sc-for list="{{ nav }}" as="n" hint-placeholder-count="5"><button type="button" aria-current="{{ n.cur }}" onClick="{{ n.go }}" style="border: 0; background: transparent; color: {{ n.fg }}; font: inherit; font-size: 12px; font-weight: {{ n.fw }}; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 0; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ n.d }}"/></svg>{{ n.label }}</button></sc-for>
+    </nav>
+  </sc-if>
+

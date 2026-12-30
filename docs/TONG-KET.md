@@ -1,4 +1,4 @@
-# Tổng kết đến 29/12/2026
+# Tổng kết đến 30/12/2026
 Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.md`.
 
 ## Đã làm
@@ -8,11 +8,12 @@ Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.m
 | Khung sườn 22 màn (web, Android, Từ vựng) | `thiet-ke/man-hinh/` |
 | Bộ quy tắc, cấu trúc module, script kiểm tra | `../CLAUDE.md`, `WORKFLOW.md`, `../scripts/` |
 | Đặc tả đợt 1 theo từng phần | `../src/core/`, `../src/modules/` |
-| Kho từ 8.306 từ, 76 gói; cấp A và B1 (4.215 từ) đủ mọi tiêu chí, mỗi nghĩa một câu; 208 từ Lập trình web; đặc tả Từ vựng | `../src/modules/vocab/` |
+| Kho từ 8.306 từ, 76 gói; cấp A và B1 (4.215 từ) đủ mọi tiêu chí, mỗi nghĩa một câu; 208 từ Lập trình web; đặc tả Từ vựng | `../noi-dung/kho-tu/`, `../src/modules/vocab/` |
+| Khung quản lý: chia phần, bảng tình trạng, chặn sửa lan | `KHUNG-QUAN-LY.md`, `BANG.md` |
 | PRD, lộ trình, kế hoạch đợt 1 | `PRD-dot-1.md`, `ROADMAP.md`, `KE-HOACH-DOT-1.md` |
 | Giao diện chi tiết đợt 1, 19 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
 
-Chưa có dòng mã app nào.
+Mã app: khung với 5 trang trống (`../src/app/`), chưa có tính năng. Tình trạng từng phần: `BANG.md`.
 
 ## Đã duyệt
 Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 (trừ E, G): `DECISIONS.md`.
@@ -21,15 +22,13 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 | Việc | Mình đề xuất |
 |---|---|
 | Giao diện chi tiết đợt 1 (`thiet-ke/chi-tiet/`) | bấm thử 5 việc rồi duyệt |
-| Repo công khai cho kho từ; Preact thay React (`TOI-UU.md`) | cả hai |
-| Bản thử nhắc hẹn tối giản, làm trước khi duyệt hết giao diện (chặng 1a) | làm ngay |
 | Web hiện "điện thoại đã nhận" hay "chưa thấy điện thoại nhận" cho từng lời nhắc | đưa vào đợt 1 |
 | E mẫu ghi chú sau buổi dạy | chưa đề xuất đợt |
 | G tính điểm | không làm; báo cáo đã duyệt để ở mục chưa làm |
 
 ## Dự định (sau khi duyệt)
 1. Duyệt giao diện chi tiết đợt 1.
-2. Viết mã theo chặng 1 đến 5 (`KE-HOACH-DOT-1.md`), dùng thật 2 tuần.
+2. Viết mã theo bước 1 đến 5 (`KE-HOACH-DOT-1.md`), dùng thật 2 tuần.
 3. Từ vựng; đợt 2 (ảnh thời khóa biểu, thông báo, tự xếp lịch); đợt 3 (lộ trình học).
 4. Để sau: Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.
 
@@ -50,7 +49,7 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 - Chưa thử gì trên điện thoại thật (nhắc hẹn, thông báo, phát âm, tải gói).
 - Persona, empathy map là giả định; 6 câu tự phỏng vấn chưa trả lời; chưa rõ bạn có dùng thử app sẵn có 1 tuần không.
 - Giao diện đợt 1 đã thử logic bằng script và xem ảnh; chưa ai bấm thử thật.
-- Giấy phép nghĩa tiếng Việt chưa rõ (`../src/modules/vocab/build/SOURCES.md`).
+- Giấy phép nghĩa tiếng Việt chưa rõ (`../noi-dung/kho-tu/build/SOURCES.md`).
 
 ## Cố ý không đóng vào zip
 Nguồn từ điển tải về (khoảng 200 MB, của bên thứ ba). Tải lại bằng `fetch-sources.sh`, đối chiếu `sources.sha256`. Chỉ cần khi dựng lại kho; kho đã dựng nằm sẵn trong zip.

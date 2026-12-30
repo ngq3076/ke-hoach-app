@@ -1,0 +1,10 @@
+  <!-- Mẫu checklist -->
+  <sc-if value="{{ is.templates }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+      <div role="group" aria-label="Mẫu" style="display: flex; gap: 8px"><sc-for list="{{ tplChips }}" as="c" hint-placeholder-count="3"><button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{ c.bd }}; background: {{ c.bg }}; color: {{ c.fg }}; font: inherit; font-weight: 600; font-size: 14px; cursor: pointer">{{ c.label }}</button></sc-for></div>
+      <p style="margin: 0; font-size: 14px; color: #515b73">Số bên trái là số ngày trước mốc. Mốc đã tạo không đổi theo.</p>
+      <sc-for list="{{ tplSteps }}" as="s" hint-placeholder-count="5"><div style="display: flex; align-items: center; gap: 10px"><input type="number" min="0" max="60" aria-label="{{ s.ariaOff }}" value="{{ s.off }}" onChange="{{ s.setOff }}" style="width: 64px; height: 46px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit"><input type="text" aria-label="{{ s.aria }}" value="{{ s.t }}" onChange="{{ s.setT }}" style="flex: 1; min-width: 0; height: 46px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 12px; background: #ffffff; color: #131a2e; font: inherit"><button type="button" aria-label="{{ s.rm }}" onClick="{{ s.remove }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #515b73; font: inherit; font-size: 20px; cursor: pointer">×</button></div></sc-for>
+      <button type="button" onClick="{{ addTpl }}" style="min-height: 48px; border: 1px solid #1d4ed8; border-radius: 12px; background: #ffffff; color: #1d4ed8; font: inherit; font-weight: 600; cursor: pointer">Thêm bước</button>
+    </div>
+  </sc-if>
+

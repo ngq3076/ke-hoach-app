@@ -4,6 +4,7 @@
   "phase": "later",
   "status": "planned",
   "nav": "tools",
+  "icon": "",
   "routes": [
     "/{{id}}"
   ],

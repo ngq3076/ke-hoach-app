@@ -1,0 +1,14 @@
+  <!-- Chi tiết việc -->
+  <sc-if value="{{ is.task }}" hint-placeholder-val="{{ false }}">
+    <div style="flex: 1; min-height: 0; overflow-y: auto; padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+      <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Việc<input type="text" value="{{ tk.title }}" onChange="{{ tk.setTitle }}" style="height: 48px; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Hạn<input type="date" value="{{ tk.due }}" onChange="{{ tk.setDue }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 10px; background: #ffffff; color: #131a2e; font: inherit; font-size: 15px"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #515b73">Nhắc lúc<input type="time" value="{{ tk.time }}" onChange="{{ tk.setTime }}" style="height: 48px; min-width: 0; box-sizing: border-box; border: 1px solid #aab4cc; border-radius: 12px; padding: 0 14px; background: #ffffff; color: #131a2e; font: inherit; font-size: 16px"></label>
+      </div>
+      <div style="font-size: 14px; color: #515b73">{{ tk.status }}</div>
+      <button type="button" onClick="{{ tk.toggle }}" style="min-height: 50px; border: 0; border-radius: 14px; background: #1d4ed8; color: #ffffff; font: inherit; font-weight: 600; cursor: pointer">{{ tk.doneLabel }}</button>
+      <button type="button" onClick="{{ tk.del }}" style="min-height: 50px; border: 1px solid #c5cde2; border-radius: 14px; background: #ffffff; color: #a11616; font: inherit; font-weight: 600; cursor: pointer">Xóa việc</button>
+    </div>
+  </sc-if>
+

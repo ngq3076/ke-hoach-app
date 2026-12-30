@@ -4,11 +4,15 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { bang } from './bang.mjs'
+import { cacPhan } from './phan.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SRC = join(ROOT, 'src')
 const CORE = join(SRC, 'core')
 const MODULES = join(SRC, 'modules')
+const APP = join(SRC, 'app')
+const CONTENT = join(ROOT, 'noi-dung')
 
 const CORE_TABLES = ['profiles', 'events', 'tasks', 'milestones', 'reminders', 'terms', 'courses']
 const PHASES = [1, 2, 3, 'later']
@@ -99,6 +103,7 @@ for (const id of targets) {
   if (!PHASES.includes(m.phase)) fail(id, '"phase" phải là 1, 2, 3 hoặc "later"')
   if (!STATUSES.includes(m.status)) fail(id, `"status" phải là một trong: ${STATUSES.join(', ')}`)
   if (!['main', 'tools'].includes(m.nav)) fail(id, '"nav" phải là "main" hoặc "tools"')
+  if (m.nav === 'main' && !/^M/.test(m.icon ?? '')) fail(id, 'mục chính cần "icon" (nét vẽ SVG)')
   for (const key of ['routes', 'tables', 'screens']) {
     if (!Array.isArray(m[key]) || m[key].some((value) => typeof value !== 'string')) fail(id, `"${key}" phải là danh sách chữ`)
   }
@@ -155,6 +160,28 @@ if (!only) {
       }
     }
   }
+}
+
+// Khung chỉ được biết lõi và danh sách đăng ký, không gọi thẳng một tiện ích.
+if (!only) {
+  for (const file of codeFiles(APP)) {
+    for (const spec of imports(file)) {
+      const target = resolveImport(file, spec)
+      if (target && !inside(APP, target) && !inside(CORE, target) && !/^registry(\.ts)?$/.test(relative(MODULES, target))) {
+        fail('khung', `${show(file)} import "${spec}" (chỉ dùng src/app/, src/core/ và src/modules/registry.ts)`)
+      }
+    }
+  }
+  // Kho nội dung không chứa hay gọi mã app.
+  for (const file of codeFiles(CONTENT)) {
+    for (const spec of imports(file)) {
+      const target = resolveImport(file, spec)
+      if (target && inside(SRC, target)) fail('nội dung', `${show(file)} gọi mã app ("${spec}")`)
+    }
+  }
+  for (const p of cacPhan()) if (!p.viec) fail(p.id, 'thiếu dòng trong docs/phan.json')
+  const now = existsSync(join(ROOT, 'docs/BANG.md')) ? readFileSync(join(ROOT, 'docs/BANG.md'), 'utf8').replaceAll('\r\n', '\n') : ''
+  if (now !== bang()) fail('docs/BANG.md', 'đã cũ, chạy: node scripts/bang.mjs')
 }
 
 if (errors.length) {

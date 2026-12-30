@@ -61,13 +61,13 @@ Dung lượng đo được, đã nén gzip:
 | Bản cài Android | dưới 8 MB (ước, chưa dựng thử) |
 
 ## 6. Làm lúc nào
-| Chặng (`KE-HOACH-DOT-1.md`) | Việc tối ưu |
+| Bước (`KE-HOACH-DOT-1.md`) | Việc tối ưu |
 |---|---|
-| 1 | dựng khung bằng Preact, phông trong app, kiểm tra dung lượng tự động |
-| 2 | kho trên máy, ghi trước đẩy sau, nạp Supabase muộn |
-| 3 đến 5 | mỗi tiện ích một tệp, đo lại sau từng chặng trên điện thoại thật |
-| Từ vựng | tải nền kho từ, tìm trên máy |
+| 1 | xong 30/12: Preact, phông trong app, đo dung lượng khi dựng. Màn đầu 9,8 KB nén |
+| 2 | kho trên máy, ghi trước đẩy sau |
+| 3 | mỗi tiện ích một tệp, đo lại sau từng cái |
+| 4 | nạp Supabase muộn, chỉ phần đăng nhập và đọc ghi bảng |
+| 5 | tải nền kho từ, tìm trên máy |
 
-## Chờ duyệt
-1. Tạo repo công khai cho kho từ (chỉ dữ liệu, không có mã hay lịch của bạn).
-2. Dùng Preact thay React. Rủi ro: vài thư viện React có thể không chạy; đợt 1 không cần thư viện nào như vậy. Đổi ngược lại chỉ là sửa cấu hình.
+## Đã duyệt 30/12
+Repo công khai cho kho từ (chỉ dữ liệu) và Preact thay React.
