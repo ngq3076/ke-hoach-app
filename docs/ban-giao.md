@@ -15,6 +15,7 @@ App web và Android quản lý lịch, nhắc hẹn, ghi chú, kế hoạch. Th�
 - Preact thay React; repo công khai cho kho từ.
 
 ## Mới làm (30/12)
+- Bấm thử khung: https://claude.ai/artifact/UC7ek7CqLsBKhzTgfHvfLH (riêng tư; cập nhật bằng `npm run xem`).
 - Khung app `src/app/`: menu, 5 trang trống, chặn lỗi từng trang, đo dung lượng. Bước 1, chờ người dùng bấm thử.
 - Khung quản lý: `docs/KHUNG-QUAN-LY.md`, bảng tự sinh `docs/BANG.md`, `scripts/pham-vi.mjs` và hook chặn sửa lan.
 - Bản vẽ tách theo phần ở `docs/thiet-ke/chi-tiet/nguon/`; `Main.dc.html` nay là tệp dựng ra, không sửa tay. Phần logic bấm thử vẫn chung một tệp (`nguon/khung/logic.js`), bỏ đi khi có app thật.
