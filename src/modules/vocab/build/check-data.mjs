@@ -159,6 +159,7 @@ for (const [name, ok] of Object.entries(RULES)) {
   }).join(' · ')}`)
 }
 const confusedWith = (word) => (linked.get(word)?.c ?? []).flatMap(([, list]) => list.map(([other]) => other))
+for (const word of linked.keys()) if (new Set(confusedWith(word)).size !== confusedWith(word).length) fail(`${word}: từ dễ nhầm hiện hai lần`)
 const phrasesOf = (word, kind) => (linked.get(word)?.[kind] ?? []).map(([phrase]) => phrase)
 expect(confusedWith('evolution').includes('revolution') && confusedWith('stimulate').includes('simulate'), 'evolution/revolution, stimulate/simulate phải trỏ tới nhau')
 expect(byWord.get('model')?.ipa === 'ˈmɒdəl' && byWord.get('water')?.us === 'ˈwɔːtər', 'phiên âm đã đối chiếu: model, water')
