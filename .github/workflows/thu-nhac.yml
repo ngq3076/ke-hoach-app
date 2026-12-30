@@ -1,0 +1,78 @@
+name: Bản thử nhắc hẹn
+on:
+  push:
+    branches: [main]
+    paths: ['ban-thu/nhac-hen/**', 'src/core/reminders/**', '.github/workflows/thu-nhac.yml']
+  workflow_dispatch:
+concurrency: { group: thu-nhac, cancel-in-progress: true }
+permissions: { contents: read }
+defaults: { run: { working-directory: ban-thu/nhac-hen } }
+
+jobs:
+  dung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci
+      - run: npx tsc -p .
+      - run: npm test
+      - run: npm run build
+      - run: npx cap sync android
+      # Giữ một khóa ký cho mọi lần dựng bản thử, để cài đè được. Khóa của app thật sẽ nằm ở GitHub Secrets.
+      - uses: actions/cache@v6
+        with: { path: ~/.android/debug.keystore, key: khoa-ban-thu-v1 }
+      - run: |
+          mkdir -p ~/.android
+          test -f ~/.android/debug.keystore || keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Ban thu"
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: ban-thu/nhac-hen/android
+        env: { SO_BAN: '${{ github.run_number }}' }
+      - run: mv android/app/build/outputs/apk/debug/app-debug.apk thu-nhac.apk && ls -l thu-nhac.apk
+      - uses: actions/upload-artifact@v7
+        with: { name: thu-nhac, path: ban-thu/nhac-hen/thu-nhac.apk, if-no-files-found: error }
+
+  may-ao:
+    needs: dung
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix: { api: [33, 36] }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v7
+        with: { name: thu-nhac, path: ban-thu/nhac-hen }
+      - name: Bật KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          working-directory: ban-thu/nhac-hen
+          script: node thu-may-ao.mjs thu-nhac.apk
+
+  phat-hanh:
+    needs: [dung, may-ao]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: thu-nhac, path: ban-thu/nhac-hen }
+      - name: Đưa bản cài vào mục Releases (repo riêng tư, chỉ chủ repo thấy)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release delete ban-thu-nhac --yes --cleanup-tag || true
+          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Bản thử nhắc hẹn 0.1.$GITHUB_RUN_NUMBER" --notes "Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
