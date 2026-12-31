@@ -5,9 +5,9 @@ Duyệt lại 31/12/2026: 5 chặng, mỗi chặng ra một thứ dùng được
 
 | Chặng | Làm gì | Phần đụng tới | Xong khi |
 |---|---|---|---|
-| 1 | Học từ: chọn số từ, mức, chủ đề, giờ nhắc; học theo chủ đề lúc rảnh; Nhớ, Quên; thông báo bằng từ thật. Chạy trong bản cài thử | `vocab`, `ban-thu` | dùng trên điện thoại 7 ngày, tắt mở không mất gì; đếm được số lần bấm vào thông báo |
-| 2 | Widget; nút Nhớ, Quên không mở app; một minigame (không phải dạng nghe) | `vocab`, `reminders` | học đủ số từ trong ngày mà không mở app |
-| 3 | Ghi nhanh, kèm danh sách ở Hôm nay để thấy việc vừa ghi | `capture`, `data`, `today` | 20 câu gõ kiểu của bạn: đúng, hoặc tô màu chỗ mơ hồ |
+| 1, đã có mã | Học từ: chọn số từ, mức, chủ đề, giờ nhắc; học theo chủ đề lúc rảnh; Nhớ, Quên; thông báo bằng từ thật. Chạy trong bản cài thử | `vocab`, `ban-thu` | dùng trên điện thoại 7 ngày, tắt mở không mất gì; đếm được số lần bấm vào thông báo |
+| 2, đã có mã | Widget; nút Nhớ, Quên không mở app; một minigame (không phải dạng nghe) | `vocab`, `reminders` | học đủ số từ trong ngày mà không mở app |
+| 3, đã có mã | Ghi nhanh, kèm danh sách ở Hôm nay để thấy việc vừa ghi | `capture`, `data`, `today` | 20 câu gõ kiểu của bạn: đúng, hoặc tô màu chỗ mơ hồ |
 | 4 | Nhắc hẹn: bước đầu 10 phút, hoãn 2 lần thì hỏi, nhắc tối | `reminders`, `plan`, `today` | nổ đúng giờ trên điện thoại thật |
 | 5 | Lịch, học kỳ và môn, Kế hoạch đủ mốc, Ghi chú, tìm kiếm, đăng nhập, web, đồng bộ. Làm sau cùng: phần nghe của Học tiếng Anh, 120 từ mẫu để mở được lúc chưa có mạng | các phần còn lại, `vocab` | sửa trên web, điện thoại thấy; mất mạng rồi có lại không mất gì; bấm loa trên điện thoại nghe được; lần đầu mở app lúc mất mạng vẫn có từ |
 
@@ -26,4 +26,4 @@ Khung app (menu, 5 trang trống) đã viết xong 30/12, chờ bạn bấm th�
 C đã lùi ra sau đợt 1. Chậm nữa thì bỏ D. A và B giữ vì đổi cách lưu dữ liệu.
 
 ## Xong một chặng
-`npm run kiem` và `npm run build` qua; ghi "Lịch sử"; cập nhật bảng; commit; bạn dùng thật rồi mới sang chặng kế.
+`npm run kiem` và `npm run build` qua; ghi "Lịch sử"; cập nhật bảng; commit; rồi làm tiếp chặng kế, không chờ dùng thử (người dùng chốt 31/12). Có lỗi thì báo, sửa đúng phần đó.

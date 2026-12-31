@@ -11,7 +11,7 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 |---|---|
 | Nhắc đúng giờ lúc app đã đóng | không lỡ lần nhắc nào; lệch không quá 1 phút khi đã cấp quyền báo thức chính xác |
 | Web và điện thoại khớp nhau | sửa trên web thì điện thoại thấy |
-| Học từ mà không cần mở app | 7 ngày thử đầu: bấm vào ít nhất 14 trên khoảng 21 thông báo |
+| Học từ mà không cần mở app | trả lời được từ ngay trên thông báo và widget; số lần bấm xem ở màn Đo nhắc |
 | Ghi nhanh được | thêm một việc hoặc hạn dưới 15 giây |
 
 ## Không làm ở đợt 1

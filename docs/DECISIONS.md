@@ -64,3 +64,9 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Không làm bài ngữ pháp riêng; ngữ pháp chỉ nằm trong từng từ | người dùng thấy vậy là đủ |
 | 31/12/2026 | Đăng bản cài thử công khai ở mục Releases. Tình huống "hẹn rơi lúc máy tắt" chỉ cảnh báo, không chặn đăng, tới chặng 4 | tải thẳng bằng điện thoại; lỗi này đã biết và không ảnh hưởng việc thử học từ |
 | 31/12/2026 | Phần nghe của Học tiếng Anh (giọng đọc trên Android, câu hỏi nghe rồi gõ) và 120 từ mẫu dời xuống cuối chặng 5. Thay việc số 3 trong bàn giao cùng ngày "làm trong lúc chờ 7 ngày" | người dùng chưa cần nghe; có phiên âm và các phần khác là đủ |
+| 31/12/2026 | Bỏ bước chờ dùng thử 7 ngày: làm liền các chặng cho xong sản phẩm, có lỗi thì người dùng báo rồi sửa đúng phần đó. Thay dòng cùng ngày "dùng 7 ngày: bấm từ 14 lần thì làm widget" và "mỗi chặng xong là dùng thật ngay" | người dùng quyết định; nhắc đã nổ trên điện thoại thật |
+| 31/12/2026 | Thông báo từ chỉ còn một cái mỗi lúc, từ mới thay từ cũ chưa bấm. Bấm Quên ở thông báo thì hiện nghĩa một phút | khỏi dồn đống; quên mà không thấy nghĩa thì không học được gì |
+| 31/12/2026 | Minigame đầu tiên là Đố từ: điền từ vào câu, bốn lựa chọn, ưu tiên từ dễ nhầm. Trả lời tính là một lần ôn | gộp hai dạng đã duyệt 29/12; 87% từ có câu dùng được ngay |
+| 31/12/2026 | Ghi nhanh: mục có giờ mà câu không nói gì về nhắc thì nhắc đúng giờ, ghi rõ ở bước xem lại | có giờ mà không nhắc thì vẫn quên |
+| 31/12/2026 | Việc, mốc lưu ngày và giờ địa phương kèm múi giờ. Thay dòng "lưu giờ UTC" trong `src/core/data/README.md` | việc thường chỉ có ngày, không có giờ |
+| 31/12/2026 | Bản cài đổi tên hiển thị từ "Từ mới" thành "Kế hoạch" | đã có Hôm nay và ghi nhanh, không chỉ học từ |

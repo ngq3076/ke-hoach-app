@@ -4,15 +4,12 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 ## Now
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
-| Khung app, 5 trang trống | đã viết, chờ bấm thử | |
-| Chặng 1: học từ, nằm trong bản cài thử | đã đăng bản cài 0.1.6, chờ bạn dùng 7 ngày trên điện thoại | |
+| Chặng 1, 2, 3: học từ, widget, nút trên thông báo, đố từ, ghi nhanh, Hôm nay | đã có mã, nằm trong bản cài | |
+| Chặng 4: nhắc hẹn | việc kế | |
 
 ## Next
 | Mục | Phụ thuộc |
 |---|---|
-| Chặng 2: widget, nút trên thông báo, minigame | trong 7 ngày thử bấm từ 14 lần; dưới 7 lần thì đổi cách |
-| Chặng 3: ghi nhanh | chặng 2 |
-| Chặng 4: nhắc hẹn | chặng 3 |
 | Chặng 5: lịch, ghi chú, web, đồng bộ; cuối cùng là phần nghe và 120 từ mẫu | chặng 4 |
 
 ## Later
@@ -32,7 +29,7 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 |---|---|
 | Hãng máy chặn thông báo khi app đã tắt | thử trên điện thoại thật trước chặng 2 |
 | Nhắc rơi đúng lúc máy tắt thì mất luôn (máy ảo, 30/12) | mở máy lên thì báo bù; phải tự viết, thuộc chặng 4 |
-| Widget và nút bấm không mở app phải viết riêng cho Android | làm bản nhỏ nhất ở chặng 2, thử ngay trên máy thật |
+| Widget và nút bấm mới thử trên máy ảo | người dùng thử trên máy thật, hỏng thì mở `ban-thu/nhac-hen/README.md` |
 | Ôm nhiều tiện ích rồi bỏ dở | thêm vào đợt 1 thì xét bỏ bớt thứ khác; mỗi lần một tiện ích |
 | Nghĩa tiếng Việt chưa rõ giấy phép | không chép 2.206 từ đó sang repo `dictionary`, không đưa vào từ mỗi ngày |
 
@@ -43,3 +40,4 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 - 31/12/2026: xếp lại thành 5 chặng, học từ và widget lên đầu; báo trùng giờ ra sau đợt 1.
 - 31/12/2026: chặng 1 gộp với bản thử nhắc hẹn; minigame sang chặng 2. Đăng bản cài thử đầu tiên, 0.1.6.
 - 31/12/2026: phần nghe (giọng đọc trên Android, câu hỏi nghe rồi gõ) và 120 từ mẫu dời xuống cuối chặng 5.
+- 31/12/2026: bỏ bước chờ 7 ngày; xong mã chặng 2 và 3.
