@@ -12,7 +12,7 @@ Lập 30/12/2026. Số đo lấy trong Chrome giả lập điện thoại (CPU c
 | **Tải nền một lần, giữ trên máy (chọn)** | khoảng 18 KB, là 120 từ mẫu | dưới 2 ms | dùng được |
 
 - Lúc đo, kho có 6.024 từ, nén còn khoảng 0,65 MB, chia 14 gói (nay thêm bộ CNTT, cả hai khoảng 0,84 MB). Tải xong trong 1,9 giây (4G tốt) hoặc 6,6 giây (4G yếu).
-- Thứ tự tải: 120 từ mẫu có sẵn, mục tra từ (58 KB), gói cấp đang học, rồi các gói còn lại. Máy bật tiết kiệm dữ liệu thì chỉ tải cấp đang học.
+- Thứ tự tải: 120 từ mẫu có sẵn (làm ở cuối chặng 5, trước đó lần đầu mở phải có mạng), mục tra từ (58 KB), gói cấp đang học, rồi các gói còn lại. Máy bật tiết kiệm dữ liệu thì chỉ tải cấp đang học.
 - Tên gói có mã nội dung: sửa vài từ thì máy chỉ tải lại gói chứa từ đó (khoảng 50 KB).
 - Từ của 30 ngày tới được chép sẵn vào ngăn riêng, nên màn Hôm nay và thông báo không cần đọc kho.
 - Tìm kiếm chạy trên máy: khoảng 2 ms cho 6.024 từ, gõ không dấu vẫn ra.

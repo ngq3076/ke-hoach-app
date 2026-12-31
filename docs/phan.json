@@ -11,7 +11,7 @@
   "plan": { "viec": "Chặng 4: bước đầu 10 phút; đủ mốc ở chặng 5" },
   "notes": { "viec": "Chặng 5" },
   "tools": { "viec": "Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu" },
-  "vocab": { "viec": "Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame" },
+  "vocab": { "viec": "Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame; phần nghe để cuối chặng 5" },
   "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; nhờ người soát bộ CNTT; soạn câu cho cụm còn thiếu" },
   "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Đã đăng bản 0.1.6 ở Releases; người dùng cài và dùng 7 ngày" }
 }

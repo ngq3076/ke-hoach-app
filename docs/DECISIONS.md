@@ -63,3 +63,4 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Bỏ `DANH-GIA.md`, phần còn treo chuyển sang `ROADMAP.md`; `TONG-KET.md` chỉ giữ việc quyết không làm | đỡ phải sửa một chuyện ở nhiều chỗ |
 | 31/12/2026 | Không làm bài ngữ pháp riêng; ngữ pháp chỉ nằm trong từng từ | người dùng thấy vậy là đủ |
 | 31/12/2026 | Đăng bản cài thử công khai ở mục Releases. Tình huống "hẹn rơi lúc máy tắt" chỉ cảnh báo, không chặn đăng, tới chặng 4 | tải thẳng bằng điện thoại; lỗi này đã biết và không ảnh hưởng việc thử học từ |
+| 31/12/2026 | Phần nghe của Học tiếng Anh (giọng đọc trên Android, câu hỏi nghe rồi gõ) và 120 từ mẫu dời xuống cuối chặng 5. Thay việc số 3 trong bàn giao cùng ngày "làm trong lúc chờ 7 ngày" | người dùng chưa cần nghe; có phiên âm và các phần khác là đủ |

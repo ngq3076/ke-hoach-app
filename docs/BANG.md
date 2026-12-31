@@ -14,7 +14,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 | `plan` | Kế hoạch | Đã vẽ | Chặng 4: bước đầu 10 phút; đủ mốc ở chặng 5 | `src/modules/plan/` |
 | `today` | Hôm nay | Đã vẽ | Chặng 3: danh sách việc vừa ghi; đủ màn ở chặng 5 | `src/modules/today/` |
 | `tools` | Tiện ích | Đã vẽ | Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu | `src/modules/tools/` |
-| `vocab` | Học tiếng Anh | Đang làm | Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame | `src/modules/vocab/` |
+| `vocab` | Học tiếng Anh | Đang làm | Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame; phần nghe để cuối chặng 5 | `src/modules/vocab/` |
 
 ## Dùng chung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |

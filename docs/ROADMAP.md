@@ -13,11 +13,11 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Chặng 2: widget, nút trên thông báo, minigame | trong 7 ngày thử bấm từ 14 lần; dưới 7 lần thì đổi cách |
 | Chặng 3: ghi nhanh | chặng 2 |
 | Chặng 4: nhắc hẹn | chặng 3 |
-| Chặng 5: lịch, ghi chú, web, đồng bộ | chặng 4 |
+| Chặng 5: lịch, ghi chú, web, đồng bộ; cuối cùng là phần nghe và 120 từ mẫu | chặng 4 |
 
 ## Later
 - Giao diện, chờ duyệt: vẽ màn học kỳ và môn trước khi viết mã Lịch (đã duyệt có, chưa vẽ); bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
-- Đã duyệt trong đặc tả, chưa làm: giọng đọc trên Android, 120 từ mẫu cho lần mở đầu không có mạng, sổ từ, FSRS thay lịch ôn bậc cố định.
+- Đã duyệt trong đặc tả, chưa làm: sổ từ, FSRS thay lịch ôn bậc cố định.
 - Chia sẻ từ app khác (Zalo) sang Ghi nhanh.
 - Từ điển: câu cho các cụm còn thiếu; nhờ người ngoài soát 200 từ và bộ CNTT.
 - Báo trùng giờ. Nút mở web luyện nghe đúng từ đang học (`ngq3076/Luyen_nghe_b1`): web đó chưa nhận từ qua đường dẫn, phải sửa bên đó trước.
@@ -42,3 +42,4 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 - 30/12/2026: chia theo phần, mỗi tính năng làm trọn rồi mới sang cái kế; đồng bộ sau các tính năng.
 - 31/12/2026: xếp lại thành 5 chặng, học từ và widget lên đầu; báo trùng giờ ra sau đợt 1.
 - 31/12/2026: chặng 1 gộp với bản thử nhắc hẹn; minigame sang chặng 2. Đăng bản cài thử đầu tiên, 0.1.6.
+- 31/12/2026: phần nghe (giọng đọc trên Android, câu hỏi nghe rồi gõ) và 120 từ mẫu dời xuống cuối chặng 5.

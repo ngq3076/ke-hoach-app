@@ -1,5 +1,5 @@
 # Bàn giao: app kế hoạch cá nhân
-Đúng tới: 7ce4d8f, 31/12/2026 16:00. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
+Đúng tới: d44b2a9, 31/12/2026 16:28. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
@@ -11,7 +11,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 ## Việc tiếp theo
 1. Chờ người dùng: cài, thử một nhắc 1 phút ở màn Đo nhắc, rồi dùng 7 ngày và dán "Chép kết quả" vào chat. Nhắc không nổ thì xử lý trước mọi việc khác: hỏi tên máy, mở `ban-thu/nhac-hen/README.md`.
 2. Có kết quả thì đọc dòng "Nhắc từ", tính trên khoảng 21 lần: bấm từ 14 thì sang chặng 2; dưới 7 thì bàn lại cách nhắc, chưa làm widget; ở giữa thì chỉnh giờ, nội dung và thử thêm một tuần.
-3. Làm được trong lúc chờ, hỏi trước khi viết mã: giọng đọc trên Android và 120 từ mẫu để mở lần đầu không cần mạng. Luật ở `src/modules/vocab/MODULE.md`. Xong khi bấm loa nghe được trên điện thoại, và mở app lúc mất mạng vẫn có từ.
+3. Không làm phần nghe và 120 từ mẫu lúc này: đã dời xuống cuối chặng 5, trước mắt có phiên âm là đủ. Trong lúc chờ 7 ngày không có mã nào phải viết.
 
 ## Đang kẹt
 - Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
