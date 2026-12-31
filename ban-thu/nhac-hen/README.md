@@ -17,12 +17,13 @@ Muốn thử nhắc ngay: "Đo nhắc", đặt 1 phút, vuốt app khỏi danh s
 ## Đạt khi
 Nhắc lệch dưới 1 phút. Trong khoảng 21 lần nhắc: bấm từ 14 lần thì làm widget, dưới 7 lần thì đổi cách.
 
-## Kết quả máy ảo (30/12/2026)
+## Kết quả máy ảo (31/12/2026, lần chạy 52912430704)
 | Tình huống | Android 13 | Android 16 |
 |---|---|---|
-| App đã tắt | nổ, trễ 3,8 giây | nổ, trễ 0,7 giây |
-| Máy ngủ sâu | nổ, trễ 1,2 giây | nổ, trễ 0,5 giây |
-| Sau khi khởi động lại, chưa mở app | nổ, trễ 0,5 giây | nổ, trễ 0,7 giây |
+| App đã tắt | nổ, trễ 0,8 giây | nổ, trễ 0,4 giây |
+| Nhắc bằng từ thật, app đã tắt | nổ đúng từ, trễ 0,8 giây | nổ đúng từ, trễ 0,6 giây |
+| Máy ngủ sâu | nổ, trễ 0,5 giây | nổ, trễ 0,7 giây |
+| Sau khi khởi động lại, chưa mở app | nổ, trễ 0,6 giây | nổ, trễ 0,8 giây |
 | Hẹn rơi đúng lúc máy tắt | **mất luôn** | **mất luôn** |
 
 Điện thoại thật: chưa thử.
