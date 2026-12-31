@@ -2,20 +2,23 @@
   "id": "vocab",
   "name": "Học tiếng Anh",
   "phase": 1,
-  "status": "planned",
+  "status": "building",
   "nav": "tools",
   "routes": [
     "/vocab",
     "/vocab/it",
+    "/vocab/settings",
+    "/vocab/study/:bo",
+    "/vocab/study/:bo/:id/:lv",
     "/vocab/topic/:bo/:id",
-    "/vocab/word/:bo/:word",
-    "/vocab/settings"
+    "/vocab/word/:bo/:word"
   ],
   "tables": [
     "vocab_settings",
     "vocab_days",
     "vocab_words",
-    "vocab_reviews"
+    "vocab_reviews",
+    "vocab_sent"
   ],
   "screens": [
     "English.dc.html",

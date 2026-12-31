@@ -8,4 +8,5 @@ export const trang: Record<string, TaiTrang> = {
   plan: () => import('./plan/Trang.tsx'),
   notes: () => import('./notes/Trang.tsx'),
   tools: () => import('./tools/Trang.tsx'),
+  vocab: () => import('./vocab/Trang.tsx'),
 }
