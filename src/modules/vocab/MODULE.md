@@ -49,7 +49,7 @@ Trước khi có dịch vụ `data`, các bảng này nằm tạm ở bộ nhớ
 **Giữ app nhẹ:** kho nằm trên mạng, app tải nền một lần rồi đọc trên máy. Bản xuất là thư mục `kho/` của repo `ngq3076/dictionary`: bộ tiếng Anh 14 gói, bộ CNTT 20 gói (mỗi chủ đề một gói), cả hai khoảng 0,84 MB nén, mỗi gói đã gộp sẵn phần liên kết. Số đo, thứ tự tải, nơi đặt: `docs/TOI-UU.md`.
 
 - Tắt mục nào thì không tải kho của mục đó.
-- App chỉ mang theo 120 từ mẫu (khoảng 18 KB) để dùng được ngay khi chưa có mạng (chưa làm: hiện lần đầu mở phải có mạng).
+- App chỉ mang theo 120 từ mẫu (khoảng 18 KB) để dùng được ngay khi chưa có mạng (làm ở cuối chặng 5; trước đó lần đầu mở phải có mạng).
 - Tên gói có mã nội dung: kho được sửa thì chỉ tải lại gói đã đổi, không phải cài lại app.
 - Mã và màn của tiện ích chỉ nạp khi mở. Xóa kho trên máy được trong cài đặt.
 
@@ -94,7 +94,7 @@ Không đọc bảng nào của tiện ích khác.
 - Không làm bản tin buổi sáng.
 
 **Khác**
-- Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài. (Hiện mới có trên web.)
+- Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài. Bản Android làm ở cuối chặng 5; trước đó chỉ web có loa, Android dùng phiên âm.
 - Không gọi AI, không tốn phí theo lượt.
 - "Báo nghĩa sai" ghi lại từ đó để sửa ở bản kho sau.
 
@@ -106,7 +106,7 @@ Số 1 đến 4 duyệt 29/12, số 7 duyệt 31/12. Màn minh hoạ: `VocabRevi
 | # | Tính năng | Bạn được gì | Công làm | Mình đề xuất |
 |---|---|---|---|---|
 | 1 | Ôn lại giãn cách | Từ đã học quay lại đúng lúc sắp quên (thuật toán FSRS, thư viện `ts-fsrs`, khoảng 13 KB nén). Mỗi ngày gồm từ mới và từ đến hạn; bạn chỉ bấm Nhớ hoặc Quên | vừa | làm ngay |
-| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ, nghe rồi gõ. Không gọi AI | vừa | sau 7 ngày thử, làm một dạng trước |
+| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ. Dạng nghe rồi gõ để cuối chặng 5. Không gọi AI | vừa | sau 7 ngày thử, làm một dạng trước |
 | 3 | Rải từ trong ngày, có nút trên thông báo | Mỗi lần một từ vào giờ bạn đặt; luật ở mục "Từ ra ngoài app" | vừa | chặng 2 |
 | 4 | Tra từ và sổ từ riêng | Cả kho thành từ điển; ghi nhanh một từ gặp ở lớp là có sẵn nghĩa, họ từ, ví dụ. Cần thêm mục lục tra khoảng 37 KB nén | vừa | làm ngay |
 | 5 | Tiếng Anh chuyên ngành CNTT | mục riêng, 917 từ | xong phần dữ liệu 30/12 | đã duyệt, thay chủ đề "Lập trình web" |
@@ -150,3 +150,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 31/12/2026: lên chặng 1 và 2; giờ nhắc là danh sách tự đặt; bỏ thông báo gộp 07:00; thêm widget, minigame; mặc định 3 từ. Màn cài đặt vẽ lại phần giờ nhắc.
 - 31/12/2026: có mã: chọn từ theo số lượng, mức, chủ đề; học một lượt; lịch ôn; xếp giờ nhắc; tra từ. Sửa luật xếp giờ (từ ôn xen từ mới, che nghĩa). Chưa có giọng đọc trong bản Android.
+- 31/12/2026: phần nghe và 120 từ mẫu dời xuống cuối chặng 5, trước mắt dùng phiên âm.
