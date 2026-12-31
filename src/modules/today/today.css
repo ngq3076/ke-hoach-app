@@ -1,0 +1,15 @@
+.t-trang { gap: 32px; align-items: stretch; }
+.t-dau { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.t-hang { gap: 12px; padding: 8px 0; border-width: 0 0 1px; background: transparent; font: inherit; text-align: left; }
+button.t-hang, .t-nut { cursor: pointer; }
+.t-gian { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.t-hang .t-gian > span, .t-gio > span { display: block; }
+.t-hang strong { font-weight: 600; white-space: nowrap; }
+.t-gio { width: 48px; flex-shrink: 0; }
+.t-mo { color: var(--chu-phu); font-size: 0.8125rem; }
+.t-tre { color: var(--loi); }
+.t-trong { padding: 16px 0; }
+.t-nut { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--chu); font: inherit; text-align: left; }
+.t-xong > span:first-child { text-decoration: line-through; color: var(--chu-phu); }
+.t-tick { width: 32px; min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+.t-tick input { width: 20px; height: 20px; margin: 0; accent-color: var(--nhan); }

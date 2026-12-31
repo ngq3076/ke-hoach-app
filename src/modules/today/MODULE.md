@@ -24,3 +24,4 @@ Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc 
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 30/12/2026: Cần làm xếp theo giờ, bước hiện giờ.
+- 31/12/2026: có mã: lịch hôm nay, cần làm, sắp đến hạn (14 ngày), sắp tới (mọi thứ còn lại); chạm để sửa. Chưa có thẻ của tiện ích khác.
