@@ -4,7 +4,9 @@ Phần Học tiếng Anh thật của app (`src/modules/vocab/`), cộng một m
 2. **Từ hiện lên thì bạn có bấm không?**
 
 ## Cài
-Mở mục [Actions](https://github.com/ngq3076/ke-hoach-app/actions/workflows/thu-nhac.yml) (phải đăng nhập GitHub), vào lần chạy mới nhất, kéo xuống Artifacts, tải `thu-nhac`, giải nén rồi mở tệp `.apk` trên điện thoại. Máy hỏi "cài từ nguồn không xác định" thì cho phép. Lần chạy có dấu đỏ vẫn tải được: dấu đỏ là do một tình huống trên máy ảo chưa đạt. Mục Releases còn trống cũng vì vậy.
+Trên điện thoại, mở [trang tải](https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac), bấm `thu-nhac.apk`, tải xong thì mở. Máy hỏi "cài từ nguồn không xác định" thì cho phép. Có bản mới thì tải và cài đè, từ đã học vẫn còn.
+
+Khóa ký nằm ở bộ nhớ tạm của GitHub (`khoa-ban-thu-v1`), `.github/workflows/giu-khoa.yml` giữ cho nó không bị dọn. Mất khóa thì việc dựng dừng lại, đừng tạo khóa mới khi còn người đang dùng bản thử.
 
 ## Dùng 7 ngày
 1. Mở app lúc có mạng, cho phép thông báo. Bấm biểu tượng cài đặt để chọn số từ, mức, chủ đề, giờ nhắc.

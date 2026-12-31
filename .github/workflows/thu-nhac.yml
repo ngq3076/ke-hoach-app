@@ -25,12 +25,10 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npx cap sync android
-      # Giữ một khóa ký cho mọi lần dựng bản thử, để cài đè được. Khóa của app thật sẽ nằm ở GitHub Secrets.
-      - uses: actions/cache@v6
-        with: { path: ~/.android/debug.keystore, key: khoa-ban-thu-v1 }
-      - run: |
-          mkdir -p ~/.android
-          test -f ~/.android/debug.keystore || keytool -genkeypair -keystore ~/.android/debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Ban thu"
+      # Một khóa ký cho mọi lần dựng bản thử, để cài đè được. Mất khóa thì dừng, không tự tạo khóa mới:
+      # khóa khác là người dùng phải gỡ app, mất hết từ đã học. `giu-khoa.yml` giữ cho khóa không bị dọn.
+      - uses: actions/cache/restore@v6
+        with: { path: ~/.android/debug.keystore, key: khoa-ban-thu-v1, fail-on-cache-miss: true }
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: ban-thu/nhac-hen/android
         env: { SO_BAN: '${{ github.run_number }}' }
@@ -77,4 +75,4 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh release delete ban-thu-nhac --yes --cleanup-tag || true
-          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Bản thử nhắc hẹn 0.1.$GITHUB_RUN_NUMBER" --notes "Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
+          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Từ mới, bản thử 0.1.$GITHUB_RUN_NUMBER" --notes "Bản thử cho Android. Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
