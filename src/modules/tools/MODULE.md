@@ -4,7 +4,7 @@
 Bật tắt tiện ích, chỉnh cài đặt, kiểm tra quyền thông báo.
 
 ## Màn hình
-Một màn, có quyền và nhắc thử, nhắc tối, nhãn (đổi tên, đổi màu, thêm, xóa), mẫu checklist, bảng giờ tiết, thùng rác, xuất dữ liệu (ba mục sau chưa vẽ), tài khoản. Giờ rảnh để đợt 2, khi có xếp lịch.
+Một màn, có quyền và nhắc thử, nhắc tối, nhãn (đổi tên, đổi màu, thêm, xóa), mẫu checklist, thùng rác, sao lưu, tài khoản. Mẫu checklist nằm ở Kế hoạch, giờ tiết nằm ở Lịch. Giờ rảnh để đợt 2, khi có xếp lịch.
 
 ## Dữ liệu
 Không có bảng riêng. Cài đặt lưu ở `profiles`.
@@ -25,3 +25,4 @@ Tắt một tiện ích rồi mở các màn khác; quyền bị tắt; đăng x
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 30/12/2026: thêm màn Nhãn.
 - 31/12/2026: có mã: danh sách tiện ích, bật tắt và đổi giờ nhắc tối.
+- 31/12/2026: nhãn, thùng rác, xuất và nhập dữ liệu.

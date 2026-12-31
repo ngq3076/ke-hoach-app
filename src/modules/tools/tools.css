@@ -1,3 +1,11 @@
 .c-hang { justify-content: space-between; gap: 12px; cursor: pointer; }
 .c-hang input[type='checkbox'] { width: 20px; height: 20px; margin: 0; accent-color: var(--nhan); }
 .c-hang input[type='time'] { height: 44px; padding: 0 12px; border: 1px solid var(--vien-o); border-radius: 10px; background: var(--nen); color: var(--chu); font: inherit; font-size: 1rem; }
+.c-nhan { border-bottom: 1px solid var(--vien); }
+.c-nhan > .doi > .u-icon { margin-left: -12px; }
+.c-mau { width: 20px; height: 20px; border-radius: 10px; }
+.c-bang { display: flex; margin: 0 -12px 8px; }
+.c-bang [aria-pressed='true'] .c-mau { outline: 2px solid var(--chu); outline-offset: 3px; }
+.c-tep { position: relative; display: flex; align-items: center; justify-content: center; }
+.c-tep input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.c-tep:focus-within { outline: 2px solid var(--nhan); outline-offset: 2px; }
