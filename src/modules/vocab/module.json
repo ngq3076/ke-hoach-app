@@ -1,7 +1,7 @@
 {
   "id": "vocab",
   "name": "Học tiếng Anh",
-  "phase": "later",
+  "phase": 1,
   "status": "planned",
   "nav": "tools",
   "routes": [
@@ -23,7 +23,6 @@
     "VocabWord.dc.html",
     "EnglishSettings.dc.html",
     "EnglishCard.dc.html",
-    "VocabLock.dc.html",
     "VocabReview.dc.html",
     "VocabSearch.dc.html",
     "VocabDrip.dc.html"

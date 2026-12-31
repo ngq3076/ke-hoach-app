@@ -1,4 +1,4 @@
-# Tổng kết đến 30/12/2026
+# Tổng kết đến 31/12/2026
 Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.md`.
 
 ## Đã làm
@@ -12,13 +12,14 @@ Bản đồ tra nhanh. Việc tiếp theo và câu hỏi đang treo: `ban-giao.m
 | Đặc tả và 5 màn bấm thử Học tiếng Anh | `../src/modules/vocab/`, `thiet-ke/chi-tiet/` |
 | Quy chuẩn giao diện, skill và máy kiểm | `thiet-ke/QUY-CHUAN.md`, `../.claude/skills/giao-dien-gon/` |
 | Khung quản lý: chia phần, bảng tình trạng, chặn sửa lan | `KHUNG-QUAN-LY.md`, `BANG.md` |
+| Bản cài thử nhắc hẹn, đã chạy trên máy ảo Android 13 và 16 | `../ban-thu/nhac-hen/` |
 | PRD, lộ trình, kế hoạch đợt 1 | `PRD-dot-1.md`, `ROADMAP.md`, `KE-HOACH-DOT-1.md` |
-| Giao diện chi tiết đợt 1, 23 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
+| Giao diện chi tiết đợt 1, 24 khung bấm thử được, kèm bộ thử | `thiet-ke/chi-tiet/` |
 
 Mã app: khung với 5 trang trống (`../src/app/`), chưa có tính năng. Tình trạng từng phần: `BANG.md`.
 
 ## Đã duyệt
-Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 (trừ E, G): `DECISIONS.md`.
+Báo cáo thiết kế, phạm vi đợt 1, mọi đề xuất đến 27/12 (trừ E, G), và 5 chặng ngày 31/12: `DECISIONS.md`.
 
 ## Chờ duyệt
 | Việc | Mình đề xuất |
@@ -30,17 +31,15 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 | G tính điểm | không làm; báo cáo đã duyệt để ở mục chưa làm |
 
 ## Dự định (sau khi duyệt)
-1. Duyệt giao diện chi tiết đợt 1.
-2. Viết mã theo bước 1 đến 5 (`KE-HOACH-DOT-1.md`), dùng thật 2 tuần.
-3. Học tiếng Anh; đợt 2 (ảnh thời khóa biểu, thông báo, tự xếp lịch); đợt 3 (lộ trình học).
-4. Để sau: Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.
+Đợt 1 theo 5 chặng ở `KE-HOACH-DOT-1.md`, các đợt sau và thứ để dành ở `ROADMAP.md`.
 
 ## Quyết định không làm, hoặc chưa làm
 | Việc | Vì sao | Ai quyết |
 |---|---|---|
 | Nhắc trên web ở đợt 1 | web để xem và sửa | bạn đã duyệt |
 | AI tự chạy | chỉ gọi khi bấm, giữ được phí | bạn đã duyệt |
-| Chia sẻ nhóm, GPA, iOS | ngoài phạm vi trong báo cáo; báo cáo không ghi lý do riêng | bạn đã duyệt cùng báo cáo |
+| Phần chạy nền khi app đã tắt; bản tin buổi sáng | đỡ ngốn RAM; không muốn bị dồn thông báo | bạn chốt 31/12 |
+| Chia sẻ dữ liệu theo nhóm, GPA, iOS | ngoài phạm vi trong báo cáo; báo cáo không ghi lý do riêng | bạn đã duyệt cùng báo cáo |
 | Bảng xếp hạng, chuỗi ngày bắt buộc (Từ vựng) | không nên có | mình khuyên |
 | AI sinh ví dụ hằng ngày | tốn phí, kho đã đủ ví dụ | mình khuyên |
 | Tệp âm thanh phát âm | dùng giọng có sẵn trên máy cho nhẹ | đề xuất trong đặc tả |
@@ -49,10 +48,10 @@ Báo cáo thiết kế, phạm vi đợt 1, và mọi đề xuất đến 27/12 
 | Skill xem chỉ số, báo cáo bên liên quan, tổng hợp nghiên cứu | chưa có số liệu, nhóm hay dữ liệu phỏng vấn | mình chọn |
 
 ## Chưa kiểm chứng
-- Chưa thử gì trên điện thoại thật (nhắc hẹn, thông báo, phát âm, tải gói).
+- Chưa thử gì trên điện thoại thật (nhắc hẹn, thông báo, phát âm, tải gói). Nhắc hẹn mới qua máy ảo.
 - Persona, empathy map là giả định; 6 câu tự phỏng vấn chưa trả lời; chưa rõ bạn có dùng thử app sẵn có 1 tuần không.
 - Giao diện đợt 1 đã thử logic bằng script và xem ảnh; chưa ai bấm thử thật.
-- Giấy phép nghĩa tiếng Việt chưa rõ ; 2.206 từ đó chỉ còn ở repo riêng tư này.
+- Giấy phép nghĩa tiếng Việt của 2.206 từ cũ chưa rõ. Bạn đã biết và chọn giữ trong repo công khai này (31/12).
 
 ## Cố ý không đóng vào zip
 Nguồn từ điển tải về (khoảng 200 MB, của bên thứ ba). Tải lại bằng `fetch-sources.sh`, đối chiếu `sources.sha256`. Chỉ cần khi dựng lại kho; kho đã dựng nằm sẵn trong zip.

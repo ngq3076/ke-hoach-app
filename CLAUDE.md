@@ -1,6 +1,6 @@
 # App kế hoạch cá nhân
 
-Web và Android: lịch tuần, ghi chú, mốc có checklist, nhắc hẹn. Mỗi tiện ích là một module riêng, thêm mới không sửa phần cũ.
+App trị lười, trì hoãn, ghi chú lộn xộn. Web và Android: học từ, ghi nhanh, nhắc hẹn, lịch tuần, ghi chú, mốc có checklist. Mỗi tiện ích là một module riêng, thêm mới không sửa phần cũ.
 
 Phiên nào cũng chỉ bắt đầu từ file này, rồi mở đúng phần cần sửa.
 
@@ -31,10 +31,10 @@ Nếu phải đọc ngoài bảng này thì ranh giới đang sai: nói ra trư�
 | `plan` | Kế hoạch | 1 |
 | `notes` | Ghi chú | 1 |
 | `tools` | Mục Tiện ích (bật tắt, cài đặt) | 1 |
-| `vocab` | Học tiếng Anh | sau |
+| `vocab` | Học tiếng Anh | 1 |
 <!-- modules:end -->
 
-Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập thời khóa biểu từ ảnh (đợt 2, đã có khung `ImportReview`), lộ trình học (đợt 3, đã có khung `Roadmap`, `WebRoadmap`), Google Calendar, tổng kết tuần, Pomodoro, widget, quiz.
+Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập thời khóa biểu từ ảnh (đợt 2, đã có khung `ImportReview`), lộ trình học (đợt 3, đã có khung `Roadmap`, `WebRoadmap`), Google Calendar, tổng kết tuần, Pomodoro. Widget và minigame học từ nằm trong `vocab`.
 
 ## Lõi (`src/core/`)
 | Dịch vụ | Lo việc gì |
@@ -42,7 +42,7 @@ Chưa mở, tới lượt thì tạo theo quy trình thêm tiện ích: nhập t
 | `auth` | đăng nhập, xin quyền lần đầu |
 | `data` | sự kiện, việc, mốc dùng chung và đồng bộ |
 | `reminders` | lời nhắc, thông báo Android |
-| `capture` | ghi nhanh một câu |
+| `capture` | ghi nhanh, một hay nhiều việc |
 | `search` | tìm kiếm |
 | `ui` | màu, chữ, thành phần dùng chung |
 

@@ -1,6 +1,6 @@
 class Component extends DCLogic {
   DATA = __DATA__;
-  state = { tab: 'en', stack: [], q: '', known: {}, saved: {}, open: {}, hide: false, time: '07:00', want: { en: { count: 5, level: 'B', topics: [] }, it: { count: 3, level: 1, topics: [] } } };
+  state = { tab: 'en', stack: [], q: '', known: {}, saved: {}, open: {}, hide: false, times: ['08:00', '12:15', '20:30'], want: { en: { count: 5, level: 'B', topics: [] }, it: { count: 3, level: 1, topics: [] } } };
   NAME = { en: 'Tiếng Anh', it: 'Chuyên ngành CNTT' };
   NEW = { en: 'New Vocab', it: 'New IT Vocab' };
   LEVELS = { en: [['A', 'Cơ bản'], ['B', 'Vừa'], ['C', 'Khó']], it: [[1, 'Cơ bản'], [2, 'Trong nghề'], [3, 'Chuyên sâu']] };
@@ -22,6 +22,13 @@ class Component extends DCLogic {
     return this.DATA[set].words.filter((e) => this.band(set, e) === want.level && !this.state.known[set + e.w] && (!want.topics.length || want.topics.includes(e.t))).slice(0, want.count);
   }
   change(set, patch) { this.setState({ want: { ...this.state.want, [set]: { ...this.state.want[set], ...patch } } }); }
+  // Giờ trống thì giữ giờ cũ; trùng nhau thì chỉ còn một; luôn xếp từ sớm tới muộn.
+  setTimes(list) { if (list.every(Boolean)) this.setState({ times: [...new Set(list)].sort() }); }
+  // Giờ mới: hai tiếng sau giờ cuối; hết ngày hoặc trùng thì tìm giờ còn trống.
+  nextTime() {
+    const has = this.state.times, last = has[has.length - 1] || '06:00', hours = [Number(last.slice(0, 2)) + 2, ...Array.from({ length: 16 }, (_, i) => i + 7)].filter((h) => h < 23);
+    return hours.map((h) => `${String(h).padStart(2, '0')}:${last.slice(3)}`).find((t) => !has.includes(t));
+  }
   tone(on) { return { on, bg: on ? '#ffffff' : 'transparent', fg: on ? '#18181b' : '#62646c' }; }
   detail(set, w) {
     const e = this.DATA[set].words.find((x) => x.w === w) || this.DATA[set].words[0], it = set === 'it', said = {};
@@ -67,7 +74,8 @@ class Component extends DCLogic {
         topicText: want[s].topics.length ? want[s].topics.map((id) => this.topicName(s, id)).join(', ') : 'Ngẫu nhiên',
         topics: this.DATA[s].topics.map((t) => { const on = want[s].topics.includes(t.id); return { name: t.name, ...this.tone(on), pick: () => this.change(s, { topics: on ? want[s].topics.filter((x) => x !== t.id) : [...want[s].topics, t.id] }) }; }),
       })),
-      time: this.state.time, setTime: (e) => this.setState({ time: e.target.value }), hide: this.state.hide, setHide: () => this.setState({ hide: !this.state.hide }),
+      times: this.state.times.map((t, i) => ({ t, label: `Giờ nhắc ${i + 1}`, dropLabel: `Bỏ giờ ${t}`, set: (e) => this.setTimes(this.state.times.map((x, j) => (j === i ? e.target.value : x))), drop: () => this.setTimes(this.state.times.filter((_, j) => j !== i)) })),
+      noTimes: !this.state.times.length, canAdd: this.state.times.length < 12, addTime: () => this.setTimes([...this.state.times, this.nextTime()]), hide: this.state.hide, setHide: () => this.setState({ hide: !this.state.hide }),
       cardOn: want.en.count + want.it.count > 0,
       card: ['en', 'it'].filter((s) => want[s].count).map((s) => ({ title: this.NEW[s], n: want[s].count, words: this.pickToday(s).map((e) => e.w).join(', '), open: () => { this.setState({ tabPicked: s }); this.go({ screen: 'home' }); } })),
     };

@@ -49,21 +49,11 @@
       <sc-if value="{{ lockDay }}" hint-placeholder-val="{{ true }}">
         <section style="background: #ffffff; color: #131a2e; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 6px">
           <div style="font-size: 13px; color: #515b73">Kế hoạch</div>
-          <h1 style="margin: 0; font-size: 17px; font-weight: 600">Soạn 5 câu quiz cho tối nay</h1>
-          <div style="font-size: 14px; color: #515b73">Web FE, 18:00</div>
+          <button type="button" onClick="{{ lockOpenTask }}" style="min-height: 48px; padding: 0; border: 0; background: transparent; color: #131a2e; font: inherit; text-align: left; cursor: pointer"><span style="display: block; font-size: 17px; font-weight: 600">Soạn 5 câu quiz cho tối nay</span><span style="display: block; font-size: 14px; color: #515b73">Web FE, 18:00</span></button>
           <sc-if value="{{ lockOpen }}" hint-placeholder-val="{{ true }}">
-            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-top: 8px">
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding-top: 8px">
               <button type="button" onClick="{{ lockDone }}" style="min-height: 46px; border: 0; border-radius: 10px; background: #1d4ed8; color: #ffffff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Xong</button>
               <button type="button" onClick="{{ lockSnooze }}" style="min-height: 46px; border: 0; border-radius: 10px; background: #f3f3f5; color: #18181b; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Hoãn 15’</button>
-              <button type="button" onClick="{{ lockMove }}" style="min-height: 46px; border: 0; border-radius: 10px; background: #f3f3f5; color: #18181b; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Dời lịch</button>
-            </div>
-          </sc-if>
-          <sc-if value="{{ lockMoving }}" hint-placeholder-val="{{ false }}">
-            <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 8px">
-              <div style="font-size: 14px; font-weight: 600">Dời sang</div>
-              <sc-for list="{{ moveOpts }}" as="o" hint-placeholder-count="3">
-                <button type="button" onClick="{{ o.pick }}" style="min-height: 46px; padding: 0 14px; text-align: left; border: 1px solid #c5cde2; border-radius: 10px; background: #ffffff; color: #131a2e; font: inherit; font-weight: 500; cursor: pointer">{{ o.label }}</button>
-              </sc-for>
             </div>
           </sc-if>
           <sc-if value="{{ lockResult }}" hint-placeholder-val="{{ false }}">
@@ -762,9 +752,8 @@ class Component extends DCLogic {
       enter: () => S.onboard ? this.setState({ screen: 'today', onboard: false, hist: [] }) : this.back(), enterLabel: S.onboard ? (nOk === 3 ? 'Vào app' : 'Để sau') : 'Xong',
       warn: nOk < 3, warnTitle: perms.noti ? 'Nhắc có thể trễ' : 'Máy đang chặn thông báo',
       goPerms: () => this.go('perms', { onboard: false }), permText: nOk === 3 ? 'Đủ' : `Thiếu ${3 - nOk}`, permFg: nOk === 3 ? '#62646c' : '#b42318',
-      lockTime: nightScr ? S.nightTime : '17:00', lockDay: !nightScr, lockNight: nightScr, lockOpen: S.lockStep === 'open', lockMoving: S.lockStep === 'move', lockResult: S.lockStep === 'result', lockMsg: S.lockMsg,
-      lockDone: () => setT1({ done: true }, 'Đã xong'), lockSnooze: () => setT1({ time: '17:15' }, 'Nhắc lại lúc 17:15'), lockMove: () => this.setState({ lockStep: 'move' }),
-      moveOpts: [{ label: 'Tối nay, 21:00', pick: () => setT1({ time: '21:00' }, 'Đã dời sang 21:00 tối nay') }, { label: 'Sáng mai, 07:00', pick: () => setT1({ due: T1, time: '07:00' }, 'Đã dời sang 07:00 sáng mai') }, { label: 'Chọn giờ khác trong app', pick: () => this.setState({ screen: 'task', taskId: 't1', hist: ['today'] }) }],
+      lockTime: nightScr ? S.nightTime : '17:00', lockDay: !nightScr, lockNight: nightScr, lockOpen: S.lockStep === 'open', lockResult: S.lockStep === 'result', lockMsg: S.lockMsg,
+      lockDone: () => setT1({ done: true }, 'Đã xong'), lockSnooze: () => setT1({ time: '17:15' }, 'Nhắc lại lúc 17:15'), lockOpenTask: () => this.setState({ screen: 'task', taskId: 't1', hist: ['today'] }),
       nightRows, nightCount: nightRows.length ? `${nightRows.length} mục` : 'không có gì', nightMissed: D.tasks.some((x) => x.id === 't2' && !x.done && x.due < T), missDone: () => this.put('tasks', 't2', { done: true }), missMove: () => this.put('tasks', 't2', { due: T1 }),
       openApp: () => this.setState({ screen: 'today', hist: [], lockNight: false, lockStep: 'open' }),
       goSearch: () => this.go('search'), due, noDue: !due.length, todo, noTodo: !todo.length, dayRows, noDay: !dayRows.length,

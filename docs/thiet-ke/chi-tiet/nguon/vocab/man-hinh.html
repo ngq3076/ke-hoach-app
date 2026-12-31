@@ -60,7 +60,9 @@
       <sc-if value="{{ b.open }}" hint-placeholder-val="{{ false }}"><div style="[[muc]]"><sc-for list="{{ b.topics }}" as="t" hint-placeholder-count="6"><label style="[[hang]]; min-height: 48px; padding: 0; cursor: pointer"><input type="checkbox" checked="{{ t.on }}" onChange="{{ t.pick }}" style="[[tick]]"><span>{{ t.name }}</span></label></sc-for></div></sc-if>
     </section></sc-for>
     <section style="[[muc]]">
-      <label style="[[hang]]"><span style="[[gian]]">Giờ nhắc</span><input type="time" value="{{ time }}" onChange="{{ setTime }}" style="[[o]]; height: 44px"></label>
+      <div style="[[dau]]"><h2 style="[[h2]]">Giờ nhắc</h2><sc-if value="{{ canAdd }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ addTime }}" aria-label="Thêm giờ nhắc" style="[[nut-icon]]; margin-right: -12px">[[i-cong]]</button></sc-if></div>
+      <sc-if value="{{ noTimes }}" hint-placeholder-val="{{ false }}"><p style="[[trong]]">Đang tắt</p></sc-if>
+      <sc-for list="{{ times }}" as="g" hint-placeholder-count="3"><div style="[[hang]]; padding: 4px 0"><input type="time" aria-label="{{ g.label }}" value="{{ g.t }}" onChange="{{ g.set }}" style="[[o]]; height: 44px; width: 132px"><span style="[[gian]]"></span><button type="button" onClick="{{ g.drop }}" aria-label="{{ g.dropLabel }}" style="[[nut-icon]]; margin-right: -12px">[[i-dong]]</button></div></sc-for>
       <label style="[[hang]]; cursor: pointer"><span style="[[gian]]">Ẩn nghĩa trên thông báo</span><input type="checkbox" checked="{{ hide }}" onChange="{{ setHide }}" style="[[tick]]"></label>
     </section>
   </div></sc-if>

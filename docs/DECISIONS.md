@@ -43,3 +43,15 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 30/12/2026 | Đường dẫn nằm sau dấu `#` | chạy được trên web tĩnh và trong app Android, không cần cấu hình máy chủ |
 | 30/12/2026 | Nhãn (Học, Dạy, Dự án) và mẫu checklist (Nộp bài, Thi, Buổi dạy) là danh sách người dùng tự thêm, sửa, xóa; nhãn dùng chung cho Lịch và Ghi chú | người dùng yêu cầu, danh sách cố định không dùng được |
 | 30/12/2026 | Bước và lời nhắc đặt tới từng phút; bước có thể đứng sau mốc; một buổi nhiều lần nhắc | người dùng yêu cầu chi tiết tới từng phút |
+| 31/12/2026 | Đích của app: trị lười, trì hoãn và ghi chú lộn xộn. Chủ dự án xài trước, sau chia app cho người giống mình (khác với chia sẻ dữ liệu theo nhóm, vẫn không làm) | người dùng chốt |
+| 31/12/2026 | Đợt 1 làm theo 5 chặng: màn học từ; widget và thông báo nổi; ghi nhanh; nhắc hẹn; lịch, ghi chú, web, đồng bộ. Thay thứ tự 30/12 ("khung, dữ liệu trên máy, từng tính năng, đồng bộ, Từ vựng") và dòng 29/12 về từ vựng "làm sau khi nhắc hẹn chạy được" | cần đẩy nhanh phần học từ; mỗi chặng ra một thứ dùng được |
+| 31/12/2026 | Mỗi chặng xong là dùng thật ngay. Thay dòng 25/12 "dùng thật đợt 1 trong 2 tuần rồi mới làm đợt 2"; đợt 2 chỉ bắt đầu khi 5 chặng đã dùng ổn | khỏi đợi cuối đợt mới biết sai |
+| 31/12/2026 | Widget màn hình và minigame vào đợt 1. Minigame là các dạng câu hỏi ôn đã duyệt 29/12 | từ phải tự tìm tới người dùng |
+| 31/12/2026 | Báo trùng giờ (C) lùi ra sau đợt 1. Thay phần C của dòng 29/12 | đợt 1 thêm widget nên phải bớt |
+| 31/12/2026 | Bỏ thông báo gộp 07:00. Từ hiện nổi, mỗi lần một từ, vào các giờ người dùng tự đặt trong ngày | không dùng bản tin sáng; người dùng muốn tự chọn giờ |
+| 31/12/2026 | Mỗi mục (Tiếng Anh, Chuyên ngành CNTT) tự chọn số từ mỗi ngày, mức và chủ đề. Mặc định 3 New Vocab, New IT Vocab tắt; thay mặc định 5 và 3 | người dùng yêu cầu chọn được; mặc định thấp cho dễ theo |
+| 31/12/2026 | Tắt app là tắt hẳn: không có phần nào chạy nền, chỉ còn thông báo và widget | người dùng không muốn app ngốn RAM |
+| 31/12/2026 | Thông báo tối đa hai nút, chạm vào nội dung thì mở đúng mục. Lịch, việc, mốc: Xong, Hoãn. Từ: Nhớ, Quên. Dời lịch làm trong app, thay nút Dời lịch | người dùng muốn thông báo tinh gọn |
+| 31/12/2026 | Ghi nhanh: một ô chứa được nhiều việc; mơ hồ thì tô màu và để trống, không tự đoán; luôn hiện đủ ngày. Thay luật "lấy nhãn dùng gần nhất" | đọc sai mà im lặng là lỗi nặng nhất |
+| 31/12/2026 | Việc khó: bước đầu 10 phút, nhắc có nút Bắt đầu, hoãn 2 lần thì hỏi kẹt gì. Việc chưa có ngày hỏi trong nhắc tối, tối đa 3 việc | trị trì hoãn mà không thêm một thông báo buổi sáng |
+| 31/12/2026 | Repo `ke-hoach-app` để công khai. Thay dòng 29/12 "Đặt repo ở GitHub riêng tư". 2.206 từ cũ giữ nguyên trong repo này | người dùng quyết định; đã biết phần nghĩa của các từ đó chưa rõ giấy phép |

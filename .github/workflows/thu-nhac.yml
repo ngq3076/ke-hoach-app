@@ -71,7 +71,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/download-artifact@v7
         with: { name: thu-nhac, path: ban-thu/nhac-hen }
-      - name: Đưa bản cài vào mục Releases (repo riêng tư, chỉ chủ repo thấy)
+      - name: Đưa bản cài vào mục Releases (repo công khai, ai cũng tải được)
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh release delete ban-thu-nhac --yes --cleanup-tag || true

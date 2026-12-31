@@ -19,6 +19,7 @@ Bảng riêng: mẫu checklist (`plan_templates`). Mốc và việc nằm ở `d
 - Mốc trong ngày đếm theo giờ và phút.
 - Mốc quá gần thì dồn các bước vào những ngày còn lại (đề xuất).
 - Dời mốc thì các bước chưa xong dời theo (đề xuất).
+- Việc khó: tách bước đầu 10 phút, nhắc có nút Bắt đầu; hoãn 2 lần thì hỏi kẹt gì (chặng 4, chưa vẽ).
 - Xếp bước vào giờ trống là việc của đợt 2.
 
 ## Kiểm thử
@@ -31,3 +32,4 @@ Lùi phút qua nửa đêm; mốc chưa có giờ; bước sau mốc; hai mẫu 
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 30/12/2026: mẫu tự thêm; bước tính tới phút, trước hoặc sau mốc.
+- 31/12/2026: thêm bước đầu 10 phút cho việc khó.

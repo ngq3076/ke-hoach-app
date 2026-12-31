@@ -24,7 +24,7 @@
 | 4 | Collocation không có câu ví dụ; có từ 123 cụm, 2.054 từ chỉ 1 đến 2 cụm | chọn 5 cụm hay dùng nhất, mỗi cụm một câu ngắn |
 | 5 | Tra `went`, `bought`, `children` không ra | thêm bảng dạng biến đổi |
 | 6 | Không có `because`, `should`, `must`, `something` | thêm khoảng 150 từ chức năng vào phần tra và ngữ pháp, không đưa vào từ mỗi ngày |
-| 7 | Thiếu 21 trên 57 từ lập trình thử (`variable`, `array`, `token`...); `class`, `object`, `method` thiếu nghĩa lập trình | chủ đề Lập trình web khoảng 200 từ |
+| 7 | Thiếu 21 trên 57 từ lập trình thử (`variable`, `array`, `token`...); `class`, `object`, `method` thiếu nghĩa lập trình | chủ đề Lập trình web khoảng 200 từ (sau thành bộ CNTT riêng) |
 | 8 | 723 phrasal verb chỉ có nghĩa tiếng Anh | dịch loại hay gặp, bỏ loại hiếm |
 | 9 | Họ từ còn cặp gượng (`warn` ra `warner` "máy báo") | soát họ từ của cấp A và B1 |
 | 10 | Chưa ai ngoài người soạn kiểm tra | nhờ giảng viên soát 200 từ chọn ngẫu nhiên |
@@ -42,7 +42,7 @@ Quá nhiều từ: 5 từ mỗi ngày thì cấp A và B1 (4.215 từ) đã hế
 | 8, 9 phrasal verb, họ từ | xong cấp A, B1 |
 | 10 người ngoài soát 200 từ | chưa, cần nhờ giảng viên |
 
-App: mục 1 đã viết mã bản thử nhưng chưa dựng được bản cài (GitHub chặn vì thanh toán). Mục 2 đến 9 mới xong đặc tả, chưa có mã.
+App: mục 1 đã có bản cài, qua máy ảo, chờ thử trên điện thoại thật. "Chặng" trong bảng trên là cách chia cũ; thứ tự đang dùng ở `KE-HOACH-DOT-1.md`. Mục 2 đến 9 mới xong đặc tả, chưa có mã.
 
 ## Giao diện đã đủ thông minh chưa (30/12, chiều)
 Chưa. Đã sửa ngay: danh sách cố định, giờ chỉ tới ngày, nhắc chỉ 3 mức, giờ kết thúc không đi theo giờ bắt đầu, việc không xếp theo giờ, web để trống nửa màn. Còn lại, chờ duyệt:

@@ -11,7 +11,7 @@ Lập 30/12/2026. Số đo lấy trong Chrome giả lập điện thoại (CPU c
 | Mở từ nào tải từ đó | 0 | 90 ms (4G tốt) đến 340 ms (4G yếu) | không dùng được |
 | **Tải nền một lần, giữ trên máy (chọn)** | khoảng 18 KB, là 120 từ mẫu | dưới 2 ms | dùng được |
 
-- Cả kho đã soạn (6.024 từ) nén còn khoảng 0,65 MB, chia 14 gói. Tải xong trong 1,9 giây (4G tốt) hoặc 6,6 giây (4G yếu).
+- Lúc đo, kho có 6.024 từ, nén còn khoảng 0,65 MB, chia 14 gói (nay thêm bộ CNTT, cả hai khoảng 0,84 MB). Tải xong trong 1,9 giây (4G tốt) hoặc 6,6 giây (4G yếu).
 - Thứ tự tải: 120 từ mẫu có sẵn, mục tra từ (58 KB), gói cấp đang học, rồi các gói còn lại. Máy bật tiết kiệm dữ liệu thì chỉ tải cấp đang học.
 - Tên gói có mã nội dung: sửa vài từ thì máy chỉ tải lại gói chứa từ đó (khoảng 50 KB).
 - Từ của 30 ngày tới được chép sẵn vào ngăn riêng, nên màn Hôm nay và thông báo không cần đọc kho.
@@ -46,7 +46,16 @@ Dung lượng đo được, đã nén gzip:
 - Danh sách dài chỉ vẽ phần đang thấy.
 
 ## 4. Pin và thông báo
-- Lời nhắc đặt sẵn trên máy, app không chạy ngầm.
+**App tắt là tắt hẳn, không giữ RAM.** Nhắc gửi sẵn vào báo thức của Android, tới giờ hệ thống tự hiện, app không phải thức để canh. Trên máy ảo, tiến trình app đã tắt mà nhắc vẫn nổ, trễ 0,7 giây (Android 16) và 3,8 giây (Android 13).
+
+| Cách | RAM khi app tắt | Đúng giờ | Mất mạng |
+|---|---|---|---|
+| **Báo thức của Android (đang dùng)** | không giữ | trễ vài giây trên máy ảo | vẫn nhắc |
+| Máy chủ Vercel đẩy thông báo | không giữ | gói miễn phí lệch tới 15 phút | không nhắc |
+| App tự chạy nền | giữ suốt | tùy hãng máy | vẫn nhắc |
+
+- Máy chủ đẩy chỉ đáng dùng cho mục thêm trên web, để điện thoại biết mà đặt nhắc (chặng 5). Mức lệch của Vercel: https://vercel.com/docs/schedules/limits (xem 31/12/2026, đang thử nghiệm nên có thể đổi).
+- Widget do màn hình chính vẽ, app không phải mở. Bấm nút thì máy chỉ gọi một đoạn mã ngắn rồi tắt.
 - Đồng bộ khi mở app, khi có thay đổi, và khi có thông báo đẩy; không hỏi định kỳ.
 
 ## 5. Mức phải giữ
@@ -61,13 +70,13 @@ Dung lượng đo được, đã nén gzip:
 | Bản cài Android | dưới 8 MB (ước, chưa dựng thử) |
 
 ## 6. Làm lúc nào
-| Bước (`KE-HOACH-DOT-1.md`) | Việc tối ưu |
+| Lúc (`KE-HOACH-DOT-1.md`) | Việc tối ưu |
 |---|---|
-| 1 | xong 30/12: Preact, phông trong app, đo dung lượng khi dựng. Màn đầu 9,8 KB nén |
-| 2 | kho trên máy, ghi trước đẩy sau |
-| 3 | mỗi tiện ích một tệp, đo lại sau từng cái |
-| 4 | nạp Supabase muộn, chỉ phần đăng nhập và đọc ghi bảng |
-| 5 | tải nền kho từ, tìm trên máy |
+| Khung | xong 30/12: Preact, phông trong app, đo dung lượng khi dựng. Màn đầu 9,8 KB nén |
+| Chặng 1 | kho trên máy, tải nền kho từ, tìm trên máy |
+| Chặng 2 | đo RAM lúc app đã tắt, trên điện thoại thật |
+| Mọi chặng | mỗi tiện ích một tệp, đo lại sau từng cái; ghi vào máy trước |
+| Chặng 5 | nạp Supabase muộn, chỉ phần đăng nhập và đọc ghi bảng |
 
 ## Đã duyệt 30/12
 Repo công khai cho kho từ (chỉ dữ liệu) và Preact thay React.
