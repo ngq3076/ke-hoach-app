@@ -14,7 +14,8 @@ Không có bảng riêng. Đọc sự kiện, việc, mốc từ `data`.
 - Cần làm xếp theo giờ, việc và bước trộn chung.
 - Mốc sắp đến ghi rõ còn mấy ngày.
 - Mai có gì: ngày mai; việc còn dở (Xong, Mai); tối đa 3 việc chưa có ngày (Mai, Để sau 7 ngày, Bỏ).
-- Tiện ích khác muốn hiện ở đây thì khai `provides.today`, không sửa màn này.
+- Tiện ích khai `provides.today` thì có một dòng dẫn tới, không sửa màn này.
+- Chạm buổi, mốc thì mở trang của Lịch, Kế hoạch bằng đường dẫn (`duong.ts`); chạm việc thì mở tấm sửa. Lịch lặp không nằm trong "Sắp tới".
 
 ## Kiểm thử
 Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc đúng hôm nay.
@@ -27,3 +28,4 @@ Ngày trống; ngày rất nhiều mục; việc quá hạn; qua 0 giờ; mốc 
 - 30/12/2026: Cần làm xếp theo giờ, bước hiện giờ.
 - 31/12/2026: có mã: lịch hôm nay, cần làm, sắp đến hạn (14 ngày), sắp tới (mọi thứ còn lại); chạm để sửa. Chưa có thẻ của tiện ích khác.
 - 31/12/2026: màn Mai có gì; mở được từ nhắc "Kẹt gì".
+- 31/12/2026: lịch lặp, tên mốc ở từng bước, tìm kiếm, dòng dẫn tới Học tiếng Anh.

@@ -1,3 +1,4 @@
+import { cacBuoi, laChuoi } from '../../core/data/buoi.ts'
 import type { Muc } from '../../core/data/muc.ts'
 import { congNgay, ngayCua } from '../../core/data/ngay.ts'
 
@@ -8,9 +9,9 @@ const luc = (m: Muc) => `${m.ngay ?? '9999'} ${m.gio ?? '99'}`
 export function chia(ds: Muc[], nay: string) {
   const xep = [...ds].sort((a, b) => luc(a).localeCompare(luc(b))), chua = xep.filter((m) => !m.xong), han = congNgay(nay, GAN)
   return {
-    lich: xep.filter((m) => m.loai === 'event' && m.ngay === nay),
-    can: [...chua.filter((m) => m.loai === 'task' && (!m.ngay || m.ngay <= nay)), ...xep.filter((m) => m.loai === 'task' && m.xong && ngayCua(Date.parse(m.edited_at)) === nay)],
+    lich: cacBuoi(ds, nay, nay),
+    can: [...chua.filter((m) => m.loai === 'task' && (m.ngay ? m.ngay <= nay : !m.moc)), ...xep.filter((m) => m.loai === 'task' && m.xong && ngayCua(Date.parse(m.edited_at)) === nay)],
     han: chua.filter((m) => m.loai === 'milestone' && m.ngay! <= han),
-    toi: chua.filter((m) => (m.loai === 'milestone' ? m.ngay! > han : m.loai !== 'note' && !!m.ngay && m.ngay > nay)),
+    toi: chua.filter((m) => (m.loai === 'milestone' ? m.ngay! > han : m.loai !== 'note' && !laChuoi(m) && !!m.ngay && m.ngay > nay)),
   }
 }

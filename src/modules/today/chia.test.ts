@@ -1,8 +1,8 @@
 import { expect, test } from 'vitest'
-import type { Muc } from '../../core/data/muc.ts'
+import { type Muc, PHU } from '../../core/data/muc.ts'
 import { chia } from './chia.ts'
 
-const m = (id: string, them: Partial<Muc>): Muc => ({ id, ten: id, loai: 'task', ngay: null, gio: null, den: null, nhac: [], xong: false, mui: '', edited_at: '2026-12-31T05:00:00Z', deleted_at: null, cho: true, buoc: '', hoan: 0, nhac_lai: null, hoi_lai: null, ...them })
+const m = (id: string, them: Partial<Muc>): Muc => ({ id, ten: id, loai: 'task', ngay: null, gio: null, den: null, nhac: [], xong: false, mui: '', edited_at: '2026-12-31T05:00:00Z', deleted_at: null, cho: true, ...PHU, buoc: '', hoan: 0, nhac_lai: null, hoi_lai: null, ...them })
 const ten = (ds: Muc[]) => ds.map((x) => x.id).join(' ')
 
 test('mỗi việc, mốc chưa xong nằm ở đúng một khối; trễ đứng trước, chưa có ngày đứng cuối', () => {

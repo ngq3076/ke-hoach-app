@@ -9,7 +9,8 @@
     "/",
     "/muc/:id",
     "/muc/:id/ket",
-    "/toi"
+    "/toi",
+    "/search"
   ],
   "tables": [],
   "screens": [

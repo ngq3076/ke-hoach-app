@@ -16,3 +16,4 @@ button.t-hang, .t-nut { cursor: pointer; }
 .t-toi { flex-wrap: wrap; gap: 0 16px; }
 .t-chon { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--nhan); font: inherit; font-weight: 600; text-decoration: none; display: flex; align-items: center; cursor: pointer; }
 .t-chon.t-tre { color: var(--loi); }
+.t-nay { margin-top: -28px; }
