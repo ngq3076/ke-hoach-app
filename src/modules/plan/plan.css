@@ -1,0 +1,13 @@
+.p-trang { gap: 32px; align-items: stretch; }
+.p-moc { flex-direction: column; align-items: stretch; gap: 12px; padding: 16px 0; }
+.p-moc strong { font-weight: 600; white-space: nowrap; }
+.p-vach { display: flex; gap: 4px; }
+h2 + .p-vach { margin: 8px 0; }
+.p-vach span { flex: 1; height: 4px; border-radius: 2px; background: var(--vien-o); }
+.p-vach .p-co { background: var(--nhan); }
+.p-nut { min-height: 60px; padding: 8px 0; border: 0; background: transparent; color: var(--chu); font: inherit; text-align: left; cursor: pointer; }
+.p-buoc { border-bottom: 1px solid var(--vien); }
+.p-buoc .doi { gap: 4px; }
+.p-gio { font-size: 0.8125rem; white-space: nowrap; }
+.p-mo { display: flex; gap: 8px; padding-bottom: 12px; }
+.p-mo > .p-so { width: 72px; flex-shrink: 0; }

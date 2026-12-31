@@ -33,3 +33,4 @@ Lùi phút qua nửa đêm; mốc chưa có giờ; bước sau mốc; hai mẫu 
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 30/12/2026: mẫu tự thêm; bước tính tới phút, trước hoặc sau mốc.
 - 31/12/2026: thêm bước đầu 10 phút cho việc khó.
+- 31/12/2026: có mã: mốc, bước, mẫu; bước đầu 10 phút nằm ở tấm sửa việc.
