@@ -37,3 +37,19 @@ export function nhap(noiDung: string) {
   const ghi = Object.entries(tep.bang).filter(([k]) => TIEN_TO.test(k)).map(([k, v]) => [k, JSON.stringify(gop(JSON.parse(localStorage.getItem(k) ?? 'null'), v))])
   for (const [k, v] of ghi) localStorage.setItem(k, v)
 }
+
+const KHOA_TU = 'tu-xuat', TUAN = 7 * 86_400_000, GIU = 4
+export interface TuXuat { luc: number | null; loi: boolean; tep: string[] }
+export const layTuXuat = (): TuXuat => { try { return { luc: null, loi: false, tep: [], ...JSON.parse(localStorage.getItem(KHOA_TU) ?? '{}') } } catch { return { luc: null, loi: false, tep: [] } } }
+/** Điện thoại gọi lúc mở app: đủ một tuần thì ghi một tệp, bỏ tệp cũ thứ 5. Hỏng thì lần mở sau thử lại. */
+export async function tuXuat(kho: { ghi: (ten: string, noiDung: string) => Promise<unknown>; xoa: (ten: string) => Promise<unknown> }, luc = Date.now()) {
+  const cu = layTuXuat(), tep = xuat()
+  if ((cu.luc !== null && !cu.loi && luc - cu.luc < TUAN) || !Object.keys(tep.bang).length) return
+  const ten = `ke-hoach-tu-luu-${luc}.json`
+  try {
+    await kho.ghi(ten, JSON.stringify(tep))
+    const ds = [ten, ...cu.tep]
+    for (const t of ds.slice(GIU)) await kho.xoa(t).catch(() => {})
+    localStorage.setItem(KHOA_TU, JSON.stringify({ luc, loi: false, tep: ds.slice(0, GIU) }))
+  } catch { localStorage.setItem(KHOA_TU, JSON.stringify({ ...cu, loi: true })) }
+}

@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { gop, nhap, xuat } from './sao-luu.ts'
+import { gop, layTuXuat, nhap, tuXuat, xuat } from './sao-luu.ts'
 
 const d = (id: string, edited_at: string, ten = '') => ({ id, edited_at, deleted_at: null, cho: false, ten })
 test('xuất rồi nhập lại y như cũ; trùng id giữ bản sửa sau', () => {
@@ -13,4 +13,14 @@ test('sai tệp thì báo, không đụng dữ liệu', () => {
   localStorage.setItem('data_tasks', '[]')
   for (const t of ['x', '{}', '{"app":"ke-hoach","phienBan":9,"bang":{}}']) expect(() => nhap(t)).toThrow()
   expect(localStorage.getItem('data_tasks')).toBe('[]')
+})
+test('tự lưu: mỗi tuần một tệp, giữ 4 bản, hỏng thì báo và thử lại', async () => {
+  localStorage.clear(); const co = new Set<string>(), NGAY = 86_400_000
+  const kho = { ghi: async (t: string) => co.add(t), xoa: async (t: string) => co.delete(t) }
+  await tuXuat(kho, 0); expect(co.size).toBe(0)
+  localStorage.setItem('data_tasks', '[]')
+  for (let i = 0; i < 43; i++) await tuXuat(kho, i * NGAY)
+  expect(co.size).toBe(4); expect(layTuXuat()).toMatchObject({ luc: 42 * NGAY, loi: false })
+  await tuXuat({ ...kho, ghi: async () => { throw new Error() } }, 49 * NGAY); expect(layTuXuat()).toMatchObject({ luc: 42 * NGAY, loi: true })
+  await tuXuat(kho, 49 * NGAY + 1); expect(layTuXuat()).toMatchObject({ luc: 49 * NGAY + 1, loi: false })
 })

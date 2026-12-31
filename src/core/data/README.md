@@ -27,7 +27,7 @@
 
 ### Sao lưu
 - Nút "Xuất dữ liệu" tạo một tệp JSON đủ mọi bảng, kèm số phiên bản. Nhập lại được; mục trùng `id` thì giữ bản sửa sau.
-- Điện thoại tự xuất mỗi tuần vào thư mục của app, giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
+- Điện thoại tự xuất mỗi tuần vào `Documents/KeHoach` (gỡ app vẫn còn, chọn lại được khi nhập), giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
 - Máy chủ miễn phí tự tạm dừng khi ít dùng: app vẫn chạy trên máy, và nói rõ "chưa đồng bộ từ ngày...".
 
 ### Đã có mã (chặng 3 tới 5)
@@ -39,7 +39,7 @@
 - `sao-luu.ts`: xuất và nhập một tệp JSON, đi theo tiền tố bảng.
 - `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
 - `dong-bo.ts`: kéo, gộp, đẩy. Tiện ích giữ dữ liệu kiểu riêng thì tự khai nguồn (`khaiNguon`), như nhật ký ôn từ ở `vocab/dong-bo.ts`.
-- Chưa có: tự xuất hằng tuần. Ghi chú ở lại đây (`data_notes`) vì ghi nhanh và tìm kiếm cũng dùng.
+- Ghi chú ở lại đây (`data_notes`) vì ghi nhanh và tìm kiếm cũng dùng.
 
 ## Kiểm thử
 Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu; máy A sửa lúc mất mạng, máy B đồng bộ, rồi A mới đẩy lên; xóa ở A khi B đang mất mạng; đồng hồ máy chạy sai; đẩy hai lần; quá 30 ngày; tuần nghỉ Tết giữa học kỳ; xuất rồi nhập lại phải y như cũ.
@@ -53,3 +53,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 31/12/2026: thêm bước đầu của việc khó, số lần hoãn, giờ nhắc lại, ngày hỏi lại.
 - 31/12/2026: có mã nhãn, học kỳ, môn, giờ tiết, lịch lặp, bước của mốc, xuất và nhập dữ liệu.
 - 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); chưa thử với Supabase thật.
+- 31/12/2026: tự lưu hằng tuần trên điện thoại (`tuXuat`), chưa thử trên máy thật.
