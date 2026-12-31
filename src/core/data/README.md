@@ -29,11 +29,15 @@
 - Điện thoại tự xuất mỗi tuần vào thư mục của app, giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
 - Máy chủ miễn phí tự tạm dừng khi ít dùng: app vẫn chạy trên máy, và nói rõ "chưa đồng bộ từ ngày...".
 
-### Đã có mã (chặng 3, 4)
+### Đã có mã (chặng 3 tới 5)
 - `muc.ts`: sự kiện, việc, mốc, ghi chú trên máy, mỗi loại một bảng (`data_events`, `data_tasks`, `data_milestones`, `data_notes`), đủ `id`, `edited_at`, `deleted_at` và dấu `cho` (chờ đẩy lên). Xóa là đánh dấu, giữ 30 ngày. Bảng đọc không được thì giữ một bản `_hong`, không ghi đè mất.
 - Mỗi mục giữ thêm: `buoc` (việc khó, 10 phút đầu làm gì), `hoan` (đã hoãn mấy lần, -1 là đang làm 10 phút đầu), `nhac_lai` (giờ nhắc lại), `hoi_lai` (việc chưa có ngày, nhắc tối hỏi lại từ ngày này). Đổi ngày, giờ hay đánh dấu xong thì xóa lần hoãn cũ.
+- `bang.ts`: một bảng bất kỳ (`bang('tên_bảng')`), đủ trường đồng bộ, xóa hoàn tác được. Nhãn, học kỳ, môn, giờ tiết (`lich-hoc.ts`), mẫu, ý tưởng đều dùng nó.
+- `buoi.ts`: trải lịch lặp và buổi của môn thành từng buổi; ngoại lệ một buổi giữ ở `ngoai` theo ngày gốc. Mọi nơi cần "ngày này có gì" phải gọi `cacBuoi`, đừng đọc thẳng `ngay` của lịch.
+- `moc.ts`: giờ của bước theo mốc. Dời mốc, xong mốc, xóa mốc thì các bước theo (`sua`, `xoa` trong `muc.ts`).
+- `sao-luu.ts`: xuất và nhập một tệp JSON, đi theo tiền tố bảng.
 - `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
-- Chưa có: lặp, học kỳ, môn, nhãn, đồng bộ, xuất dữ liệu. Ghi chú ở đây sẽ chuyển sang bảng của `notes` khi làm tiện ích đó.
+- Chưa có: đồng bộ, tự xuất hằng tuần. Ghi chú ở lại đây (`data_notes`) vì ghi nhanh và tìm kiếm cũng dùng.
 
 ## Kiểm thử
 Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu; máy A sửa lúc mất mạng, máy B đồng bộ, rồi A mới đẩy lên; xóa ở A khi B đang mất mạng; đồng hồ máy chạy sai; đẩy hai lần; quá 30 ngày; tuần nghỉ Tết giữa học kỳ; xuất rồi nhập lại phải y như cũ.
@@ -45,3 +49,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 30/12/2026: nhãn thành bảng riêng do người dùng tự thêm, thay ba vai cố định; bước và lời nhắc tính tới phút; một mục nhiều lời nhắc. Người dùng yêu cầu.
 - 31/12/2026: viết phần lưu trên máy cho ghi nhanh và Hôm nay.
 - 31/12/2026: thêm bước đầu của việc khó, số lần hoãn, giờ nhắc lại, ngày hỏi lại.
+- 31/12/2026: có mã nhãn, học kỳ, môn, giờ tiết, lịch lặp, bước của mốc, xuất và nhập dữ liệu.
