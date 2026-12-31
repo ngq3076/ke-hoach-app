@@ -1,0 +1,9 @@
+.n-trang { gap: 32px; align-items: stretch; }
+.n-ds { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.n-hang { gap: 12px; padding: 12px 0; }
+.n-dong { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--chu-phu); }
+.n-ten { flex: none; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
+.n-than { min-height: 40dvh; padding: 0; resize: none; field-sizing: content; border: 0; background: transparent; color: var(--chu); font: inherit; font-size: 1rem; line-height: 1.6; }
+@media (min-width: 800px) {
+  .n-trang { max-width: 1000px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; gap: 32px; }
+}

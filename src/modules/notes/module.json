@@ -2,14 +2,15 @@
   "id": "notes",
   "name": "Ghi chú",
   "phase": 1,
-  "status": "designed",
+  "status": "building",
   "nav": "main",
   "icon": "M6 3h9l4 4v14H6zM9 12h7M9 16h7",
   "routes": [
-    "/notes"
+    "/notes",
+    "/notes/new",
+    "/notes/:id"
   ],
   "tables": [
-    "notes_items",
     "notes_ideas"
   ],
   "screens": [
