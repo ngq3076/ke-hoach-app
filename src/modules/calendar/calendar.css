@@ -1,0 +1,34 @@
+.l-trang { align-items: stretch; }
+.l-tuan { margin: 0 -12px; }
+.l-ngay { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+.l-ngay button { min-height: 56px; padding: 0; border: 0; border-radius: 10px; background: transparent; color: var(--chu); font: inherit; font-size: 0.75rem; cursor: pointer; }
+.l-ngay button span { display: block; font-size: 1.0625rem; font-weight: 600; }
+.l-ngay [aria-current='date'] { color: var(--nhan); }
+.l-ngay [aria-pressed='true'] { background: var(--nhan); color: var(--tren-nhan); }
+.l-ds { gap: 24px; }
+.l-hang { gap: 12px; }
+.l-gio { width: 48px; flex-shrink: 0; }
+.l-luoi { position: relative; display: grid; margin-top: 12px; padding-left: 48px; }
+.l-luoi > div { position: relative; border-left: 1px solid var(--vien); }
+.l-vach { position: absolute; left: 0; right: 0; border-top: 1px solid var(--vien); color: var(--chu-phu); font-size: 0.75rem; }
+.l-vach span { position: absolute; top: -9px; padding-right: 8px; background: var(--nen); }
+.l-khoi { position: absolute; overflow: hidden; border: 1px solid var(--nen); border-radius: 8px; padding: 4px 8px; background: var(--nen-phu); color: var(--chu); font: inherit; font-size: 0.8125rem; text-align: left; text-decoration: none; }
+.l-khoi strong { display: block; font-weight: 600; }
+.l-m0 { background: #e9effe; color: #1e3a8a; }
+.l-m1 { background: #fdeeda; color: #6b2f00; }
+.l-m2 { background: #e0f3e8; color: #0e4d33; }
+.l-m3 { background: #f1eafe; color: #4c1d95; }
+.l-m4 { background: #fde8ef; color: #831843; }
+.l-m5 { background: #ddf3f5; color: #134e4a; }
+.l-tt { margin: 0; display: grid; grid-template-columns: 72px minmax(0, 1fr); row-gap: 12px; }
+.l-tt dt { color: var(--chu-phu); }
+.l-tt dd { margin: 0; overflow-wrap: anywhere; }
+.l-buoi > .u-o { padding: 0 8px; }
+.l-buoi > .l-thu { flex: 1.6; }
+.l-buoi { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--vien); }
+
+@media (min-width: 800px) {
+  .l-trang { max-width: 1200px; }
+  .l-tuan { justify-content: flex-start; }
+  .l-ngay { padding-left: 48px; }
+}
