@@ -10,6 +10,7 @@
     "/vocab/settings",
     "/vocab/study/:bo",
     "/vocab/study/:bo/:id/:lv",
+    "/vocab/quiz/:bo",
     "/vocab/topic/:bo/:id",
     "/vocab/word/:bo/:word"
   ],

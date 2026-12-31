@@ -1,9 +1,9 @@
 import { expect, test } from 'vitest'
 import type { Bo, Kho, Tu } from '../kho/kieu.ts'
 import { cong, denHan, type LanOn, lucCua, ngayCua, tinhBac } from '../on/lich-on.ts'
-import { type CaiDat, type KeHoach, lapKeHoach, layTu, MAC_DINH, SO_NGAY } from './chon-tu.ts'
+import { type CaiDat, lapKeHoach, layTu, MAC_DINH, SO_NGAY } from './chon-tu.ts'
 import { gioMoi, xepGio } from './ManCaiDat.tsx'
-import { xepNhac } from './xep-nhac.ts'
+import { goiNgoai } from './goi-ngoai.ts'
 
 const CHU_DE = ['an', 'choi', 'hoc']
 const kho = (bo: Bo = 'en', moiChuDe = 10): Kho => {
@@ -64,24 +64,17 @@ test('quên rồi bấm Nhớ ngay trong ngày thì mai vẫn ôn; học dồn k
 })
 test('từ trễ lâu nhất đứng trước', () => { expect(denHan(tinhBac([on('moi', '2026-12-29', true), on('cu', '2026-12-10', true)]), NAY)).toEqual(['en:cu', 'en:moi']) })
 
-const nhac = (caiDat: CaiDat, keHoach: KeHoach, them: Partial<Parameters<typeof xepNhac>[0]> = {}) => xepNhac({ kho: { en: kho() }, caiDat, keHoach, bac: new Map(), daBiet: new Set(), daGui: [], bayGio: lucCua(NAY, '07:00'), ...them })
-test('mỗi giờ một từ, đúng giờ, bỏ giờ đã qua', () => {
-  const c = dat(), k = lap(c), a = nhac(c, k)
-  expect(a).toHaveLength(21); expect(a.slice(0, 3).map((n) => n.w)).toEqual(k[NAY].en); expect(new Date(a[1].luc).getMinutes()).toBe(15)
-  expect(nhac(c, k, { bayGio: lucCua(NAY, '12:15') })).toHaveLength(19)
+const goi = (caiDat: CaiDat, them: Partial<Parameters<typeof goiNgoai>[0]> = {}) => goiNgoai({ kho: { en: kho() }, caiDat, keHoach: lap(caiDat), bac: new Map(), daBiet: new Set(), homNay: NAY, ...them })
+test('gói ra ngoài app: từ mới 7 ngày, kèm nghĩa, câu, đường mở', () => {
+  const c = dat(), g = goi(c), k = lap(c)[NAY].en[0]
+  expect(Object.keys(g.moi)).toHaveLength(SO_NGAY); expect(g.moi[NAY]).toEqual(lap(c)[NAY].en.map((w) => `en:${w}`)); expect(Object.keys(g.tu)).toHaveLength(21)
+  expect(g.tu[`en:${k}`]).toEqual({ w: k, am: 'x', nghia: `nghĩa ${k}`, cau: `Câu ${k}.`, duong: `#/vocab/word/en/${k}` }); expect(g.gio).toEqual(c.gio)
 })
-test('từ ôn xen với từ mới, đi trước, và che nghĩa', () => {
-  const c = dat(), k = lap(c), a = nhac(c, k, { bac: tinhBac([on('an9', '2026-12-29', true), on('an8', '2026-12-28', true)]) }).slice(0, 3)
-  expect(a.map((n) => n.on)).toEqual([true, false, true]); expect(a[0].than).toBe('Câu an8.'); expect(a[1].than).toContain('nghĩa')
+test('gói mang từ sắp tới hẹn ôn kèm bậc, bỏ từ đã biết và mục đang tắt', () => {
+  const bac = tinhBac([on('an9', '2026-12-29', true), on('an8', '2026-12-28', true)]), g = goi(dat(), { bac, daBiet: new Set(['en:an8']) })
+  expect(g.tu['en:an9']).toMatchObject({ bac: 1, den: '2026-12-30', ngay: '2026-12-29' }); expect(g.tu['en:an8']).toBeUndefined()
+  expect(goi(dat({ so: 0 }), { bac }).tu).toEqual({})
 })
-test('bật Ẩn nghĩa thì từ mới cũng chỉ có câu', () => { const c = dat({}, { anNghia: true }); expect(nhac(c, lap(c)).some((n) => n.than.includes('nghĩa'))).toBe(false) })
-test('từ đã hiện sáng nay thì giờ sau nhường từ khác; đã trả lời thì thôi', () => {
-  const c = dat(), k = lap(c), [x, y, z] = k[NAY].en, daGui = [{ luc: lucCua(NAY, '08:00'), k: `en:${x}` }], bayGio = lucCua(NAY, '09:00')
-  expect(nhac(c, k, { daGui, bayGio }).slice(0, 2).map((n) => n.w)).toEqual([y, z])
-  expect(nhac(c, k, { bayGio, bac: tinhBac([x, y, z].map((w) => on(w, NAY, true))) }).filter((n) => ngayCua(n.luc) === NAY)).toEqual([])
-})
-test('tắt hết từ hoặc hết giờ thì không có nhắc', () => { const k = lap(dat()); expect(nhac(dat({ so: 0 }), k)).toEqual([]); expect(nhac(dat({}, { gio: [] }), k)).toEqual([]) })
-test('nhiều nhất 12 giờ thì vẫn dưới giới hạn 400 nhắc của máy', () => { const gio = Array.from({ length: 12 }, (_, i) => `${String(i + 8).padStart(2, '0')}:00`), c = dat({ so: 12 }, { gio }), k = { en: kho('en', 90) }; expect(nhac(c, lap(c, { kho: k }), { kho: k }).length).toBe(84) })
 
 test('giờ nhắc: xếp lại, bỏ trùng, giữ khi trống, thêm giờ mới', () => {
   expect(xepGio(['21:07', '08:00', '08:00'], [])).toEqual(['08:00', '21:07']); expect(xepGio(['', '08:00'], ['07:00', '08:00'])).toEqual(['07:00', '08:00'])

@@ -21,20 +21,25 @@ with sync_playwright() as p:
     t.clock.install(time='2026-12-30T04:00:00Z')  # 11:00 ở Việt Nam
     def nap(h=''): t.goto('about:blank'); t.goto('http://thu.localhost/' + h); t.add_script_tag(path=G0 + '/www/thu.js')
     anh = lambda ten: t.screenshot(path=f'{sys.argv[1]}/{ten}.png') if len(sys.argv) > 1 else None
-    tu = lambda: t.evaluate("[...may.dat.values()].filter(n=>n.id>=1e9).sort((a,b)=>a.id-b.id).map(n=>({t:n.title,b:n.largeBody,d:n.extra.duong,l:+n.schedule.at}))")
-    def cho_tu(dk): t.clock.run_for(600); t.wait_for_function(f"(()=>{{const n=[...may.dat.values()].filter(n=>n.id>=1e9);return {dk}}})()"); return tu()
+    goi = lambda dk: (t.clock.run_for(600), t.wait_for_function(f"(()=>{{const g=may.goi;return g&&({dk})}})()"), t.evaluate('may.goi'))[2]
 
     # Phần học từ
-    nap(); a = cho_tu('n.length===20'); t.wait_for_selector('text=Học 3 từ')
-    dung('mở app là có 3 từ, đặt sẵn nhắc 7 ngày, bỏ giờ 08:00 đã qua', len(a) == 20); dung('nhắc đầu là 12:15 hôm nay, có nghĩa và câu', a[0]['l'] == 1798607700000 and '\n' in a[0]['b'])
+    t.goto('about:blank'); nap(); g = goi('Object.keys(g.moi).length===7'); t.wait_for_selector('text=Học 3 từ'); NAY = '2026-12-30'
+    k = g['moi'][NAY]; dung('mở app là gửi ra ngoài đủ 7 ngày, mỗi ngày 3 từ', all(len(n) == 3 for n in g['moi'].values())); dung('từ gửi ra có nghĩa, câu, đường mở', all(g['tu'][k[0]][x] for x in ('w', 'nghia', 'cau', 'duong')))
     dung('hỏi quyền thông báo lúc mở', t.evaluate('may.quyen') == 'granted'); anh('1-chinh')
     t.click('text=Học 3 từ'); t.wait_for_selector('button:has-text("Nhớ")'); anh('2-hoc')
     t.click('button:has-text("Nhớ")'); t.click('button:has-text("Quên")'); t.click('button:has-text("Nhớ")'); t.wait_for_selector('text=Hiện nghĩa'); anh('3-on')
     t.click('text=Hiện nghĩa'); t.click('button:has-text("Nhớ")'); t.wait_for_selector('text=Xong 3 từ')
-    sau = cho_tu('n.length===18'); dung('học hết từ hôm nay thì hôm nay không nhắc nữa, mai có từ ôn che nghĩa', '\n' not in sau[0]['b'] and '\n' in sau[1]['b'])
-    t.goto('http://thu.localhost/#/vocab/settings'); t.wait_for_selector('text=Giờ nhắc'); anh('4-cai-dat')
-    t.click('[aria-label="Thêm giờ nhắc"]'); t.click('[aria-label="Thêm một từ New Vocab"]'); c1 = cho_tu('n.length===27'); dung('thêm một giờ và một từ thì có thêm nhắc, hôm nay còn từ mới', len(c1) == 27)
-    t.evaluate("n=>may.nghe.localNotificationActionPerformed.forEach(h=>h({actionId:'tap',notification:{id:1e9+1,extra:{duong:n}}}))", c1[0]['d']); t.wait_for_selector('.v-tieu h2'); dung('bấm thông báo thì mở đúng từ', t.inner_text('.v-tieu h2') == c1[0]['t'].split('  ')[0])
+    g = goi("Object.values(g.tu).filter(t=>t.den==='2026-12-31').length===3"); dung('học xong thì gói ngoài app biết mai phải ôn', True)
+    t.goto('http://thu.localhost/#/vocab/settings'); t.wait_for_selector('text=Giờ nhắc'); t.click('text=Thêm >> nth=-1'); dung('nút thêm widget', t.evaluate('may.widget') is True); anh('4-cai-dat')
+    t.click('[aria-label="Thêm giờ nhắc"]'); t.click('[aria-label="Thêm một từ New Vocab"]'); g = goi("g.gio.length===4&&g.moi['2026-12-30'].length===4"); dung('đổi giờ, đổi số từ thì gửi lại gói', True)
+    moi = [x for x in g['moi'][NAY] if 'den' not in g['tu'][x]][0]
+    t.evaluate("k=>{may.tra.push({k,luc:Date.now(),nho:true,nguon:'widget'});may.nghe.tra.forEach(h=>h())}", moi); goi(f"g.tu[{moi!r}]?.den==='2026-12-31'"); dung('bấm Nhớ ngoài app thì vào nhật ký, hàng chờ hết', t.evaluate("may.tra.length===0&&JSON.parse(localStorage.vocab_reviews).length===5"))
+    d = g['tu'][moi]; t.evaluate("d=>may.nghe.mo.forEach(h=>h({duong:d,tu:'nhac'}))", d['duong']); t.wait_for_selector('.v-tieu h2'); dung('chạm thông báo thì mở đúng từ', t.inner_text('.v-tieu h2') == d['w'])
+    t.goto('http://thu.localhost/#/vocab'); t.click('text=Đố từ'); t.wait_for_selector('.v-chon4 button'); anh('8-do-tu')
+    for i in range(4):
+        t.click('.v-chon4 button >> nth=0'); t.wait_for_selector('text=Tiếp'); (anh('9-do-tu-xong') if i == 0 else None); t.click('text=Tiếp')
+    t.wait_for_selector('text=/Đúng \\d \\/ 4/'); anh('10-do-tu-het'); dung('đố hết lượt, đủ 4 câu', True)
     t.goto('http://thu.localhost/#/vocab/topic/en/food'); t.wait_for_selector('.v-hang'); anh('5-chu-de'); t.goto('http://thu.localhost/#/vocab/it'); t.wait_for_selector('text=Đang tắt'); anh('6-cntt')
     dung('phần học từ không tràn ngang', t.evaluate('document.documentElement.scrollWidth<=innerWidth')); dung('chỗ chạm cao từ 44px', t.evaluate("[...document.querySelectorAll('main a,main button')].filter(b=>b.offsetHeight<44).map(b=>b.outerHTML.slice(0,80))") == [])
     t.evaluate("localStorage.removeItem('thu-nhac');may.quyen='denied'")
@@ -52,7 +57,7 @@ with sync_playwright() as p:
     t.click('#dem'); t.wait_for_function('thu.lan().length===8'); dung('thử qua đêm đặt 6 nhắc', 'Đã đặt 6 nhắc' in t.inner_text('#bao'))
     t.fill('#gio', '2026-12-29T07:00'); t.click('#chon button'); t.wait_for_function("document.querySelector('#bao').innerText.includes('đã qua')"); dung('giờ đã qua thì không đặt', t.evaluate('thu.lan().length') == 8)
     t.evaluate("may.nghe.localNotificationActionPerformed.forEach(h=>h({actionId:'hoan',notification:{id:3}}))"); t.wait_for_function('thu.lan().length===9'); dung('bấm Hoãn thì có nhắc mới sau 15 phút', 'Đã bấm Hoãn' in ket())
-    t.click('#chep'); t.wait_for_function("document.querySelector('#bao').innerText.includes('Đã chép')"); chep = t.evaluate('navigator.clipboard.readText()'); dung('chép kết quả đủ máy và từng lần', 'Xiaomi' in chep and 'Không nổ' in chep and 'lệch 1 giây' in chep and 'bấm 1' in chep)
+    t.click('#chep'); t.wait_for_function("document.querySelector('#bao').innerText.includes('Đã chép')"); chep = t.evaluate('navigator.clipboard.readText()'); dung('chép kết quả đủ máy và từng lần', 'Xiaomi' in chep and 'Không nổ' in chep and 'lệch 1 giây' in chep and 'mở app 1' in chep)
     nap('#/do'); t.wait_for_selector('#ket .dong'); dung('mở lại app vẫn còn kết quả', 'Không nổ' in ket())
     dung('không tràn ngang', t.evaluate('document.documentElement.scrollWidth<=innerWidth')); dung('nút cao từ 44px', t.evaluate("[...document.querySelectorAll('button')].every(b=>b.offsetHeight>=44)")); dung('không có lỗi mã', not hong)
     anh('7-do')

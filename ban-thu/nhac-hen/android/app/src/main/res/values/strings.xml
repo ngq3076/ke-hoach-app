@@ -4,4 +4,5 @@
     <string name="title_activity_main">Từ mới</string>
     <string name="package_name">vn.kehoach.thunhac</string>
     <string name="custom_url_scheme">vn.kehoach.thunhac</string>
+    <string name="widget_tu">Từ hôm nay</string>
 </resources>

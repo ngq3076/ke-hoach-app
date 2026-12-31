@@ -5,6 +5,7 @@ import { Cong, Dong, Tru } from './bieu-tuong.tsx'
 import type { ChonBo } from './chon-tu.ts'
 import { Chon, Dau, useKho } from './chung.tsx'
 import { MUC, TU_MOI } from './duong.ts'
+import { ngoai } from './ngoai.ts'
 import { chinh } from './viec.ts'
 
 export const TOI_DA_GIO = 12
@@ -32,7 +33,7 @@ const MotBo = ({ bo, chon, doi }: { bo: Bo; chon: ChonBo; doi: (c: Partial<ChonB
 }
 
 export const ManCaiDat = () => {
-  const { caiDat } = useLuu(), { gio } = caiDat
+  const { caiDat } = useLuu(), { gio } = caiDat, [loi, datLoi] = useState('')
   const luu = (them: Partial<typeof caiDat>) => { chinh({ ...caiDat, ...them }).catch(() => {}) }
   const datGio = (moi: string[]) => luu({ gio: xepGio(moi, gio) })
   return (
@@ -44,6 +45,8 @@ export const ManCaiDat = () => {
         {!gio.length && <p class="v-mo">Đang tắt</p>}
         {gio.map((g, i) => <div key={g} class="v-hang"><input class="v-o" type="time" aria-label={`Giờ nhắc ${i + 1}`} value={g} onChange={(e) => datGio(gio.map((x, j) => (j === i ? e.currentTarget.value : x)))} /><span class="v-gian" /><button type="button" class="v-icon" aria-label={`Bỏ giờ ${g}`} onClick={() => datGio(gio.filter((_, j) => j !== i))}><Dong /></button></div>)}
         <label class="v-hang"><span class="v-gian">Ẩn nghĩa trên thông báo</span><input type="checkbox" checked={caiDat.anNghia} onChange={() => luu({ anNghia: !caiDat.anNghia })} /></label>
+        {ngoai.themWidget && <div class="v-hang"><span class="v-gian">Widget</span><button type="button" class="v-chu" onClick={() => { datLoi(''); ngoai.themWidget!().catch((e) => datLoi(e?.message ?? String(e))) }}>Thêm</button></div>}
+        {loi && <p role="alert">{loi}</p>}
       </section>
     </div>
   )

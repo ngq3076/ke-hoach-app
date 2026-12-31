@@ -29,7 +29,7 @@ jobs:
       # khóa khác là người dùng phải gỡ app, mất hết từ đã học. `giu-khoa.yml` giữ cho khóa không bị dọn.
       - uses: actions/cache/restore@v6
         with: { path: ~/.android/debug.keystore, key: khoa-ban-thu-v1, fail-on-cache-miss: true }
-      - run: ./gradlew assembleDebug --no-daemon
+      - run: ./gradlew testDebugUnitTest assembleDebug --no-daemon
         working-directory: ban-thu/nhac-hen/android
         env: { SO_BAN: '${{ github.run_number }}' }
       - run: mv android/app/build/outputs/apk/debug/app-debug.apk thu-nhac.apk && ls -l thu-nhac.apk
@@ -61,6 +61,9 @@ jobs:
           arch: x86_64
           working-directory: ban-thu/nhac-hen
           script: node thu-may-ao.mjs thu-nhac.apk
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: 'anh-${{ matrix.api }}', path: ban-thu/nhac-hen/anh }
 
   phat-hanh:
     needs: [dung, may-ao]

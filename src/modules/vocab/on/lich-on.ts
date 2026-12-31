@@ -4,7 +4,7 @@ import type { Bo } from '../kho/kieu.ts'
 import { khoa } from '../kho/kieu.ts'
 
 export interface LanOn { bo: Bo; w: string; luc: number; nho: boolean }
-const NGHI = [1, 3, 7, 14, 30, 60, 120] // ngày chờ sau lần Nhớ thứ 1, 2, 3...
+export const NGHI = [1, 3, 7, 14, 30, 60, 120] // ngày chờ sau lần Nhớ thứ 1, 2, 3...
 
 /** Ngày theo giờ của máy, dạng 2026-12-31. */
 export const ngayCua = (luc: number) => { const d = new Date(luc); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }

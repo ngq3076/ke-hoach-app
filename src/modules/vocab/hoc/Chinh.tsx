@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks'
 import { moKho } from '../kho/kho.ts'
 import { type Bo, CAC_BO, type Kho, khoa, nghiaDau } from '../kho/kieu.ts'
 import { useLuu } from '../luu.ts'
+import { coTheDo } from '../on/cau-do.ts'
 import { ngayCua, tinhBac } from '../on/lich-on.ts'
 import { Chinh as BtChinh, Vao } from './bieu-tuong.tsx'
 import { Hong, useKho } from './chung.tsx'
@@ -56,6 +57,7 @@ export const Chinh = ({ bo }: { bo: Bo }) => {
           })}
           {soOn > 0 && <div class="v-hang"><span class="v-gian">Cần ôn</span><b>{soOn}</b></div>}
           {hang.length > 0 && <a class="nut v-hocnut" href={duong.hoc(bo)}>Học {hang.length} từ</a>}
+          {coTheDo(kho, nhatKy) && <a class="v-phu v-hocnut" href={duong.doTu(bo)}>Đố từ</a>}
         </section>
         {kho.nhom.map(([id, ten]) => <section key={id} class="v-muc"><h2>{ten}</h2>
           {kho.chuDe.filter((c) => c.nhom === id).map((c) => <a key={c.id} class="v-hang" href={duong.chuDe(bo, c.id)}><span class="v-gian">{c.ten}</span><Vao /></a>)}</section>)}

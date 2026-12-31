@@ -50,3 +50,12 @@ button.v-hang, label.v-hang { cursor: pointer; }
 .v-sai { color: var(--loi); }
 .v-day { position: sticky; bottom: 0; margin: 0 -20px; padding: 12px 20px 16px; background: var(--nen); border-top: 1px solid var(--vien); display: flex; gap: 12px; }
 .v-day > button { flex: 1; }
+
+.v-chon4 { display: flex; flex-direction: column; gap: 8px; }
+.v-chon4 > button { display: flex; align-items: center; justify-content: space-between; border: 1px solid transparent; text-align: left; overflow-wrap: anywhere; }
+.v-chon4 > button:disabled { cursor: default; }
+.v-chon4 > .v-dung { border-color: var(--nhan); color: var(--nhan); }
+.v-chon4 > .v-sai { border-color: var(--loi); }
+.v-chon4 .v-mo { color: inherit; font-weight: 400; }
+.v-trong { display: inline-block; width: 72px; border-bottom: 2px solid var(--chu); }
+.v-day:empty { display: none; }

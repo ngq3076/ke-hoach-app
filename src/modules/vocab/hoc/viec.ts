@@ -1,5 +1,5 @@
 // Những việc người dùng làm được với từ. Màn hình và phần nhắc đều gọi qua đây.
-import { type Bo, CAC_BO, type Kho, khoa } from '../kho/kieu.ts'
+import { type Bo, CAC_BO, type Kho, khoa, tachKhoa } from '../kho/kieu.ts'
 import { capNhat, moKho } from '../kho/kho.ts'
 import { doi, lay } from '../luu.ts'
 import { denHan, ngayCua, tinhBac } from '../on/lich-on.ts'
@@ -18,6 +18,12 @@ export async function chuanBi(lamLai = false): Promise<Partial<Record<Bo, Kho>>>
   return kho
 }
 export const tra = (bo: Bo, w: string, nho: boolean) => doi({ nhatKy: [...lay().nhatKy, { bo, w, luc: Date.now(), nho }] })
+/** Gộp những lần bấm Nhớ, Quên trên thông báo và widget. Gộp lại lần nữa cũng không sinh dòng trùng. */
+export function gopNgoai(tra: { k: string; luc: number; nho: boolean }[]) {
+  const { nhatKy } = lay(), co = new Set(nhatKy.map((l) => `${khoa(l.bo, l.w)}@${l.luc}`))
+  const moi = tra.filter((t) => !co.has(`${t.k}@${t.luc}`)).map(({ k, luc, nho }) => ({ ...tachKhoa(k), luc, nho }))
+  if (moi.length) doi({ nhatKy: [...nhatKy, ...moi] })
+}
 export const datBiet = async (bo: Bo, w: string) => { doi({ daBiet: [...new Set([...lay().daBiet, khoa(bo, w)])] }); await chuanBi() }
 export const chinh = async (caiDat: CaiDat) => { doi({ caiDat }); await chuanBi(true) }
 

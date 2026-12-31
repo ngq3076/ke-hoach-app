@@ -1,60 +1,67 @@
-// Đưa từ của Học tiếng Anh ra thông báo. App tắt thì Android giữ giờ, không có gì chạy nền.
+// Đưa từ của Học tiếng Anh ra thông báo và widget. App tắt thì Android tự chọn từ và ghi lần bấm, không có gì chạy nền.
+import { registerPlugin } from '@capacitor/core'
 import { LocalNotifications } from '@capacitor/local-notifications'
-import { khoa, type Bo, type Kho } from '../../../src/modules/vocab/kho/kieu.ts'
-import { duong } from '../../../src/modules/vocab/hoc/duong.ts'
-import { chinh, chuanBi } from '../../../src/modules/vocab/hoc/viec.ts'
-import { type NhacTu, xepNhac } from '../../../src/modules/vocab/hoc/xep-nhac.ts'
+import { goiNgoai } from '../../../src/modules/vocab/hoc/goi-ngoai.ts'
+import { ngoai } from '../../../src/modules/vocab/hoc/ngoai.ts'
+import { chinh, chuanBi, gopNgoai } from '../../../src/modules/vocab/hoc/viec.ts'
 import { doi, lay, theoDoi } from '../../../src/modules/vocab/luu.ts'
-import { tinhBac } from '../../../src/modules/vocab/on/lich-on.ts'
+import { ngayCua, tinhBac } from '../../../src/modules/vocab/on/lich-on.ts'
 
-const DAU = 1_000_000_000 // số của nhắc từ bắt đầu từ đây, tách hẳn nhắc ở màn đo
-const soCua = (luc: number) => DAU + Math.floor(luc / 60_000)
-const KHOA_BAM = 'nhac-tu-bam'
+interface Tra { k: string; luc: number; nho: boolean; nguon: 'nhac' | 'widget' }
+interface TuVung {
+  lay(): Promise<{ tra: Tra[]; gui: { k: string; luc: number }[]; hen: number; widget: number }>
+  dat(vao: { goi: unknown; daGop: number }): Promise<void>
+  themWidget(): Promise<void>
+  addListener(ten: 'mo', ham: (e: { duong: string; tu: string }) => void): Promise<unknown>
+  addListener(ten: 'tra', ham: () => void): Promise<unknown>
+}
+const TuVung = registerPlugin<TuVung>('TuVung')
+
+const KHOA_BAM = 'nhac-tu-bam', KHOA_DEM = 'nhac-tu-dem'
 const bam: number[] = JSON.parse(localStorage.getItem(KHOA_BAM) ?? '[]')
+const dem: Record<Tra['nguon'], number> = { nhac: 0, widget: 0, ...JSON.parse(localStorage.getItem(KHOA_DEM) ?? '{}') }
 
-/** Bao nhiêu nhắc từ đã tới giờ, bao nhiêu lần được bấm: con số quyết định có làm widget không. */
-export const demTu = () => { const toi = lay().daGui.filter((g) => g.luc <= Date.now()).length; return `Nhắc từ: ${toi} lần tới giờ, bấm ${bam.length}` }
+export const demTu = () => `Nhắc từ: ${lay().daGui.length} lần tới giờ, mở app ${bam.length}, bấm nút ${dem.nhac}; widget ${dem.widget}`
 
-let kho: Partial<Record<Bo, Kho>> = {}, cuoi: Promise<unknown> = Promise.resolve()
-async function xepLai() {
-  const { caiDat, keHoach, nhatKy, daBiet, daGui } = lay(), bayGio = Date.now()
-  const can = xepNhac({ kho, caiDat, keHoach, bac: tinhBac(nhatKy), daBiet: new Set(daBiet), daGui, bayGio })
-  const cho = (await LocalNotifications.getPending()).notifications.filter((n) => n.id >= DAU)
-  if (cho.length) await LocalNotifications.cancel({ notifications: cho.map((n) => ({ id: n.id })) })
-  if (can.length) await LocalNotifications.schedule({ notifications: can.map((n: NhacTu) => ({
-    id: soCua(n.luc), title: n.ten, body: n.than.replace('\n', '. '), largeBody: n.than, channelId: 'tu-vung', autoCancel: true,
-    extra: { duong: duong.tu(n.bo, n.w) }, schedule: { at: new Date(n.luc), allowWhileIdle: true },
-  })) })
-  // Giữ 60 ngày đã qua để đếm, thay phần sắp tới bằng danh sách vừa đặt.
-  doi({ daGui: [...daGui.filter((g) => g.luc <= bayGio && g.luc > bayGio - 60 * 86_400_000), ...can.map((n) => ({ luc: n.luc, k: khoa(n.bo, n.w) }))] })
+let cuoi: Promise<unknown> = Promise.resolve()
+async function gopVaDat() {
+  const { tra, gui } = await TuVung.lay(), daCo = new Set(lay().nhatKy.map((l) => `${l.bo}:${l.w}@${l.luc}`)), guiCu = new Set(lay().daGui.map((g) => g.luc))
+  for (const t of tra) if (!daCo.has(`${t.k}@${t.luc}`)) dem[t.nguon]++
+  localStorage.setItem(KHOA_DEM, JSON.stringify(dem))
+  gopNgoai(tra)
+  const nay = Date.now(), guiMoi = gui.filter((g) => !guiCu.has(g.luc)), tuongLai = lay().daGui.some((g) => g.luc > nay)
+  // Bản trước ghi cả nhắc chưa tới giờ, bỏ đi cho khỏi đếm sai. Giữ 60 ngày.
+  if (guiMoi.length || tuongLai) doi({ daGui: [...lay().daGui.filter((g) => g.luc <= nay && g.luc > nay - 60 * 86_400_000), ...guiMoi] })
+  const kho = await chuanBi(), { caiDat, keHoach, nhatKy, daBiet } = lay()
+  await TuVung.dat({ goi: goiNgoai({ kho, caiDat, keHoach, bac: tinhBac(nhatKy), daBiet: new Set(daBiet), homNay: ngayCua(nay) }), daGop: Math.max(0, ...tra.map((t) => t.luc), ...gui.map((g) => g.luc)) })
 }
-/** Lần lượt từng lượt một, để hai lượt không hủy nhầm nhắc của nhau. */
-const xep = () => (cuoi = cuoi.then(xepLai).catch((loi) => console.error('Không đặt được nhắc từ:', loi)))
+/** Mở app, quay lại app, hoặc vừa trả lời: gộp lần bấm ngoài app rồi gửi gói từ mới. Lần lượt từng lượt một. */
+export const lamMoiTu = () => (cuoi = cuoi.then(gopVaDat).catch((loi) => console.error('Chưa gửi được từ ra ngoài app:', loi)))
 
-/** Mở app hoặc quay lại app: qua ngày thì chọn từ mới, rồi đặt lại nhắc. */
-export async function lamMoiTu() {
-  try { kho = await chuanBi() } catch (loi) { return console.error('Chưa mở được kho từ:', loi) }
-  await xep()
+// Cho bài thử tự động.
+export const thuTu = { datGio: async (gio: string[]) => { await chinh({ ...lay().caiDat, gio }); await lamMoiTu(); return TuVung.lay() }, lay: () => TuVung.lay(), nhatKy: () => lay().nhatKy, themWidget: () => TuVung.themWidget() }
+
+/** Bản 0.1.6 trở về trước đặt nhắc từ bằng plugin chung, gỡ đi cho khỏi nhắc hai lần. */
+async function goNhacCu() {
+  const cu = (await LocalNotifications.getPending()).notifications.filter((n) => n.id >= 1_000_000_000)
+  if (cu.length) await LocalNotifications.cancel({ notifications: cu.map((n) => ({ id: n.id })) })
 }
-
-// Cho bài thử tự động: đổi giờ nhắc, xem nhắc đã đặt.
-export const thuTu = { datGio: async (gio: string[]) => { await chinh({ ...lay().caiDat, gio }); await lamMoiTu(); return thuTu.daDat() }, daDat: () => lay().daGui.filter((g) => g.luc > Date.now()).map((g) => ({ id: soCua(g.luc), ...g })) }
 
 export async function batDauNhacTu() {
-  await LocalNotifications.addListener('localNotificationActionPerformed', ({ notification }) => {
-    const toi = notification?.extra?.duong
-    if (!toi) return
-    bam.push(Date.now())
-    localStorage.setItem(KHOA_BAM, JSON.stringify(bam))
-    location.hash = toi
+  ngoai.themWidget = () => TuVung.themWidget()
+  await TuVung.addListener('mo', ({ duong, tu }) => {
+    if (tu === 'nhac') localStorage.setItem(KHOA_BAM, JSON.stringify((bam.push(Date.now()), bam)))
+    location.hash = duong
   })
+  await TuVung.addListener('tra', lamMoiTu)
   let hen: ReturnType<typeof setTimeout> | undefined, truoc = lay()
   theoDoi(() => {
     const nay = lay(), doiKhac = (['caiDat', 'keHoach', 'nhatKy', 'daBiet'] as const).some((k) => nay[k] !== truoc[k])
     truoc = nay
     if (!doiKhac) return
     clearTimeout(hen)
-    hen = setTimeout(lamMoiTu, 400) // đang bấm liên tiếp thì đợi xong mới đặt lại một lần
+    hen = setTimeout(lamMoiTu, 400) // đang bấm liên tiếp thì đợi xong mới gửi một lần
   })
+  await goNhacCu()
   await lamMoiTu()
 }

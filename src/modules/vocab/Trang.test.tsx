@@ -2,7 +2,7 @@ import { render } from 'preact'
 import { act } from 'preact/test-utils'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 
-const en = ['A1', 'B1'].flatMap((lv) => ['food', 'home'].flatMap((t) => Array.from({ length: 6 }, (_, i) => ({ w: `${t}${lv}${i}`, ipa: 'ab', lv, t, m: [['n', [`nghĩa ${t} ${i}`]], ['v', ['làm']]], x: [`Sentence ${i}.`], y: [['v0', 'Second one.']], c: [['Mẹo nhớ', [[`${t}${lv}${(i + 1) % 6}`, 'từ khác']]]], e: [['bad', 'good']], g: [['mẫu', 'ví dụ']] }))))
+const en = ['A1', 'B1'].flatMap((lv) => ['food', 'home'].flatMap((t) => Array.from({ length: 6 }, (_, i) => ({ w: `${t}${lv}${i}`, ipa: 'ab', lv, t, m: [['n', [`nghĩa ${t} ${lv === 'A1' ? 'dễ ' : ''}${i}`]], ['v', [`làm ${t}${lv}${i}`]]], x: [`Sentence ${i}.`], y: [['v0', 'Second one.']], c: [['Mẹo nhớ', [[`${t}${lv}${(i + 1) % 6}`, 'từ khác']]]], e: [['bad', 'good']], g: [['mẫu', 'ví dụ']] }))))
 const it = [{ w: 'A/B testing', ipa: 'x', lv: 1, t: 'mang', m: [['n', ['thử hai bản']]], x: [['We ran an A/B test.']], g: 'Không đếm được.', c: [['canary', 'thả dần']], ct: 'Khác nhau.' }]
 const TEP: Record<string, unknown> = { 'moi-nhat.json': { v: '1', topics: { food: 'Ăn uống', home: 'Nhà cửa' }, packs: [{ file: 'k/1.json' }], it: { groups: { ha: 'Hạ tầng' }, topics: [{ id: 'mang', name: 'Mạng', group: 'ha', file: 'it/1.json' }] } }, 'k/1.json': en, 'it/1.json': it }
 let goc: HTMLElement, mang = true, Trang: typeof import('./Trang.tsx').default, routes: string[]
@@ -56,6 +56,27 @@ test('Đã biết thì thay từ khác; mở lại app vẫn còn', async () => 
 test('mất mạng lần đầu thì báo, có mạng bấm Thử lại là chạy', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {}); mang = false
   await di('#/vocab'); await cho(() => nut('Thử lại')); mang = true; await bam('Thử lại'); await cho(() => nut('Học 3 từ'))
+})
+test('đố từ: đúng sai đều ghi vào nhật ký, câu sai hiện lại', async () => {
+  const w = ['foodB10', 'foodB11', 'homeB10', 'homeB11'], luc = Date.now() - 3 * 86_400_000
+  localStorage.setItem('vocab_reviews', JSON.stringify(w.map((x) => ({ bo: 'en', w: x, luc, nho: true }))))
+  await di('#/vocab'); await cho(() => nut('Đố từ')); await di(nut('Đố từ').getAttribute('href')!); await cho(() => goc.querySelector('.v-chon4'))
+  const cac = () => [...goc.querySelectorAll<HTMLElement>('.v-chon4 button')]
+  for (let i = 0; i < 4; i++) {
+    expect(cac()).toHaveLength(4); const co = cac(); await act(async () => co[0].click())
+    expect(goc.textContent).toContain('Đúng'); await act(async () => co[1].click()); await bam('Tiếp')
+  }
+  const them = luu('vocab_reviews').slice(4); expect(them.map((l: { w: string }) => l.w).sort()).toEqual([...w].sort())
+  expect(goc.textContent).toContain(`Đúng ${them.filter((l: { nho: boolean }) => l.nho).length} / 4`)
+})
+test('gộp lần bấm ngoài app, gộp hai lần không trùng', async () => {
+  const { gopNgoai } = await import('./hoc/viec.ts'), t = [{ k: 'en:a/b', luc: 5, nho: true }, { k: 'it:c', luc: 6, nho: false }]
+  gopNgoai(t); gopNgoai(t); expect(luu('vocab_reviews')).toEqual([{ bo: 'en', w: 'a/b', luc: 5, nho: true }, { bo: 'it', w: 'c', luc: 6, nho: false }])
+})
+test('nút thêm widget chỉ có trên Android, hỏng thì báo', async () => {
+  await di('#/vocab/settings'); expect(nut('Thêm')).toBeUndefined()
+  const { ngoai } = await import('./hoc/ngoai.ts'); ngoai.themWidget = async () => { throw new Error('Không được') }
+  render(null, goc); await di('#/vocab/settings'); await bam('Thêm'); await cho(() => goc.textContent?.includes('Không được'))
 })
 test('tìm theo từ và theo nghĩa không dấu', async () => {
   await di('#/vocab'); await cho(() => goc.querySelector('input[type=search]')); const o = goc.querySelector<HTMLInputElement>('input[type=search]')!

@@ -1,7 +1,7 @@
 // Thử nhắc trên máy ảo Android: tắt app, ngủ sâu (Doze), khởi động lại. Chạy trong GitHub Actions, hoặc tay khi có adb.
 //   node thu-may-ao.mjs <đường dẫn apk>
 import { execFileSync } from 'node:child_process'
-import { appendFileSync } from 'node:fs'
+import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs'
 import { setTimeout as cho } from 'node:timers/promises'
 
 const APP = 'vn.kehoach.thunhac'
@@ -83,18 +83,76 @@ ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 4, JSON.stringify
   const n = (await goi('thu.lan()')).find((x) => x.id === id)
   ghi('app tự đo giờ nổ', n.no >= n.luc && n.no - n.luc < 10_000, `app ghi lệch ${n.no - n.luc} ms`)
 }
-{
-  // Từ thật: tải kho, chọn từ, đặt nhắc vào phút kế, tắt app, xem thông báo có đúng từ không.
-  moApp()
-  const phut = (t) => sh(`date -d @${Math.floor(t / 1000)} +%H:%M`)
-  const lucToi = gioMay() + 180_000, dat = await goi(`thu.tu.datGio(['${phut(lucToi)}'])`)
-  const { id, luc, k } = dat[0] ?? {}
-  if (!id || luc - gioMay() > 200_000) ghi('nhắc bằng từ thật', false, `không đặt được: ${JSON.stringify(dat).slice(0, 200)}`)
-  else {
-    const tat = await tatApp(), lech = await doiNo(id, luc, 60_000), w = k.slice(3)
-    const chu = sh('dumpsys notification --noredact').includes(`android.title=String (${w}`)
-    ghi('nhắc bằng từ thật', tat && lech !== null && lech < 10_000 && chu, `từ "${w}", đặt ${dat.length} nhắc, ${lech === null ? 'không nổ' : `thấy sau giờ hẹn ${lech} ms`}, đúng chữ: ${chu}, app đã tắt: ${tat}`)
+// Tìm chữ đang hiện trên màn hình rồi chạm vào, như người dùng.
+const manHinh = () => {
+  for (let i = 0; i < 4; i++) try { sh('uiautomator dump /sdcard/m.xml'); return sh('cat /sdcard/m.xml') } catch {}
+  return ''
+}
+const nutCua = (xml, chu) => [...xml.matchAll(/ text="([^"]*)"[^>]*?bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/g)].find((m) => chu.test(m[1]))
+async function cham(chu, toiDa = 12_000) {
+  for (const het = Date.now() + toiDa; Date.now() < het; await cho(700)) {
+    const m = nutCua(manHinh(), chu)
+    if (m) return sh(`input tap ${(+m[2] + +m[4]) >> 1} ${(+m[3] + +m[5]) >> 1}`), true
   }
+  console.log(`không thấy ${chu}; đang có: ${[...manHinh().matchAll(/ text="([^"]+)"/g)].map((m) => m[1]).join(' | ')}`)
+  return false
+}
+// Thông báo đang thu gọn thì kéo xuống cho hiện nút.
+async function keoXuong(w) {
+  const m = nutCua(manHinh(), new RegExp(`^${w}`))
+  if (m) sh(`input swipe ${+m[2] + 40} ${m[3]} ${+m[2] + 40} ${+m[3] + 500} 600`)
+  await cho(1500)
+}
+const anh = (ten) => { try { writeFileSync(`anh/${ten}.png`, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 1 << 26 })) } catch {} }
+const dangXem = () => /ResumedActivity[^\n]*vn\.kehoach/.test(sh('dumpsys activity activities'))
+mkdirSync('anh', { recursive: true })
+{
+  // Từ thật: tải kho, chọn từ, hẹn vào phút kế, tắt app, xem thông báo có đúng từ không, bấm Nhớ có bật app lên không.
+  moApp()
+  const phut = (t) => sh(`date -d @${Math.floor(t / 1000)} +%H:%M`), SO = 1_000_000_000
+  const { hen } = await goi(`thu.tu.datGio(['${phut(gioMay() + 180_000)}'])`)
+  if (!hen || hen - gioMay() > 200_000) ghi('nhắc bằng từ thật', false, `không đặt được: ${hen}`)
+  else {
+    const tat = await tatApp(), lech = await doiNo(SO, hen, 60_000)
+    const w = /android\.title=String \((.+?)(?:  \/|\))/.exec(sh('dumpsys notification --noredact').split(`|${SO}|`).slice(1).join(''))?.[1]
+    ghi('nhắc bằng từ thật', tat && lech !== null && lech < 10_000 && !!w, `từ "${w}", ${lech === null ? 'không nổ' : `thấy sau giờ hẹn ${lech} ms`}, app đã tắt: ${tat}`)
+    sh('cmd statusbar expand-notifications')
+    await cho(2500)
+    anh('1-thong-bao')
+    let bam = await cham(/^nhớ$/i, 6000)
+    if (!bam) { await keoXuong(w); bam = await cham(/^nhớ$/i, 6000) }
+    await cho(2500)
+    const mo = dangXem(), con = dangHien().includes(SO)
+    sh('cmd statusbar collapse')
+    moApp()
+    await goi('thu.lan()')
+    await cho(3000)
+    const ghiRoi = (await goi('thu.tu.nhatKy()')).at(-1)
+    ghi('bấm Nhớ trên thông báo', bam && !mo && !con && ghiRoi?.w === w && ghiRoi.nho, `chạm được: ${bam}, app bật lên: ${mo}, còn thông báo: ${con}, nhật ký: ${JSON.stringify(ghiRoi)}`)
+  }
+}
+{
+  // Widget: thêm từ trong app, tắt app, chạm Hiện nghĩa rồi Quên, xem sang từ kế và vào nhật ký.
+  const truoc = (await goi('thu.tu.nhatKy()')).length
+  await goi('thu.tu.themWidget()')
+  const them = await cham(/^add( to home screen| automatically)?$/i)
+  await cho(2500)
+  await tatApp()
+  sh('input keyevent KEYCODE_HOME')
+  await cho(2000)
+  anh('2-widget')
+  const co = await cham(/^hiện nghĩa$/i)
+  await cho(1500)
+  anh('3-widget-nghia')
+  const quen = await cham(/^quên$/i)
+  await cho(2000)
+  anh('4-widget-ke')
+  const mo = dangXem(), ke = !!nutCua(manHinh(), /^hiện nghĩa$/i)
+  moApp()
+  await goi('thu.lan()')
+  await cho(3000)
+  const nk = await goi('thu.tu.nhatKy()')
+  ghi('widget', them && co && quen && ke && !mo && nk.length === truoc + 1 && !nk.at(-1).nho, `thêm: ${them}, hiện nghĩa: ${co}, bấm Quên: ${quen}, sang từ kế: ${ke}, app bật lên: ${mo}, nhật ký thêm ${nk.length - truoc}`)
 }
 {
   const { hen, id } = await datNhac(150)
