@@ -9,3 +9,4 @@
 .c-tep { position: relative; display: flex; align-items: center; justify-content: center; }
 .c-tep input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .c-tep:focus-within { outline: 2px solid var(--nhan); outline-offset: 2px; }
+.c-form { display: flex; flex-direction: column; gap: 16px; }

@@ -9,7 +9,8 @@
     "/tools",
     "/tools/labels",
     "/tools/trash",
-    "/tools/data"
+    "/tools/data",
+    "/tools/account"
   ],
   "tables": [],
   "screens": [
