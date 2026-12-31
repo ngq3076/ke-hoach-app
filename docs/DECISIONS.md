@@ -73,3 +73,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Hoãn lần thứ hai: vẫn hoãn thêm 15 phút, đồng thời thông báo đổi thành "Kẹt gì ở...?" để chạm vào trả lời | không trả lời cũng không mất nhắc |
 | 31/12/2026 | Bấm Xong trên nhắc của lịch chỉ tắt nhắc đó; của việc, mốc thì đánh dấu xong | lịch tự qua, không có trạng thái xong |
 | 31/12/2026 | Để sau ở nhắc tối nghĩa là 7 ngày sau mới hỏi lại. Tối trống thì không nhắc | khỏi bị hỏi mỗi tối cùng một việc |
+| 31/12/2026 | Màn học kỳ, môn, giờ tiết, thùng rác, sao lưu làm thẳng bằng mã theo quy chuẩn, không vẽ trước. Thay dòng "vẽ màn học kỳ và môn trước khi viết mã Lịch" ở `ROADMAP.md` | người dùng muốn xong sản phẩm trước, sửa sau |
+| 31/12/2026 | Ghi chú nằm ở bảng `data_notes`, bỏ bảng `notes_items`. Mẫu checklist mở từ Kế hoạch, giờ tiết mở từ Lịch | ghi nhanh và tìm kiếm cùng dùng ghi chú; cài đặt nằm cạnh chỗ dùng |

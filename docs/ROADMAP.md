@@ -13,7 +13,7 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Đợt 2 | xong đợt 1 |
 
 ## Later
-- Giao diện, chờ duyệt: vẽ màn học kỳ và môn trước khi viết mã Lịch (đã duyệt có, chưa vẽ); bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
+- Giao diện, chờ duyệt: bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
 - Đã duyệt trong đặc tả, chưa làm: sổ từ, FSRS thay lịch ôn bậc cố định.
 - Chia sẻ từ app khác (Zalo) sang Ghi nhanh.
 - Từ điển: câu cho các cụm còn thiếu; nhờ người ngoài soát 200 từ và bộ CNTT.
