@@ -16,11 +16,12 @@
 - Đổi bảng chỉ bằng migration.
 
 ### Đồng bộ
-- Bảng nào cũng có: `id` (máy tự tạo, UUID), `user_id`, `edited_at` (lúc người dùng sửa), `deleted_at`, `rev`, và phân quyền theo dòng.
+- Trên máy chủ chỉ một bảng `dong`: mỗi mục một dòng, nội dung ở `noi_dung` (jsonb), có `user_id`, `bang`, `id`, `edited_at`, `rev`, phân quyền theo dòng. Thêm tiện ích thì không phải đổi máy chủ. Tạo bằng `may-chu/001-dong-bo.sql`.
+- App chỉ được đọc thẳng; ghi phải qua hàm `day`.
 - **Ghi vào máy trước.** Màn đổi ngay, thay đổi vào hàng chờ rồi mới đẩy lên. Đẩy lại cùng một thay đổi không sinh bản thứ hai.
 - **`rev` do máy chủ đánh**, tăng dần cho từng người dùng, trong cùng giao dịch với lần ghi và có khóa, nên số nhỏ luôn hiện ra trước số lớn. Máy chỉ kéo các dòng có `rev` lớn hơn số đã có. Không kéo theo giờ, vì sửa lúc mất mạng rồi đẩy muộn sẽ bị bỏ sót.
 - **Xóa là đặt `deleted_at`**, không xóa dòng ngay: máy khác thấy để gỡ mục và hủy lời nhắc. Mục đã xóa nằm ở Thùng rác 30 ngày, khôi phục được, sau đó mới xóa hẳn.
-- Máy nào không đồng bộ quá 30 ngày thì tải lại từ đầu, vì có thể đã lỡ dấu xóa. Thay đổi đang chờ của máy đó được đẩy lên trước.
+- Dấu xóa nằm mãi trên máy chủ, nên máy lâu không mở vẫn không lỡ. Trên máy thì dọn sau 30 ngày.
 - Sửa cùng một mục trên 2 máy: giữ bản có `edited_at` sau. Giờ máy chạy nhanh hơn máy chủ thì tính bằng giờ máy chủ. Xóa và sửa cùng lúc cũng theo luật này.
 - Đăng xuất khi còn thay đổi chờ: hỏi trước, không tự bỏ.
 
@@ -37,7 +38,8 @@
 - `moc.ts`: giờ của bước theo mốc. Dời mốc, xong mốc, xóa mốc thì các bước theo (`sua`, `xoa` trong `muc.ts`).
 - `sao-luu.ts`: xuất và nhập một tệp JSON, đi theo tiền tố bảng.
 - `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
-- Chưa có: đồng bộ, tự xuất hằng tuần. Ghi chú ở lại đây (`data_notes`) vì ghi nhanh và tìm kiếm cũng dùng.
+- `dong-bo.ts`: kéo, gộp, đẩy. Tiện ích giữ dữ liệu kiểu riêng thì tự khai nguồn (`khaiNguon`), như nhật ký ôn từ ở `vocab/dong-bo.ts`.
+- Chưa có: tự xuất hằng tuần. Ghi chú ở lại đây (`data_notes`) vì ghi nhanh và tìm kiếm cũng dùng.
 
 ## Kiểm thử
 Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu; máy A sửa lúc mất mạng, máy B đồng bộ, rồi A mới đẩy lên; xóa ở A khi B đang mất mạng; đồng hồ máy chạy sai; đẩy hai lần; quá 30 ngày; tuần nghỉ Tết giữa học kỳ; xuất rồi nhập lại phải y như cũ.
@@ -50,3 +52,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 31/12/2026: viết phần lưu trên máy cho ghi nhanh và Hôm nay.
 - 31/12/2026: thêm bước đầu của việc khó, số lần hoãn, giờ nhắc lại, ngày hỏi lại.
 - 31/12/2026: có mã nhãn, học kỳ, môn, giờ tiết, lịch lặp, bước của mốc, xuất và nhập dữ liệu.
+- 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); chưa thử với Supabase thật.
