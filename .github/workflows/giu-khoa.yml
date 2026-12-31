@@ -1,0 +1,14 @@
+# GitHub xóa bộ nhớ tạm không ai dùng trong 7 ngày. Khóa ký bản cài thử nằm ở đó,
+# mất là bản mới không cài đè được, nên cứ ba ngày mở ra một lần. Bỏ tệp này khi khóa đã ở Secrets.
+name: Giữ khóa ký bản thử
+on:
+  schedule: [{ cron: '17 20 */3 * *' }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  giu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/cache/restore@v6
+        with: { path: ~/.android/debug.keystore, key: khoa-ban-thu-v1, fail-on-cache-miss: true }
