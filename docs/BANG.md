@@ -14,7 +14,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 | `plan` | Kế hoạch | Đang làm | Chờ người dùng báo lỗi | `src/modules/plan/` |
 | `today` | Hôm nay | Đang làm | Chờ người dùng báo lỗi | `src/modules/today/` |
 | `tools` | Tiện ích | Đang làm | Bật tắt tiện ích, tài khoản (cùng đăng nhập) | `src/modules/tools/` |
-| `vocab` | Học tiếng Anh | Đang làm | Chờ người dùng báo lỗi; sổ từ và phần nghe để cuối chặng 5 | `src/modules/vocab/` |
+| `vocab` | Học tiếng Anh | Đang làm | Chờ người dùng báo lỗi; còn sổ từ | `src/modules/vocab/` |
 
 ## Dùng chung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |

@@ -11,7 +11,7 @@
   "plan": { "viec": "Chờ người dùng báo lỗi" },
   "notes": { "viec": "Chờ người dùng báo lỗi" },
   "tools": { "viec": "Bật tắt tiện ích, tài khoản (cùng đăng nhập)" },
-  "vocab": { "viec": "Chờ người dùng báo lỗi; sổ từ và phần nghe để cuối chặng 5" },
+  "vocab": { "viec": "Chờ người dùng báo lỗi; còn sổ từ" },
   "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; nhờ người soát bộ CNTT; soạn câu cho cụm còn thiếu" },
   "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Bản cài đã có học từ, widget, ghi nhanh, Hôm nay, nhắc hẹn, Lịch, Kế hoạch, Ghi chú; kế tiếp là đăng nhập, đồng bộ" }
 }

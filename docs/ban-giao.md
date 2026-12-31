@@ -1,16 +1,16 @@
 # Bàn giao: app kế hoạch cá nhân
-Đúng tới: XXXX, 31/12/2026. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
+Đúng tới: bc2fbfe, 31/12/2026. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đã có mã cả 5 chặng, trừ phần nghe. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nhưng chưa nối máy chủ thật.
+- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nhưng chưa nối máy chủ thật.
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
 - Phần tài khoản ẩn tới khi điền `src/core/auth/may-chu.ts`. Không có mã đang dở.
 
 ## Việc tiếp theo
 1. Có địa chỉ và khóa công khai Supabase: điền `may-chu.ts`, thử hai máy, đưa bản web lên mạng.
-2. Nhắc cho mục thêm trên web khi điện thoại không mở app. Rồi phần nghe và 120 từ mẫu.
+2. Nhắc cho mục thêm trên web khi điện thoại không mở app.
 3. Người dùng báo lỗi thì ưu tiên trước, chỉ mở phần bị lỗi theo `docs/BANG.md`.
 
 ## Đang kẹt
@@ -37,7 +37,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Trên điện thoại thật: nút trên mọi thông báo, đồng hồ 10 phút, nhắc tối, widget, cài đè từ 0.1.6 giữ được từ đã học, nhắc của mục ghi nhanh.
 - Ghi nhanh mới thử 40 câu tự soạn, chưa có 20 câu thật của người dùng.
 - Đồng bộ mới chạy với máy chủ giả và Postgres thử tại chỗ. Nhắc cho mục thêm trên web: mới là đặc tả.
-- Mọi màn của chặng 5, tệp xuất và tự lưu: chưa ai bấm trên điện thoại thật.
+- Mọi màn của chặng 5, tệp xuất, tự lưu, giọng đọc: chưa ai bấm trên điện thoại thật.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 - Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.
 

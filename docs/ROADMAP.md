@@ -5,7 +5,7 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
 | Chặng 1 tới 4: học từ, widget, đố từ, ghi nhanh, Hôm nay, nhắc hẹn | đã có mã, nằm trong bản cài | |
-| Chặng 5: lịch, ghi chú, web, đồng bộ; cuối cùng là phần nghe và 120 từ mẫu | việc kế | |
+| Chặng 5: lịch, ghi chú, web, đồng bộ, phần nghe, 120 từ mẫu | có mã, chờ máy chủ để đồng bộ và lên web | |
 
 ## Next
 | Mục | Phụ thuộc |
