@@ -76,3 +76,9 @@ test('một ô nhiều việc, chừa chữ viết tắt', () => {
   expect(tachCau('8h30 họp ở tp. HCM\nmua sữa.\n\n')).toEqual(['8h30 họp ở tp. HCM', 'mua sữa'])
   expect(tachCau('gửi file v1.2 cho ths. Lan')).toEqual(['gửi file v1.2 cho ths. Lan'])
 })
+test('câu nói lặp: cho chọn lặp, chọn thì thành buổi trong lịch', () => {
+  const chon = (c: string) => docCau(c, new Date(2026, 11, 31, 10).getTime()).moHo.find((m) => m.truong === 'lap')!.chon
+  expect(chon('mỗi thứ 2 7h học toán').map((x) => x.nhan)).toEqual(['Hằng tuần', 'Chỉ một lần'])
+  expect(chon('hang thang dong tien nha')[0].dat).toEqual({ loai: 'event', lap: { kieu: 'thang', den: null } })
+  expect(chon('mỗi ngày uống thuốc').map((x) => x.nhan)).toEqual(['Chỉ một lần'])
+})

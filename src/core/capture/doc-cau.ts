@@ -1,12 +1,16 @@
 // Đọc câu gõ nhanh tiếng Việt, có dấu hay không dấu. Hàm thuần, luật viết sẵn, không gọi AI.
 // Chỗ nào có hơn một cách hiểu thì để trống và ghi vào `moHo`, không chọn hộ.
+import type { Lap } from '../data/buoi.ts'
 import type { NoiDung } from '../data/muc.ts'
 import { chuNgay, congNgay, ghepNgay, gioCua, lucCua, ngayCua, thuCua } from '../data/ngay.ts'
 
-export interface GoiY { nhan: string; dat: Partial<NoiDung> }
+export interface GoiY { nhan: string; dat: Partial<NoiDung> & { lap?: Lap } }
 export interface MoHo { truong: 'ngay' | 'gio' | 'lap' | 'ten'; chu: string; chon: GoiY[] }
-export interface Doc extends NoiDung { goc: string; moHo: MoHo[] }
+export interface Doc extends NoiDung { lap?: Lap; goc: string; moHo: MoHo[] }
 
+const LAP: [RegExp, Lap['kieu'], string][] = [[/tu[aầ]n/i, 'tuan', 'Hằng tuần'], [/th[aá]ng/i, 'thang', 'Hằng tháng'], [/n[aă]m/i, 'nam', 'Hằng năm']]
+/** Lặp chỉ có ở lịch, nên chọn lặp là thành buổi trong lịch. Lặp hằng ngày chưa có. */
+const chonLap = (chu: string): GoiY[] => [...LAP.filter(([r]) => r.test(chu)).map(([, kieu, nhan]) => ({ nhan, dat: { loai: 'event' as const, lap: { kieu, den: null } } })), { nhan: 'Chỉ một lần', dat: {} }]
 const TAT = new Set(['tp', 'q', 'p', 'ths', 'gs', 'ts', 'pgs', 'bs', 'ks', 'cn', 'vd', 'tr', 'st', 'dr', 'mr', 'mrs', 'ms', 'v.v'])
 /** Tách ở chỗ xuống dòng và dấu chấm có khoảng trắng sau, chừa chữ viết tắt. */
 export function tachCau(chu: string): string[] {
@@ -67,8 +71,8 @@ export function docCau(goc: string, bayGio: number): Doc {
   const ghiChu = /^(ghi chú|ghi chu|note|ý tưởng|y tuong)\s*[:,]\s*/iu.exec(con)
   if (ghiChu) return { ...ra, loai: 'note', ten: hoa(cau.slice(ghiChu[0].length)), moHo: cau.length > ghiChu[0].length ? [] : [{ truong: 'ten', chu: 'Chưa có tên', chon: [] }] }
 
-  lay(`${T}(?:(?:lặp lại|lap lai)\\s)?(?:(?:hàng|hằng|hang|mỗi|moi)\\s(?:ngày|ngay|tuần|tuan|tháng|thang|năm|nam|sáng|sang|tối|toi))${S}`, (m) => { moHo('lap', m[0], [{ nhan: 'Chỉ một lần', dat: {} }]) })
-  if (new RegExp(`${T}(mỗi|moi)\\s(?=thứ|thu|t[2-7]|cn|chủ)`, 'iu').test(con)) lay(`${T}(?:mỗi|moi)\\s(?=thứ|thu|t[2-7]|cn|chủ)`, () => moHo('lap', 'mỗi tuần', [{ nhan: 'Chỉ một lần', dat: {} }]) as unknown as void)
+  lay(`${T}(?:(?:lặp lại|lap lai)\\s)?(?:(?:hàng|hằng|hang|mỗi|moi)\\s(?:ngày|ngay|tuần|tuan|tháng|thang|năm|nam|sáng|sang|tối|toi))${S}`, (m) => { moHo('lap', m[0], chonLap(m[0])) })
+  if (new RegExp(`${T}(mỗi|moi)\\s(?=thứ|thu|t[2-7]|cn|chủ)`, 'iu').test(con)) lay(`${T}(?:mỗi|moi)\\s(?=thứ|thu|t[2-7]|cn|chủ)`, () => moHo('lap', 'mỗi tuần', chonLap('tuần')) as unknown as void)
 
   // Lời nhắc. "trước 14h30" là hạn chót, không phải lời nhắc, nên thiếu chữ "nhắc" thì phải có đơn vị phút, tiếng, ngày.
   const donVi = '(phút|phut|p|tiếng|tieng|giờ|gio|h|ngày|ngay)'

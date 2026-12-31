@@ -17,7 +17,7 @@ const O_TAM = ({ dong, daLuu }: { dong: () => void; daLuu: (chu: string) => void
   const ds = useMemo(() => tachCau(chu).map((c, i) => ({ khoa: `${i}:${c}`, doc: docCau(c, Date.now()) })), [chu])
   const cuoi = ds.map(({ khoa, doc }) => ({ khoa, doc: sauSua[khoa] ?? doc }))
   const go = (c: string) => { nhap = c; datChu(c); datLoi('') }
-  const doi = (khoa: string, doc: Doc, d: Partial<NoiDung>, bo?: number) => {
+  const doi = (khoa: string, doc: Doc, d: Partial<Doc>, bo?: number) => {
     const daCo = (t: string) => (t === 'ngay' ? !!d.ngay : t === 'gio' ? !!d.gio : t === 'ten' ? !!d.ten?.trim() : false)
     datLoi('')
     datSua({ ...sauSua, [khoa]: { ...doc, ...d, moHo: d.loai === 'note' ? [] : doc.moHo.filter((m, i) => i !== bo && !daCo(m.truong)) } })
@@ -29,7 +29,7 @@ const O_TAM = ({ dong, daLuu }: { dong: () => void; daLuu: (chu: string) => void
       datLoi(`${hong.doc.ten || 'Dòng trống'}: ${hong.doc.moHo.length ? `chưa rõ ${hong.doc.moHo[0].chu}` : thieu(hong.doc).toLowerCase()}`)
       return datMo(hong.khoa)
     }
-    them(cuoi.map(({ doc }) => gonLai(doc)))
+    them(cuoi.map(({ doc }) => ({ ...gonLai(doc), ...(doc.loai === 'event' && doc.lap && { lap: doc.lap }) })))
     nhap = ''
     daLuu(cuoi.length > 1 ? `Đã lưu ${cuoi.length} mục` : 'Đã lưu')
   }
@@ -41,7 +41,7 @@ const O_TAM = ({ dong, daLuu }: { dong: () => void; daLuu: (chu: string) => void
           <button type="button" class="g-dong" aria-expanded={mo === khoa} onClick={() => datMo(mo === khoa ? '' : khoa)}>
             <strong>{doc.ten || 'Chưa có tên'}</strong>
             {chuLuc(doc) && <span>{chuLuc(doc)}</span>}
-            <span class="g-mo">{[TEN_LOAI[doc.loai], doc.gio && chuNhac(doc.nhac)].filter(Boolean).join(', ')}</span>
+            <span class="g-mo">{[TEN_LOAI[doc.loai], doc.loai === 'event' && doc.lap && { tuan: 'hằng tuần', thang: 'hằng tháng', nam: 'hằng năm' }[doc.lap.kieu], doc.gio && chuNhac(doc.nhac)].filter(Boolean).join(', ')}</span>
           </button>
           {doc.moHo.map((m, j) => m.truong !== 'ten' && (
             <div key={j} class="g-ho"><span>Chưa rõ: {m.chu}</span>
