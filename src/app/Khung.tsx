@@ -1,5 +1,6 @@
 import type { ComponentType } from 'preact'
 import { useEffect, useRef, useState } from 'preact/hooks'
+import { NutGhi } from '../core/capture/GhiNhanh.tsx'
 import type { TrangProps } from '../core/tien-ich.ts'
 import { ChanLoi, TrangLoi } from './ChanLoi.tsx'
 import type { Muc } from './danh-sach.ts'
@@ -40,6 +41,7 @@ export const Khung = ({ muc }: { muc: Muc[] }) => {
     const t = dangMo ? null : khop(r, duong)
     if (t) (dangMo = m), (thamSo = t)
   }
+  const manChinh = menu.some((m) => m.routes[0] === duong)
   // Đang ở một tiện ích phụ thì mục Tiện ích sáng lên.
   const sang = dangMo?.nav === 'tools' ? 'tools' : dangMo?.id
 
@@ -50,11 +52,12 @@ export const Khung = ({ muc }: { muc: Muc[] }) => {
 
   return (
     <div class="khung">
-      <main ref={chinh}>
+      <main ref={chinh} class={manChinh ? 'co-ghi' : undefined}>
         {dangMo
           ? <TrangCua key={dangMo.id} muc={dangMo} thamSo={thamSo} tienIch={tienIch.map((m) => ({ id: m.id, ten: m.name, duong: `#${m.routes[0]}` }))} />
           : <div class="trang"><h1>Không có trang này</h1><p><a href="#/">Về trang đầu</a></p></div>}
       </main>
+      {manChinh && <NutGhi />}
       <nav aria-label="Mục chính">
         {menu.map((m) => (
           <a key={m.id} href={`#${m.routes[0]}`} aria-current={m.id === sang ? 'page' : undefined}>
