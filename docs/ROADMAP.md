@@ -4,13 +4,13 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 ## Now
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
-| Chặng 1, 2, 3: học từ, widget, nút trên thông báo, đố từ, ghi nhanh, Hôm nay | đã có mã, nằm trong bản cài | |
-| Chặng 4: nhắc hẹn | việc kế | |
+| Chặng 1 tới 4: học từ, widget, đố từ, ghi nhanh, Hôm nay, nhắc hẹn | đã có mã, nằm trong bản cài | |
+| Chặng 5: lịch, ghi chú, web, đồng bộ; cuối cùng là phần nghe và 120 từ mẫu | việc kế | |
 
 ## Next
 | Mục | Phụ thuộc |
 |---|---|
-| Chặng 5: lịch, ghi chú, web, đồng bộ; cuối cùng là phần nghe và 120 từ mẫu | chặng 4 |
+| Đợt 2 | xong đợt 1 |
 
 ## Later
 - Giao diện, chờ duyệt: vẽ màn học kỳ và môn trước khi viết mã Lịch (đã duyệt có, chưa vẽ); bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
@@ -28,7 +28,6 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Rủi ro | Cách giảm |
 |---|---|
 | Hãng máy chặn thông báo khi app đã tắt | thử trên điện thoại thật trước chặng 2 |
-| Nhắc rơi đúng lúc máy tắt thì mất luôn (máy ảo, 30/12) | mở máy lên thì báo bù; phải tự viết, thuộc chặng 4 |
 | Widget và nút bấm mới thử trên máy ảo | người dùng thử trên máy thật, hỏng thì mở `ban-thu/nhac-hen/README.md` |
 | Ôm nhiều tiện ích rồi bỏ dở | thêm vào đợt 1 thì xét bỏ bớt thứ khác; mỗi lần một tiện ích |
 | Nghĩa tiếng Việt chưa rõ giấy phép | không chép 2.206 từ đó sang repo `dictionary`, không đưa vào từ mỗi ngày |

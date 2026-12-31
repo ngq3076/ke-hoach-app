@@ -70,3 +70,6 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Ghi nhanh: mục có giờ mà câu không nói gì về nhắc thì nhắc đúng giờ, ghi rõ ở bước xem lại | có giờ mà không nhắc thì vẫn quên |
 | 31/12/2026 | Việc, mốc lưu ngày và giờ địa phương kèm múi giờ. Thay dòng "lưu giờ UTC" trong `src/core/data/README.md` | việc thường chỉ có ngày, không có giờ |
 | 31/12/2026 | Bản cài đổi tên hiển thị từ "Từ mới" thành "Kế hoạch" | đã có Hôm nay và ghi nhanh, không chỉ học từ |
+| 31/12/2026 | Hoãn lần thứ hai: vẫn hoãn thêm 15 phút, đồng thời thông báo đổi thành "Kẹt gì ở...?" để chạm vào trả lời | không trả lời cũng không mất nhắc |
+| 31/12/2026 | Bấm Xong trên nhắc của lịch chỉ tắt nhắc đó; của việc, mốc thì đánh dấu xong | lịch tự qua, không có trạng thái xong |
+| 31/12/2026 | Để sau ở nhắc tối nghĩa là 7 ngày sau mới hỏi lại. Tối trống thì không nhắc | khỏi bị hỏi mỗi tối cùng một việc |
