@@ -20,3 +20,4 @@ Từ chối từng quyền; máy không có tài khoản Google; đăng nhập l
 - 29/12/2026: chốt đăng nhập Google, vẽ màn đăng nhập.
 - 30/12/2026: chốt cách đăng nhập Google trên Android.
 - 31/12/2026: có mã đăng nhập email và tự đồng bộ; thử với máy chủ giả, chưa thử với Supabase thật.
+- 31/12/2026: nối máy chủ thật. Hai trình duyệt cùng tài khoản thấy việc của nhau, tài khoản khác không thấy gì. Chưa có "quên mật khẩu".
