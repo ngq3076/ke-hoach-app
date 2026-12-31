@@ -17,8 +17,8 @@ export const hocKy = bang<HocKy>('data_terms')
 export interface Mon { ky: string; ten: string; nhan: string | null; phong: string; gv: string }
 export const mon = bang<Mon>('data_courses')
 
-export interface Tiet { tu: string; den: string }
+export interface Tiet { tu: string; den: string; thuTu: number }
 const phut = (p: number) => `${String(Math.floor(p / 60)).padStart(2, '0')}:${String(p % 60).padStart(2, '0')}`
 // Sáng 6 tiết từ 07:00, chiều 6 tiết từ 13:00, mỗi tiết 50 phút. Trường khác giờ thì sửa trong app.
-const TIET_SAN = Array.from({ length: 12 }, (_, i) => { const b = (i < 6 ? 420 : 780) + (i % 6) * 50; return { id: String(i + 1), tu: phut(b), den: phut(b + 50) } })
-export const tiet = bang<Tiet>('data_periods', TIET_SAN)
+const TIET_SAN = Array.from({ length: 12 }, (_, i) => { const b = (i < 6 ? 420 : 780) + (i % 6) * 50; return { id: String(i + 1), thuTu: i, tu: phut(b), den: phut(b + 50) } })
+export const tiet = bang<Tiet>('data_periods', TIET_SAN, (a, b) => a.thuTu - b.thuTu)

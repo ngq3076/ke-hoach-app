@@ -23,6 +23,7 @@ export function docBang<T>(khoa: string, macDinh: T[] = []): T[] {
 }
 
 export interface Bang<T> {
+  themSan(ds: (T & { id: string })[]): void
   khoa: string
   tatCa(): (T & Dong)[]
   lay(): (T & Dong)[]
@@ -39,18 +40,24 @@ export interface Bang<T> {
 /** Mọi bảng đã mở, để đồng bộ, xuất dữ liệu và thùng rác đi qua hết mà không cần biết tên từng tiện ích. */
 export const cacBang = new Map<string, Bang<any>>()
 
-export function bang<T extends object>(khoa: string, coSan: (T & { id: string })[] = []): Bang<T> {
+export function bang<T extends object>(khoa: string, coSan: (T & { id: string })[] = [], xep?: (a: T, b: T) => number): Bang<T> {
   type D = T & Dong
   const co = cacBang.get(khoa)
-  if (co) return co
+  // Đồng bộ hay thùng rác có thể mở bảng trước tiện ích: lúc đó mới biết dòng có sẵn.
+  if (co) { co.themSan(coSan); return co }
   let nay: D[] | null = null
   const nghe = new Set<() => void>()
-  const tatCa = () => (nay ??= docBang<D>(khoa, coSan.map((d) => ({ ...d, edited_at: DAU_TIEN, deleted_at: null, cho: false }))))
-  const ghiThang = (ds: D[]) => { nay = ds.filter(conGiu); localStorage.setItem(khoa, JSON.stringify(nay)); nghe.forEach((h) => h()) }
+  const san = (ds: typeof coSan) => ds.map((d) => ({ ...d, edited_at: DAU_TIEN, deleted_at: null, cho: false }) as D)
+  const idSan = new Set(coSan.map((d) => d.id))
+  const du = (ds: D[]) => { const c = new Set(ds.map((d) => d.id)); return [...san(coSan).filter((d) => !c.has(d.id)), ...ds] }
+  const tatCa = () => (nay ??= du(docBang<D>(khoa)))
+  // Dòng có sẵn đã xóa thì giữ dấu xóa mãi, không thì nó tự mọc lại.
+  const ghiThang = (ds: D[]) => { nay = ds.filter((d) => conGiu(d) || idSan.has(d.id)); localStorage.setItem(khoa, JSON.stringify(nay)); nghe.forEach((h) => h()) }
   const doi = (id: string, d: object) => ghiThang(tatCa().map((m) => (m.id === id ? { ...m, ...d, ...dau() } : m)))
-  const lay = () => tatCa().filter((m) => !m.deleted_at)
+  const lay = () => { const ds = tatCa().filter((m) => !m.deleted_at); return xep ? ds.sort(xep) : ds }
   const theoDoi = (h: () => void) => (nghe.add(h), () => { nghe.delete(h) })
   const b: Bang<T> = {
+    themSan: (ds) => { const moi = ds.filter((d) => !idSan.has(d.id)); if (!moi.length) return; coSan = [...coSan, ...moi]; moi.forEach((d) => idSan.add(d.id)); nay = nay && du(nay) },
     khoa, tatCa, lay, ghiThang, theoDoi,
     tim: (id) => (id ? lay().find((m) => m.id === id) : undefined),
     them: (d) => { const m = { ...d, id: crypto.randomUUID(), deleted_at: null, ...dau() } as D; ghiThang([...tatCa(), m]); return m },

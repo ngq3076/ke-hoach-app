@@ -97,7 +97,7 @@ export const GioTiet = () => {
     <TrangCon ten="Giờ từng tiết" cha="#/calendar/terms">
       <div class="muc">{ds.map((t, i) => <div key={t.id} class="l-buoi"><span class="l-gio">{`Tiết ${i + 1}`}</span>
         <input class="u-o" type="time" aria-label={`Tiết ${i + 1} bắt đầu`} value={t.tu} onChange={(e) => e.currentTarget.value && tiet.sua(t.id, { tu: e.currentTarget.value })} /><input class="u-o" type="time" aria-label={`Tiết ${i + 1} kết thúc`} value={t.den} onChange={(e) => e.currentTarget.value && tiet.sua(t.id, { den: e.currentTarget.value })} /></div>)}</div>
-      <div class="doi"><button type="button" class="nut-chu" onClick={() => tiet.them({ tu: ds.at(-1)?.den ?? '07:00', den: ds.at(-1)?.den ?? '07:50' })}>Thêm tiết</button>{ds.length > 1 && <button type="button" class="nut-xoa" onClick={() => tiet.xoa(ds.at(-1)!.id)}>Bỏ tiết cuối</button>}</div>
+      <div class="doi"><button type="button" class="nut-chu" onClick={() => tiet.them({ thuTu: (ds.at(-1)?.thuTu ?? 0) + 1, tu: ds.at(-1)?.den ?? '07:00', den: ds.at(-1)?.den ?? '07:50' })}>Thêm tiết</button>{ds.length > 1 && <button type="button" class="nut-xoa" onClick={() => tiet.xoa(ds.at(-1)!.id)}>Bỏ tiết cuối</button>}</div>
     </TrangCon>
   )
 }

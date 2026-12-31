@@ -7,7 +7,7 @@ export interface Lap { kieu: 'tuan' | 'thang' | 'nam'; den: string | null }
 export interface NgoaiLe { nghi?: boolean; ngay?: string; gio?: string; den?: string | null; phong?: string }
 /** Một buổi: ngày, giờ, phòng đã tính xong; `goc` là ngày trong chuỗi. */
 export type Buoi = Muc & { ngay: string; goc: string }
-export interface BoiCanh { ky: (HocKy & { id: string })[]; mon: (Mon & { id: string })[]; tiet: Tiet[] }
+export interface BoiCanh { ky: (HocKy & { id: string })[]; mon: (Mon & { id: string })[]; tiet: Pick<Tiet, 'tu' | 'den'>[] }
 export const boiCanh = (): BoiCanh => ({ ky: hocKy.lay(), mon: mon.lay(), tiet: tiet.lay() })
 
 export const laChuoi = (m: Muc) => m.loai === 'event' && (!!m.lap || !!m.tiet)
