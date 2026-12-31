@@ -75,3 +75,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Để sau ở nhắc tối nghĩa là 7 ngày sau mới hỏi lại. Tối trống thì không nhắc | khỏi bị hỏi mỗi tối cùng một việc |
 | 31/12/2026 | Màn học kỳ, môn, giờ tiết, thùng rác, sao lưu làm thẳng bằng mã theo quy chuẩn, không vẽ trước. Thay dòng "vẽ màn học kỳ và môn trước khi viết mã Lịch" ở `ROADMAP.md` | người dùng muốn xong sản phẩm trước, sửa sau |
 | 31/12/2026 | Ghi chú nằm ở bảng `data_notes`, bỏ bảng `notes_items`. Mẫu checklist mở từ Kế hoạch, giờ tiết mở từ Lịch | ghi nhanh và tìm kiếm cùng dùng ghi chú; cài đặt nằm cạnh chỗ dùng |
+| 31/12/2026 | Đăng nhập bằng email và mật khẩu trước, Google thêm sau. Thay dòng 29/12 "đăng nhập Google" | người dùng chọn; ít bước phải tự cài nhất |
+| 31/12/2026 | Máy chủ dùng một bảng `dong` chứa mọi loại mục, thay cho mỗi loại một bảng | thêm tiện ích không phải đổi máy chủ; luật gộp chỉ viết một lần |
