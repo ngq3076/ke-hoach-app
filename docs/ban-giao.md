@@ -19,7 +19,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Bỏ `DANH-GIA.md`; `TONG-KET.md` chỉ còn việc quyết không làm.
 
 ## Việc tiếp theo
-1. Người dùng cài bản thử, dùng 7 ngày, rồi mở màn Đo nhắc bấm "Chép kết quả" và dán vào chat.
+1. Người dùng cài bản thử từ [trang tải](https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac), dùng 7 ngày, rồi mở màn Đo nhắc bấm "Chép kết quả" và dán vào chat.
 2. Đọc số lần bấm: từ 14 thì làm widget và minigame; dưới 7 thì bàn lại cách nhắc; ở giữa thì chỉnh giờ, nội dung và thử thêm một tuần.
 3. Trước khi làm app thật trên Android: trình cách lưu trên máy (`src/core/data/`) và cách giữ khóa ký.
 
@@ -39,7 +39,5 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 
 ## Chờ người dùng trả lời
-- Ngữ pháp: chỉ cần phần nằm trong từng từ, hay muốn thêm bài riêng theo chủ điểm?
-- Cho bản cài thử lên mục Releases công khai để tải thẳng bằng điện thoại?
 - Vercel: đề xuất chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do ở `docs/TOI-UU.md` mục 4.
 - Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later. Web hiện "điện thoại đã nhận"? E mẫu ghi chú sau buổi dạy vào đợt nào?

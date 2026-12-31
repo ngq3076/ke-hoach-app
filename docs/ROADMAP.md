@@ -16,7 +16,6 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Chặng 5: lịch, ghi chú, web, đồng bộ | chặng 4 |
 
 ## Later
-- Bài ngữ pháp riêng theo chủ điểm: chờ bạn quyết. Nay ngữ pháp nằm trong từng từ.
 - Giao diện, chờ duyệt: vẽ màn học kỳ và môn trước khi viết mã Lịch (đã duyệt có, chưa vẽ); bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
 - Chia sẻ từ app khác (Zalo) sang Ghi nhanh.
 - Từ điển: câu cho các cụm còn thiếu; nhờ người ngoài soát 200 từ và bộ CNTT.

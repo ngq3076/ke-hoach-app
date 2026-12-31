@@ -14,3 +14,4 @@
 | Quản lý chi tiêu, theo dõi thói quen | dễ loãng app | mình khuyên |
 | Widget màn khóa | chỉ Android mới, tùy hãng máy | đề xuất trong đặc tả |
 | Skill xem chỉ số, báo cáo bên liên quan, tổng hợp nghiên cứu | chưa có số liệu, nhóm hay dữ liệu phỏng vấn | mình chọn |
+| Bài ngữ pháp riêng (thì, câu điều kiện) | ngữ pháp trong từng từ là đủ | bạn chốt 31/12 |

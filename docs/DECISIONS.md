@@ -61,3 +61,5 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Giờ nhắc: từ ôn và từ mới xen kẽ, từ ôn đi trước; từ ôn che nghĩa. Thay luật cùng ngày "lấy từ chưa bấm trước, hết thì tới từ đến hạn ôn" | luật cũ để 3 từ mới chiếm hết 3 giờ nhắc, không bao giờ ôn; hiện sẵn nghĩa thì hỏi Nhớ hay Quên vô nghĩa |
 | 31/12/2026 | Bản cài thử mang phần Học tiếng Anh thật. Dùng 7 ngày (3 giờ nhắc, khoảng 21 lần): bấm từ 14 lần thì làm widget, dưới 7 lần thì đổi cách trước. Minigame làm sau 7 ngày này | thử sớm điều dễ sai nhất: từ hiện lên thì có bấm không |
 | 31/12/2026 | Bỏ `DANH-GIA.md`, phần còn treo chuyển sang `ROADMAP.md`; `TONG-KET.md` chỉ giữ việc quyết không làm | đỡ phải sửa một chuyện ở nhiều chỗ |
+| 31/12/2026 | Không làm bài ngữ pháp riêng; ngữ pháp chỉ nằm trong từng từ | người dùng thấy vậy là đủ |
+| 31/12/2026 | Đăng bản cài thử công khai ở mục Releases. Tình huống "hẹn rơi lúc máy tắt" chỉ cảnh báo, không chặn đăng, tới chặng 4 | tải thẳng bằng điện thoại; lỗi này đã biết và không ảnh hưởng việc thử học từ |
