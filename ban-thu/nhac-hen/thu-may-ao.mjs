@@ -68,8 +68,12 @@ sh('svc power stayon false')
 moApp()
 const t = await goi('thu.trangThai()')
 ghi('quyền', t.thongBao && t.chinhXac, `thông báo ${t.thongBao}, báo thức chính xác ${t.chinhXac} (không phải xin tay)`)
-const kenh = sh('dumpsys notification').match(new RegExp(`mId='(quan-trong|tu-vung)'[^\\n]*?mImportance=(\\d)`, 'g')) ?? []
-const muc = Object.fromEntries(kenh.map((k) => [/mId='([^']+)/.exec(k)[1], Number(/mImportance=(\d)/.exec(k)[1])]))
+// Kênh tạo ngay sau khi trang chạy, máy ảo chậm thì đợi thêm một chút.
+let muc = {}
+for (let i = 0; i < 10 && Object.keys(muc).length < 2; i++) {
+  if (i) await cho(1000)
+  muc = Object.fromEntries([...sh('dumpsys notification').matchAll(/mId='(quan-trong|tu-vung)'[^\n]*?mImportance=(\d)/g)].map((k) => [k[1], Number(k[2])]))
+}
 ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 4, JSON.stringify(muc))
 
 if (!CHI) {
@@ -223,7 +227,7 @@ if (!CHI) {
     ghi('sau khi khởi động lại', lech !== null && lech < 10_000, lech === null ? 'không nổ' : `thấy sau giờ hẹn ${lech} ms, chưa mở app lần nào`)
   }
 }
-const bang = [`### Nhắc hẹn trên máy ảo Android ${android}`, '', '| Tình huống | Kết quả | Chi tiết |', '|---|---|---|', ...ket.map((k) => `| ${k.ten} | ${k.dat ? 'đạt' : k.biet ? 'chưa đạt, đã biết (chặng 4)' : 'trượt'} | ${k.chitiet.replaceAll('\n', ' ')} |`), ''].join('\n')
+const bang = [`### Nhắc hẹn trên máy ảo Android ${android}`, '', '| Tình huống | Kết quả | Chi tiết |', '|---|---|---|', ...ket.map((k) => `| ${k.ten} | ${k.dat ? 'đạt' : k.biet ? 'chưa đạt, đã biết' : 'trượt'} | ${k.chitiet.replaceAll('\n', ' ')} |`), ''].join('\n')
 console.log(bang)
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, bang)
 if (CHI) for (const t of ['2-widget', '3-widget-nghia']) try { console.log(`ANH ${t} ${readFileSync(`anh/${t}.png`).toString('base64')}`) } catch {}

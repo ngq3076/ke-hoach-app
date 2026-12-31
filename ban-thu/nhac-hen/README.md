@@ -16,9 +16,9 @@ Vào "Đo nhắc", mục 1: bật cho tới khi mọi dòng ghi "Ổn". Xiaomi, 
 | `TuVung.java` | hẹn giờ, hiện thông báo, ghi lần bấm, vẽ widget |
 | `TuVungReceiver.java`, `TuVungWidget.java` | chỗ Android gọi vào; không mở app |
 | `TuVungPlugin.java` | cầu nối với app: `src/nhac-tu.ts` |
+| `HangViec.java` | nhắc nào tới giờ, nhắc bù, hoãn, nhắc tối; không đụng Android, bài thử `HangViecTest.java` |
+| `NhacViec.java`, `NhacViecReceiver.java`, `NhacViecPlugin.java` | hẹn giờ, hiện nhắc lịch, việc, mốc, ghi lần bấm; nối với app: `src/nhac-viec.ts` |
 | `DoNhacPlugin.java` | đo giờ nổ, đọc cài đặt máy |
-
-Lịch, việc, mốc còn nhắc qua plugin chung (`src/nhac-viec.ts`), chạm thì mở mục, chưa có nút.
 
 ## Kết quả máy ảo (31/12/2026, lần chạy 52912430704)
 | Tình huống | Android 13 | Android 16 |
@@ -33,13 +33,13 @@ Lịch, việc, mốc còn nhắc qua plugin chung (`src/nhac-viec.ts`), chạm 
 
 ## Đã biết từ mã của plugin (`@capacitor/local-notifications` 9.0.1)
 - Khởi động lại máy thì plugin tự đặt lại nhắc. Đọc mã thì tưởng nhắc rơi lúc máy tắt sẽ nổ bù, nhưng máy ảo cho thấy mất luôn.
-- Nút trên thông báo (Xong, Hoãn) **luôn mở app**, không xử lý ngầm được. Từ vựng đã tự viết phần Android nên không vướng.
+- Nút trên thông báo (Xong, Hoãn) **luôn mở app**, không xử lý ngầm được. Từ vựng, lịch, việc, mốc đã tự viết phần Android nên không vướng; plugin chung chỉ còn dùng ở màn Đo nhắc.
 - Android 13 trở lên cho app lịch dùng báo thức chính xác mà không phải xin (`USE_EXACT_ALARM`).
 - "Buộc dừng" app trong cài đặt thì mọi nhắc mất cho tới khi mở lại. Đây là luật của Android.
 
 ## Kiểm tra
-- `npm test`: chọn lời nhắc (`src/core/reminders/`). `./gradlew testDebugUnitTest`: chọn từ (GitHub chạy).
+- `npm test`: chọn lời nhắc (`src/core/reminders/`). `./gradlew testDebugUnitTest`: chọn từ, nhắc việc (GitHub chạy).
 - `python3 thu/thu-giao-dien.py [thư mục ảnh]`: giao diện với plugin giả.
-- `thu-may-ao.mjs`: GitHub chạy trên máy ảo Android 13 và 16: tắt app, nhắc bằng từ thật, bấm Nhớ trên thông báo, bấm widget, ngủ sâu, khởi động lại.
+- `thu-may-ao.mjs`: GitHub chạy trên máy ảo Android 13 và 16: tắt app, nhắc bằng từ thật, bấm Nhớ, Hoãn, Xong trên thông báo, bấm widget, ngủ sâu, khởi động lại, nhắc bù. Điền `widget` hoặc `viec` để chỉ thử phần đó.
 
 Cần Node 24, và `npm install` ở cả thư mục gốc.
