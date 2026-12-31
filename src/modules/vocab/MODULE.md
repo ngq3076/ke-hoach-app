@@ -1,6 +1,6 @@
 # vocab: Học tiếng Anh
 
-Trạng thái: **đặc tả đã duyệt 29/12, đổi 31/12**. Chặng 1 (màn học) và chặng 2 (widget, thông báo) của đợt 1. Đã có mã: màn học, chọn từ, lịch ôn, xếp giờ nhắc. Chưa có: minigame, sổ từ, widget. Đang chạy thử trong `ban-thu/nhac-hen/`.
+Trạng thái: **đặc tả đã duyệt 29/12, đổi 31/12**. Chặng 1 (màn học) và chặng 2 (widget, thông báo) của đợt 1. Đã có mã: màn học, chọn từ, lịch ôn, đố từ, gói từ cho thông báo và widget. Chưa có: sổ từ. Phần Android nằm ở `ban-thu/nhac-hen/`.
 
 ## Mục đích
 Mỗi ngày đưa vài từ tiếng Anh mới, chia hai mục đứng riêng trong cùng một tiện ích:
@@ -23,11 +23,11 @@ Bấm thử: hàng "Học tiếng Anh" trên bảng giao diện chi tiết. Ngu�
 | `EnglishSettings` | Số từ mỗi ngày, mức, chủ đề cho từng mục; các giờ nhắc trong ngày; ẩn nghĩa trên thông báo |
 | `EnglishCard` | Thẻ trên màn Hôm nay, mỗi mục một dòng (không sửa màn của `today`) |
 
-Màn đã có mã: trang chính hai mục, một chủ đề, một từ, học một lượt, cài đặt. Màn học một lượt chưa có trong bản vẽ: dùng lại màn chi tiết từ, thêm hai nút Quên, Nhớ ở đáy.
+Màn đã có mã: trang chính hai mục, một chủ đề, một từ, học một lượt, đố từ, cài đặt. Màn học một lượt chưa có trong bản vẽ: dùng lại màn chi tiết từ, thêm hai nút Quên, Nhớ ở đáy.
 
 Còn dùng bản khung sườn cũ ở `docs/thiet-ke/man-hinh/`: `VocabReview` (ôn), `VocabSearch` (sổ từ), `VocabDrip` (rải từ). `VocabToday`, `VocabSettings`, `VocabCard`, `VocabWord`, `VocabLock` (thông báo gộp) ở thư mục đó đã được thay.
 
-Chưa vẽ: minigame, widget.
+Đố từ và widget viết thẳng bằng mã, không có bản vẽ.
 
 Web dùng cùng bố cục, chỉ rộng hơn (chưa vẽ riêng).
 
@@ -39,7 +39,7 @@ Bảng riêng, đồng bộ qua Supabase. Cột `bo` ghi từ thuộc mục nào
 | `vocab_settings` | theo từng `bo`: số từ, mức, chủ đề; chung: danh sách giờ nhắc, ẩn nghĩa |
 | `vocab_days` | ngày, `bo`, danh sách từ của ngày đó |
 | `vocab_words` | `bo`, từ đã gặp: đang học, đã biết, đã lưu, báo sai |
-| `vocab_sent` | nhắc đã đặt: lúc nào, từ nào; chỉ ở trên máy, để giờ sau không lặp từ giờ trước |
+| `vocab_sent` | từ đã hiện trên thông báo, lúc nào; chỉ ở trên máy, để đếm |
 | `vocab_reviews` | nhật ký ôn, chỉ thêm không sửa: `bo`, từ, lúc ôn, nhớ hay quên. Lịch ôn tính lại từ nhật ký, nên hai máy ôn lúc mất mạng vẫn gộp được |
 
 Trước khi có dịch vụ `data`, các bảng này nằm tạm ở bộ nhớ của app, gom hết trong `luu.ts`.
@@ -63,7 +63,7 @@ Không đọc bảng nào của tiện ích khác.
 - Trong chủ đề: từ dễ trước; cùng cấp thì xét độ hay gặp. Không lặp từ đã đưa ra hoặc đã bấm "Đã biết".
 - Chọn sẵn 7 ngày và lưu trên máy, để thông báo có chữ cả khi mất mạng hay lâu không mở app. Đổi số từ, mức, chủ đề thì áp dụng ngay, giữ các từ hôm nay đã học.
 - Từ đã gợi ý mà chưa đụng tới thì quay lại từ ngày mai. Hôm nay luôn đúng số đã chọn, không cộng dồn.
-- Sau ngày cuối đã chọn, có một lời nhắc "mở app để nhận từ mới", không im lặng (chưa làm).
+- Sau ngày cuối đã chọn, thông báo đưa lại những từ còn lỡ; hết hẳn thì nhắc "Mở app để nhận từ mới", không im lặng.
 - "Đã biết" đổi ngay một từ khác cùng chủ đề.
 - Từ mang dấu `d` không được đưa vào "từ mỗi ngày", chỉ tra được, cho tới khi soạn xong.
 - Hết từ ở chủ đề hoặc cấp đã chọn: báo và gợi ý cấp kế tiếp, không tự đổi.
@@ -88,10 +88,17 @@ Không đọc bảng nào của tiện ích khác.
 - **Giờ nhắc:** người dùng tự đặt, thêm và bỏ từng giờ, chính xác tới phút, tối đa 12 giờ mỗi ngày (đề xuất). Mặc định 08:00, 12:15, 20:30. Bỏ hết là tắt thông báo; widget và thẻ vẫn có.
 - Mỗi giờ một từ, hiện nổi, không gộp danh sách. Từ ôn và từ mới xen kẽ, từ ôn đi trước. Từ đã hiện trong ngày nhường chỗ cho từ chưa hiện. Học hết thì im lặng.
 - Số từ nhiều hơn số giờ thì phần dư vẫn học được trên widget và trong app.
-- Thông báo từ mới: từ, nghĩa, một câu tiếng Anh; từ ôn chỉ có từ và câu. Bật "Ẩn nghĩa" thì từ mới cũng vậy. Hai nút Nhớ, Quên; chạm để mở từ. Bản thử chưa có nút, vì nút hiện nay vẫn làm bật app lên.
+- Thông báo từ mới: từ, nghĩa, một câu tiếng Anh; từ ôn chỉ có từ và câu. Bật "Ẩn nghĩa" thì từ mới cũng vậy. Hai nút Nhớ, Quên; chạm để mở từ. Bấm Quên thì hiện nghĩa một phút rồi tự biến mất. Mỗi lúc chỉ có một thông báo từ.
 - Widget: một từ kèm câu, che nghĩa, chạm để hiện, rồi bấm Nhớ hoặc Quên thì sang từ kế.
-- Bấm trên widget hay thông báo **không mở app**: ghi vào hàng chờ trên máy, lần mở app sau gộp vào nhật ký ôn. Phần này phải viết riêng cho Android.
+- Bấm trên widget hay thông báo **không mở app**: ghi vào hàng chờ trên máy, lần mở app sau gộp vào nhật ký ôn.
 - Không làm bản tin buổi sáng.
+- App gửi ra một gói (`hoc/goi-ngoai.ts`): từ mới 7 ngày, từ tới hẹn ôn 30 ngày, giờ nhắc. Từ nào hiện lúc nào do `HangTu.java` tính lúc tới giờ, nên trả lời xong là từ kế đổi ngay, và không mở app nhiều ngày vẫn ôn đúng hẹn. Đổi cách tính lịch ôn thì sửa cả `on/lich-on.ts` lẫn `HangTu.java`.
+- Giờ nhắc rơi lúc máy tắt: mở máy lên trong ngày thì nhắc bù.
+
+**Đố từ**
+- Lấy trong các từ đã gặp, có từ 4 từ trở lên mới hiện. Từ tới hẹn ôn trước, rồi từ vừa quên; mỗi lượt tối đa 10 câu.
+- Câu khoét chỗ trống kèm nghĩa, bốn lựa chọn: từ dễ nhầm trước, thiếu thì lấy từ cùng loại, cùng chủ đề; bỏ từ trùng nghĩa. Từ không có câu dùng được thì chỉ hỏi bằng nghĩa.
+- Đúng tính là Nhớ, sai tính là Quên.
 
 **Khác**
 - Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài. Bản Android làm ở cuối chặng 5; trước đó chỉ web có loa, Android dùng phiên âm.
@@ -106,7 +113,7 @@ Số 1 đến 4 duyệt 29/12, số 7 duyệt 31/12. Màn minh hoạ: `VocabRevi
 | # | Tính năng | Bạn được gì | Công làm | Mình đề xuất |
 |---|---|---|---|---|
 | 1 | Ôn lại giãn cách | Từ đã học quay lại đúng lúc sắp quên (thuật toán FSRS, thư viện `ts-fsrs`, khoảng 13 KB nén). Mỗi ngày gồm từ mới và từ đến hạn; bạn chỉ bấm Nhớ hoặc Quên | vừa | làm ngay |
-| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ. Dạng nghe rồi gõ để cuối chặng 5. Không gọi AI | vừa | sau 7 ngày thử, làm một dạng trước |
+| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ. Dạng nghe rồi gõ để cuối chặng 5. Không gọi AI | vừa | đã làm dạng điền vào câu |
 | 3 | Rải từ trong ngày, có nút trên thông báo | Mỗi lần một từ vào giờ bạn đặt; luật ở mục "Từ ra ngoài app" | vừa | chặng 2 |
 | 4 | Tra từ và sổ từ riêng | Cả kho thành từ điển; ghi nhanh một từ gặp ở lớp là có sẵn nghĩa, họ từ, ví dụ. Cần thêm mục lục tra khoảng 37 KB nén | vừa | làm ngay |
 | 5 | Tiếng Anh chuyên ngành CNTT | mục riêng, 917 từ | xong phần dữ liệu 30/12 | đã duyệt, thay chủ đề "Lập trình web" |
@@ -136,10 +143,10 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 |---|---|
 | `kho/` | tải, cất và đọc kho từ trên máy; nơi duy nhất biết định dạng kho |
 | `hoc/` | chọn từ mỗi ngày cho hai mục, trang chính, màn chi tiết từ, cài đặt |
-| `on/` | lịch ôn giãn cách, câu hỏi ôn |
+| `on/` | lịch ôn giãn cách, chọn câu đố |
 | `tra/` | tra từ, sổ từ |
 
-`hoc`, `on`, `tra` chỉ lấy từ qua `kho/`. `hoc` dùng thêm phép tính lịch ở `on/lich-on.ts`; ngoài ra không gọi lẫn nhau. `luu.ts` là chỗ duy nhất đọc, ghi bộ nhớ của app.
+`hoc`, `on`, `tra` chỉ lấy từ qua `kho/`. `hoc` dùng thêm phép tính ở `on/` (lịch ôn, câu đố); ngoài ra không gọi lẫn nhau. `luu.ts` là chỗ duy nhất đọc, ghi bộ nhớ của app.
 
 ## Lịch sử
 - 27/12/2026: tạo, viết đặc tả, vẽ màn.
@@ -151,3 +158,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 31/12/2026: lên chặng 1 và 2; giờ nhắc là danh sách tự đặt; bỏ thông báo gộp 07:00; thêm widget, minigame; mặc định 3 từ. Màn cài đặt vẽ lại phần giờ nhắc.
 - 31/12/2026: có mã: chọn từ theo số lượng, mức, chủ đề; học một lượt; lịch ôn; xếp giờ nhắc; tra từ. Sửa luật xếp giờ (từ ôn xen từ mới, che nghĩa). Chưa có giọng đọc trong bản Android.
 - 31/12/2026: phần nghe và 120 từ mẫu dời xuống cuối chặng 5, trước mắt dùng phiên âm.
+- 31/12/2026: nút Nhớ, Quên trên thông báo và widget không mở app; đố từ; nút thêm widget trong cài đặt. `xep-nhac.ts` thay bằng `goi-ngoai.ts`, việc xếp từ vào giờ chuyển sang Android.
