@@ -6,11 +6,18 @@ import '@fontsource/be-vietnam-pro/vietnamese-600.css'
 import '../../../src/core/ui/nen.css'
 import '../../../src/app/khung.css'
 import { App } from '@capacitor/app'
+import { Directory, Encoding, Filesystem } from '@capacitor/filesystem'
+import { Share } from '@capacitor/share'
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { render } from 'preact'
 import { Khung } from '../../../src/app/Khung.tsx'
+import { ngoai } from '../../../src/core/data/sao-luu.ts'
+import calendar from '../../../src/modules/calendar/module.json'
+import Lich from '../../../src/modules/calendar/Trang.tsx'
 import notes from '../../../src/modules/notes/module.json'
 import GhiChu from '../../../src/modules/notes/Trang.tsx'
+import plan from '../../../src/modules/plan/module.json'
+import KeHoach from '../../../src/modules/plan/Trang.tsx'
 import today from '../../../src/modules/today/module.json'
 import HomNay from '../../../src/modules/today/Trang.tsx'
 import tools from '../../../src/modules/tools/module.json'
@@ -24,11 +31,18 @@ import { batDauNhacViec, lamMoiViec } from './nhac-viec.ts'
 if (!location.hash) location.hash = '#/'
 const muc = [
   { ...today, tai: async () => ({ default: HomNay }) },
+  { ...calendar, tai: async () => ({ default: Lich }) },
+  { ...plan, tai: async () => ({ default: KeHoach }) },
   { ...notes, tai: async () => ({ default: GhiChu }) },
-  { ...vocab, name: 'Học từ', nav: 'main', icon: 'M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z', tai: async () => ({ default: Hoc }) },
   { ...tools, tai: async () => ({ default: TienIch }) },
-  { id: 'do', name: 'Đo nhắc', status: 'building', nav: 'tools', routes: ['/do'], icon: 'M12 7v5l3 2M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18', tai: async () => ({ default: Do }) },
+  { ...vocab, tai: async () => ({ default: Hoc }) },
+  { id: 'do', name: 'Đo nhắc', status: 'building', nav: 'tools', routes: ['/do'], tai: async () => ({ default: Do }) },
 ]
+// WebView không tự tải tệp về được: ghi vào bộ nhớ tạm rồi mở bảng chia sẻ của Android.
+ngoai.luuTep = async (ten, noiDung) => {
+  const { uri } = await Filesystem.writeFile({ path: ten, data: noiDung, directory: Directory.Cache, encoding: Encoding.UTF8 })
+  await Share.share({ files: [uri] }).catch((loi) => { if (!/cancel/i.test(String(loi?.message))) throw loi })
+}
 render(<Khung muc={muc} />, document.getElementById('app')!)
 App.addListener('backButton', ({ canGoBack }) => (canGoBack ? history.back() : App.exitApp()))
 

@@ -3,7 +3,7 @@ import os, subprocess, sys
 from playwright.sync_api import sync_playwright
 G = os.path.dirname(os.path.abspath(__file__)); G0 = os.path.dirname(G)
 gia = G + '/gia-lap.js'
-subprocess.run(['node', '-e', f"import('esbuild').then(e=>e.build({{entryPoints:['src/main.tsx'],bundle:true,outfile:'www/thu.js',jsx:'automatic',jsxImportSource:'preact',loader:{{'.woff2':'dataurl','.woff':'empty'}},alias:{{'@capacitor/app':'{gia}','@capacitor/core':'{gia}','@capacitor/local-notifications':'{gia}'}}}}))"], cwd=G0, check=True)
+subprocess.run(['node', '-e', f"import('esbuild').then(e=>e.build({{entryPoints:['src/main.tsx'],bundle:true,outfile:'www/thu.js',jsx:'automatic',jsxImportSource:'preact',loader:{{'.woff2':'dataurl','.woff':'empty'}},alias:{{'@capacitor/app':'{gia}','@capacitor/core':'{gia}','@capacitor/filesystem':'{gia}','@capacitor/share':'{gia}','@capacitor/local-notifications':'{gia}'}}}}))"], cwd=G0, check=True)
 html = open(G0 + '/src/index.html', encoding='utf-8').read().replace('<script src="main.js"></script>', '').replace('<link rel="stylesheet" href="main.css">', '<style>' + open(G0 + '/www/thu.css', encoding='utf-8').read() + '</style>')
 KHO = os.environ.get('KHO', G0 + '/../../../dictionary/kho/')  # kho từ trên máy; không có thì tải từ GitHub
 loi = []
@@ -12,7 +12,7 @@ def dung(ten, ok):
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
     c = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, locale='vi-VN', timezone_id='Asia/Ho_Chi_Minh', permissions=['clipboard-read', 'clipboard-write'])
-    t = c.new_page(); hong = []; t.on('pageerror', lambda e: hong.append(str(e)))
+    t = c.new_page(); t.set_default_timeout(8000); hong = []; t.on('pageerror', lambda e: hong.append(str(e)))
     t.route('http://thu.localhost/', lambda r: r.fulfill(content_type='text/html', body=html))
     def kho(r):
         f = KHO + r.request.url.split('/kho/')[1]
@@ -62,6 +62,33 @@ with sync_playwright() as p:
     t.click('[aria-label="Để sau: Mua bút"]'); cho('v.toi[0].dong.length===1'); dung('để sau thì tối nay không hỏi lại', True)
     bam('xong'); cho("!v.con.includes(%r)&&m.find(x=>x.id===%r).xong" % (but, but)); dung('bấm Xong ngoài app thì việc xong, hết nhắc', True)
     t.goto('http://thu.localhost/#/tools'); t.wait_for_selector('text=Nhắc tối'); anh('16-tien-ich'); t.fill('input[type=time]', '20:30'); t.dispatch_event('input[type=time]', 'change'); cho('v.toi[0]?.luc===1798637400000'); t.click('input[type=checkbox]'); cho('v.toi.length===0'); dung('đổi giờ, tắt nhắc tối', True)
+
+    # Kế hoạch, Lịch, Ghi chú, Tiện ích
+    di = lambda h, cho_: (t.goto('http://thu.localhost/' + h), t.wait_for_selector(cho_))
+    vua = lambda ten: dung(f'{ten}: không tràn ngang, chỗ chạm từ 44px', t.evaluate("document.documentElement.scrollWidth<=innerWidth&&![...document.querySelectorAll('main button,main a,main select,main input:not([type=checkbox]):not([type=file])')].some(b=>b.offsetHeight<44)"))
+    di('#/plan/new', 'text=Lưu mốc'); t.fill('text=Tên >> input', 'Nộp đồ án'); t.fill('input[type=date]', '2027-01-08'); t.fill('input[type=time]', '14:00'); t.click('button:has-text("Nộp bài")'); t.wait_for_selector('[aria-label="Bước 5"]'); anh('20-soan-moc'); vua('tạo mốc')
+    t.click('text=Lưu mốc'); t.wait_for_selector('text=Xong 0 / 5 bước'); anh('21-moc'); vua('chi tiết mốc')
+    moc = "JSON.parse(localStorage.data_milestones).find(m=>m.ten==='Nộp đồ án')"; cb = t.evaluate(f"JSON.parse(localStorage.data_tasks).filter(x=>x.moc==={moc}.id).map(x=>x.ten+' '+x.ngay+' '+x.gio)"); dung('mẫu ra đúng giờ từng bước', cb[0] == 'Chốt dàn ý 2027-01-02 20:00' and cb[4] == 'Nộp 2027-01-08 14:00')
+    t.click('[aria-label="Xong Chốt dàn ý"]'); t.wait_for_selector('text=Xong 1 / 5 bước'); t.click('text=Sửa'); t.fill('input[type=date]', '2027-01-10'); t.click('text=Lưu mốc'); t.wait_for_selector('text=Chủ Nhật, 10/1/2027')
+    cb = t.evaluate(f"JSON.parse(localStorage.data_tasks).filter(x=>x.moc==={moc}.id).map(x=>x.ngay)"); dung('dời mốc thì bước chưa xong dời theo', cb == ['2027-01-02', '2027-01-06', '2027-01-08', '2027-01-09', '2027-01-10'])
+    t.click('text=Xóa'); t.wait_for_selector('text=Mốc đã xóa'); t.click('text=Hoàn tác'); t.wait_for_selector('text=Xong 1 / 5 bước'); dung('xóa mốc rồi hoàn tác thì đủ bước', True)
+    di('#/plan', 'h1:has-text("Kế hoạch")'); anh('22-ke-hoach'); vua('kế hoạch'); di('#/plan/templates', 'text=Tên mẫu'); t.click('text=Trước 6 ngày'); anh('23-mau'); vua('mẫu')
+    di('#/calendar/terms', 'text=Chưa có học kỳ'); t.click('text=Thêm học kỳ'); t.wait_for_selector('text=Số tuần'); t.fill('input[type=text]', 'HK2'); t.fill('input[type=date]', '2026-12-30'); t.click('text=Thêm khoảng nghỉ'); t.fill('[aria-label^="Nghỉ từ"]', '2027-01-11'); t.fill('[aria-label^="Nghỉ đến"]', '2027-01-17'); anh('24-hoc-ky'); vua('học kỳ'); t.click('button:text-is("Lưu")')
+    t.wait_for_selector('text=Thứ Hai, 28/12/2026'); t.click('text=Thêm môn'); t.wait_for_selector('text=Buổi trong tuần'); t.fill('text=Tên >> input', 'Toán rời rạc'); t.fill('text=Phòng >> input', 'A101'); t.select_option('[aria-label="Thứ"]', '4'); anh('25-mon'); vua('môn'); t.click('button:text-is("Lưu")'); t.wait_for_selector('text=Thứ Năm, tiết 1 đến 3'); anh('26-ds-mon')
+    t.click('text=Giờ từng tiết'); t.wait_for_selector('text=Tiết 12'); vua('giờ tiết'); t.fill('[aria-label="Tiết 1 bắt đầu"]', '07:15'); t.dispatch_event('[aria-label="Tiết 1 bắt đầu"]', 'change')
+    cho("v.nhac.some(n=>n.ten==='Toán rời rạc'&&n.than.includes('07:15')&&n.than.includes('A101'))"); dung('buổi học có nhắc theo giờ tiết mới, có phòng', True)
+    n = t.evaluate("may.viec.nhac.filter(n=>n.ten==='Toán rời rạc').map(n=>new Date(n.luc).toLocaleDateString('sv'))"); dung('tuần nghỉ không nhắc', n[:3] == ['2026-12-31', '2027-01-07', '2027-01-21'])
+    di('#/calendar', 'h1:has-text("Lịch")'); t.wait_for_selector('text=Tuần 1'); anh('27-lich'); vua('lịch tuần'); t.click('a:has-text("Toán rời rạc")'); t.wait_for_selector('text=Buổi này'); anh('28-buoi'); vua('chi tiết buổi')
+    t.click('text=Nghỉ buổi này'); t.wait_for_selector('text=Nghỉ Thứ Năm'); t.click('text=Hoàn tác'); t.click('text=Đổi ngày, giờ, phòng'); t.fill('input[type=date]', '2027-01-01'); t.fill('text=Bắt đầu >> input', '13:00'); dung('đổi giờ bắt đầu thì giờ kết thúc đi theo', t.input_value('text=Kết thúc >> input') == '15:15'); t.click('button:text-is("Lưu")'); t.wait_for_selector('text=Trả về như cả chuỗi')
+    di('#/calendar/new', 'text=Lặp lại'); t.fill('text=Tên >> input', 'Web FE'); t.click('button:has-text("Dạy")'); t.click('text=Trợ giảng'); t.fill('input[type=date]', '2027-01-01'); t.fill('text=Bắt đầu >> input', '14:00'); t.fill('text=Kết thúc >> input', '16:00'); t.select_option('text=Lặp lại >> select', 'tuan'); anh('29-them-buoi'); vua('thêm buổi'); t.click('button:text-is("Lưu")'); t.wait_for_selector('text=Hằng tuần')
+    di('#/calendar', 'h1:has-text("Lịch")'); t.click('button:text-is("Ngày")'); t.click('[aria-label="Thứ Sáu, 1/1/2027"]'); t.wait_for_selector('.l-khoi'); anh('30-ngay'); k = t.evaluate("[...document.querySelectorAll('.l-khoi')].map(e=>{const r=e.getBoundingClientRect();return [r.left,r.right]})"); dung('hai buổi chồng giờ đứng cạnh nhau', len(k) == 2 and (k[0][1] <= k[1][0] + 1 or k[1][1] <= k[0][0] + 1))
+    t.set_viewport_size({'width': 1280, 'height': 800}); t.click('button:text-is("Tuần")'); t.wait_for_selector('.l-khoi'); anh('31-lich-rong'); dung('lịch tuần trên màn rộng không tràn', t.evaluate('document.documentElement.scrollWidth<=innerWidth')); t.goto('http://thu.localhost/#/notes'); t.wait_for_selector('text=Ý tưởng'); anh('32-ghi-chu-rong'); t.set_viewport_size({'width': 390, 'height': 844})
+    di('#/notes/new', 'textarea'); t.fill('textarea', 'Mua sách giải tích\nở hiệu gần trường'); t.click('button:has-text("Học")'); t.clock.run_for(700); anh('33-soan'); vua('soạn ghi chú'); t.click('[aria-label="Quay lại"]'); t.wait_for_selector('main a:has-text("Mua sách giải tích")'); t.fill('[aria-label="Ý mới"]', 'Làm app nấu ăn'); t.press('[aria-label="Ý mới"]', 'Enter'); t.click('text=Thành việc'); t.wait_for_selector('text=Đã thành việc'); anh('34-ghi-chu'); vua('ghi chú')
+    dung('ghi chú tự lưu, ý thành việc', t.evaluate("JSON.parse(localStorage.data_notes).some(n=>n.ten==='Mua sách giải tích'&&n.nhan==='hoc')&&JSON.parse(localStorage.data_tasks).some(n=>n.ten==='Làm app nấu ăn')"))
+    di('#/search', 'input[type=search]'); t.fill('input[type=search]', 'giai tich'); t.wait_for_selector('main a:has-text("Mua sách")'); t.fill('input[type=search]', 'do an'); t.wait_for_selector('main a:has-text("Nộp đồ án")'); anh('35-tim'); vua('tìm'); dung('tìm không dấu ra ghi chú và mốc', True)
+    di('#/tools/labels', '[aria-label="Tên nhãn Dự án"]'); t.click('[aria-label="Đổi màu Dự án"]'); anh('36-nhan'); vua('nhãn'); t.click('[aria-label="Xóa nhãn Dự án"]'); t.wait_for_selector('text=Đã xóa nhãn'); di('#/tools/trash', '[aria-label="Khôi phục Dự án"]'); anh('37-thung-rac'); vua('thùng rác'); t.click('[aria-label="Khôi phục Dự án"]'); t.wait_for_selector('[aria-label="Khôi phục Dự án"]', state='detached'); dung('khôi phục nhãn từ thùng rác', True)
+    di('#/tools/data', 'text=Xuất dữ liệu'); t.click('text=Xuất dữ liệu'); t.wait_for_function('may.chiaSe'); tep = t.evaluate('may.tep.data'); dung('xuất đủ bảng', all(x in tep for x in ('data_terms', 'notes_ideas', 'data_events', 'vocab_reviews'))); vua('sao lưu')
+    di('#/', 'text=Học tiếng Anh'); anh('38-hom-nay'); vua('hôm nay')
 
     # Màn đo nhắc
     nap('#/do'); t.wait_for_selector('#ket .dong'); t.evaluate("may.quyen='denied'"); t.clock.run_for(5100); t.wait_for_function("document.querySelector('#quyen').innerText.includes('Đang tắt')"); ket = lambda: t.inner_text('#ket'); quyen = lambda: t.inner_text('#quyen')

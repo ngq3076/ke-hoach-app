@@ -1,6 +1,7 @@
 // Nhắc cho lịch, việc, mốc và nhắc tối. App tắt thì Android tự nhắc và ghi lần bấm Xong, Hoãn, Bắt đầu; mở app thì gộp vào.
 import { registerPlugin } from '@capacitor/core'
 import { LocalNotifications } from '@capacitor/local-notifications'
+import { hocKy, mon, tiet } from '../../../src/core/data/lich-hoc.ts'
 import { layMuc, sua, them, theoDoiMuc, timMuc } from '../../../src/core/data/muc.ts'
 import { layCaiDatNhac, theoDoiCaiDatNhac } from '../../../src/core/reminders/cai-dat.ts'
 import { apTra, conNhac, nhacCanDat, nhacToi, type TraViec } from '../../../src/core/reminders/nhac-muc.ts'
@@ -47,6 +48,7 @@ export async function batDauNhacViec() {
   const khiDoi = () => { if (!dangGop) lamMoiViec() }
   theoDoiMuc(khiDoi)
   theoDoiCaiDatNhac(khiDoi)
+  for (const b of [hocKy, mon, tiet]) b.theoDoi(khiDoi) // giờ buổi học theo học kỳ và bảng tiết
   await goNhacCu()
   await lamMoiViec()
 }

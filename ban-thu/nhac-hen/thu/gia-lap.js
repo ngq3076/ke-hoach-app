@@ -14,6 +14,9 @@ export const LocalNotifications = {
   removeDeliveredNotificationsById: async ({ ids }) => ids.forEach((i) => may.hien.delete(i)),
   addListener: async (ten, ham) => ((may.nghe[ten] ??= []).push(ham)),
 }
+export const Directory = { Cache: 'CACHE' }, Encoding = { UTF8: 'utf8' }
+export const Filesystem = { writeFile: async (t) => ((may.tep = t), { uri: `file://${t.path}` }) }
+export const Share = { share: async (s) => { may.chiaSe = s } }
 export const App = { exitApp: async () => {}, addListener: async (ten, ham) => (may.nghe[ten] = ham) }
 // Phần từ vựng ngoài app: chỉ giữ gói và hàng chờ, việc chọn từ do HangTuTest.java kiểm.
 const TuVung = {
