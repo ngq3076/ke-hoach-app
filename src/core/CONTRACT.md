@@ -19,7 +19,7 @@ Làm hay sửa tiện ích chỉ cần đọc file này, không cần đọc ru�
 ## Chỗ cắm (`provides`)
 | Khóa | Khi bật thì |
 |---|---|
-| `today` | đưa mục vào màn Hôm nay |
+| `today` | màn Hôm nay có một dòng dẫn tới tiện ích |
 | `quickCapture` | thêm cách hiểu câu gõ nhanh |
 | `reminders` | thêm loại lời nhắc |
 | `search` | cho tìm kiếm thấy dữ liệu riêng |
