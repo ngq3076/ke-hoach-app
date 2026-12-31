@@ -36,3 +36,5 @@ export const registerPlugin = (ten) => ten === 'TuVung' ? TuVung : ten === 'Nhac
   may: async () => ({ hang: 'Xiaomi', ten: 'Redmi thử', android: '15', khongGioiHanPin: may.pin, chanChayNen: may.nen, moMay: Date.now() - 36e5 }),
   xinKhongGioiHanPin: async () => { may.pin = true }, moCaiDatApp: async () => {},
 })
+// Giọng đọc: nhớ lại các từ đã đọc; may.khongGiong là máy chưa cài giọng tiếng Anh.
+export const TextToSpeech = { isLanguageSupported: async () => ({ supported: !may.khongGiong }), speak: async ({ text }) => { (may.doc ??= []).push(text) }, openInstall: async () => { may.caiGiong = true } }

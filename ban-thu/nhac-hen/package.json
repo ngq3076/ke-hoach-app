@@ -7,6 +7,7 @@
     "test": "node --test --experimental-strip-types ../../src/core/reminders/*.test.ts"
   },
   "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.1",
     "@capacitor/android": "^9.2.1",
     "@capacitor/app": "^9.0.3",
     "@capacitor/core": "^9.2.1",

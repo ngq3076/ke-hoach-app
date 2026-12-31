@@ -1,5 +1,6 @@
 // Đưa từ của Học tiếng Anh ra thông báo và widget. App tắt thì Android tự chọn từ và ghi lần bấm, không có gì chạy nền.
 import { registerPlugin } from '@capacitor/core'
+import { TextToSpeech } from '@capacitor-community/text-to-speech'
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { goiNgoai } from '../../../src/modules/vocab/hoc/goi-ngoai.ts'
 import { ngoai } from '../../../src/modules/vocab/hoc/ngoai.ts'
@@ -49,6 +50,11 @@ async function goNhacCu() {
 
 export async function batDauNhacTu() {
   ngoai.themWidget = () => TuVung.themWidget()
+  ngoai.doc = async (w) => {
+    for (const lang of ['en-GB', 'en-US']) if ((await TextToSpeech.isLanguageSupported({ lang })).supported) return TextToSpeech.speak({ text: w, lang, category: 'playback' })
+    throw new Error('Máy chưa có giọng tiếng Anh')
+  }
+  ngoai.caiGiong = () => TextToSpeech.openInstall()
   await TuVung.addListener('mo', ({ duong, tu }) => {
     if (tu === 'nhac') localStorage.setItem(KHOA_BAM, JSON.stringify((bam.push(Date.now()), bam)))
     location.hash = duong

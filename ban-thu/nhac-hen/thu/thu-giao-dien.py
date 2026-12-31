@@ -3,7 +3,7 @@ import os, subprocess, sys
 from playwright.sync_api import sync_playwright
 G = os.path.dirname(os.path.abspath(__file__)); G0 = os.path.dirname(G)
 gia = G + '/gia-lap.js'
-subprocess.run(['node', '-e', f"import('esbuild').then(e=>e.build({{entryPoints:['src/main.tsx'],bundle:true,outfile:'www/thu.js',jsx:'automatic',jsxImportSource:'preact',loader:{{'.woff2':'dataurl','.woff':'empty'}},alias:{{'@capacitor/app':'{gia}','@capacitor/core':'{gia}','@capacitor/filesystem':'{gia}','@capacitor/share':'{gia}','@capacitor/local-notifications':'{gia}'}}}}))"], cwd=G0, check=True)
+subprocess.run(['node', '-e', f"import('esbuild').then(e=>e.build({{entryPoints:['src/main.tsx'],bundle:true,outfile:'www/thu.js',jsx:'automatic',jsxImportSource:'preact',loader:{{'.woff2':'dataurl','.woff':'empty'}},alias:{{'@capacitor/app':'{gia}','@capacitor/core':'{gia}','@capacitor/filesystem':'{gia}','@capacitor/share':'{gia}','@capacitor-community/text-to-speech':'{gia}','@capacitor/local-notifications':'{gia}'}}}}))"], cwd=G0, check=True)
 html = open(G0 + '/src/index.html', encoding='utf-8').read().replace('<script src="main.js"></script>', '').replace('<link rel="stylesheet" href="main.css">', '<style>' + open(G0 + '/www/thu.css', encoding='utf-8').read() + '</style>')
 KHO = os.environ.get('KHO', G0 + '/../../../dictionary/kho/')  # kho từ trên máy; không có thì tải từ GitHub
 loi = []
@@ -40,6 +40,9 @@ with sync_playwright() as p:
     for i in range(4):
         t.click('.v-chon4 button >> nth=0'); t.wait_for_selector('text=Tiếp'); (anh('9-do-tu-xong') if i == 0 else None); t.click('text=Tiếp')
     t.wait_for_selector('text=/Đúng \\d \\/ 4/'); anh('10-do-tu-het'); dung('đố hết lượt, đủ 4 câu', True)
+    t.goto('http://thu.localhost/#/vocab'); t.click('text=Nghe rồi gõ'); t.wait_for_function("may.doc?.length===1")
+    t.fill('[aria-label="Từ nghe được"]', t.evaluate('may.doc[0]').upper()); t.keyboard.press('Enter'); t.wait_for_selector('.v-dung'); anh('10b-nghe-go'); t.keyboard.press('Enter'); t.wait_for_function("may.doc.length===2"); dung('nghe rồi gõ: gõ đúng thì sang từ kế, tự đọc', True)
+    t.evaluate('may.khongGiong=true'); t.click('[aria-label="Nghe"]'); t.click('text=Cài giọng'); dung('không có giọng thì mở chỗ cài', t.evaluate('may.caiGiong') is True); t.evaluate('may.khongGiong=false')
     t.goto('http://thu.localhost/#/vocab/topic/en/food'); t.wait_for_selector('.v-hang'); anh('5-chu-de'); t.goto('http://thu.localhost/#/vocab/it'); t.wait_for_selector('text=Đang tắt'); anh('6-cntt')
     dung('phần học từ không tràn ngang', t.evaluate('document.documentElement.scrollWidth<=innerWidth')); dung('chỗ chạm cao từ 44px', t.evaluate("[...document.querySelectorAll('main a,main button')].filter(b=>b.offsetHeight<44).map(b=>b.outerHTML.slice(0,80))") == [])
     t.evaluate("localStorage.removeItem('thu-nhac');may.quyen='denied'")

@@ -68,6 +68,10 @@ sh('svc power stayon false')
 moApp()
 const t = await goi('thu.trangThai()')
 ghi('quyền', t.thongBao && t.chinhXac, `thông báo ${t.thongBao}, báo thức chính xác ${t.chinhXac} (không phải xin tay)`)
+// Máy ảo vừa bật còn bận nhiều việc nền, hẹn giờ lúc đó trễ hơn chục giây. Đợi nó rảnh rồi mới đo.
+const nhan = Number(sh('nproc')), tai = () => Number(sh('cat /proc/loadavg').split(' ')[0])
+for (let i = 0; i < 24 && tai() > nhan; i++) await cho(5000)
+console.log(`Tải của máy trước khi đo: ${tai()} trên ${nhan} nhân`)
 // Kênh tạo ngay sau khi trang chạy, máy ảo chậm thì đợi thêm một chút.
 let muc = {}
 for (let i = 0; i < 10 && Object.keys(muc).length < 2; i++) {
