@@ -8,6 +8,7 @@ import { DoTu } from './hoc/DoTu.tsx'
 import { duong, TU_MOI } from './hoc/duong.ts'
 import { Hoc, XemTu } from './hoc/Hoc.tsx'
 import { ManCaiDat } from './hoc/ManCaiDat.tsx'
+import { NgheGo } from './hoc/NgheGo.tsx'
 import { hangHomNay } from './hoc/viec.ts'
 import { type Bo, type Kho, khoa } from './kho/kieu.ts'
 import { lay } from './luu.ts'
@@ -28,6 +29,7 @@ const CanKho = ({ bo, thamSo, phan }: { bo: Bo; thamSo: Record<string, string>; 
   if (!kho || kho === 'hong') return <div class="v-trang"><Dau ten="Học tiếng Anh" ve={duong.chinh(bo)} />{kho ? <Hong thuLai={() => dat(lan + 1)} /> : <p class="v-mo" role="status">Đang tải từ</p>}</div>
   if (thamSo.word) return <XemTu bo={bo} kho={kho} w={thamSo.word} />
   if (phan === 'quiz') return <DoTu key={bo} bo={bo} kho={kho} />
+  if (phan === 'listen') return <NgheGo key={bo} bo={bo} kho={kho} />
   return phan === 'study' ? <HocHang key={`${bo}${thamSo.id}${thamSo.lv}`} bo={bo} kho={kho} id={thamSo.id} muc={thamSo.lv} /> : <ChuDe key={thamSo.id} bo={bo} kho={kho} id={thamSo.id} />
 }
 

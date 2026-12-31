@@ -49,7 +49,7 @@ Trước khi có dịch vụ `data`, các bảng này nằm tạm ở bộ nhớ
 **Giữ app nhẹ:** kho nằm trên mạng, app tải nền một lần rồi đọc trên máy. Bản xuất là thư mục `kho/` của repo `ngq3076/dictionary`: bộ tiếng Anh 14 gói, bộ CNTT 20 gói (mỗi chủ đề một gói), cả hai khoảng 0,84 MB nén, mỗi gói đã gộp sẵn phần liên kết. Số đo, thứ tự tải, nơi đặt: `docs/TOI-UU.md`.
 
 - Tắt mục nào thì không tải kho của mục đó.
-- App chỉ mang theo 120 từ mẫu (khoảng 18 KB) để dùng được ngay khi chưa có mạng (làm ở cuối chặng 5; trước đó lần đầu mở phải có mạng).
+- App chỉ mang theo 120 từ mẫu (21 KB nén, mức B, mỗi chủ đề 6 từ, `kho/mau.json`) để dùng được ngay khi chưa có mạng. Chỉ dùng khi chưa tải được kho và mọi từ đã học, đã chọn đều nằm trong đó. Tạo lại: `node scripts/lay-tu-mau.mjs`.
 - Tên gói có mã nội dung: kho được sửa thì chỉ tải lại gói đã đổi, không phải cài lại app.
 - Mã và màn của tiện ích chỉ nạp khi mở. Xóa kho trên máy được trong cài đặt.
 
@@ -99,9 +99,10 @@ Không đọc bảng nào của tiện ích khác.
 - Lấy trong các từ đã gặp, có từ 4 từ trở lên mới hiện. Từ tới hẹn ôn trước, rồi từ vừa quên; mỗi lượt tối đa 10 câu.
 - Câu khoét chỗ trống kèm nghĩa, bốn lựa chọn: từ dễ nhầm trước, thiếu thì lấy từ cùng loại, cùng chủ đề; bỏ từ trùng nghĩa. Từ không có câu dùng được thì chỉ hỏi bằng nghĩa.
 - Đúng tính là Nhớ, sai tính là Quên.
+- Nghe rồi gõ là lượt riêng, người dùng tự chọn vào, để không bị phát tiếng ngoài ý muốn. Hiện kèm nghĩa vì có từ đọc giống nhau; hoa thường và gạch nối không tính sai.
 
 **Khác**
-- Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài. Bản Android làm ở cuối chặng 5; trước đó chỉ web có loa, Android dùng phiên âm.
+- Nghe phát âm bằng giọng có sẵn trên máy (không tải tệp âm thanh). Android dùng `@capacitor-community/text-to-speech`. Máy không có giọng tiếng Anh thì chỉ cách cài.
 - Không gọi AI, không tốn phí theo lượt.
 - "Báo nghĩa sai" ghi lại từ đó để sửa ở bản kho sau.
 
@@ -113,7 +114,7 @@ Số 1 đến 4 duyệt 29/12, số 7 duyệt 31/12. Màn minh hoạ: `VocabRevi
 | # | Tính năng | Bạn được gì | Công làm | Mình đề xuất |
 |---|---|---|---|---|
 | 1 | Ôn lại giãn cách | Từ đã học quay lại đúng lúc sắp quên (thuật toán FSRS, thư viện `ts-fsrs`, khoảng 13 KB nén). Mỗi ngày gồm từ mới và từ đến hạn; bạn chỉ bấm Nhớ hoặc Quên | vừa | làm ngay |
-| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ. Dạng nghe rồi gõ để cuối chặng 5. Không gọi AI | vừa | đã làm dạng điền vào câu |
+| 2 | Minigame: câu hỏi ôn lấy từ chính kho | Chọn dạng đúng trong họ từ, chọn giữa cặp dễ nhầm, điền vào câu ví dụ. Không gọi AI | vừa | đã làm dạng điền vào câu và nghe rồi gõ |
 | 3 | Rải từ trong ngày, có nút trên thông báo | Mỗi lần một từ vào giờ bạn đặt; luật ở mục "Từ ra ngoài app" | vừa | chặng 2 |
 | 4 | Tra từ và sổ từ riêng | Cả kho thành từ điển; ghi nhanh một từ gặp ở lớp là có sẵn nghĩa, họ từ, ví dụ. Cần thêm mục lục tra khoảng 37 KB nén | vừa | làm ngay |
 | 5 | Tiếng Anh chuyên ngành CNTT | mục riêng, 917 từ | xong phần dữ liệu 30/12 | đã duyệt, thay chủ đề "Lập trình web" |
@@ -160,3 +161,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 31/12/2026: phần nghe và 120 từ mẫu dời xuống cuối chặng 5, trước mắt dùng phiên âm.
 - 31/12/2026: nút Nhớ, Quên trên thông báo và widget không mở app; đố từ; nút thêm widget trong cài đặt. `xep-nhac.ts` thay bằng `goi-ngoai.ts`, việc xếp từ vào giờ chuyển sang Android.
 - 31/12/2026: nhật ký ôn, từ đã biết, cài đặt, kế hoạch từ mới đi đồng bộ (`dong-bo.ts`).
+- 31/12/2026: phần nghe (giọng của máy, cả Android), nghe rồi gõ, 120 từ mẫu.

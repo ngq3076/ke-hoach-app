@@ -53,9 +53,10 @@ test('Đã biết thì thay từ khác; mở lại app vẫn còn', async () => 
   await di('#/vocab'); await cho(() => nut('Học 3 từ')); const w = goc.querySelector('.v-hang b')!.textContent!
   await bam(`Đã biết ${w}`); await cho(() => !goc.textContent!.includes(w)); expect(nut('Học 3 từ')).toBeTruthy(); expect(luu('vocab_words')).toEqual([`en:${w}`])
 })
-test('mất mạng lần đầu thì báo, có mạng bấm Thử lại là chạy', async () => {
+test('mất mạng lần đầu: tiếng Anh dùng từ mẫu; CNTT thì báo, có mạng bấm Thử lại là chạy', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {}); mang = false
-  await di('#/vocab'); await cho(() => nut('Thử lại')); mang = true; await bam('Thử lại'); await cho(() => nut('Học 3 từ'))
+  await di('#/vocab'); await cho(() => nut('Học 3 từ'))
+  await di('#/vocab/it'); await cho(() => nut('Thử lại')); mang = true; await bam('Thử lại'); await cho(() => !nut('Thử lại') && goc.textContent!.includes('Đang tắt'))
 })
 test('đố từ: đúng sai đều ghi vào nhật ký, câu sai hiện lại', async () => {
   const w = ['foodB10', 'foodB11', 'homeB10', 'homeB11'], luc = Date.now() - 3 * 86_400_000

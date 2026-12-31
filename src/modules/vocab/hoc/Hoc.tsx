@@ -3,15 +3,13 @@ import { useEffect, useRef, useState } from 'preact/hooks'
 import { amCua, type Bo, cauDau, type Kho, khoa } from '../kho/kieu.ts'
 import { lay } from '../luu.ts'
 import { denHan, ngayCua, tinhBac } from '../on/lich-on.ts'
-import { Loa } from './bieu-tuong.tsx'
 import { ChiTiet } from './ChiTiet.tsx'
 import { Dau } from './chung.tsx'
 import { TEN } from './duong.ts'
+import { NutNghe } from './NutNghe.tsx'
 import { tra } from './viec.ts'
 
 export interface The { w: string; on: boolean }
-const coGiong = typeof window !== 'undefined' && 'speechSynthesis' in window
-const doc = (w: string) => { const v = new SpeechSynthesisUtterance(w); v.lang = 'en-GB'; speechSynthesis.cancel(); speechSynthesis.speak(v) }
 
 const MotTu = ({ bo, kho, the, traLoi }: { bo: Bo; kho: Kho; the: The; traLoi: (nho: boolean) => void }) => {
   const [mo, dat] = useState(!the.on), tu = kho.theoTen.get(the.w)!, khac = useRef<HTMLDivElement>(null)
@@ -19,7 +17,7 @@ const MotTu = ({ bo, kho, the, traLoi }: { bo: Bo; kho: Kho; the: The; traLoi: (
   return (
     <>
       <div class="v-bai" ref={khac}>
-        <div class="v-tieu"><h2 lang="en">{tu.w}</h2>{coGiong && <button type="button" class="v-icon v-nhan" aria-label="Nghe" onClick={() => doc(tu.w)}><Loa /></button>}</div>
+        <div class="v-tieu"><h2 lang="en">{tu.w}</h2><NutNghe key={tu.w} w={tu.w} /></div>
         <span class="v-mo">{amCua(tu)}</span>
         {mo ? <ChiTiet bo={bo} tu={tu} kho={kho} /> : <p lang="en" class="v-goi">{cauDau(tu)}</p>}
       </div>

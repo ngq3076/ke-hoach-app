@@ -48,6 +48,8 @@ button.v-hang, label.v-hang { cursor: pointer; }
 .v-luat { gap: 12px; }
 .v-luat span { display: block; }
 .v-sai { color: var(--loi); }
+.v-dung { color: var(--nhan); }
+.v-form { display: contents; }
 .v-day { position: sticky; bottom: 0; margin: 0 -20px; padding: 12px 20px 16px; background: var(--nen); border-top: 1px solid var(--vien); display: flex; gap: 12px; }
 .v-day > button { flex: 1; }
 

@@ -11,5 +11,6 @@ export const duong = {
   hoc: (bo: Bo) => `#/vocab/study/${bo}`,
   hocChuDe: (bo: Bo, id: string, muc: string) => `#/vocab/study/${bo}/${ma(id)}/${muc}`,
   doTu: (bo: Bo) => `#/vocab/quiz/${bo}`,
+  nghe: (bo: Bo) => `#/vocab/listen/${bo}`,
   caiDat: '#/vocab/settings',
 }

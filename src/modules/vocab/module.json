@@ -11,6 +11,7 @@
     "/vocab/study/:bo",
     "/vocab/study/:bo/:id/:lv",
     "/vocab/quiz/:bo",
+    "/vocab/listen/:bo",
     "/vocab/topic/:bo/:id",
     "/vocab/word/:bo/:word"
   ],

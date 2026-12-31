@@ -6,6 +6,7 @@ import { coTheDo } from '../on/cau-do.ts'
 import { ngayCua, tinhBac } from '../on/lich-on.ts'
 import { Chinh as BtChinh, Vao } from './bieu-tuong.tsx'
 import { Hong, useKho } from './chung.tsx'
+import { coGiong } from './giong.ts'
 import { duong, TEN, TU_MOI } from './duong.ts'
 import { chuanBi, datBiet, hangHomNay } from './viec.ts'
 
@@ -24,7 +25,7 @@ export function tim(kho: Kho[], cau: string) {
 
 const Tim = ({ cau }: { cau: string }) => {
   const [kho, dat] = useState<Kho[] | null>(null)
-  useEffect(() => { Promise.all(CAC_BO.map(moKho)).then(dat, () => dat([])) }, [])
+  useEffect(() => { Promise.allSettled(CAC_BO.map(moKho)).then((ds) => dat(ds.flatMap((d) => (d.status === 'fulfilled' ? [d.value] : [])))) }, [])
   const thay = useMemo(() => tim(kho ?? [], cau), [kho, cau])
   return (
     <section class="v-muc" aria-busy={!kho}>
@@ -58,6 +59,7 @@ export const Chinh = ({ bo }: { bo: Bo }) => {
           {soOn > 0 && <div class="v-hang"><span class="v-gian">Cần ôn</span><b>{soOn}</b></div>}
           {hang.length > 0 && <a class="nut v-hocnut" href={duong.hoc(bo)}>Học {hang.length} từ</a>}
           {coTheDo(kho, nhatKy) && <a class="v-phu v-hocnut" href={duong.doTu(bo)}>Đố từ</a>}
+          {coGiong() && coTheDo(kho, nhatKy) && <a class="v-phu v-hocnut" href={duong.nghe(bo)}>Nghe rồi gõ</a>}
         </section>
         {kho.nhom.map(([id, ten]) => <section key={id} class="v-muc"><h2>{ten}</h2>
           {kho.chuDe.filter((c) => c.nhom === id).map((c) => <a key={c.id} class="v-hang" href={duong.chuDe(bo, c.id)}><span class="v-gian">{c.ten}</span><Vao /></a>)}</section>)}
