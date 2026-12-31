@@ -1,7 +1,7 @@
 {
   "khung": { "ten": "Khung app", "lop": "Khung", "trangThai": "building", "viec": "Thêm màn cài đặt chung khi có tính năng cần" },
   "ui": { "ten": "Màu, chữ, thành phần", "lop": "Dùng chung", "trangThai": "building", "viec": "Thêm thành phần khi tính năng đầu tiên cần" },
-  "data": { "ten": "Dữ liệu", "lop": "Dùng chung", "trangThai": "building", "viec": "Thử đồng bộ với Supabase thật; tự xuất hằng tuần" },
+  "data": { "ten": "Dữ liệu", "lop": "Dùng chung", "trangThai": "building", "viec": "Thử đồng bộ với Supabase thật" },
   "reminders": { "ten": "Nhắc hẹn", "lop": "Dùng chung", "trangThai": "building", "viec": "Chờ người dùng báo lỗi; chặng 5: nhắc cho mục thêm trên web" },
   "auth": { "ten": "Đăng nhập, xin quyền", "lop": "Dùng chung", "trangThai": "building", "viec": "Điền địa chỉ Supabase rồi thử thật" },
   "capture": { "ten": "Ghi nhanh", "lop": "Dùng chung", "trangThai": "building", "viec": "Thử với 20 câu thật của người dùng" },

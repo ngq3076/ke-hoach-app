@@ -3,26 +3,28 @@
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đã có mã 4 trên 5 chặng: học từ; thông báo có nút, widget, đố từ; ghi nhanh và Hôm nay; nhắc hẹn (nút Xong, Hoãn, Bắt đầu, nhắc bù, nhắc tối, hỏi kẹt gì). Tất cả nằm trong bản cài.
+- Đã có mã cả 5 chặng, trừ phần nghe. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nhưng chưa nối máy chủ thật.
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
-- Lịch, Kế hoạch còn trang trống. Ghi chú mới là danh sách. Không có mã đang dở.
+- Phần tài khoản ẩn tới khi điền `src/core/auth/may-chu.ts`. Không có mã đang dở.
 
 ## Việc tiếp theo
-1. Chặng 5: lịch (lặp, nhãn), học kỳ và môn, mốc đủ bước, ghi chú, tìm kiếm, rồi đăng nhập và đồng bộ.
-2. Người dùng báo lỗi thì ưu tiên trước, chỉ mở phần bị lỗi theo `docs/BANG.md`.
+1. Có địa chỉ và khóa công khai Supabase: điền `may-chu.ts`, thử hai máy, đưa bản web lên mạng.
+2. Nhắc cho mục thêm trên web khi điện thoại không mở app. Rồi phần nghe và 120 từ mẫu.
+3. Người dùng báo lỗi thì ưu tiên trước, chỉ mở phần bị lỗi theo `docs/BANG.md`.
 
 ## Đang kẹt
 - Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
 
 ## Chờ người dùng
+- Tạo dự án Supabase, chạy `src/core/data/may-chu/001-dong-bo.sql`, gửi Project URL và khóa publishable (đã hướng dẫn 31/12).
 - Máy chủ Vercel? Đề xuất: chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do: `docs/TOI-UU.md` mục 4.
 - Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Đề xuất: có, để Claude Code cũng dùng được.
 - Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later; web hiện "điện thoại đã nhận"; mẫu ghi chú sau buổi dạy vào đợt nào. Hỏi khi làm tới.
 
 ## Bẫy
 - Khóa ký bản thử nằm ở bộ nhớ tạm GitHub (`khoa-ban-thu-v1`), `.github/workflows/giu-khoa.yml` giữ cho khỏi bị dọn. Mất khóa thì đừng tạo khóa mới: người dùng phải gỡ app, mất từ đã học.
-- Đẩy mã chạm `ban-thu/`, `src/core/`, `src/modules/{vocab,today,notes,tools}/` là GitHub tự dựng và **đăng đè bản công khai**. Chỉ sửa chữ thì thêm `[skip ci]` vào commit.
+- Đẩy mã chạm `ban-thu/`, `src/core/`, `src/modules/` là GitHub tự dựng và **đăng đè bản công khai**. Chỉ sửa chữ thì thêm `[skip ci]` vào commit.
 - Chạy kiểm xong, thấy đạt rồi mới đẩy. Đã có lần gộp một lệnh và đẩy cả bản trượt.
 - Nút trên thông báo của plugin chung luôn bật app lên. Nhắc của app dùng `TuVung.java`, `NhacViec.java`; plugin chung chỉ còn ở màn Đo nhắc.
 - Nhắc việc đi hai nơi: `nhac-muc.ts` ra gói, `HangViec.java` chạy gói. Đổi trường nào thì đổi cả hai.
@@ -34,7 +36,8 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 ## Chưa kiểm chứng
 - Trên điện thoại thật: nút trên mọi thông báo, đồng hồ 10 phút, nhắc tối, widget, cài đè từ 0.1.6 giữ được từ đã học, nhắc của mục ghi nhanh.
 - Ghi nhanh mới thử 40 câu tự soạn, chưa có 20 câu thật của người dùng.
-- Đồng bộ, nhắc cho mục thêm trên web: mới là đặc tả.
+- Đồng bộ mới chạy với máy chủ giả và Postgres thử tại chỗ. Nhắc cho mục thêm trên web: mới là đặc tả.
+- Mọi màn của chặng 5, tệp xuất và tự lưu: chưa ai bấm trên điện thoại thật.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 - Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.
 
