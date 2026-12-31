@@ -52,5 +52,5 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 31/12/2026: viết phần lưu trên máy cho ghi nhanh và Hôm nay.
 - 31/12/2026: thêm bước đầu của việc khó, số lần hoãn, giờ nhắc lại, ngày hỏi lại.
 - 31/12/2026: có mã nhãn, học kỳ, môn, giờ tiết, lịch lặp, bước của mốc, xuất và nhập dữ liệu.
-- 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); chưa thử với Supabase thật.
+- 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); Supabase thật: đạt, giữa hai trình duyệt.
 - 31/12/2026: tự lưu hằng tuần trên điện thoại (`tuXuat`), chưa thử trên máy thật.
