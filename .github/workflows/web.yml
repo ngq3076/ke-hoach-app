@@ -1,0 +1,24 @@
+name: Đưa bản web lên mạng
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'index.html', 'package.json', 'package-lock.json', 'vite.config.ts', '.github/workflows/web.yml']
+  workflow_dispatch:
+concurrency: { group: web, cancel-in-progress: true }
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages, url: '${{ steps.len.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run kiem
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: dist }
+      - id: len
+        uses: actions/deploy-pages@v4
