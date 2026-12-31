@@ -1,1 +1,1 @@
-{ "appId": "vn.kehoach.thunhac", "appName": "Thử nhắc hẹn", "webDir": "www", "plugins": { "LocalNotifications": { "iconColor": "#1d4ed8" } } }
+{ "appId": "vn.kehoach.thunhac", "appName": "Từ mới", "webDir": "www", "plugins": { "LocalNotifications": { "iconColor": "#1d4ed8" } } }

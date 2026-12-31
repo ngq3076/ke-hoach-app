@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Thử nhắc hẹn</string>
-    <string name="title_activity_main">Thử nhắc hẹn</string>
+    <string name="app_name">Từ mới</string>
+    <string name="title_activity_main">Từ mới</string>
     <string name="package_name">vn.kehoach.thunhac</string>
     <string name="custom_url_scheme">vn.kehoach.thunhac</string>
 </resources>

@@ -1,0 +1,12 @@
+/* Màn đo nhắc, chỉ có ở bản thử. */
+.do {
+  max-width: 640px; padding: 16px 20px 32px; font-size: 16px;
+  h1 { font-size: 26px; margin: 0 0 4px } h2 { font-size: 17px; margin: 28px 0 10px } p { margin: 0 0 8px } .phu { color: #515b73; font-size: 14px }
+  .the { background: #fff; border-radius: 16px; padding: 4px 16px } .dong { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #d9deea } .dong:first-child { border-top: 0 }
+  .dong > div { min-width: 0 } .dong strong { display: block; font-weight: 600 }
+  button, input { font: inherit; min-height: 48px; border-radius: 12px; border: 1px solid #aeb6c8; background: #fff; color: #131a2e; padding: 0 14px }
+  button { font-weight: 600 } button.chinh { background: #1d4ed8; border-color: #1d4ed8; color: #fff; width: 100% } button:active { opacity: .75 }
+  button:focus-visible, input:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px }
+  .luoi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px } .hang { display: flex; gap: 8px; margin-bottom: 8px } .hang input { flex: 1; min-width: 0 }
+  .tot { color: #0e4d33 } .xau { color: #a11616 } fieldset { border: 0; padding: 0; margin: 0 0 12px; display: flex; gap: 20px } label { display: flex; align-items: center; gap: 8px; min-height: 44px } input[type=radio] { min-height: 0; width: 20px; height: 20px; accent-color: #1d4ed8 }
+}

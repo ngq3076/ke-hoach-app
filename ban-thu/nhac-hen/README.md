@@ -1,20 +1,21 @@
-# Bản thử nhắc hẹn
-Một màn, không đăng nhập, không máy chủ. Trả lời đúng một câu: **đóng app rồi thì điện thoại của bạn có nhắc đúng giờ không?**
+# Bản cài thử: học từ và đo nhắc hẹn
+Phần Học tiếng Anh thật của app (`src/modules/vocab/`), cộng một màn đo nhắc. Không đăng nhập, không máy chủ. Trả lời hai câu:
+1. Đóng app rồi thì điện thoại của bạn có nhắc đúng giờ không?
+2. **Từ hiện lên thì bạn có bấm không?**
 
 ## Cài
-Mở [lần dựng ngày 30/12](https://github.com/ngq3076/ke-hoach-app/actions/runs/52727453565) (phải đăng nhập GitHub), kéo xuống Artifacts, tải `thu-nhac`, giải nén rồi mở tệp `.apk` trên điện thoại. Mục Releases còn trống vì một tình huống trên máy ảo chưa đạt. Máy hỏi "cài từ nguồn không xác định" thì cho phép trình duyệt đó.
+Mở mục [Actions](https://github.com/ngq3076/ke-hoach-app/actions/workflows/thu-nhac.yml) (phải đăng nhập GitHub), vào lần chạy mới nhất, kéo xuống Artifacts, tải `thu-nhac`, giải nén rồi mở tệp `.apk` trên điện thoại. Máy hỏi "cài từ nguồn không xác định" thì cho phép. Lần chạy có dấu đỏ vẫn tải được: dấu đỏ là do một tình huống trên máy ảo chưa đạt. Mục Releases còn trống cũng vì vậy.
 
-## Thử (khoảng 10 phút, cộng một đêm)
-1. Mục 1 trong app: bật cho tới khi mọi dòng ghi "Ổn". Xiaomi, OPPO, vivo, realme: bật thêm "Tự khởi chạy" trong cài đặt app.
-2. Đặt 1 phút, vuốt app khỏi danh sách gần đây, tắt màn hình, chờ.
-3. Đặt 15 phút, khởi động lại máy, không mở app, chờ.
-4. Trước khi ngủ bấm "Thử qua đêm", rút sạc, sáng mở app.
-5. Bấm "Chép kết quả" và dán vào chat.
+## Dùng 7 ngày
+1. Mở app lúc có mạng, cho phép thông báo. Bấm biểu tượng cài đặt để chọn số từ, mức, chủ đề, giờ nhắc.
+2. Vào "Đo nhắc", mục 1: bật cho tới khi mọi dòng ghi "Ổn". Xiaomi, OPPO, vivo, realme: bật thêm "Tự khởi chạy" trong cài đặt app.
+3. Dùng như bình thường. Thấy từ hiện lên thì bấm hay kệ tùy bạn, đừng ép mình: con số thật mới có ích.
+4. Sau 7 ngày: "Đo nhắc", bấm "Chép kết quả", dán vào chat. Dòng "Nhắc từ" ghi số lần tới giờ và số lần bấm.
 
-Thấy nhắc thì **mở app, đừng gạt nhắc đi**: app đọc giờ nổ từ thanh thông báo. Khởi động lại máy sau khi nhắc nổ cũng làm mất số đo.
+Muốn thử nhắc ngay: "Đo nhắc", đặt 1 phút, vuốt app khỏi danh sách gần đây, tắt màn hình, chờ. Thấy nhắc thì mở app, đừng gạt đi, app cần đọc giờ nổ.
 
 ## Đạt khi
-Bước 2 và 3 lệch dưới 1 phút; qua đêm đủ 6 trên 6 nhắc.
+Nhắc lệch dưới 1 phút. Trong khoảng 21 lần nhắc: bấm từ 14 lần thì làm widget, dưới 7 lần thì đổi cách.
 
 ## Kết quả máy ảo (30/12/2026)
 | Tình huống | Android 13 | Android 16 |
@@ -34,7 +35,7 @@ Bước 2 và 3 lệch dưới 1 phút; qua đêm đủ 6 trên 6 nhắc.
 
 ## Kiểm tra
 - `npm test`: chọn lời nhắc (`src/core/reminders/chon-nhac.ts`).
-- `python3 thu/thu-giao-dien.py`: giao diện với plugin giả.
-- `thu-may-ao.mjs`: GitHub chạy trên máy ảo Android 13 và 16: tắt app, ngủ sâu, khởi động lại.
+- `python3 thu/thu-giao-dien.py [thư mục ảnh]`: giao diện với plugin giả.
+- `thu-may-ao.mjs`: GitHub chạy trên máy ảo Android 13 và 16: tắt app, nhắc bằng từ thật, ngủ sâu, khởi động lại.
 
-Cần Node 24.
+Cần Node 24, và `npm install` ở cả thư mục gốc.

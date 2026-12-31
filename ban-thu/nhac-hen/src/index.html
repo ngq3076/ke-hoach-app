@@ -3,36 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Thử nhắc hẹn</title>
-<style>
-  * { box-sizing: border-box }
-  body { margin: 0; background: #f4f6fb; color: #131a2e; font: 16px/1.45 system-ui, sans-serif; padding: max(20px, var(--safe-area-inset-top, env(safe-area-inset-top))) 20px max(32px, var(--safe-area-inset-bottom, env(safe-area-inset-bottom))) }
-  h1 { font-size: 26px; margin: 0 0 4px } h2 { font-size: 17px; margin: 28px 0 10px } p { margin: 0 0 8px } .phu { color: #515b73; font-size: 14px }
-  .the { background: #fff; border-radius: 16px; padding: 4px 16px } .dong { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #d9deea } .dong:first-child { border-top: 0 }
-  .dong > div { min-width: 0 } .dong strong { display: block; font-weight: 600 }
-  button, input { font: inherit; min-height: 48px; border-radius: 12px; border: 1px solid #aeb6c8; background: #fff; color: #131a2e; padding: 0 14px }
-  button { font-weight: 600 } button.chinh { background: #1d4ed8; border-color: #1d4ed8; color: #fff; width: 100% } button:active { opacity: .75 }
-  button:focus-visible, input:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px }
-  .luoi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 8px } .hang { display: flex; gap: 8px; margin-bottom: 8px } .hang input { flex: 1; min-width: 0 }
-  .tot { color: #0e4d33 } .xau { color: #a11616 } fieldset { border: 0; padding: 0; margin: 0 0 12px; display: flex; gap: 20px } label { display: flex; align-items: center; gap: 8px; min-height: 44px } input[type=radio] { min-height: 0; width: 20px; height: 20px; accent-color: #1d4ed8 }
-</style>
+<title>Từ mới</title>
+<link rel="stylesheet" href="main.css">
 </head>
 <body>
-<h1>Thử nhắc hẹn</h1>
-<p class="phu">Đặt nhắc, đóng hẳn app, chờ tới giờ. Thấy nhắc thì mở lại app để đo lệch bao nhiêu, đừng gạt nhắc đi trước.</p>
-<h2>1. Máy có đang chặn nhắc không</h2>
-<div class="the" id="quyen"></div>
-<h2>2. Đặt nhắc</h2>
-<fieldset><legend class="phu">Loại nhắc</legend>
-  <label><input type="radio" name="loai" value="quan-trong" checked> Quan trọng</label>
-  <label><input type="radio" name="loai" value="tu-vung"> Từ vựng</label></fieldset>
-<div class="luoi"><button data-phut="1">1 phút</button><button data-phut="15">15 phút</button><button data-phut="60">1 giờ</button></div>
-<form class="hang" id="chon"><input type="datetime-local" id="gio" aria-label="Giờ nhắc" required><button>Đặt</button></form>
-<button class="chinh" id="dem">Thử qua đêm: 6 nhắc trong 8 giờ</button>
-<p id="bao" class="phu" role="status" style="margin-top:8px"></p>
-<h2>3. Kết quả</h2>
-<div class="the" id="ket"></div>
-<div class="hang" style="margin-top:12px"><button id="chep" style="flex:1">Chép kết quả</button><button id="xoa" style="flex:1">Xóa hết</button></div>
+<div id="app"></div>
 <script src="main.js"></script>
 </body>
 </html>

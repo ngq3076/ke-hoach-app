@@ -68,7 +68,7 @@ const t = await goi('thu.trangThai()')
 ghi('quyền', t.thongBao && t.chinhXac, `thông báo ${t.thongBao}, báo thức chính xác ${t.chinhXac} (không phải xin tay)`)
 const kenh = sh('dumpsys notification').match(new RegExp(`mId='(quan-trong|tu-vung)'[^\\n]*?mImportance=(\\d)`, 'g')) ?? []
 const muc = Object.fromEntries(kenh.map((k) => [/mId='([^']+)/.exec(k)[1], Number(/mImportance=(\d)/.exec(k)[1])]))
-ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 2, JSON.stringify(muc))
+ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 4, JSON.stringify(muc))
 
 {
   const { hen, id } = await datNhac(60)
@@ -81,6 +81,19 @@ ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 2, JSON.stringify
   await cho(4000)
   const n = (await goi('thu.lan()')).find((x) => x.id === id)
   ghi('app tự đo giờ nổ', n.no >= n.luc && n.no - n.luc < 10_000, `app ghi lệch ${n.no - n.luc} ms`)
+}
+{
+  // Từ thật: tải kho, chọn từ, đặt nhắc vào phút kế, tắt app, xem thông báo có đúng từ không.
+  moApp()
+  const phut = (t) => sh(`date -d @${Math.floor(t / 1000)} +%H:%M`)
+  const lucToi = gioMay() + 180_000, dat = await goi(`thu.tu.datGio(['${phut(lucToi)}'])`)
+  const { id, luc, k } = dat[0] ?? {}
+  if (!id || luc - gioMay() > 200_000) ghi('nhắc bằng từ thật', false, `không đặt được: ${JSON.stringify(dat).slice(0, 200)}`)
+  else {
+    const tat = await tatApp(), lech = await doiNo(id, luc, 60_000), w = k.slice(3)
+    const chu = sh('dumpsys notification --noredact').includes(`android.title=String (${w}`)
+    ghi('nhắc bằng từ thật', tat && lech !== null && lech < 10_000 && chu, `từ "${w}", đặt ${dat.length} nhắc, ${lech === null ? 'không nổ' : `thấy sau giờ hẹn ${lech} ms`}, đúng chữ: ${chu}, app đã tắt: ${tat}`)
+  }
 }
 {
   const { hen, id } = await datNhac(150)

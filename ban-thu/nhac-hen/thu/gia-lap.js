@@ -1,19 +1,20 @@
 // Giả lập plugin Android để thử giao diện và logic trong trình duyệt. Không chứng minh được nhắc nổ trên máy thật.
-export const may = { quyen: 'denied', chinhXac: 'granted', pin: false, nen: false, dat: new Map(), hien: new Map(), nghe: {}, kenh: [] }
+export const may = { quyen: 'prompt', chinhXac: 'granted', pin: false, nen: false, dat: new Map(), hien: new Map(), nghe: {}, kenh: [] }
 window.may = may
 const nn = (o) => ({ notifications: [...o].map((id) => ({ id })) })
 export const LocalNotifications = {
   schedule: async ({ notifications: n }) => (n.forEach((x) => may.dat.set(x.id, x)), nn(n.map((x) => x.id))),
-  cancelAll: async () => may.dat.clear(),
+  cancel: async ({ notifications: n }) => n.forEach((x) => may.dat.delete(x.id)),
+  getPending: async () => nn(may.dat.keys()),
   checkPermissions: async () => ({ display: may.quyen }),
   requestPermissions: async () => ({ display: (may.quyen = 'granted') }),
   checkExactNotificationSetting: async () => ({ exact_alarm: may.chinhXac }),
   changeExactNotificationSetting: async () => ({ exact_alarm: (may.chinhXac = 'granted') }),
   registerActionTypes: async () => {}, createChannel: async (k) => may.kenh.push(k),
   removeDeliveredNotificationsById: async ({ ids }) => ids.forEach((i) => may.hien.delete(i)),
-  addListener: async (ten, ham) => (may.nghe[ten] = ham),
+  addListener: async (ten, ham) => ((may.nghe[ten] ??= []).push(ham)),
 }
-export const App = { addListener: async (ten, ham) => (may.nghe[ten] = ham) }
+export const App = { exitApp: async () => {}, addListener: async (ten, ham) => (may.nghe[ten] = ham) }
 export const registerPlugin = () => ({
   dangHien: async () => ({ nhac: [...may.hien].map(([id, luc]) => ({ id, luc, kenh: 'quan-trong' })) }),
   may: async () => ({ hang: 'Xiaomi', ten: 'Redmi thử', android: '15', khongGioiHanPin: may.pin, chanChayNen: may.nen, moMay: Date.now() - 36e5 }),
