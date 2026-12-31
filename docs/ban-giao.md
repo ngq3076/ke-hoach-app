@@ -3,13 +3,13 @@
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nhưng chưa nối máy chủ thật.
+- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong đã nối Supabase thật, thử hai trình duyệt đạt.
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
-- Phần tài khoản ẩn tới khi điền `src/core/auth/may-chu.ts`. Không có mã đang dở.
+- Địa chỉ máy chủ: `src/core/auth/may-chu.ts`. Bản web: `.github/workflows/web.yml`. Không có mã đang dở.
 
 ## Việc tiếp theo
-1. Có địa chỉ và khóa công khai Supabase: điền `may-chu.ts`, thử hai máy, đưa bản web lên mạng.
+1. Bản web lên mạng, rồi thử điện thoại thật cùng web.
 2. Nhắc cho mục thêm trên web khi điện thoại không mở app.
 3. Người dùng báo lỗi thì ưu tiên trước, chỉ mở phần bị lỗi theo `docs/BANG.md`.
 
@@ -17,7 +17,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
 
 ## Chờ người dùng
-- Tạo dự án Supabase, chạy `src/core/data/may-chu/001-dong-bo.sql`, gửi Project URL và khóa publishable (đã hướng dẫn 31/12).
+- Bật GitHub Pages: Settings, Pages, Source chọn GitHub Actions (Claude trên web không có quyền bật). Máy chủ còn mấy tài khoản thử `thu-…@example.com`, xóa được ở Supabase, Authentication.
 - Máy chủ Vercel? Đề xuất: chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do: `docs/TOI-UU.md` mục 4.
 - Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Đề xuất: có, để Claude Code cũng dùng được.
 - Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later; web hiện "điện thoại đã nhận"; mẫu ghi chú sau buổi dạy vào đợt nào. Hỏi khi làm tới.
@@ -36,7 +36,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 ## Chưa kiểm chứng
 - Trên điện thoại thật: nút trên mọi thông báo, đồng hồ 10 phút, nhắc tối, widget, cài đè từ 0.1.6 giữ được từ đã học, nhắc của mục ghi nhanh.
 - Ghi nhanh mới thử 40 câu tự soạn, chưa có 20 câu thật của người dùng.
-- Đồng bộ mới chạy với máy chủ giả và Postgres thử tại chỗ. Nhắc cho mục thêm trên web: mới là đặc tả.
+- Đồng bộ mới thử giữa hai trình duyệt, chưa thử trên điện thoại thật. Chưa có quên mật khẩu. Nhắc cho mục thêm trên web: mới là đặc tả.
 - Mọi màn của chặng 5, tệp xuất, tự lưu, giọng đọc: chưa ai bấm trên điện thoại thật.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 - Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.

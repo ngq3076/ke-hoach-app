@@ -19,9 +19,9 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Dùng chung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `auth` | Đăng nhập, xin quyền | Đang làm | Điền địa chỉ Supabase rồi thử thật | `src/core/auth/` |
+| `auth` | Đăng nhập, xin quyền | Đang làm | Quên mật khẩu, đăng nhập Google | `src/core/auth/` |
 | `capture` | Ghi nhanh | Đang làm | Thử với 20 câu thật của người dùng | `src/core/capture/` |
-| `data` | Dữ liệu | Đang làm | Thử đồng bộ với Supabase thật | `src/core/data/` |
+| `data` | Dữ liệu | Đang làm | Thử đồng bộ trên điện thoại thật | `src/core/data/` |
 | `reminders` | Nhắc hẹn | Đang làm | Chờ người dùng báo lỗi; chặng 5: nhắc cho mục thêm trên web | `src/core/reminders/` |
 | `search` | Tìm kiếm | Đang làm | Chờ người dùng báo lỗi | `src/core/search/` |
 | `ui` | Màu, chữ, thành phần | Đang làm | Thêm thành phần khi tính năng đầu tiên cần | `src/core/ui/` |

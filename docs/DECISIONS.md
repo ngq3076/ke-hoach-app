@@ -77,3 +77,4 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Ghi chú nằm ở bảng `data_notes`, bỏ bảng `notes_items`. Mẫu checklist mở từ Kế hoạch, giờ tiết mở từ Lịch | ghi nhanh và tìm kiếm cùng dùng ghi chú; cài đặt nằm cạnh chỗ dùng |
 | 31/12/2026 | Đăng nhập bằng email và mật khẩu trước, Google thêm sau. Thay dòng 29/12 "đăng nhập Google" | người dùng chọn; ít bước phải tự cài nhất |
 | 31/12/2026 | Máy chủ dùng một bảng `dong` chứa mọi loại mục, thay cho mỗi loại một bảng | thêm tiện ích không phải đổi máy chủ; luật gộp chỉ viết một lần |
+| 31/12/2026 | Bản web đặt ở GitHub Pages của repo app, tự đưa lên khi `main` đổi mã | miễn phí, không thêm tài khoản; đổi chỗ khác lúc nào cũng được |
