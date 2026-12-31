@@ -11,6 +11,7 @@ import { Share } from '@capacitor/share'
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { render } from 'preact'
 import { Khung } from '../../../src/app/Khung.tsx'
+import { batDongBo } from '../../../src/core/auth/tai-khoan.ts'
 import { ngoai } from '../../../src/core/data/sao-luu.ts'
 import calendar from '../../../src/modules/calendar/module.json'
 import Lich from '../../../src/modules/calendar/Trang.tsx'
@@ -53,6 +54,7 @@ const chay = async () => {
   // Hỏi quyền một lần, sau khi người dùng đã thấy từ hôm nay. Từ chối thì bật lại ở màn Đo nhắc.
   const { display } = await LocalNotifications.checkPermissions()
   if (display === 'prompt' || display === 'prompt-with-rationale') await LocalNotifications.requestPermissions()
+  batDongBo()
   await App.addListener('resume', () => { lamMoiTu(); lamMoiViec() })
 }
 chay().catch((loi) => console.error(loi))
