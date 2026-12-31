@@ -159,3 +159,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 31/12/2026: có mã: chọn từ theo số lượng, mức, chủ đề; học một lượt; lịch ôn; xếp giờ nhắc; tra từ. Sửa luật xếp giờ (từ ôn xen từ mới, che nghĩa). Chưa có giọng đọc trong bản Android.
 - 31/12/2026: phần nghe và 120 từ mẫu dời xuống cuối chặng 5, trước mắt dùng phiên âm.
 - 31/12/2026: nút Nhớ, Quên trên thông báo và widget không mở app; đố từ; nút thêm widget trong cài đặt. `xep-nhac.ts` thay bằng `goi-ngoai.ts`, việc xếp từ vào giờ chuyển sang Android.
+- 31/12/2026: nhật ký ôn, từ đã biết, cài đặt, kế hoạch từ mới đi đồng bộ (`dong-bo.ts`).
