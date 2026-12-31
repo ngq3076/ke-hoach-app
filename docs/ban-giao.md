@@ -1,5 +1,5 @@
 # Bàn giao: app kế hoạch cá nhân
-Đúng tới: bc2fbfe, 31/12/2026. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
+Đúng tới: 16e60c9, 31/12/2026. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu

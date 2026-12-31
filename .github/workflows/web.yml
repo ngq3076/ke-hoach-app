@@ -7,7 +7,16 @@ on:
 concurrency: { group: web, cancel-in-progress: true }
 permissions: { contents: read, pages: write, id-token: write }
 jobs:
+  xem: # Pages chưa bật thì bỏ qua, không báo đỏ.
+    runs-on: ubuntu-latest
+    outputs: { bat: '${{ steps.x.outputs.bat }}' }
+    steps:
+      - id: x
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: echo "bat=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
   web:
+    needs: xem
+    if: needs.xem.outputs.bat == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: { name: github-pages, url: '${{ steps.len.outputs.page_url }}' }
