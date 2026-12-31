@@ -7,7 +7,9 @@
   "icon": "M12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5",
   "routes": [
     "/",
-    "/muc/:id"
+    "/muc/:id",
+    "/muc/:id/ket",
+    "/toi"
   ],
   "tables": [],
   "screens": [

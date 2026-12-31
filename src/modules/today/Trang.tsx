@@ -4,6 +4,7 @@ import { useSua } from '../../core/capture/GhiNhanh.tsx'
 import { type Muc, sua, useMuc } from '../../core/data/muc.ts'
 import { cachNgay, chuNgay, ngayCua } from '../../core/data/ngay.ts'
 import type { TrangProps } from '../../core/tien-ich.ts'
+import { BuoiToi } from './BuoiToi.tsx'
 import { chia } from './chia.ts'
 import './today.css'
 
@@ -19,9 +20,12 @@ function useHomNay() {
 }
 const conLai = (n: number) => (n < 0 ? `Quá ${-n} ngày` : n === 0 ? 'Hôm nay' : n === 1 ? 'Ngày mai' : `Còn ${n} ngày`)
 
-export default function Trang({ thamSo }: TrangProps) {
-  const nay = useHomNay(), { mo, khung } = useSua(thamSo.id), { lich, can, han, toi } = chia(useMuc(), nay)
-  useEffect(() => { if (thamSo.id) mo(thamSo.id) }, [thamSo.id])
+export default function Trang(props: TrangProps) {
+  return location.hash === '#/toi' ? <BuoiToi /> : <HomNay {...props} />
+}
+function HomNay({ thamSo }: TrangProps) {
+  const nay = useHomNay(), { mo, khung } = useSua(), { lich, can, han, toi } = chia(useMuc(), nay)
+  useEffect(() => { if (thamSo.id) mo(thamSo.id, location.hash.endsWith('/ket')) }, [thamSo.id, location.hash])
   const Gio = ({ m }: { m: Muc }) => <span class="t-gio">{m.gio}{m.den && <span class="t-mo">{m.den}</span>}</span>
   return (
     <div class="trang t-trang">
@@ -46,6 +50,7 @@ export default function Trang({ thamSo }: TrangProps) {
       {toi.length > 0 && <section><h2>Sắp tới</h2>
         {toi.map((m) => <button key={m.id} type="button" class="dong t-hang" onClick={() => mo(m.id)}><span class="t-gian">{m.ten}<span class="t-mo">{[chuNgay(m.ngay!), m.gio && (m.den ? `${m.gio} đến ${m.den}` : m.gio)].filter(Boolean).join(', ')}</span></span><span class="t-mo">{TEN_LOAI[m.loai]}</span></button>)}
       </section>}
+      <a class="dong" href="#/toi">Mai có gì</a>
       {khung}
     </div>
   )

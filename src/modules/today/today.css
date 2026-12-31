@@ -13,3 +13,6 @@ button.t-hang, .t-nut { cursor: pointer; }
 .t-xong > span:first-child { text-decoration: line-through; color: var(--chu-phu); }
 .t-tick { width: 32px; min-height: 44px; display: flex; align-items: center; cursor: pointer; }
 .t-tick input { width: 20px; height: 20px; margin: 0; accent-color: var(--nhan); }
+.t-toi { flex-wrap: wrap; gap: 0 16px; }
+.t-chon { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--nhan); font: inherit; font-weight: 600; text-decoration: none; display: flex; align-items: center; cursor: pointer; }
+.t-chon.t-tre { color: var(--loi); }
