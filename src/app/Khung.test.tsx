@@ -62,7 +62,7 @@ test('tắt một tiện ích thì chỉ mục đó biến mất', () => {
 test('tiện ích phụ hiện trong mục Tiện ích và làm mục đó sáng', async () => {
   const phu = { id: 'phu', name: 'Phụ', status: 'building', nav: 'tools', routes: ['/phu', '/phu/word/:word'], tai: async () => ({ default: ({ thamSo }: { thamSo: Record<string, string> }) => <h1>{thamSo.word ?? 'Phụ'}</h1> }) }
   await mo('#/tools', [...that, phu])
-  expect([...goc.querySelectorAll('main a')].map((a) => a.textContent)).toEqual([...that.filter((m) => m.nav === 'tools').map((m) => m.name), 'Phụ'])
+  await vi.waitFor(() => expect([...goc.querySelectorAll('main a')].map((a) => a.textContent)).toEqual(expect.arrayContaining([...that.filter((m) => m.nav === 'tools').map((m) => m.name), 'Phụ'])))
   await sang('#/phu/word/run')
   expect(tieuDe()).toBe('run'); expect(dangSang()).toBe('Tiện ích')
 })

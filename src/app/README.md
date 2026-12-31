@@ -22,3 +22,4 @@ Menu, chuyển trang và chặn lỗi. Không có tính năng nào ở đây.
 - 30/12/2026: tạo khung với 5 trang trống.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 31/12/2026: nút ghi nhanh ở các màn chính.
+- 31/12/2026: `tienIch` cho biết tiện ích nào muốn có dòng ở Hôm nay.

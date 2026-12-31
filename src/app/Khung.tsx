@@ -54,7 +54,7 @@ export const Khung = ({ muc }: { muc: Muc[] }) => {
     <div class="khung">
       <main ref={chinh} class={manChinh ? 'co-ghi' : undefined}>
         {dangMo
-          ? <TrangCua key={dangMo.id} muc={dangMo} thamSo={thamSo} tienIch={tienIch.map((m) => ({ id: m.id, ten: m.name, duong: `#${m.routes[0]}` }))} />
+          ? <TrangCua key={dangMo.id} muc={dangMo} thamSo={thamSo} tienIch={tienIch.map((m) => ({ id: m.id, ten: m.name, duong: `#${m.routes[0]}`, homNay: !!m.provides?.today }))} />
           : <div class="trang"><h1>Không có trang này</h1><p><a href="#/">Về trang đầu</a></p></div>}
       </main>
       {manChinh && <NutGhi />}
