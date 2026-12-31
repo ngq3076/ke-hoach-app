@@ -5,7 +5,7 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 | Mục | Trạng thái | Phụ thuộc |
 |---|---|---|
 | Khung app, 5 trang trống | đã viết, chờ bấm thử | |
-| Chặng 1: học từ, nằm trong bản cài thử | có mã, chờ bạn dùng 7 ngày trên điện thoại | |
+| Chặng 1: học từ, nằm trong bản cài thử | đã đăng bản cài 0.1.6, chờ bạn dùng 7 ngày trên điện thoại | |
 
 ## Next
 | Mục | Phụ thuộc |
@@ -17,6 +17,7 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 
 ## Later
 - Giao diện, chờ duyệt: vẽ màn học kỳ và môn trước khi viết mã Lịch (đã duyệt có, chưa vẽ); bước rơi vào giờ học thì gợi giờ sau khi tan; nhớ mức nhắc dùng gần nhất của từng nhãn; bước lỡ thì nhắc tối hỏi Xong hoặc Dời.
+- Đã duyệt trong đặc tả, chưa làm: giọng đọc trên Android, 120 từ mẫu cho lần mở đầu không có mạng, sổ từ, FSRS thay lịch ôn bậc cố định.
 - Chia sẻ từ app khác (Zalo) sang Ghi nhanh.
 - Từ điển: câu cho các cụm còn thiếu; nhờ người ngoài soát 200 từ và bộ CNTT.
 - Báo trùng giờ. Nút mở web luyện nghe đúng từ đang học (`ngq3076/Luyen_nghe_b1`): web đó chưa nhận từ qua đường dẫn, phải sửa bên đó trước.
@@ -40,4 +41,4 @@ Cập nhật: 31/12/2026. Dạng Now / Next / Later, không đặt ngày vì ch�
 - 29/12/2026: chốt phạm vi, đã vẽ chi tiết đợt 1.
 - 30/12/2026: chia theo phần, mỗi tính năng làm trọn rồi mới sang cái kế; đồng bộ sau các tính năng.
 - 31/12/2026: xếp lại thành 5 chặng, học từ và widget lên đầu; báo trùng giờ ra sau đợt 1.
-- 31/12/2026: chặng 1 gộp với bản thử nhắc hẹn; minigame sang chặng 2.
+- 31/12/2026: chặng 1 gộp với bản thử nhắc hẹn; minigame sang chặng 2. Đăng bản cài thử đầu tiên, 0.1.6.

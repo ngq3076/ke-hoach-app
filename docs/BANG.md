@@ -34,4 +34,4 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Thử riêng
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `ban-thu` | Bản thử nhắc hẹn | Đang làm | Mang phần học từ thật; người dùng cài và dùng 7 ngày | `ban-thu/` |
+| `ban-thu` | Bản thử nhắc hẹn | Đang làm | Đã đăng bản 0.1.6 ở Releases; người dùng cài và dùng 7 ngày | `ban-thu/` |

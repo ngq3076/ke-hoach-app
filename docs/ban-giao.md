@@ -1,43 +1,46 @@
 # Bàn giao: app kế hoạch cá nhân
-Cập nhật: 31/12/2026, trưa. Repo: GitHub công khai `ngq3076/ke-hoach-app`, nhánh `main`. Claude tự commit và đẩy lên; máy người dùng (`QlyCaNhan/ke-hoach-app/ke-hoach-app`) lấy bản mới bằng `git pull`.
-
-Repo công khai: không đưa khóa, lịch thật hay chuyện riêng lên.
-
-## Mục tiêu
+Đúng tới: 7ce4d8f, 31/12/2026 16:00. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đợt 1 theo 5 chặng (`docs/KE-HOACH-DOT-1.md`). **Chặng 1, học từ: đã có mã**, chạy trong bản cài thử `ban-thu/nhac-hen/`. Chưa ai dùng trên điện thoại thật.
-- Bốn phần kia của app (Hôm nay, Lịch, Kế hoạch, Ghi chú) vẫn là trang trống.
-- Kho từ (repo `ngq3076/dictionary`) đủ dùng. `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa, đừng xóa.
-- Nhắc hẹn: qua máy ảo trừ tình huống hẹn rơi lúc máy tắt. Kết quả: `ban-thu/nhac-hen/README.md`.
-
-## Mới đổi (31/12), đủ ở `docs/DECISIONS.md`
-- Người dùng học để luyện, không thi: từ gợi ý theo số lượng, mức, chủ đề họ chọn; lúc rảnh vào học dồn theo chủ đề.
-- Từ ôn xen từ mới trong các giờ nhắc, từ ôn che nghĩa.
-- Tắt app là tắt hẳn, chỉ còn thông báo. Thông báo tối đa hai nút.
-- Bỏ `DANH-GIA.md`; `TONG-KET.md` chỉ còn việc quyết không làm.
+- Chặng 1 trên 5, học từ: **đã có mã và bản cài 0.1.6**. Xong khi người dùng dùng 7 ngày trên điện thoại thật, tắt mở không mất từ, đếm được số lần bấm vào thông báo.
+- Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Mã: `src/modules/vocab/` (phần học), `ban-thu/nhac-hen/` (vỏ Android và màn Đo nhắc).
+- Đạt trên máy ảo Android 13 và 16. Hôm nay, Lịch, Kế hoạch, Ghi chú vẫn là trang trống.
+- Không có mã đang dở.
 
 ## Việc tiếp theo
-1. Người dùng cài bản thử từ [trang tải](https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac), dùng 7 ngày, rồi mở màn Đo nhắc bấm "Chép kết quả" và dán vào chat.
-2. Đọc số lần bấm: từ 14 thì làm widget và minigame; dưới 7 thì bàn lại cách nhắc; ở giữa thì chỉnh giờ, nội dung và thử thêm một tuần.
-3. Trước khi làm app thật trên Android: trình cách lưu trên máy (`src/core/data/`) và cách giữ khóa ký.
+1. Chờ người dùng: cài, thử một nhắc 1 phút ở màn Đo nhắc, rồi dùng 7 ngày và dán "Chép kết quả" vào chat. Nhắc không nổ thì xử lý trước mọi việc khác: hỏi tên máy, mở `ban-thu/nhac-hen/README.md`.
+2. Có kết quả thì đọc dòng "Nhắc từ", tính trên khoảng 21 lần: bấm từ 14 thì sang chặng 2; dưới 7 thì bàn lại cách nhắc, chưa làm widget; ở giữa thì chỉnh giờ, nội dung và thử thêm một tuần.
+3. Làm được trong lúc chờ, hỏi trước khi viết mã: giọng đọc trên Android và 120 từ mẫu để mở lần đầu không cần mạng. Luật ở `src/modules/vocab/MODULE.md`. Xong khi bấm loa nghe được trên điện thoại, và mở app lúc mất mạng vẫn có từ.
 
-## Bảng bấm thử (riêng tư)
-- Giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj. Người dùng có tự lưu trên bảng: xem phiên bản trước khi ghi.
-- Khung app: https://claude.ai/artifact/UC7ek7CqLsBKhzTgfHvfLH, cập nhật bằng `npm run xem`.
+## Đang kẹt
+- Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
 
-## Chạy và kiểm tra (đạt ngày 31/12)
-- `npm run kiem`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`.
-- Trong `ban-thu/nhac-hen` (Node 24, cần `npm install` cả ở thư mục gốc): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome).
+## Chờ người dùng
+- Máy chủ Vercel? Đề xuất: chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do: `docs/TOI-UU.md` mục 4.
+- Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Đề xuất: có, để Claude Code cũng dùng được.
+- Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later; web hiện "điện thoại đã nhận"; mẫu ghi chú sau buổi dạy vào đợt nào. Chưa gấp, hỏi khi tới chặng 4 và 5.
+
+## Bẫy
+- Khóa ký bản thử nằm ở bộ nhớ tạm GitHub (`khoa-ban-thu-v1`), `.github/workflows/giu-khoa.yml` giữ cho khỏi bị dọn. Mất khóa thì đừng tạo khóa mới: người dùng phải gỡ app, mất từ đã học.
+- Đẩy mã chạm `ban-thu/` hay `src/modules/vocab/` là GitHub tự dựng và **đăng đè bản công khai**. Chỉ sửa chữ thì thêm `[skip ci]` vào commit.
+- Chạy kiểm xong, thấy đạt rồi mới đẩy. Đã có lần gộp một lệnh và đẩy cả bản trượt.
+- Nhắc rơi đúng lúc máy tắt nguồn thì mất luôn, tuy đọc mã plugin tưởng có nổ bù. Để chặng 4.
+- Nút trên thông báo với plugin hiện tại luôn bật app lên, muốn làm ngầm phải viết riêng cho Android. Vì vậy bản thử chưa có nút.
+- Người dùng tự kéo và lưu bảng giao diện: xem phiên bản mới nhất trước khi ghi đè.
+- `noi-dung/kho-tu/` là bản lưu: đừng sửa, đừng xóa. Repo công khai: không đưa khóa, lịch thật, chuyện riêng lên.
 
 ## Chưa kiểm chứng
-- Chưa có gì chạy trên điện thoại thật.
-- Thông báo nổi mà không kêu: đã viết, chưa thấy trên máy thật. Widget, nút bấm không mở app: mới là đặc tả.
-- Bản Android chưa có giọng đọc; lần đầu mở phải có mạng.
-- Nhắc cho mục thêm trên web khi chưa mở app: để chặng 5.
+- Mọi thứ trên điện thoại thật, kể cả thông báo nổi mà không kêu, và cài đè giữ được từ đã học.
+- Widget, đồng bộ, nhắc cho mục thêm trên web: mới là đặc tả.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
+- Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.
 
-## Chờ người dùng trả lời
-- Vercel: đề xuất chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do ở `docs/TOI-UU.md` mục 4.
-- Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later. Web hiện "điện thoại đã nhận"? E mẫu ghi chú sau buổi dạy vào đợt nào?
+## Chạy và kiểm
+- `npm install`, `npm run kiem`: đạt 31/12.
+- Trong `ban-thu/nhac-hen` (Node 24): `npm install`, `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome): đạt 31/12.
+- Máy ảo: GitHub Actions, lần 52931993184, đạt 31/12, trừ lỗi máy tắt nguồn đã biết.
+
+## Tra thêm
+- Lộ trình, để dành: `docs/ROADMAP.md`, `docs/KE-HOACH-DOT-1.md`. Đã chọn: `docs/DECISIONS.md`. Không làm: `docs/TONG-KET.md`. Luật: `CLAUDE.md`, `docs/KHUNG-QUAN-LY.md`.
+- Bảng bấm thử (riêng tư): giao diện https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj, khung app https://claude.ai/artifact/UC7ek7CqLsBKhzTgfHvfLH.
