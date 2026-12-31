@@ -15,7 +15,7 @@ export const LocalNotifications = {
   addListener: async (ten, ham) => ((may.nghe[ten] ??= []).push(ham)),
 }
 export const Directory = { Cache: 'CACHE' }, Encoding = { UTF8: 'utf8' }
-export const Filesystem = { writeFile: async (t) => ((may.tep = t), { uri: `file://${t.path}` }) }
+export const Filesystem = { writeFile: async (t) => ((may[t.path.startsWith('KeHoach/') ? 'tuLuu' : 'tep'] = t), { uri: `file://${t.path}` }), deleteFile: async () => {} }
 export const Share = { share: async (s) => { may.chiaSe = s } }
 export const App = { exitApp: async () => {}, addListener: async (ten, ham) => (may.nghe[ten] = ham) }
 // Phần từ vựng ngoài app: chỉ giữ gói và hàng chờ, việc chọn từ do HangTuTest.java kiểm.

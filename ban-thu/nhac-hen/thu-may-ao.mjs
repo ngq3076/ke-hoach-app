@@ -227,6 +227,14 @@ if (!CHI) {
     ghi('sau khi khởi động lại', lech !== null && lech < 10_000, lech === null ? 'không nổ' : `thấy sau giờ hẹn ${lech} ms, chưa mở app lần nào`)
   }
 }
+{
+  sh(`am force-stop ${APP}`)
+  moApp()
+  await goi('thu.lan()')
+  let tep = ''
+  for (let i = 0; i < 10 && !tep; i++) { await cho(1500); try { tep = sh('ls /sdcard/Documents/KeHoach') } catch {} }
+  ghi('tự lưu dữ liệu', /ke-hoach-tu-luu-\d+\.json/.test(tep), tep || 'không thấy tệp')
+}
 const bang = [`### Nhắc hẹn trên máy ảo Android ${android}`, '', '| Tình huống | Kết quả | Chi tiết |', '|---|---|---|', ...ket.map((k) => `| ${k.ten} | ${k.dat ? 'đạt' : k.biet ? 'chưa đạt, đã biết' : 'trượt'} | ${k.chitiet.replaceAll('\n', ' ')} |`), ''].join('\n')
 console.log(bang)
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, bang)

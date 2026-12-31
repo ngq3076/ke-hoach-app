@@ -12,7 +12,7 @@ import { LocalNotifications } from '@capacitor/local-notifications'
 import { render } from 'preact'
 import { Khung } from '../../../src/app/Khung.tsx'
 import { batDongBo } from '../../../src/core/auth/tai-khoan.ts'
-import { ngoai } from '../../../src/core/data/sao-luu.ts'
+import { ngoai, tuXuat } from '../../../src/core/data/sao-luu.ts'
 import calendar from '../../../src/modules/calendar/module.json'
 import Lich from '../../../src/modules/calendar/Trang.tsx'
 import notes from '../../../src/modules/notes/module.json'
@@ -55,6 +55,10 @@ const chay = async () => {
   const { display } = await LocalNotifications.checkPermissions()
   if (display === 'prompt' || display === 'prompt-with-rationale') await LocalNotifications.requestPermissions()
   batDongBo()
+  await tuXuat({
+    ghi: (ten, noiDung) => Filesystem.writeFile({ path: `KeHoach/${ten}`, data: noiDung, directory: Directory.Documents, encoding: Encoding.UTF8, recursive: true }),
+    xoa: (ten) => Filesystem.deleteFile({ path: `KeHoach/${ten}`, directory: Directory.Documents }),
+  })
   await App.addListener('resume', () => { lamMoiTu(); lamMoiViec() })
 }
 chay().catch((loi) => console.error(loi))
