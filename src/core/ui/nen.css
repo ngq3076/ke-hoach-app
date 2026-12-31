@@ -23,3 +23,33 @@ a { color: var(--nhan); }
 .nut { min-height: 48px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--nhan); color: var(--tren-nhan); font: inherit; font-weight: 600; cursor: pointer; }
 .dong { width: 100%; min-height: 60px; display: flex; align-items: center; border-bottom: 1px solid var(--vien); color: var(--chu); text-decoration: none; }
 button.dong { padding: 8px 0; border-width: 0 0 1px; background: transparent; font: inherit; text-align: left; cursor: pointer; }
+.nut-phu { min-height: 48px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--nen-phu); color: var(--chu); font: inherit; font-weight: 600; cursor: pointer; }
+.nut-xoa, .nut-chu { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--nhan); font: inherit; font-weight: 600; text-align: left; text-decoration: none; display: inline-flex; align-items: center; cursor: pointer; }
+.nut-xoa { color: var(--loi); }
+.nut:disabled { opacity: 0.5; cursor: default; }
+.loi { color: var(--loi); }
+.phu { display: block; color: var(--chu-phu); font-size: 0.8125rem; }
+.gian { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.muc { display: flex; flex-direction: column; }
+.doi { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.u-con { align-items: stretch; }
+.u-con > header { display: flex; align-items: center; gap: 4px; margin: -12px 0 0 -12px; }
+.u-con > header h1 { flex: 1; min-width: 0; font-size: 1.0625rem; overflow-wrap: anywhere; }
+.u-icon { width: 44px; height: 44px; flex-shrink: 0; padding: 0; border: 0; background: transparent; color: var(--chu); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.o { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; color: var(--chu-phu); font-size: 0.8125rem; }
+.o > input, .o > select, input.u-o, select.u-o { width: 100%; min-width: 0; height: 48px; padding: 0 12px; border: 1px solid var(--vien-o); border-radius: 10px; background: var(--nen); color: var(--chu); font: inherit; font-size: 1rem; }
+.hang-o { display: flex; flex-wrap: wrap; gap: 12px; }
+.hang-o > .o { flex-basis: 128px; }
+.o-tran { flex: 1; min-width: 0; min-height: 52px; padding: 0; border: 0; background: transparent; color: var(--chu); font: inherit; font-size: 1rem; }
+.tick { width: 32px; min-height: 44px; flex-shrink: 0; display: flex; align-items: center; cursor: pointer; }
+.tick input { width: 20px; height: 20px; margin: 0; accent-color: var(--nhan); }
+.xong { color: var(--chu-phu); text-decoration: line-through; }
+.trong { padding: 16px 0; color: var(--chu-phu); }
+.u-day { display: flex; gap: 8px; margin: 0 -20px; padding: 0 20px; overflow-x: auto; scrollbar-width: none; }
+.u-chip { min-height: 44px; padding: 0 14px; flex-shrink: 0; border: 1px solid var(--vien-o); border-radius: 22px; background: var(--nen); color: var(--chu); font: inherit; display: flex; align-items: center; gap: 8px; cursor: pointer; }
+input.u-chip { width: 140px; font-size: 1rem; }
+.u-chip[aria-pressed='true'] { border-color: var(--nhan); color: var(--nhan); font-weight: 600; }
+.u-cham { width: 8px; height: 8px; border-radius: 4px; flex-shrink: 0; }
+.u-nhom { display: flex; gap: 2px; padding: 2px; border-radius: 10px; background: var(--nen-phu); }
+.u-nhom button { flex: 1; min-height: 44px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: var(--chu-phu); font: inherit; font-weight: 600; cursor: pointer; }
+.u-nhom [aria-pressed='true'] { background: var(--nen); color: var(--chu); }

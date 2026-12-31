@@ -14,3 +14,4 @@ Màn hẹp, chữ phóng to, tên môn rất dài.
 - 30/12/2026: viết `nen.css` (màu, chữ, nút, dòng danh sách). Phông nằm trong app, hai độ đậm 400 và 600.
 - 30/12/2026: đổi sang nền trắng, dòng phẳng, bỏ thẻ; thêm quy chuẩn và máy kiểm.
 - 31/12/2026: thêm `button.dong`.
+- 31/12/2026: thêm `TrangCon`, `DayChon` (dãy nhãn, mẫu), `ChonMon`, `Hinh` và các lớp ô nhập, nút phụ, nút chữ trong `nen.css`.
