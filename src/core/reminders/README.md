@@ -11,8 +11,8 @@
 - Đặt lại mỗi khi mở app, sau khi đồng bộ và sau khi sửa. Chỉ hủy và đặt phần khác nhau (`doiChieu`).
 - Thông báo tối đa hai nút, chạm vào nội dung thì mở đúng mục (dời lịch làm ở đó). Lịch, việc, mốc: Xong, Hoãn 15 phút. Bước đầu 10 phút của việc khó: Bắt đầu, Hoãn. Từ vựng: Nhớ, Quên.
 - Hoãn một việc tới lần thứ 2 thì hỏi kẹt gì, không lẳng lặng hoãn tiếp.
-- Bấm nút không được mở app. Plugin hiện tại luôn mở app, nên phần này phải tự viết cho Android (chặng 2).
-- Nhắc rơi lúc máy tắt: máy ảo cho thấy mất luôn. Mở máy lên phải báo bù một thông báo gộp các nhắc đã lỡ (chặng 4, tự viết).
+- Bấm nút không được mở app. Từ vựng đã làm được (`TuVung.java`); lịch, việc, mốc làm theo cùng cách ở chặng 4, hiện mới chạm để mở mục.
+- Nhắc rơi lúc máy tắt: từ vựng đã nhắc bù; lịch, việc, mốc còn mất luôn. Mở máy lên phải báo bù một thông báo gộp các nhắc đã lỡ (chặng 4, tự viết).
 - Bỏ lỡ thì tối đó app hỏi lại, không tự xóa việc.
 - Android 13 trở lên phải xin quyền thông báo. Android 14 thường tắt sẵn quyền báo thức chính xác: xin bật, không được thì báo là nhắc có thể lệch giờ.
 - Sửa hay xóa sự kiện, việc, mốc thì lời nhắc đổi theo (đề xuất).
@@ -30,3 +30,4 @@ Phải thử trên điện thoại thật: app đã đóng (và xem trong cài �
 - 30/12/2026: nhiều lần nhắc cho một buổi, bước nhắc theo giờ riêng.
 - 31/12/2026: chốt app không chạy nền; tối đa hai nút; từ vựng hiện nổi; ghi kết quả máy ảo (hẹn lúc máy tắt bị mất). Mới đổi đặc tả, chưa đổi mã.
 - 31/12/2026: bản thử đặt nhắc bằng từ thật, kênh `tu-vung` hiện nổi.
+- 31/12/2026: `nhac-muc.ts` ra danh sách nhắc từ lịch, việc, mốc; bản cài đã đặt nhắc thật.

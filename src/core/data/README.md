@@ -12,7 +12,7 @@
 - `milestones`: ngày giờ, mẫu đã dùng (có thể trống), nhãn, môn.
 - `reminders`: giờ nổ, chính xác tới phút, gắn với sự kiện, việc hoặc bước, trạng thái. Một mục có nhiều lời nhắc.
 - Buổi học thuộc một học kỳ tự lặp tới hết số tuần và tự bỏ khoảng nghỉ của học kỳ đó. Đổi khoảng nghỉ thì lịch đổi theo.
-- Mốc và việc một lần lưu giờ UTC. Chuỗi lặp lưu giờ địa phương kèm múi giờ ("07:00, Asia/Ho_Chi_Minh"), để đi nước khác hay đổi giờ mùa không làm lệch buổi học.
+- Mốc và việc một lần giữ ngày, giờ địa phương kèm múi giờ; việc có thể chỉ có ngày. Chuỗi lặp lưu giờ địa phương kèm múi giờ ("07:00, Asia/Ho_Chi_Minh"), để đi nước khác hay đổi giờ mùa không làm lệch buổi học.
 - Đổi bảng chỉ bằng migration.
 
 ### Đồng bộ
@@ -29,6 +29,11 @@
 - Điện thoại tự xuất mỗi tuần vào thư mục của app, giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
 - Máy chủ miễn phí tự tạm dừng khi ít dùng: app vẫn chạy trên máy, và nói rõ "chưa đồng bộ từ ngày...".
 
+### Đã có mã (chặng 3)
+- `muc.ts`: sự kiện, việc, mốc, ghi chú trên máy, mỗi loại một bảng (`data_events`, `data_tasks`, `data_milestones`, `data_notes`), đủ `id`, `edited_at`, `deleted_at` và dấu `cho` (chờ đẩy lên). Xóa là đánh dấu, giữ 30 ngày. Bảng đọc không được thì giữ một bản `_hong`, không ghi đè mất.
+- `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
+- Chưa có: lặp, học kỳ, môn, nhãn, đồng bộ, xuất dữ liệu. Ghi chú ở đây sẽ chuyển sang bảng của `notes` khi làm tiện ích đó.
+
 ## Kiểm thử
 Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người dùng khác không đọc được dữ liệu; máy A sửa lúc mất mạng, máy B đồng bộ, rồi A mới đẩy lên; xóa ở A khi B đang mất mạng; đồng hồ máy chạy sai; đẩy hai lần; quá 30 ngày; tuần nghỉ Tết giữa học kỳ; xuất rồi nhập lại phải y như cũ.
 
@@ -37,3 +42,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 29/12/2026: thêm lặp tháng, năm, ngoại lệ một buổi, theo quyết định cùng ngày.
 - 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Đã duyệt.
 - 30/12/2026: nhãn thành bảng riêng do người dùng tự thêm, thay ba vai cố định; bước và lời nhắc tính tới phút; một mục nhiều lời nhắc. Người dùng yêu cầu.
+- 31/12/2026: viết phần lưu trên máy cho ghi nhanh và Hôm nay.
