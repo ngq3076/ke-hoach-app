@@ -56,7 +56,7 @@ function cachHieu({ h, p }: Gio, buoi?: string): Gio[] {
 export function docCau(goc: string, bayGio: number): Doc {
   const cau = goc.normalize('NFC').trim(), nay = ngayCua(bayGio)
   let con = cau // phần đã hiểu thay bằng dấu | để giữ nguyên vị trí
-  const ra: Doc = { goc, loai: 'task', ten: '', ngay: null, gio: null, den: null, nhac: [], xong: false, moHo: [] }
+  const ra: Doc = { goc, loai: 'task', ten: '', ngay: null, gio: null, den: null, nhac: [], xong: false, buoc: '', moHo: [] }
   const lay = (mau: string, ham: (m: RegExpExecArray) => boolean | void) => {
     const r = re(mau)
     for (let m = r.exec(con); m; m = r.exec(con)) if (ham(m) !== false) con = con.slice(0, m.index) + '|'.repeat(m[0].length) + con.slice(m.index + m[0].length)

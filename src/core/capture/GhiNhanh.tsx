@@ -1,5 +1,6 @@
 // Ghi nhanh: một ô, một hay nhiều việc. Luôn cho xem lại trước khi lưu; chỗ mơ hồ phải chọn, không đoán hộ.
 import { useMemo, useState } from 'preact/hooks'
+import { congNgay, ngayCua } from '../data/ngay.ts'
 import { khoiPhuc, type NoiDung, sua, them, timMuc, xoa } from '../data/muc.ts'
 import { chuLuc, chuNhac, gonLai, TEN_LOAI, thieu } from './chu.ts'
 import { type Doc, docCau, tachCau } from './doc-cau.ts'
@@ -90,14 +91,34 @@ const SuaMuc = ({ id, dong, daXoa }: { id: string; dong: () => void; daXoa: () =
     </Tam>
   )
 }
+/** Hoãn tới lần thứ hai: hỏi kẹt gì, mỗi câu trả lời là một việc làm được ngay. */
+const KetGi = ({ id, dong, moSua, daXoa }: { id: string; dong: () => void; moSua: () => void; daXoa: () => void }) => {
+  const m = timMuc(id)!, [kho, datKho] = useState(false), [buoc, datBuoc] = useState(m.buoc)
+  return (
+    <Tam ten={`Kẹt gì ở ${m.ten}?`} dong={dong}>
+      <h2>Kẹt gì ở “{m.ten}”?</h2>
+      {kho ? <>
+        <div class="g-sua"><label>10 phút đầu làm gì<input type="text" autocomplete="off" value={buoc} onInput={(e) => datBuoc(e.currentTarget.value)} /></label></div>
+        <button type="button" class="nut g-luu" disabled={!buoc.trim()} onClick={() => { sua(id, { buoc: buoc.trim(), hoan: 0 }); dong() }}>Lưu</button>
+      </> : <div>
+        <button type="button" class="dong" onClick={() => datKho(true)}>Khó bắt đầu</button>
+        <button type="button" class="dong" onClick={() => { sua(id, { ngay: congNgay(ngayCua(Date.now()), 1) }); dong() }}>Hôm nay bận, để mai</button>
+        <button type="button" class="dong" onClick={moSua}>Chọn giờ khác</button>
+        <button type="button" class="dong g-xoa" onClick={() => { xoa(id); daXoa() }}>Không cần làm nữa</button>
+      </div>}
+    </Tam>
+  )
+}
 /** Mở tấm sửa một mục đã lưu. Trang gọi `mo(id)` và đặt `khung` vào chỗ nào cũng được. */
-export function useSua(dau = '') {
-  const [id, dat] = useState(dau), [vua, datVua] = useState<{ id: string; ten: string } | null>(null)
+export function useSua() {
+  const [id, dat] = useState(''), [ket, datKet] = useState(false), [vua, datVua] = useState<{ id: string; ten: string } | null>(null)
   const co = id && timMuc(id)
+  const mo = (moi: string, hoiKet = false) => { dat(moi); datKet(hoiKet) }
+  const dung = co && !co.deleted_at && { id, dong: () => dat(''), daXoa: () => { datVua({ id, ten: co.ten }); dat('') } }
   return {
-    mo: dat,
+    mo,
     khung: <>
-      {co && !co.deleted_at && <SuaMuc key={id} id={id} dong={() => dat('')} daXoa={() => { datVua({ id, ten: co.ten }); dat('') }} />}
+      {dung && (ket ? <KetGi key={`${id}k`} {...dung} moSua={() => datKet(false)} /> : <SuaMuc key={id} {...dung} />)}
       {vua && <Bao chu={`Đã xóa ${vua.ten}`} hoanTac={() => khoiPhuc(vua.id)} het={() => datVua(null)} />}
     </>,
   }

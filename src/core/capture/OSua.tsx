@@ -26,6 +26,7 @@ export const OSua = ({ muc, doi }: { muc: NoiDung; doi: (d: Partial<NoiDung>) =>
               <button type="button" class="g-icon" aria-label={`Bỏ lần nhắc ${i + 1}`} onClick={() => doi({ nhac: muc.nhac.filter((_, j) => j !== i) })}><Hinh d="M6 6l12 12M18 6L6 18" /></button>
             </div>) })}
         </div>}
+        {muc.loai === 'task' && <label>10 phút đầu làm gì<input type="text" autocomplete="off" value={muc.buoc} onInput={(e) => doi({ buoc: e.currentTarget.value })} /></label>}
       </>}
     </div>
   )

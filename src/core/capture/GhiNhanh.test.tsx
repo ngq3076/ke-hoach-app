@@ -47,7 +47,7 @@ test('đóng lỡ tay thì mở lại còn nguyên chữ; loại bỏ ô không 
 test('sửa, đổi loại, xóa và hoàn tác một mục đã lưu', async () => {
   const data = await import('../data/muc.ts'), { useSua } = await import('./GhiNhanh.tsx')
   await bam('Đóng')
-  const [m] = data.them([{ loai: 'task', ten: 'A', ngay: '2027-01-05', gio: '08:00', den: null, nhac: [0], xong: false }])
+  const [m] = data.them([{ loai: 'task', ten: 'A', ngay: '2027-01-05', gio: '08:00', den: null, nhac: [0], xong: false, buoc: '' }])
   let moTam: (id: string) => void
   const T = () => { const s = useSua(); moTam = s.mo; return s.khung }
   const cho2 = document.body.appendChild(document.createElement('div')); act(() => render(<T />, cho2))

@@ -20,6 +20,6 @@ export function thieu(m: NoiDung): string {
 }
 /** Bỏ những ô không thuộc loại đã chọn, để không lưu thứ người dùng không thấy. */
 export const gonLai = (m: NoiDung): NoiDung => ({
-  loai: m.loai, ten: m.ten.trim(), xong: m.xong,
+  loai: m.loai, ten: m.ten.trim(), xong: m.xong, buoc: m.loai === 'task' ? m.buoc.trim() : '',
   ngay: m.loai === 'note' ? null : m.ngay, gio: m.loai === 'note' ? null : m.gio, den: m.loai === 'event' ? m.den : null, nhac: m.loai === 'note' || !m.gio ? [] : m.nhac,
 })
