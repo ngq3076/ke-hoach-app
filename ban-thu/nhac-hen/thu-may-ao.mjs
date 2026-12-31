@@ -1,7 +1,7 @@
 // Thử nhắc trên máy ảo Android: tắt app, ngủ sâu (Doze), khởi động lại. Chạy trong GitHub Actions, hoặc tay khi có adb.
-//   node thu-may-ao.mjs <đường dẫn apk>
+//   node thu-may-ao.mjs <đường dẫn apk> [widget]    thêm chữ widget thì chỉ thử widget, khoảng 1 phút
 import { execFileSync } from 'node:child_process'
-import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs'
+import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { setTimeout as cho } from 'node:timers/promises'
 
 const APP = 'vn.kehoach.thunhac'
@@ -9,6 +9,7 @@ const adb = (...a) => execFileSync('adb', a, { encoding: 'utf8', timeout: 180_00
 const sh = (lenh) => adb('shell', lenh)
 const gioMay = () => Number(sh('date +%s%3N'))
 const dangHien = () => [...sh('cmd notification list').matchAll(new RegExp(`\\|${APP.replaceAll('.', '\\.')}\\|(-?\\d+)\\|`, 'g'))].map((m) => Number(m[1]))
+const CHI = process.argv[3] // chỉ chạy một phần, để sửa cho nhanh
 const ket = []
 // biet: lỗi đã biết, chờ làm sau; vẫn ghi ra nhưng không chặn việc đăng bản cài.
 const ghi = (ten, dat, chitiet, biet = false) => (ket.push({ ten, dat, chitiet, biet }), console.log(`${dat ? 'ĐẠT ' : biet ? '::warning::ĐÃ BIẾT, chưa đạt' : 'TRƯỢT'} ${ten}: ${chitiet}`))
@@ -71,7 +72,7 @@ const kenh = sh('dumpsys notification').match(new RegExp(`mId='(quan-trong|tu-vu
 const muc = Object.fromEntries(kenh.map((k) => [/mId='([^']+)/.exec(k)[1], Number(/mImportance=(\d)/.exec(k)[1])]))
 ghi('hai kênh', muc['quan-trong'] === 4 && muc['tu-vung'] === 4, JSON.stringify(muc))
 
-{
+if (!CHI) {
   const { hen, id } = await datNhac(60)
   const tat = await tatApp()
   if (chuaNo('app đã tắt', id)) {
@@ -106,7 +107,7 @@ async function keoXuong(w) {
 const anh = (ten) => { try { writeFileSync(`anh/${ten}.png`, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 1 << 26 })) } catch {} }
 const dangXem = () => /ResumedActivity[^\n]*vn\.kehoach/.test(sh('dumpsys activity activities'))
 mkdirSync('anh', { recursive: true })
-{
+if (!CHI) {
   // Từ thật: tải kho, chọn từ, hẹn vào phút kế, tắt app, xem thông báo có đúng từ không, bấm Nhớ có bật app lên không.
   moApp()
   const phut = (t) => sh(`date -d @${Math.floor(t / 1000)} +%H:%M`), SO = 1_000_000_000
@@ -131,7 +132,7 @@ mkdirSync('anh', { recursive: true })
     ghi('bấm Nhớ trên thông báo', bam && !mo && !con && ghiRoi?.w === w && ghiRoi.nho, `chạm được: ${bam}, app bật lên: ${mo}, còn thông báo: ${con}, nhật ký: ${JSON.stringify(ghiRoi)}`)
   }
 }
-{
+if (!CHI || CHI === 'widget') {
   // Widget: thêm từ trong app, tắt app, chạm Hiện nghĩa rồi Quên, xem sang từ kế và vào nhật ký.
   const truoc = (await goi('thu.tu.nhatKy()')).length
   await goi('thu.tu.themWidget()')
@@ -141,7 +142,15 @@ mkdirSync('anh', { recursive: true })
   sh('input keyevent KEYCODE_HOME')
   await cho(2000)
   anh('2-widget')
-  const co = await cham(/^hiện nghĩa$/i)
+  // Android xếp widget vào trang có chỗ trống, thường là trang thứ hai.
+  const [rong, cao] = sh('wm size').match(/(\d+)x(\d+)/).slice(1).map(Number)
+  let co = await cham(/^hiện nghĩa$/i, 4000)
+  for (let i = 0; i < 2 && !co; i++) {
+    sh(`input swipe ${rong * 0.9 | 0} ${cao * 0.4 | 0} ${rong * 0.1 | 0} ${cao * 0.4 | 0} 200`)
+    await cho(1500)
+    anh('2-widget')
+    co = await cham(/^hiện nghĩa$/i, 4000)
+  }
   await cho(1500)
   anh('3-widget-nghia')
   const quen = await cham(/^quên$/i)
@@ -152,9 +161,9 @@ mkdirSync('anh', { recursive: true })
   await goi('thu.lan()')
   await cho(3000)
   const nk = await goi('thu.tu.nhatKy()')
-  ghi('widget', them && co && quen && ke && !mo && nk.length === truoc + 1 && !nk.at(-1).nho, `thêm: ${them}, hiện nghĩa: ${co}, bấm Quên: ${quen}, sang từ kế: ${ke}, app bật lên: ${mo}, nhật ký thêm ${nk.length - truoc}`)
+  ghi('widget', them && co && quen && ke && !mo && nk.length === truoc + 1 && !nk.at(-1).nho, `thêm: ${them}, đang có ${(await goi('thu.tu.lay()')).widget} widget, hiện nghĩa: ${co}, bấm Quên: ${quen}, sang từ kế: ${ke}, app bật lên: ${mo}, nhật ký thêm ${nk.length - truoc}`)
 }
-{
+if (!CHI) {
   const { hen, id } = await datNhac(150)
   await tatApp()
   sh('dumpsys battery unplug')
@@ -167,7 +176,7 @@ mkdirSync('anh', { recursive: true })
   sh('dumpsys battery reset')
   sh('input keyevent KEYCODE_WAKEUP')
 }
-{
+if (!CHI) {
   const { hen, id } = await datNhac(330)
   const qua = await datNhac(20) // tới giờ đúng lúc máy đang tắt
   await tatApp()
@@ -191,4 +200,5 @@ mkdirSync('anh', { recursive: true })
 const bang = [`### Nhắc hẹn trên máy ảo Android ${android}`, '', '| Tình huống | Kết quả | Chi tiết |', '|---|---|---|', ...ket.map((k) => `| ${k.ten} | ${k.dat ? 'đạt' : k.biet ? 'chưa đạt, đã biết (chặng 4)' : 'trượt'} | ${k.chitiet.replaceAll('\n', ' ')} |`), ''].join('\n')
 console.log(bang)
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, bang)
+if (CHI) for (const t of ['2-widget', '3-widget-nghia']) try { console.log(`ANH ${t} ${readFileSync(`anh/${t}.png`).toString('base64')}`) } catch {}
 process.exit(ket.every((k) => k.dat || k.biet) ? 0 : 1)

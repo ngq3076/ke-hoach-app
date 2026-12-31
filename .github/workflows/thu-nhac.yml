@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ['ban-thu/nhac-hen/**', 'src/core/**/*.ts*', 'src/core/**/*.css', 'src/modules/today/*.ts*', 'src/modules/notes/*.ts*', 'src/modules/vocab/**/*.ts*', 'src/modules/vocab/*.css', 'src/app/*.ts*', '.github/workflows/thu-nhac.yml']
   workflow_dispatch:
+    inputs:
+      chi: { description: 'Chỉ thử một phần trên máy ảo (widget), bỏ trống là thử hết', default: '' }
 concurrency: { group: thu-nhac, cancel-in-progress: true }
 permissions: { contents: read }
 defaults: { run: { working-directory: ban-thu/nhac-hen } }
@@ -60,14 +62,14 @@ jobs:
           target: google_apis
           arch: x86_64
           working-directory: ban-thu/nhac-hen
-          script: node thu-may-ao.mjs thu-nhac.apk
+          script: node thu-may-ao.mjs thu-nhac.apk ${{ inputs.chi }}
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: 'anh-${{ matrix.api }}', path: ban-thu/nhac-hen/anh }
 
   phat-hanh:
     needs: [dung, may-ao]
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && !inputs.chi
     runs-on: ubuntu-latest
     permissions: { contents: write }
     steps:
