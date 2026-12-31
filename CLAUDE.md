@@ -70,7 +70,7 @@ Còn lại (sửa lỗi, đổi chữ, chỉnh giao diện trong một tiện í
 
 ## Bản đã duyệt (để tra khi cần, không đọc mỗi phiên)
 - Quyết định: `docs/DECISIONS.md`
-- Tổng kết (đã làm, dự định, chờ duyệt, không làm): `docs/TONG-KET.md`
+- Việc quyết không làm: `docs/TONG-KET.md`
 - Kế hoạch đã duyệt: `docs/PRD-dot-1.md`, `docs/ROADMAP.md`, `docs/KE-HOACH-DOT-1.md`
 - Báo cáo thiết kế: `docs/thiet-ke/bao-cao.md`, sơ đồ: `docs/thiet-ke/so-do.md`
 - Giao diện chi tiết đợt 1 (chờ duyệt): `docs/thiet-ke/chi-tiet/`, sửa trong `nguon/` rồi chạy `dung-khung.mjs`

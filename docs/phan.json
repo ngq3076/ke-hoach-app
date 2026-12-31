@@ -2,7 +2,7 @@
   "khung": { "ten": "Khung app", "lop": "Khung", "trangThai": "building", "viec": "Bạn bấm thử khung, rồi thêm màn cài đặt chung khi có tính năng cần" },
   "ui": { "ten": "Màu, chữ, thành phần", "lop": "Dùng chung", "trangThai": "building", "viec": "Thêm thành phần khi tính năng đầu tiên cần" },
   "data": { "ten": "Dữ liệu", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chặng 1: chỉ phần lưu trên máy, đủ trường để đồng bộ sau; trình cách làm trước khi viết" },
-  "reminders": { "ten": "Nhắc hẹn", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chờ kết quả thử trên điện thoại thật; mã ở chặng 2 và 4" },
+  "reminders": { "ten": "Nhắc hẹn", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chờ kết quả 7 ngày thử trên điện thoại thật; mã ở chặng 2 và 4" },
   "auth": { "ten": "Đăng nhập, xin quyền", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chặng 5, cùng đồng bộ" },
   "capture": { "ten": "Ghi nhanh", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chặng 3" },
   "search": { "ten": "Tìm kiếm", "lop": "Dùng chung", "trangThai": "planned", "viec": "Chặng 5, sau Ghi chú" },
@@ -11,7 +11,7 @@
   "plan": { "viec": "Chặng 4: bước đầu 10 phút; đủ mốc ở chặng 5" },
   "notes": { "viec": "Chặng 5" },
   "tools": { "viec": "Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu" },
-  "vocab": { "viec": "Chặng 1, làm đầu tiên: duyệt 5 màn, vẽ minigame, rồi viết mã" },
+  "vocab": { "viec": "Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame" },
   "kho-tu": { "ten": "Kho từ điển", "lop": "Nội dung", "trangThai": "building", "viec": "Bản chính ở repo `ngq3076/dictionary`, sửa ở đó; nhờ người soát bộ CNTT; soạn câu cho cụm còn thiếu" },
-  "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Bản cài đã dựng được; người dùng thử trên điện thoại thật" }
+  "ban-thu": { "ten": "Bản thử nhắc hẹn", "lop": "Thử riêng", "trangThai": "building", "viec": "Mang phần học từ thật; người dùng cài và dùng 7 ngày" }
 }

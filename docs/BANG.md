@@ -14,7 +14,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 | `plan` | Kế hoạch | Đã vẽ | Chặng 4: bước đầu 10 phút; đủ mốc ở chặng 5 | `src/modules/plan/` |
 | `today` | Hôm nay | Đã vẽ | Chặng 3: danh sách việc vừa ghi; đủ màn ở chặng 5 | `src/modules/today/` |
 | `tools` | Tiện ích | Đã vẽ | Tự liệt kê tiện ích; thêm cài đặt, thùng rác khi có dữ liệu | `src/modules/tools/` |
-| `vocab` | Học tiếng Anh | Mới có đặc tả | Chặng 1, làm đầu tiên: duyệt 5 màn, vẽ minigame, rồi viết mã | `src/modules/vocab/` |
+| `vocab` | Học tiếng Anh | Đang làm | Người dùng dùng thử 7 ngày trong bản cài thử; sau đó widget, minigame | `src/modules/vocab/` |
 
 ## Dùng chung
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
@@ -22,7 +22,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 | `auth` | Đăng nhập, xin quyền | Mới có đặc tả | Chặng 5, cùng đồng bộ | `src/core/auth/` |
 | `capture` | Ghi nhanh | Mới có đặc tả | Chặng 3 | `src/core/capture/` |
 | `data` | Dữ liệu | Mới có đặc tả | Chặng 1: chỉ phần lưu trên máy, đủ trường để đồng bộ sau; trình cách làm trước khi viết | `src/core/data/` |
-| `reminders` | Nhắc hẹn | Mới có đặc tả | Chờ kết quả thử trên điện thoại thật; mã ở chặng 2 và 4 | `src/core/reminders/` |
+| `reminders` | Nhắc hẹn | Mới có đặc tả | Chờ kết quả 7 ngày thử trên điện thoại thật; mã ở chặng 2 và 4 | `src/core/reminders/` |
 | `search` | Tìm kiếm | Mới có đặc tả | Chặng 5, sau Ghi chú | `src/core/search/` |
 | `ui` | Màu, chữ, thành phần | Đang làm | Thêm thành phần khi tính năng đầu tiên cần | `src/core/ui/` |
 
@@ -34,4 +34,4 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Thử riêng
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `ban-thu` | Bản thử nhắc hẹn | Đang làm | Bản cài đã dựng được; người dùng thử trên điện thoại thật | `ban-thu/` |
+| `ban-thu` | Bản thử nhắc hẹn | Đang làm | Mang phần học từ thật; người dùng cài và dùng 7 ngày | `ban-thu/` |

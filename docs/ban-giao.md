@@ -7,22 +7,21 @@ Repo công khai: không đưa khóa, lịch thật hay chuyện riêng lên.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- App mới có khung với 5 trang trống. **Chưa tính năng nào chạy.**
-- Đợt 1 theo 5 chặng, duyệt 31/12: `docs/KE-HOACH-DOT-1.md`. Đang chuẩn bị **chặng 1, màn học từ**.
-- Kho từ (repo `ngq3076/dictionary`) đủ dùng cho chặng 1. `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa, đừng xóa.
-- Nhắc hẹn: có bản cài, qua máy ảo trừ tình huống hẹn rơi lúc máy tắt. Kết quả: `ban-thu/nhac-hen/README.md`.
+- Đợt 1 theo 5 chặng (`docs/KE-HOACH-DOT-1.md`). **Chặng 1, học từ: đã có mã**, chạy trong bản cài thử `ban-thu/nhac-hen/`. Chưa ai dùng trên điện thoại thật.
+- Bốn phần kia của app (Hôm nay, Lịch, Kế hoạch, Ghi chú) vẫn là trang trống.
+- Kho từ (repo `ngq3076/dictionary`) đủ dùng. `noi-dung/kho-tu/` ở đây là bản lưu, đừng sửa, đừng xóa.
+- Nhắc hẹn: qua máy ảo trừ tình huống hẹn rơi lúc máy tắt. Kết quả: `ban-thu/nhac-hen/README.md`.
 
 ## Mới đổi (31/12), đủ ở `docs/DECISIONS.md`
-- Học từ, widget, thông báo nổi, minigame lên đầu; báo trùng giờ ra sau đợt 1.
-- Tắt app là tắt hẳn, chỉ còn thông báo và widget. Thông báo tối đa hai nút.
-- Giờ nhắc trong ngày tự đặt; số từ, mức, chủ đề tự chọn cho từng mục.
-- Bản vẽ: màn cài đặt từ có danh sách giờ nhắc; thông báo việc còn Xong, Hoãn.
+- Người dùng học để luyện, không thi: từ gợi ý theo số lượng, mức, chủ đề họ chọn; lúc rảnh vào học dồn theo chủ đề.
+- Từ ôn xen từ mới trong các giờ nhắc, từ ôn che nghĩa.
+- Tắt app là tắt hẳn, chỉ còn thông báo. Thông báo tối đa hai nút.
+- Bỏ `DANH-GIA.md`; `TONG-KET.md` chỉ còn việc quyết không làm.
 
 ## Việc tiếp theo
-1. Người dùng thử nhắc hẹn trên điện thoại thật, theo `ban-thu/nhac-hen/README.md`. Cần có kết quả trước chặng 2.
-2. Vẽ minigame, rồi người dùng duyệt một lần cả 5 màn Học tiếng Anh.
-3. Trình cách lưu trên máy (`src/core/data/`, sửa lõi nên phải duyệt) và cách giữ khóa ký bản cài.
-4. Viết mã chặng 1.
+1. Người dùng cài bản thử, dùng 7 ngày, rồi mở màn Đo nhắc bấm "Chép kết quả" và dán vào chat.
+2. Đọc số lần bấm: từ 14 thì làm widget và minigame; dưới 7 thì bàn lại cách nhắc; ở giữa thì chỉnh giờ, nội dung và thử thêm một tuần.
+3. Trước khi làm app thật trên Android: trình cách lưu trên máy (`src/core/data/`) và cách giữ khóa ký.
 
 ## Bảng bấm thử (riêng tư)
 - Giao diện: https://claude.ai/artifact/PqcEo7o9A1sKE4ePd8Ypgj. Người dùng có tự lưu trên bảng: xem phiên bản trước khi ghi.
@@ -30,16 +29,17 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 
 ## Chạy và kiểm tra (đạt ngày 31/12)
 - `npm run kiem`; `node docs/thiet-ke/chi-tiet/thu-man-hinh.cjs`.
-- Trong `ban-thu/nhac-hen` (Node 24): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome). Lần này không chạy vì không đổi mã.
+- Trong `ban-thu/nhac-hen` (Node 24, cần `npm install` cả ở thư mục gốc): `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome).
 
 ## Chưa kiểm chứng
 - Chưa có gì chạy trên điện thoại thật.
-- Widget, nút bấm không mở app, thông báo nổi mà không kêu: mới là đặc tả.
+- Thông báo nổi mà không kêu: đã viết, chưa thấy trên máy thật. Widget, nút bấm không mở app: mới là đặc tả.
+- Bản Android chưa có giọng đọc; lần đầu mở phải có mạng.
 - Nhắc cho mục thêm trên web khi chưa mở app: để chặng 5.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 
 ## Chờ người dùng trả lời
+- Ngữ pháp: chỉ cần phần nằm trong từng từ, hay muốn thêm bài riêng theo chủ điểm?
+- Cho bản cài thử lên mục Releases công khai để tải thẳng bằng điện thoại?
 - Vercel: đề xuất chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do ở `docs/TOI-UU.md` mục 4.
-- Tách bước phát hành khỏi kết quả máy ảo, để bản cài thử lên được mục Releases?
-- Gộp `docs/TONG-KET.md` vào `docs/ROADMAP.md`? Chép skill `quan-ly-qlcn` vào `.claude/skills/`?
-- Bốn chỗ giao diện còn thiếu: cuối `docs/DANH-GIA.md`. Web hiện "điện thoại đã nhận" cho từng lời nhắc? E mẫu ghi chú sau buổi dạy vào đợt nào?
+- Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later. Web hiện "điện thoại đã nhận"? E mẫu ghi chú sau buổi dạy vào đợt nào?

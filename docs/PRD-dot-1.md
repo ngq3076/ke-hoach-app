@@ -11,7 +11,7 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 |---|---|
 | Nhắc đúng giờ lúc app đã đóng | không lỡ lần nhắc nào; lệch không quá 1 phút khi đã cấp quyền báo thức chính xác |
 | Web và điện thoại khớp nhau | sửa trên web thì điện thoại thấy |
-| Học từ mà không cần mở app | bấm Nhớ hoặc Quên ít nhất 10 trên 14 ngày, tính cả trên widget và thông báo |
+| Học từ mà không cần mở app | 7 ngày thử đầu: bấm vào ít nhất 14 trên khoảng 21 thông báo |
 | Ghi nhanh được | thêm một việc hoặc hạn dưới 15 giây |
 
 ## Không làm ở đợt 1
@@ -33,7 +33,7 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 ### P0, thiếu thì không phát hành
 | Yêu cầu | Tiêu chí nhận |
 |---|---|
-| Học từ mỗi ngày | mỗi mục tự chọn số từ (0 đến 30), mức, chủ đề; Nhớ, Quên; một minigame; tắt mở app không mất |
+| Học từ mỗi ngày | mỗi mục tự chọn số từ (0 đến 30), mức, chủ đề; học theo chủ đề lúc rảnh, có ngữ pháp từng từ; Nhớ, Quên; tắt mở app không mất; một minigame (chặng 2) |
 | Từ ra ngoài app | widget và thông báo nổi, mỗi lần một từ, vào các giờ tự đặt; học được mà không mở app |
 | Tắt app là tắt hẳn | vuốt tắt app thì không còn phần nào của app chạy nền, thông báo vẫn tới |
 | Đăng nhập và đồng bộ | hai máy thấy cùng dữ liệu; người khác không đọc được; sửa lúc mất mạng vẫn lên sau khi nối lại |

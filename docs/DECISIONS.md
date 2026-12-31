@@ -26,7 +26,7 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 29/12/2026 | Từ vựng: mỗi từ kèm từ dễ nhầm, và phrasal verb, collocation liên quan | người dùng yêu cầu; hay nhầm các cặp như desert, dessert |
 | 30/12/2026 | Kho từ đặt trên mạng, không gói vào app; app phải nhẹ và không bắt chờ tải | người dùng yêu cầu; cách làm ở `TOI-UU.md`, nơi đặt còn chờ duyệt |
 | 30/12/2026 | Nghĩa, phiên âm phải so nhiều nguồn trước khi dùng | người dùng yêu cầu |
-| 30/12/2026 | Duyệt 5 việc trong `DANH-GIA.md`: viết mã bản thử nhắc hẹn; sửa đồng bộ (dấu xóa, `rev`, sao lưu); thêm học kỳ và môn vào đợt 1; làm sâu từ vựng cấp A, B1; chủ đề Lập trình web | chỗ yếu tìm được khi rà soát |
+| 30/12/2026 | Duyệt 5 việc trong bản đánh giá (`DANH-GIA.md`, đã bỏ 31/12): viết mã bản thử nhắc hẹn; sửa đồng bộ (dấu xóa, `rev`, sao lưu); thêm học kỳ và môn vào đợt 1; làm sâu từ vựng cấp A, B1; chủ đề Lập trình web | chỗ yếu tìm được khi rà soát |
 | 30/12/2026 | Dừng soạn thêm từ B2, C | 5 từ mỗi ngày thì A và B1 đã đủ hơn 2 năm |
 | 30/12/2026 | Nhắc quan trọng đặt trước 60 ngày, không phải 7 ngày như đề xuất đầu; 7 ngày chỉ áp cho từ vựng | nếu chỉ 7 ngày thì lâu không mở app là mất nhắc hạn nộp |
 | 30/12/2026 | Từ dễ nhầm nằm ở nhiều nhóm thì hiện ở cả các nhóm | người dùng thấy dễ nhớ hơn |
@@ -55,3 +55,9 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Ghi nhanh: một ô chứa được nhiều việc; mơ hồ thì tô màu và để trống, không tự đoán; luôn hiện đủ ngày. Thay luật "lấy nhãn dùng gần nhất" | đọc sai mà im lặng là lỗi nặng nhất |
 | 31/12/2026 | Việc khó: bước đầu 10 phút, nhắc có nút Bắt đầu, hoãn 2 lần thì hỏi kẹt gì. Việc chưa có ngày hỏi trong nhắc tối, tối đa 3 việc | trị trì hoãn mà không thêm một thông báo buổi sáng |
 | 31/12/2026 | Repo `ke-hoach-app` để công khai. Thay dòng 29/12 "Đặt repo ở GitHub riêng tư". 2.206 từ cũ giữ nguyên trong repo này | người dùng quyết định; đã biết phần nghĩa của các từ đó chưa rõ giấy phép |
+| 31/12/2026 | Từ gợi ý mỗi ngày lấy theo số lượng, mức và chủ đề người dùng chọn; học để luyện, không theo kỳ thi nào | người dùng nói rõ, bỏ hướng học trước danh sách B1 |
+| 31/12/2026 | Hai lối học: nhắc mỗi ngày vài từ, và lúc rảnh vào app học liền nhiều từ theo chủ đề kèm ngữ pháp của từng từ | người dùng yêu cầu |
+| 31/12/2026 | Đổi số từ, mức, chủ đề thì áp dụng ngay hôm nay, giữ các từ đã học. Thay "chọn lại từ ngày mai" | chỉnh xong phải thấy ngay |
+| 31/12/2026 | Giờ nhắc: từ ôn và từ mới xen kẽ, từ ôn đi trước; từ ôn che nghĩa. Thay luật cùng ngày "lấy từ chưa bấm trước, hết thì tới từ đến hạn ôn" | luật cũ để 3 từ mới chiếm hết 3 giờ nhắc, không bao giờ ôn; hiện sẵn nghĩa thì hỏi Nhớ hay Quên vô nghĩa |
+| 31/12/2026 | Bản cài thử mang phần Học tiếng Anh thật. Dùng 7 ngày (3 giờ nhắc, khoảng 21 lần): bấm từ 14 lần thì làm widget, dưới 7 lần thì đổi cách trước. Minigame làm sau 7 ngày này | thử sớm điều dễ sai nhất: từ hiện lên thì có bấm không |
+| 31/12/2026 | Bỏ `DANH-GIA.md`, phần còn treo chuyển sang `ROADMAP.md`; `TONG-KET.md` chỉ giữ việc quyết không làm | đỡ phải sửa một chuyện ở nhiều chỗ |

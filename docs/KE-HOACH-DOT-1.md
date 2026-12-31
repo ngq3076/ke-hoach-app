@@ -5,8 +5,8 @@ Duyệt lại 31/12/2026: 5 chặng, mỗi chặng ra một thứ dùng được
 
 | Chặng | Làm gì | Phần đụng tới | Xong khi |
 |---|---|---|---|
-| 1 | Màn học từ bản nhỏ: chọn số từ, mức, chủ đề cho từng mục; Nhớ, Quên; một minigame; lưu trên máy | `vocab`, `data` (chỉ phần lưu trên máy), bản cài Android | cài được trên điện thoại; tắt mở lại không mất gì |
-| 2 | Widget và thông báo nổi, giờ tự đặt | `vocab`, `reminders` | học đủ số từ trong ngày mà không mở app |
+| 1 | Học từ: chọn số từ, mức, chủ đề, giờ nhắc; học theo chủ đề lúc rảnh; Nhớ, Quên; thông báo bằng từ thật. Chạy trong bản cài thử | `vocab`, `ban-thu` | dùng trên điện thoại 7 ngày, tắt mở không mất gì; đếm được số lần bấm vào thông báo |
+| 2 | Widget; nút Nhớ, Quên không mở app; một minigame | `vocab`, `reminders` | học đủ số từ trong ngày mà không mở app |
 | 3 | Ghi nhanh, kèm danh sách ở Hôm nay để thấy việc vừa ghi | `capture`, `data`, `today` | 20 câu gõ kiểu của bạn: đúng, hoặc tô màu chỗ mơ hồ |
 | 4 | Nhắc hẹn: bước đầu 10 phút, hoãn 2 lần thì hỏi, nhắc tối | `reminders`, `plan`, `today` | nổ đúng giờ trên điện thoại thật |
 | 5 | Lịch, học kỳ và môn, Kế hoạch đủ mốc, Ghi chú, tìm kiếm, đăng nhập, web, đồng bộ | các phần còn lại | sửa trên web, điện thoại thấy; mất mạng rồi có lại không mất gì |
@@ -14,13 +14,13 @@ Duyệt lại 31/12/2026: 5 chặng, mỗi chặng ra một thứ dùng được
 Khung app (menu, 5 trang trống) đã viết xong 30/12, chờ bạn bấm thử.
 
 **Chạy song song, không chờ chặng nào**
-- Bản thử nhắc hẹn (`ban-thu/nhac-hen/`): bản cài đã dựng được, **việc của bạn là thử trên điện thoại thật**. Cần có kết quả trước chặng 2, vì thông báo từ vựng dùng cùng một cách.
+- Bản thử nhắc hẹn (`ban-thu/nhac-hen/`): bản cài đã dựng được, **việc của bạn là thử trên điện thoại thật**. Nay gộp vào chặng 1: cùng một bản cài.
 - Kho từ điển: đủ dùng cho chặng 1, chỉ sửa khi thấy sai.
 
 ## Phải giữ để sau này không làm lại
 - Đồng bộ ở chặng 5, nhưng từ chặng 1 đã ghi đủ `id`, `edited_at`, `deleted_at` và hàng chờ thay đổi như `src/core/data/README.md`.
 - Nhắc cho mục thêm trên web cần đồng bộ, nên chỉ thử được ở chặng 5.
-- Trước bản cài đầu tiên của app thật (chặng 1): tạo khóa ký cố định, cất ở GitHub Secrets và một bản riêng ngoài GitHub. Mất khóa là phải gỡ app cài lại.
+- Trước bản cài đầu tiên của app thật (sau bản thử): tạo khóa ký cố định, cất ở GitHub Secrets và một bản riêng ngoài GitHub. Mất khóa là phải gỡ app cài lại.
 
 ## Cắt gì nếu chậm
 C đã lùi ra sau đợt 1. Chậm nữa thì bỏ D. A và B giữ vì đổi cách lưu dữ liệu.

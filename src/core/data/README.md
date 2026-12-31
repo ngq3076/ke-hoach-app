@@ -35,5 +35,5 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 ## Lịch sử
 - 25/12/2026: tạo từ thiết kế đã duyệt.
 - 29/12/2026: thêm lặp tháng, năm, ngoại lệ một buổi, theo quyết định cùng ngày.
-- 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Theo `docs/DANH-GIA.md`, đã duyệt.
+- 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Đã duyệt.
 - 30/12/2026: nhãn thành bảng riêng do người dùng tự thêm, thay ba vai cố định; bước và lời nhắc tính tới phút; một mục nhiều lời nhắc. Người dùng yêu cầu.
