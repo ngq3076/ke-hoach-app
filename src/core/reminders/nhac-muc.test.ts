@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import type { Muc } from '../data/muc.ts'
+import { type Muc, PHU } from '../data/muc.ts'
 import { lucCua } from '../data/ngay.ts'
 import { apTra, nhacCanDat, nhacToi } from './nhac-muc.ts'
 
-const m = (them: Partial<Muc>): Muc => ({ id: 'a', ten: 'Họp', loai: 'event', ngay: '2027-01-05', gio: '14:00', den: null, nhac: [45, 0], xong: false, mui: '', edited_at: '', deleted_at: null, cho: true, buoc: '', hoan: 0, nhac_lai: null, hoi_lai: null, ...them })
+const m = (them: Partial<Muc>): Muc => ({ id: 'a', ten: 'Họp', loai: 'event', ngay: '2027-01-05', gio: '14:00', den: null, nhac: [45, 0], xong: false, mui: '', edited_at: '', deleted_at: null, cho: true, ...PHU, buoc: '', hoan: 0, nhac_lai: null, hoi_lai: null, ...them })
 const NAY = lucCua('2026-12-31', '10:00')
 test('mỗi lần nhắc một thông báo, đúng phút', () => {
   const a = nhacCanDat([m({})], NAY)
@@ -36,4 +36,10 @@ test('bấm trên thông báo: xong, hoãn đếm thêm một, bắt đầu thì
   assert.deepEqual(apTra(m({ hoan: 1 }), { muc: 'a', viec: 'hoan', luc: 1, den: 9 }), { hoan: 2, nhac_lai: 9 })
   assert.deepEqual(apTra(m({}), { muc: 'a', viec: 'xong', luc: 1 }), { xong: true })
   assert.deepEqual(apTra(m({ hoan: 1 }), { muc: 'a', viec: 'batdau', luc: 1, den: 9 }), { hoan: -1, nhac_lai: 9 })
+})
+test('lịch lặp nhắc từng buổi; bước trùng giờ mốc thì chỉ nhắc một lần', () => {
+  const lap = nhacCanDat([m({ nhac: [0], phong: 'A1', lap: { kieu: 'tuan', den: '2027-01-12' }, ngoai: { '2027-01-05': { gio: '15:00' } } })], NAY)
+  assert.deepEqual(lap.map((n) => [n.luc, n.than]), [[lucCua('2027-01-05', '15:00'), '15:00, A1'], [lucCua('2027-01-12', '14:00'), '14:00, A1']])
+  const moc = [m({ loai: 'milestone', nhac: [0] }), m({ id: 'b', ten: 'Nộp', loai: 'task', moc: 'a', nhac: [0] })]
+  assert.deepEqual(nhacCanDat(moc, NAY).map((n) => [n.ten, n.than]), [['Nộp', '14:00, Họp']])
 })
