@@ -9,6 +9,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(DoNhacPlugin.class);
         registerPlugin(TuVungPlugin.class);
+        registerPlugin(NhacViecPlugin.class);
         super.onCreate(savedInstanceState);
     }
 }

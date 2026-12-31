@@ -84,6 +84,14 @@ if (!CHI) {
   const n = (await goi('thu.lan()')).find((x) => x.id === id)
   ghi('app tự đo giờ nổ', n.no >= n.luc && n.no - n.luc < 10_000, `app ghi lệch ${n.no - n.luc} ms`)
 }
+const dangHienViec = (id) => sh('cmd notification list').includes(`|${APP}|2|${id}|`)
+async function doiViec({ id, hen }, toiDa) {
+  while (gioMay() < hen + toiDa) {
+    if (dangHienViec(id)) return gioMay() - hen
+    await cho(700)
+  }
+  return null
+}
 // Tìm chữ đang hiện trên màn hình rồi chạm vào, như người dùng.
 const manHinh = () => {
   for (let i = 0; i < 4; i++) try { sh('uiautomator dump /sdcard/m.xml'); return sh('cat /sdcard/m.xml') } catch {}
@@ -132,6 +140,24 @@ if (!CHI) {
     ghi('bấm Nhớ trên thông báo', bam && !mo && !con && ghiRoi?.w === w && ghiRoi.nho, `chạm được: ${bam}, app bật lên: ${mo}, còn thông báo: ${con}, nhật ký: ${JSON.stringify(ghiRoi)}`)
   }
 }
+if (!CHI || CHI === 'viec') {
+  // Việc: tắt app, bấm nút trên thông báo, mở lại xem dữ liệu có đổi đúng không.
+  for (const [chu, viec, dung] of [[/^hoãn 15 phút$/i, 'Hoãn', (m) => m.hoan === 1 && m.nhac_lai > gioMay() + 10 * 60_000], [/^xong$/i, 'Xong', (m) => m.xong]]) {
+    moApp()
+    const v = await goi(`thu.viec.them('Thử ${viec}',45)`), tat = await tatApp(), lech = await doiViec(v, 60_000)
+    sh('cmd statusbar expand-notifications')
+    await cho(2500)
+    let bam = await cham(chu, 6000)
+    if (!bam) { await keoXuong(`Thử ${viec}`); bam = await cham(chu, 6000) }
+    await cho(2500)
+    anh(`5-${viec === 'Xong' ? 'xong' : 'hoan'}`)
+    const mo = dangXem(), con = dangHienViec(v.id)
+    sh('cmd statusbar collapse')
+    moApp()
+    const m = await goi(`thu.viec.tim('${v.id}')`)
+    ghi(`bấm ${viec} trên nhắc việc`, tat && lech !== null && lech < 10_000 && bam && !mo && !con && dung(m), `thấy sau giờ hẹn ${lech} ms, chạm được: ${bam}, app bật lên: ${mo}, còn thông báo: ${con}, dữ liệu: hoãn ${m.hoan}, xong ${m.xong}`)
+  }
+}
 if (!CHI || CHI === 'widget') {
   // Widget: thêm từ trong app, tắt app, chạm Hiện nghĩa rồi Quên, xem sang từ kế và vào nhật ký.
   const truoc = (await goi('thu.tu.nhatKy()')).length
@@ -178,7 +204,7 @@ if (!CHI) {
 }
 if (!CHI) {
   const { hen, id } = await datNhac(330)
-  const qua = await datNhac(20) // tới giờ đúng lúc máy đang tắt
+  const qua = await goi(`thu.viec.them('Thử tắt máy',20)`) // tới giờ đúng lúc máy đang tắt
   await tatApp()
   adb('reboot')
   await cho(20_000)
@@ -189,8 +215,8 @@ if (!CHI) {
   }
   await cho(5000)
   try { sh('wm dismiss-keyguard') } catch {}
-  const bu = await doiNo(qua.id, qua.hen, 300_000)
-  ghi('hẹn rơi lúc máy tắt', bu !== null, bu === null ? 'mất luôn' : `nhắc bù sau ${Math.round(bu / 1000)} giây`, true)
+  const bu = await doiViec(qua, 300_000)
+  ghi('hẹn rơi lúc máy tắt', bu !== null, bu === null ? 'mất luôn' : `nhắc bù sau ${Math.round(bu / 1000)} giây`)
   if (gioMay() > hen) ghi('sau khi khởi động lại', false, 'máy ảo khởi động lâu hơn giờ hẹn, chưa thử được')
   else {
     const lech = await doiNo(id, hen, 90_000)

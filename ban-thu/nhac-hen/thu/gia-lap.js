@@ -1,5 +1,5 @@
 // Giả lập plugin Android để thử giao diện và logic trong trình duyệt. Không chứng minh được nhắc nổ trên máy thật.
-export const may = { quyen: 'prompt', chinhXac: 'granted', pin: false, nen: false, dat: new Map(), hien: new Map(), nghe: {}, kenh: [], tra: [], gui: [], goi: null, soLanDat: 0 }
+export const may = { quyen: 'prompt', chinhXac: 'granted', pin: false, nen: false, dat: new Map(), hien: new Map(), nghe: {}, kenh: [], tra: [], gui: [], goi: null, viec: null, traViec: [], soLanDat: 0 }
 window.may = may
 const nn = (o) => ({ notifications: [...o].map((id) => ({ id })) })
 export const LocalNotifications = {
@@ -22,7 +22,13 @@ const TuVung = {
   themWidget: async () => { may.widget = true },
   addListener: async (ten, ham) => ((may.nghe[ten] ??= []).push(ham)),
 }
-export const registerPlugin = (ten) => ten === 'TuVung' ? TuVung : ({
+// Nhắc lịch, việc, mốc: giữ gói và hàng chờ. Luật nổ, hoãn do HangViecTest.java kiểm.
+const NhacViec = {
+  lay: async () => ({ tra: [...may.traViec] }),
+  dat: async ({ goi, daGop }) => { may.viec = JSON.parse(JSON.stringify(goi)); may.traViec = may.traViec.filter((t) => t.luc > daGop) },
+  addListener: async (ten, ham) => ((may.nghe[`${ten}Viec`] ??= []).push(ham)),
+}
+export const registerPlugin = (ten) => ten === 'TuVung' ? TuVung : ten === 'NhacViec' ? NhacViec : ({
   dangHien: async () => ({ nhac: [...may.hien].map(([id, luc]) => ({ id, luc, kenh: 'quan-trong' })) }),
   may: async () => ({ hang: 'Xiaomi', ten: 'Redmi thử', android: '15', khongGioiHanPin: may.pin, chanChayNen: may.nen, moMay: Date.now() - 36e5 }),
   xinKhongGioiHanPin: async () => { may.pin = true }, moCaiDatApp: async () => {},

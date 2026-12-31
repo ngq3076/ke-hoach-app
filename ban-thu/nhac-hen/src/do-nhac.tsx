@@ -5,6 +5,7 @@ import { LocalNotifications } from '@capacitor/local-notifications'
 import { useEffect } from 'preact/hooks'
 import { chonNhac, type LoaiNhac, type Nhac } from '../../../src/core/reminders/chon-nhac.ts'
 import { demTu, thuTu } from './nhac-tu.ts'
+import { thuViec } from './nhac-viec.ts'
 import './do-nhac.css'
 
 interface DoNhac {
@@ -147,7 +148,7 @@ export async function batDauDo() {
   await lamMoi()
 }
 // Cho bài thử tự động trên máy ảo gọi vào.
-Object.assign(window, { thu: { dat, lan: () => lan, doGioNo, trangThai, banKetQua, tu: thuTu } })
+Object.assign(window, { thu: { dat, lan: () => lan, doGioNo, trangThai, banKetQua, tu: thuTu, viec: thuViec } })
 
 const noi = () => {
   document.querySelectorAll<HTMLButtonElement>('[data-phut]').forEach((b) => (b.onclick = thu(() => dat([Date.now() + Number(b.dataset.phut) * PHUT], loai()))))

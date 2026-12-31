@@ -47,11 +47,21 @@ with sync_playwright() as p:
     # Ghi nhanh, Hôm nay
     t.goto('http://thu.localhost/#/'); t.click('[aria-label="Ghi nhanh"]'); t.fill('textarea', 'mai 3h họp nhóm\nt7 nộp bài\nmua bút'); t.wait_for_selector('text=Chưa rõ: 3h'); anh('11-ghi-nhanh')
     t.click('text=15:00'); t.click('.g-dong >> nth=0'); anh('12-sua'); t.click('text=Lưu 3 mục'); t.wait_for_selector('text=Đã lưu 3 mục'); anh('13-hom-nay')
-    viec = "[...may.dat.values()].filter(n=>n.id>=1e6&&n.id<1e9)"
-    t.wait_for_function(viec + '.length===1'); dung('mục có giờ thì đặt nhắc đúng 15:00 mai, chỉ có ngày thì không', t.evaluate(viec + '[0].schedule.at.getTime()') == 1798704000000)
+    cho = lambda dk: t.wait_for_function(f"(()=>{{const v=may.viec,m=JSON.parse(localStorage.data_events??'[]').concat(JSON.parse(localStorage.data_tasks??'[]'));return {dk}}})()")
+    cho('v.nhac.length===1'); n = t.evaluate('may.viec.nhac[0]'); dung('mục có giờ thì đặt nhắc đúng 15:00 mai, chỉ có ngày thì không', n['luc'] == 1798704000000 and n['gio'].startswith('15:00'))
+    toi = t.evaluate('may.viec.toi'); dung('nhắc tối 21:00 có mục mai và việc chưa có ngày', toi[0]['luc'] == 1798639200000 and [d['mai'] for d in toi[0]['dong']] == [True, False])
     dung('màn Hôm nay không tràn ngang, chỗ chạm từ 44px', t.evaluate("document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('main button')].every(b=>b.offsetHeight>=44)"))
-    t.evaluate("n=>may.nghe.localNotificationActionPerformed.forEach(h=>h({actionId:'tap',notification:n}))", t.evaluate(viec + '[0]')); t.wait_for_selector('[role=dialog] >> text=Xóa'); dung('chạm nhắc thì mở đúng mục', t.input_value('[role=dialog] input[type=text]') == 'Họp nhóm')
-    t.click('[role=dialog] >> text=Xóa'); t.wait_for_function(viec + '.length===0'); dung('xóa mục thì gỡ nhắc', True); t.click('text=Hoàn tác'); t.wait_for_function(viec + '.length===1'); dung('hoàn tác thì đặt lại nhắc', True)
+    mo = lambda d: t.evaluate("d=>may.nghe.mo.forEach(h=>h({duong:d,tu:'viec'}))", d)
+    mo('#/muc/' + n['muc']); t.wait_for_selector('[role=dialog] >> text=Xóa'); dung('chạm nhắc thì mở đúng mục', t.input_value('[role=dialog] input[type=text]') == 'Họp nhóm')
+    t.click('[role=dialog] >> text=Xóa'); cho('v.nhac.length===0'); dung('xóa mục thì gỡ nhắc', True); t.click('text=Hoàn tác'); cho('v.nhac.length===1'); dung('hoàn tác thì đặt lại nhắc', True)
+    but = t.evaluate("JSON.parse(localStorage.data_tasks).find(m=>m.ten==='Mua bút').id")
+    bam = lambda viec, them=0: t.evaluate("([muc,viec,them])=>{may.dem=(may.dem??0)+1;may.traViec.push({muc,viec,luc:Date.now()+may.dem,den:Date.now()+them});may.nghe.traViec.forEach(h=>h())}", [but, viec, them])
+    bam('hoan', 9e5); cho("v.nhac.some(n=>n.hoan===1)&&may.traViec.length===0"); bam('hoan', 9e5); cho('v.nhac.some(n=>n.hoan===2)'); dung('bấm Hoãn ngoài app hai lần thì vào dữ liệu, đếm đúng 2', True)
+    mo(f'#/muc/{but}/ket'); t.wait_for_selector('text=Khó bắt đầu'); anh('14-ket'); t.click('text=Khó bắt đầu'); t.fill('[role=dialog] input', 'Mở danh sách'); t.click('[role=dialog] >> text=Lưu'); cho("v.nhac.some(n=>n.hoan===0&&n.buoc==='Mở danh sách')"); dung('khó bắt đầu thì nhắc sau có bước 10 phút đầu', True)
+    mo('#/toi'); t.wait_for_selector('h1:has-text("Mai có gì")'); anh('15-toi'); dung('màn buổi tối không tràn ngang, chỗ chạm từ 44px', t.evaluate("document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('main button,main a')].every(b=>b.offsetHeight>=44)"))
+    t.click('[aria-label="Để sau: Mua bút"]'); cho('v.toi[0].dong.length===1'); dung('để sau thì tối nay không hỏi lại', True)
+    bam('xong'); cho("!v.con.includes(%r)&&m.find(x=>x.id===%r).xong" % (but, but)); dung('bấm Xong ngoài app thì việc xong, hết nhắc', True)
+    t.goto('http://thu.localhost/#/tools'); t.wait_for_selector('text=Nhắc tối'); anh('16-tien-ich'); t.fill('input[type=time]', '20:30'); t.dispatch_event('input[type=time]', 'change'); cho('v.toi[0]?.luc===1798637400000'); t.click('input[type=checkbox]'); cho('v.toi.length===0'); dung('đổi giờ, tắt nhắc tối', True)
 
     # Màn đo nhắc
     nap('#/do'); t.wait_for_selector('#ket .dong'); t.evaluate("may.quyen='denied'"); t.clock.run_for(5100); t.wait_for_function("document.querySelector('#quyen').innerText.includes('Đang tắt')"); ket = lambda: t.inner_text('#ket'); quyen = lambda: t.inner_text('#quyen')

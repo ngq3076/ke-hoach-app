@@ -2,10 +2,10 @@ name: Bản thử nhắc hẹn
 on:
   push:
     branches: [main]
-    paths: ['ban-thu/nhac-hen/**', 'src/core/**/*.ts*', 'src/core/**/*.css', 'src/modules/today/*.ts*', 'src/modules/notes/*.ts*', 'src/modules/vocab/**/*.ts*', 'src/modules/vocab/*.css', 'src/app/*.ts*', '.github/workflows/thu-nhac.yml']
+    paths: ['ban-thu/nhac-hen/**', 'src/core/**/*.ts*', 'src/core/**/*.css', 'src/modules/today/*.ts*', 'src/modules/notes/*.ts*', 'src/modules/tools/*.ts*', 'src/modules/today/*.css', 'src/modules/tools/*.css', 'src/modules/vocab/**/*.ts*', 'src/modules/vocab/*.css', 'src/app/*.ts*', '.github/workflows/thu-nhac.yml']
   workflow_dispatch:
     inputs:
-      chi: { description: 'Chỉ thử một phần trên máy ảo (widget), bỏ trống là thử hết', default: '' }
+      chi: { description: 'Chỉ thử một phần trên máy ảo (widget, viec), bỏ trống là thử hết', default: '' }
 concurrency: { group: thu-nhac, cancel-in-progress: true }
 permissions: { contents: read }
 defaults: { run: { working-directory: ban-thu/nhac-hen } }
