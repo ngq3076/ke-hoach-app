@@ -2,7 +2,7 @@ name: Bản thử nhắc hẹn
 on:
   push:
     branches: [main]
-    paths: ['ban-thu/nhac-hen/**', 'src/core/reminders/**', 'src/modules/vocab/**/*.ts*', 'src/modules/vocab/*.css', 'src/app/*.ts*', '.github/workflows/thu-nhac.yml']
+    paths: ['ban-thu/nhac-hen/**', 'src/core/**/*.ts*', 'src/core/**/*.css', 'src/modules/today/*.ts*', 'src/modules/notes/*.ts*', 'src/modules/vocab/**/*.ts*', 'src/modules/vocab/*.css', 'src/app/*.ts*', '.github/workflows/thu-nhac.yml']
   workflow_dispatch:
 concurrency: { group: thu-nhac, cancel-in-progress: true }
 permissions: { contents: read }
@@ -78,4 +78,4 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh release delete ban-thu-nhac --yes --cleanup-tag || true
-          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Từ mới, bản thử 0.1.$GITHUB_RUN_NUMBER" --notes "Bản thử cho Android. Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
+          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Kế hoạch, bản thử 0.1.$GITHUB_RUN_NUMBER" --notes "Bản thử cho Android. Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"

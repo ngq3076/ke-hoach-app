@@ -24,7 +24,7 @@ with sync_playwright() as p:
     goi = lambda dk: (t.clock.run_for(600), t.wait_for_function(f"(()=>{{const g=may.goi;return g&&({dk})}})()"), t.evaluate('may.goi'))[2]
 
     # Phần học từ
-    t.goto('about:blank'); nap(); g = goi('Object.keys(g.moi).length===7'); t.wait_for_selector('text=Học 3 từ'); NAY = '2026-12-30'
+    nap('#/vocab'); g = goi('Object.keys(g.moi).length===7'); t.wait_for_selector('text=Học 3 từ'); NAY = '2026-12-30'
     k = g['moi'][NAY]; dung('mở app là gửi ra ngoài đủ 7 ngày, mỗi ngày 3 từ', all(len(n) == 3 for n in g['moi'].values())); dung('từ gửi ra có nghĩa, câu, đường mở', all(g['tu'][k[0]][x] for x in ('w', 'nghia', 'cau', 'duong')))
     dung('hỏi quyền thông báo lúc mở', t.evaluate('may.quyen') == 'granted'); anh('1-chinh')
     t.click('text=Học 3 từ'); t.wait_for_selector('button:has-text("Nhớ")'); anh('2-hoc')
@@ -43,6 +43,15 @@ with sync_playwright() as p:
     t.goto('http://thu.localhost/#/vocab/topic/en/food'); t.wait_for_selector('.v-hang'); anh('5-chu-de'); t.goto('http://thu.localhost/#/vocab/it'); t.wait_for_selector('text=Đang tắt'); anh('6-cntt')
     dung('phần học từ không tràn ngang', t.evaluate('document.documentElement.scrollWidth<=innerWidth')); dung('chỗ chạm cao từ 44px', t.evaluate("[...document.querySelectorAll('main a,main button')].filter(b=>b.offsetHeight<44).map(b=>b.outerHTML.slice(0,80))") == [])
     t.evaluate("localStorage.removeItem('thu-nhac');may.quyen='denied'")
+
+    # Ghi nhanh, Hôm nay
+    t.goto('http://thu.localhost/#/'); t.click('[aria-label="Ghi nhanh"]'); t.fill('textarea', 'mai 3h họp nhóm\nt7 nộp bài\nmua bút'); t.wait_for_selector('text=Chưa rõ: 3h'); anh('11-ghi-nhanh')
+    t.click('text=15:00'); t.click('.g-dong >> nth=0'); anh('12-sua'); t.click('text=Lưu 3 mục'); t.wait_for_selector('text=Đã lưu 3 mục'); anh('13-hom-nay')
+    viec = "[...may.dat.values()].filter(n=>n.id>=1e6&&n.id<1e9)"
+    t.wait_for_function(viec + '.length===1'); dung('mục có giờ thì đặt nhắc đúng 15:00 mai, chỉ có ngày thì không', t.evaluate(viec + '[0].schedule.at.getTime()') == 1798704000000)
+    dung('màn Hôm nay không tràn ngang, chỗ chạm từ 44px', t.evaluate("document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('main button')].every(b=>b.offsetHeight>=44)"))
+    t.evaluate("n=>may.nghe.localNotificationActionPerformed.forEach(h=>h({actionId:'tap',notification:n}))", t.evaluate(viec + '[0]')); t.wait_for_selector('[role=dialog] >> text=Xóa'); dung('chạm nhắc thì mở đúng mục', t.input_value('[role=dialog] input[type=text]') == 'Họp nhóm')
+    t.click('[role=dialog] >> text=Xóa'); t.wait_for_function(viec + '.length===0'); dung('xóa mục thì gỡ nhắc', True); t.click('text=Hoàn tác'); t.wait_for_function(viec + '.length===1'); dung('hoàn tác thì đặt lại nhắc', True)
 
     # Màn đo nhắc
     nap('#/do'); t.wait_for_selector('#ket .dong'); t.evaluate("may.quyen='denied'"); t.clock.run_for(5100); t.wait_for_function("document.querySelector('#quyen').innerText.includes('Đang tắt')"); ket = lambda: t.inner_text('#ket'); quyen = lambda: t.inner_text('#quyen')
