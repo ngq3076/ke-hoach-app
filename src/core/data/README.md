@@ -29,8 +29,9 @@
 - Điện thoại tự xuất mỗi tuần vào thư mục của app, giữ 4 bản gần nhất. Lần tự xuất hỏng thì báo ở mục Tiện ích.
 - Máy chủ miễn phí tự tạm dừng khi ít dùng: app vẫn chạy trên máy, và nói rõ "chưa đồng bộ từ ngày...".
 
-### Đã có mã (chặng 3)
+### Đã có mã (chặng 3, 4)
 - `muc.ts`: sự kiện, việc, mốc, ghi chú trên máy, mỗi loại một bảng (`data_events`, `data_tasks`, `data_milestones`, `data_notes`), đủ `id`, `edited_at`, `deleted_at` và dấu `cho` (chờ đẩy lên). Xóa là đánh dấu, giữ 30 ngày. Bảng đọc không được thì giữ một bản `_hong`, không ghi đè mất.
+- Mỗi mục giữ thêm: `buoc` (việc khó, 10 phút đầu làm gì), `hoan` (đã hoãn mấy lần, -1 là đang làm 10 phút đầu), `nhac_lai` (giờ nhắc lại), `hoi_lai` (việc chưa có ngày, nhắc tối hỏi lại từ ngày này). Đổi ngày, giờ hay đánh dấu xong thì xóa lần hoãn cũ.
 - `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
 - Chưa có: lặp, học kỳ, môn, nhãn, đồng bộ, xuất dữ liệu. Ghi chú ở đây sẽ chuyển sang bảng của `notes` khi làm tiện ích đó.
 
@@ -43,3 +44,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 30/12/2026: thêm học kỳ, môn; đồng bộ theo `rev`, dấu xóa, thùng rác, sao lưu; chuỗi lặp lưu giờ địa phương. Đã duyệt.
 - 30/12/2026: nhãn thành bảng riêng do người dùng tự thêm, thay ba vai cố định; bước và lời nhắc tính tới phút; một mục nhiều lời nhắc. Người dùng yêu cầu.
 - 31/12/2026: viết phần lưu trên máy cho ghi nhanh và Hôm nay.
+- 31/12/2026: thêm bước đầu của việc khó, số lần hoãn, giờ nhắc lại, ngày hỏi lại.
