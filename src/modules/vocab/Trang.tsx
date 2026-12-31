@@ -1,3 +1,4 @@
+import './dong-bo.ts'
 import { useMemo, useState } from 'preact/hooks'
 import type { TrangProps } from '../../core/tien-ich.ts'
 import { Chinh } from './hoc/Chinh.tsx'
