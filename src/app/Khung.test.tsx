@@ -57,12 +57,12 @@ test('tải trang thất bại thì báo và thử lại được', async () => 
   expect(goc.querySelector('[role=alert]')).toBeNull()
 })
 test('tắt một tiện ích thì chỉ mục đó biến mất', () => {
-  expect(ghep(trang, khaiBao.map((k) => (k.id === 'plan' ? { ...k, status: 'off' } : k))).map((m) => m.id)).toEqual(['today', 'calendar', 'notes', 'tools'])
+  expect(ghep(trang, khaiBao.map((k) => (k.id === 'plan' ? { ...k, status: 'off' } : k))).map((m) => m.id)).toEqual(that.map((m) => m.id).filter((id) => id !== 'plan'))
 })
 test('tiện ích phụ hiện trong mục Tiện ích và làm mục đó sáng', async () => {
-  const phu = { id: 'vocab', name: 'Từ vựng', status: 'building', nav: 'tools', routes: ['/vocab', '/vocab/word/:word'], tai: async () => ({ default: ({ thamSo }: { thamSo: Record<string, string> }) => <h1>{thamSo.word ?? 'Từ vựng'}</h1> }) }
+  const phu = { id: 'phu', name: 'Phụ', status: 'building', nav: 'tools', routes: ['/phu', '/phu/word/:word'], tai: async () => ({ default: ({ thamSo }: { thamSo: Record<string, string> }) => <h1>{thamSo.word ?? 'Phụ'}</h1> }) }
   await mo('#/tools', [...that, phu])
-  expect(goc.querySelector('main a')?.textContent).toBe('Từ vựng')
-  await sang('#/vocab/word/run')
+  expect([...goc.querySelectorAll('main a')].map((a) => a.textContent)).toEqual([...that.filter((m) => m.nav === 'tools').map((m) => m.name), 'Phụ'])
+  await sang('#/phu/word/run')
   expect(tieuDe()).toBe('run'); expect(dangSang()).toBe('Tiện ích')
 })
