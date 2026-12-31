@@ -1,18 +1,46 @@
-// Từ các mục có giờ ra danh sách nhắc cần đặt. Hàm thuần.
+// Từ các mục ra gói nhắc gửi cho Android: từng lần nhắc, và nhắc tối. Hàm thuần.
 import type { Muc } from '../data/muc.ts'
-import { chuNgay, lucCua } from '../data/ngay.ts'
+import { chuNgay, congNgay, lucCua, ngayCua } from '../data/ngay.ts'
 import { chonNhac, type Nhac } from './chon-nhac.ts'
 
-export interface NhacMuc extends Nhac { muc: string; ten: string; than: string }
-/** Số ổn định cho một lần nhắc, nằm trong 1 triệu tới dưới 1 tỉ: tách khỏi màn đo và từ vựng. */
+export interface NhacMuc extends Nhac { muc: string; la: Muc['loai']; ten: string; than: string; gio: string; buoc: string; hoan: number }
+/** Số ổn định cho một lần nhắc, để hai lần trùng giờ của một mục chỉ nổ một. */
 export const soNhac = (muc: string, luc: number) => { let h = 2166136261; for (const c of `${muc}:${luc}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return 1_000_000 + ((h >>> 0) % 999_000_000) }
 const truoc = (p: number) => (p % 1440 === 0 ? `${p / 1440} ngày` : p % 60 === 0 ? `${p / 60} giờ` : `${p} phút`)
+const gioCua = (m: Muc) => (m.gio ? `${m.gio}${m.den ? ` đến ${m.den}` : ''}` : '')
+export const conNhac = (m: Muc) => !m.xong && !m.deleted_at && m.loai !== 'note'
 
 export function nhacCanDat(ds: Muc[], bayGio: number): NhacMuc[] {
-  const ra = new Map<number, NhacMuc>() // hai lần nhắc trùng giờ của một mục thì chỉ nổ một
-  for (const m of ds) if (m.ngay && m.gio && !m.xong && !m.deleted_at && m.loai !== 'note') for (const p of m.nhac) {
-    const luc = lucCua(m.ngay, m.gio) - p * 60_000, id = soNhac(m.id, luc)
-    ra.set(id, { id, luc, loai: 'quan-trong', muc: m.id, ten: m.ten, than: p ? `Còn ${truoc(p)}: ${m.gio}, ${chuNgay(m.ngay)}` : `${m.gio}${m.den ? ` đến ${m.den}` : ''}` })
+  const ra = new Map<number, NhacMuc>()
+  const them = (m: Muc, luc: number, than: string) => { const id = soNhac(m.id, luc); ra.set(id, { id, luc, loai: 'quan-trong', muc: m.id, la: m.loai, ten: m.ten, than, gio: gioCua(m), buoc: m.buoc, hoan: m.hoan }) }
+  for (const m of ds) if (conNhac(m)) {
+    const gio = gioCua(m)
+    if (m.ngay && m.gio) for (const p of m.nhac) them(m, lucCua(m.ngay, m.gio) - p * 60_000, p ? `Còn ${truoc(p)}: ${m.gio}, ${chuNgay(m.ngay)}` : gio)
+    if (m.nhac_lai) them(m, m.nhac_lai, m.hoan < 0 ? 'Hết 10 phút' : gio)
   }
   return chonNhac([...ra.values()], bayGio)
 }
+
+const theoGio = (a: Muc, b: Muc) => `${a.ngay} ${a.gio ?? '99'}`.localeCompare(`${b.ngay} ${b.gio ?? '99'}`)
+/** Ba khối của buổi tối: ngày mai, còn dở, và tối đa 3 việc chưa có ngày. */
+export function buoiToi(ds: Muc[], ngay: string) {
+  const con = ds.filter(conNhac), mai = congNgay(ngay, 1)
+  return {
+    mai: con.filter((m) => m.ngay === mai).sort(theoGio),
+    do: con.filter((m) => m.loai !== 'event' && m.ngay && m.ngay <= ngay).sort(theoGio),
+    chua: con.filter((m) => !m.ngay && (!m.hoi_lai || m.hoi_lai <= ngay)).slice(0, 3),
+  }
+}
+export interface NhacToi { luc: number; dong: { muc: string; mai: boolean; chu: string }[] }
+const SO_TOI = 14
+export function nhacToi(ds: Muc[], bayGio: number, gio: string): NhacToi[] {
+  return Array.from({ length: SO_TOI }, (_, i) => congNgay(ngayCua(bayGio), i)).flatMap((ngay) => {
+    const luc = lucCua(ngay, gio), b = buoiToi(ds, ngay)
+    const dong = [...b.mai.map((m) => ({ muc: m.id, mai: true, chu: m.gio ? `${m.gio} ${m.ten}` : m.ten })), ...b.do.map((m) => ({ muc: m.id, mai: false, chu: `Chưa xong: ${m.ten}` })), ...b.chua.map((m) => ({ muc: m.id, mai: false, chu: `Chưa có ngày: ${m.ten}` }))]
+    return luc > bayGio && dong.length ? [{ luc, dong }] : []
+  })
+}
+
+export interface TraViec { muc: string; viec: 'xong' | 'hoan' | 'batdau'; luc: number; den?: number }
+/** Một lần bấm trên thông báo đổi mục thế nào. hoan = -1 nghĩa là đang làm 10 phút đầu. */
+export const apTra = (m: Muc, t: TraViec) => (t.viec === 'xong' ? { xong: true } : t.viec === 'hoan' ? { hoan: m.hoan + 1, nhac_lai: t.den ?? null } : { hoan: -1, nhac_lai: t.den ?? null })
