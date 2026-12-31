@@ -27,3 +27,4 @@ Tắt một tiện ích rồi mở các màn khác; quyền bị tắt; đăng x
 - 31/12/2026: có mã: danh sách tiện ích, bật tắt và đổi giờ nhắc tối.
 - 31/12/2026: nhãn, thùng rác, xuất và nhập dữ liệu.
 - 31/12/2026: màn Tài khoản.
+- 31/12/2026: màn Sao lưu hiện lần tự lưu gần nhất, lỗi thì báo.

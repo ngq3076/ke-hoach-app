@@ -6,7 +6,7 @@ import { bang, cacBang } from '../../core/data/bang.ts'
 import { MAU_NHAN, nhan, themNhan } from '../../core/data/lich-hoc.ts'
 import { khoiPhuc, type Muc, tatCaMuc, useMuc } from '../../core/data/muc.ts'
 import { chuNgay, ngayCua } from '../../core/data/ngay.ts'
-import { ngoai, nhap, xuat } from '../../core/data/sao-luu.ts'
+import { layTuXuat, ngoai, nhap, xuat } from '../../core/data/sao-luu.ts'
 import { TrangCon } from '../../core/ui/TrangCon.tsx'
 
 const TEN_MAU = ['Xanh dương', 'Cam', 'Xanh lá', 'Tím', 'Hồng', 'Xanh ngọc']
@@ -50,9 +50,11 @@ export const ThungRac = () => {
 
 export const DuLieu = () => {
   const [loi, datLoi] = useState('')
+  const tu = layTuXuat()
   const lam = async (viec: () => Promise<unknown>) => { datLoi(''); try { await viec() } catch (e) { datLoi((e as Error).message || 'Không làm được') } }
   return (
     <TrangCon ten="Sao lưu" cha="#/tools">
+      {tu.loi ? <p class="loi">Tự lưu hằng tuần bị lỗi</p> : tu.luc !== null && <p class="phu">{`Tự lưu ${chuNgay(ngayCua(tu.luc))}`}</p>}
       <button type="button" class="nut" onClick={() => lam(() => ngoai.luuTep(`ke-hoach-${ngayCua(Date.now())}.json`, JSON.stringify(xuat())))}>Xuất dữ liệu</button>
       <label class="nut-phu c-tep">Nhập từ tệp<input type="file" accept="application/json,.json" onChange={(e) => { const t = e.currentTarget.files?.[0]; if (t) lam(async () => { nhap(await t.text()); location.hash = '#/'; location.reload() }) }} /></label>
       {loi && <p role="alert" class="loi">{loi}</p>}
