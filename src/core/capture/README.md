@@ -16,12 +16,14 @@
 - Thứ trùng hôm nay, "thứ 6 tới", "cuối tuần", "mùng 5", hai ngày trong một câu: hỏi. "Thứ 5" không kèm gì là Thứ Năm gần nhất sắp tới.
 - Chỉ có giờ: còn tới thì là hôm nay, đã qua thì hỏi. Bảo nhắc mà không có giờ thì hỏi giờ. Có giờ mà không nói gì về nhắc thì nhắc đúng giờ.
 - "Hàng tuần", "mỗi thứ 2": nói rõ là chưa lặp được, tới chặng 5.
+- Việc có ô "10 phút đầu làm gì": điền thì thông báo có nút Bắt đầu.
+- Hỏi kẹt gì: Khó bắt đầu (ghi bước 10 phút đầu), Hôm nay bận (sang mai), Chọn giờ khác, Không cần làm nữa (xóa, hoàn tác được).
 - "Mai" viết hoa giữa câu hoặc đứng sau "chị", "cô", "gặp" là tên người.
 
 | Tệp | Lo việc gì |
 |---|---|
 | `doc-cau.ts` | tách và đọc câu, hàm thuần, bài thử ở `doc-cau.test.ts` |
-| `GhiNhanh.tsx` | nút tròn, ô ghi nhanh, tấm sửa một mục (`useSua`) |
+| `GhiNhanh.tsx` | nút tròn, ô ghi nhanh, tấm sửa một mục (`useSua`), tấm hỏi kẹt gì khi hoãn lần 2 |
 | `OSua.tsx`, `Tam.tsx`, `chu.ts` | các ô sửa; tấm trượt, dòng báo; viết mục thành chữ, kiểm đủ để lưu |
 
 ## Màn hình
@@ -35,3 +37,4 @@
 - 30/12/2026: hiểu khoảng phút, giờ và lời nhắc trong câu; đoán nhãn tự thêm.
 - 31/12/2026: một ô nhiều việc, không tự đoán, luôn hiện đủ ngày. Bản vẽ chưa theo: "t5 8-9h lấy sách" còn đọc sai mà báo chắc; sửa ở chặng 3.
 - 31/12/2026: có mã. 40 câu thử đọc đúng hoặc hỏi lại; chưa thử với 20 câu thật của người dùng.
+- 31/12/2026: ô 10 phút đầu, tấm hỏi kẹt gì.
