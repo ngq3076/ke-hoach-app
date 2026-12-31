@@ -79,5 +79,14 @@ jobs:
       - name: Đưa bản cài vào mục Releases (repo công khai, ai cũng tải được)
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          gh release delete ban-thu-nhac --yes --cleanup-tag || true
-          gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "Kế hoạch, bản thử 0.1.$GITHUB_RUN_NUMBER" --notes "Bản thử cho Android. Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
+          # Có bản cũ thì thay tệp tại chỗ, không xóa trước: từng gặp GitHub lỗi 500 giữa chừng làm mất cả bản cũ.
+          TEN="Kế hoạch, bản thử 0.1.$GITHUB_RUN_NUMBER"
+          dang() {
+            if gh release view ban-thu-nhac >/dev/null 2>&1; then
+              gh release upload ban-thu-nhac thu-nhac.apk --clobber && gh release edit ban-thu-nhac --title "$TEN" && gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/ban-thu-nhac" -f sha="$GITHUB_SHA" -F force=true >/dev/null
+            else
+              gh release create ban-thu-nhac thu-nhac.apk --prerelease --target "$GITHUB_SHA" --title "$TEN" --notes "Bản thử cho Android. Tải thu-nhac.apk về điện thoại rồi mở để cài. Cách thử: ban-thu/nhac-hen/README.md"
+            fi
+          }
+          for lan in 1 2 3 4 5; do dang && exit 0; echo "Lần $lan chưa được, đợi rồi thử lại"; sleep $((lan * 15)); done
+          exit 1
