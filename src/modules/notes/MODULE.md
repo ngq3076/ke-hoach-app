@@ -25,3 +25,4 @@ Ghi chú trống; ghi chú rất dài; tìm không dấu; mốc gắn kèm bị 
 - 30/12/2026: có trang trống trong khung app (`Trang.tsx`), chưa có tính năng.
 - 30/12/2026: giao diện theo quy chuẩn gọn, bỏ chữ giải thích.
 - 30/12/2026: nhãn tự thêm thay cho ba thẻ cố định; web xếp ghi chú và ý tưởng thành hai cột.
+- 31/12/2026: hiện những gì ghi nhanh vào Ghi chú, sửa và xóa được. Đang đọc từ `data`, chuyển sang `notes_items` khi làm tiện ích này.
