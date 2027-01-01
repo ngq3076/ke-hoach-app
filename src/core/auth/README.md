@@ -9,6 +9,13 @@
 - Lần đầu trên Android: xin quyền thông báo, báo thức chính xác, bỏ giới hạn pin; rồi gửi nhắc thử sau 1 phút.
 - Chọn "Để sau" vẫn vào được app; app báo rõ khi máy đang chặn nhắc.
 
+### Firebase (bản thử, chưa bật)
+- Lý do: Supabase gói miễn phí tự ngưng sau một tuần ít dùng. `FIREBASE` ở `may-chu.ts` còn trống thì app vẫn đi Supabase; điền vào là chuyển hẳn.
+- Mỗi mục là một tài liệu ở `nguoi/<uid>/dong`, số `rev` cuối ở `nguoi/<uid>`. Ghi cả gói một lần, có điều kiện; máy khác chen vào thì đọc lại rồi ghi lại. Luật gộp của hàm `day` nằm ở `firebase.ts`, quyền ở `firestore.rules`.
+- Máy đang dùng Supabase đăng nhập Firebase lần đầu: giữ nguyên dữ liệu trên máy, đẩy lại hết. Email khác email cũ trên máy thì dừng.
+- Bật thật: tạo dự án Firebase gói Spark, bật Email/Password, tạo Firestore, dán `firestore.rules`, điền Web API key và Project ID.
+- Thử với máy giả lập: `firebase emulators:start --project demo-kehoach` (auth 9099, firestore 8085, nạp `firestore.rules`), rồi `GIA_LAP=1 npx vitest run src/modules/vocab/firebase.test.ts`.
+
 ## Màn hình
 `Onboarding.dc.html` (đăng nhập, rồi cấp quyền).
 
@@ -21,3 +28,4 @@ Từ chối từng quyền; máy không có tài khoản Google; đăng nhập l
 - 30/12/2026: chốt cách đăng nhập Google trên Android.
 - 31/12/2026: có mã đăng nhập email và tự đồng bộ; thử với máy chủ giả, chưa thử với Supabase thật.
 - 31/12/2026: nối máy chủ thật. Hai trình duyệt cùng tài khoản thấy việc của nhau, tài khoản khác không thấy gì. Chưa có "quên mật khẩu".
+- 01/01/2027: viết bản thử Firebase trên nhánh riêng, thử với máy giả lập đạt. Chưa có dự án Firebase thật, chưa chuyển.

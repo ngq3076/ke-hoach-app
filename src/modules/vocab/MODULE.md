@@ -162,3 +162,4 @@ Mỗi phần một thư mục con, sửa phần nào chỉ mở phần đó:
 - 31/12/2026: nút Nhớ, Quên trên thông báo và widget không mở app; đố từ; nút thêm widget trong cài đặt. `xep-nhac.ts` thay bằng `goi-ngoai.ts`, việc xếp từ vào giờ chuyển sang Android.
 - 31/12/2026: nhật ký ôn, từ đã biết, cài đặt, kế hoạch từ mới đi đồng bộ (`dong-bo.ts`).
 - 31/12/2026: phần nghe (giọng của máy, cả Android), nghe rồi gõ, 120 từ mẫu.
+- 01/01/2027: nguồn đồng bộ thêm `dayLai`; bài thử đồng bộ với Firebase giả lập (`firebase.test.ts`).

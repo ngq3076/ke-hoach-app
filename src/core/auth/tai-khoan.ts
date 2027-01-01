@@ -1,19 +1,25 @@
-// Đăng nhập và tự đồng bộ. Gọi thẳng Supabase bằng fetch, không cần thư viện.
+// Đăng nhập và tự đồng bộ. Có `FIREBASE.khoa` thì đi Firebase (`firebase.ts`), trống thì vẫn đi Supabase.
 import { useEffect, useState } from 'preact/hooks'
-import { conCho, dongBo, type DongXa, layRev, type MayChu, quenRev, theoDoiTatCa } from '../data/dong-bo.ts'
-import { MAY_CHU } from './may-chu.ts'
+import { conCho, dayLaiHet, dongBo, type DongXa, layRev, type MayChu, quenRev, theoDoiTatCa } from '../data/dong-bo.ts'
+import { firebase } from './firebase.ts'
+import { LoiMayChu } from './loi.ts'
+import { FIREBASE, MAY_CHU } from './may-chu.ts'
 
 interface Phien { access: string; refresh: string; het: number; email: string; id: string }
 export interface TinhTrang { email: string | null; dang: boolean; luc: number | null; loi: string }
-const KHOA = 'phien', KHOA_CHU = 'dong-bo-chu', KHOA_LUC = 'dong-bo-luc', DU_LIEU = /^(data|plan|notes|vocab)_/
+const KHOA_CU = 'phien', KHOA_CHU = 'dong-bo-chu', KHOA_LUC = 'dong-bo-luc', DU_LIEU = /^(data|plan|notes|vocab)_/
 const CHO_GHI = 3000, NHIP = 5 * 60_000
 
-export class LoiMayChu extends Error { constructor(chu: string, public ma: number) { super(chu) } }
+export { LoiMayChu }
+/** Mỗi máy chủ một chỗ cất phiên và một kiểu ghi chủ máy, để lúc chuyển không lẫn nhau. */
+const fb = () => (FIREBASE.khoa ? firebase(FIREBASE) : null)
+const khoaPhien = () => (FIREBASE.khoa ? 'phien-fb' : KHOA_CU), tenChu = (p: Phien) => (FIREBASE.khoa ? 'fb:' : '') + p.id
 const LOI: Record<string, string> = { invalid_credentials: 'Sai email hoặc mật khẩu', user_already_exists: 'Email này đã có tài khoản', email_exists: 'Email này đã có tài khoản', weak_password: 'Mật khẩu quá ngắn', email_not_confirmed: 'Hãy xác nhận email trước', validation_failed: 'Email chưa đúng', email_address_invalid: 'Email chưa đúng', signup_disabled: 'Đang khóa tạo tài khoản mới', over_request_rate_limit: 'Thử lại sau ít phút' }
 
-const doc = (): Phien | null => { try { return JSON.parse(localStorage.getItem(KHOA) ?? 'null') } catch { return null } }
-const cat = (p: Phien | null) => (p ? localStorage.setItem(KHOA, JSON.stringify(p)) : localStorage.removeItem(KHOA))
-export const coMayChu = () => !!MAY_CHU.url
+const docO = (k: string): Phien | null => { try { return JSON.parse(localStorage.getItem(k) ?? 'null') } catch { return null } }
+const doc = () => docO(khoaPhien())
+const cat = (p: Phien | null) => (p ? localStorage.setItem(khoaPhien(), JSON.stringify(p)) : localStorage.removeItem(khoaPhien()))
+export const coMayChu = () => !!(FIREBASE.khoa || MAY_CHU.url)
 let tt: TinhTrang = { email: null, dang: false, luc: null, loi: '' }
 const nghe = new Set<() => void>()
 const dat = (d: Partial<TinhTrang>) => { tt = { ...tt, ...d }; nghe.forEach((h) => h()) }
@@ -36,18 +42,18 @@ async function goi(duong: string, than?: unknown, access?: string) {
 }
 const nhanPhien = (r: any): Phien => ({ access: r.access_token, refresh: r.refresh_token, het: Date.now() + r.expires_in * 1000, email: r.user.email, id: r.user.id })
 /** Mã vào hết hạn thì tự đổi. Mã đổi cũng hỏng thì phải đăng nhập lại; mất mạng thì giữ phiên. */
-async function maVao(): Promise<string> {
+async function phienSong(): Promise<Phien> {
   const p = doc()
   if (!p) throw new LoiMayChu('Chưa đăng nhập', 401)
-  if (p.het - Date.now() > 60_000) return p.access
-  try { const moi = nhanPhien(await goi('/auth/v1/token?grant_type=refresh_token', { refresh_token: p.refresh })); cat(moi); return moi.access } catch (loi) {
+  if (p.het - Date.now() > 60_000) return p
+  try { const f = fb(), moi = f ? await f.doi(p) : nhanPhien(await goi('/auth/v1/token?grant_type=refresh_token', { refresh_token: p.refresh })); cat(moi); return moi } catch (loi) {
     if (loi instanceof LoiMayChu && loi.ma >= 400 && loi.ma < 500 && loi.ma !== 429) { cat(null); dat({ email: null }); throw new LoiMayChu('Hết phiên, hãy đăng nhập lại', 401) }
     throw loi
   }
 }
 const mayChu: MayChu = {
-  keo: async (tu, toiDa): Promise<DongXa[]> => goi(`/rest/v1/dong?select=bang,id,edited_at,rev,noi_dung&rev=gt.${tu}&order=rev.asc&limit=${toiDa}`, undefined, await maVao()),
-  day: async (ds) => { await goi('/rest/v1/rpc/day', { ds }, await maVao()) },
+  keo: async (tu, toiDa): Promise<DongXa[]> => { const p = await phienSong(), f = fb(); return f ? f.keo(tu, toiDa, p) : goi(`/rest/v1/dong?select=bang,id,edited_at,rev,noi_dung&rev=gt.${tu}&order=rev.asc&limit=${toiDa}`, undefined, p.access) },
+  day: async (ds) => { const p = await phienSong(), f = fb(); await (f ? f.day(ds, p) : goi('/rest/v1/rpc/day', { ds }, p.access)) },
 }
 
 let chay: Promise<void> | null = null, lai = false
@@ -62,22 +68,29 @@ export function dongBoNgay(): Promise<void> {
   return chay
 }
 async function vao(p: Phien) {
-  const chu = localStorage.getItem(KHOA_CHU)
-  if (chu && chu !== p.id) {
+  const chu = localStorage.getItem(KHOA_CHU), toi = tenChu(p)
+  if (FIREBASE.khoa && chu && !chu.startsWith('fb:')) {
+    // Lần đầu sau khi chuyển khỏi Supabase: giữ nguyên dữ liệu trên máy, đẩy lại hết lên chỗ mới.
+    const cu = docO(KHOA_CU)
+    if (cu && cu.email.toLowerCase() !== p.email.toLowerCase()) throw new LoiMayChu(`Máy này đang giữ dữ liệu của ${cu.email}`, 409)
+    quenRev(); dayLaiHet(); localStorage.removeItem(KHOA_CU)
+  } else if (chu && chu !== toi) {
     // Máy đang giữ dữ liệu của người khác: chỉ dọn khi mọi thứ của họ đã lên máy chủ.
     if (conCho()) throw new LoiMayChu('Máy còn dữ liệu chưa đồng bộ của tài khoản khác', 409)
     for (const k of Object.keys(localStorage)) if (DU_LIEU.test(k)) localStorage.removeItem(k)
     quenRev()
-    localStorage.setItem(KHOA_CHU, p.id); cat(p)
+    localStorage.setItem(KHOA_CHU, toi); cat(p)
     return location.reload()
   }
-  localStorage.setItem(KHOA_CHU, p.id); cat(p)
+  localStorage.setItem(KHOA_CHU, toi); cat(p)
   dat({ email: p.email, loi: '' })
   await dongBoNgay()
 }
-export const dangNhap = async (email: string, matKhau: string) => vao(nhanPhien(await goi('/auth/v1/token?grant_type=password', { email, password: matKhau })))
+export const dangNhap = async (email: string, matKhau: string) => { const f = fb(); await vao(f ? await f.vao(email, matKhau) : nhanPhien(await goi('/auth/v1/token?grant_type=password', { email, password: matKhau }))) }
 /** Trả false khi máy chủ bắt xác nhận email trước. */
 export async function taoTaiKhoan(email: string, matKhau: string) {
+  const f = fb()
+  if (f) { await vao(await f.tao(email, matKhau)); return true }
   const r = await goi('/auth/v1/signup', { email, password: matKhau })
   if (!r?.access_token) return false
   await vao(nhanPhien(r))
@@ -87,7 +100,7 @@ export async function taoTaiKhoan(email: string, matKhau: string) {
 export function dangXuat() {
   const p = doc()
   cat(null); dat({ email: null, loi: '' })
-  if (p) goi('/auth/v1/logout?scope=local', {}, p.access).catch(() => {})
+  if (p && !FIREBASE.khoa) goi('/auth/v1/logout?scope=local', {}, p.access).catch(() => {})
 }
 export { conCho }
 /** Gọi một lần lúc mở app: đồng bộ ngay, sau mỗi lần sửa, khi quay lại app, khi có mạng, và 5 phút một lần. */

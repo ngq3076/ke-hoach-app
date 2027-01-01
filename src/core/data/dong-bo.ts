@@ -10,6 +10,8 @@ export interface Nguon {
   daDay(ds: Omit<DongXa, 'rev'>[]): void
   nhan(ds: DongXa[]): void
   theoDoi(h: () => void): () => void
+  /** Coi như chưa đẩy gì, để đẩy lại hết lên máy chủ mới. */
+  dayLai(): void
 }
 const KEO = 500, DAY = 200, KHOA_REV = 'dong-bo-rev'
 const nguon = new Map<string, Nguon>()
@@ -24,9 +26,10 @@ export function gopDong<T extends Dong>(cu: T[], xa: DongXa[]): T[] {
 const guiDi = <T extends Dong>(b: string, ds: T[]) => ds.filter((d) => d.cho).map(({ cho: _, ...d }) => ({ bang: b, id: d.id, edited_at: d.edited_at, noi_dung: d as Record<string, unknown> }))
 /** Sửa thêm trong lúc đang đẩy thì vẫn còn chờ. */
 const hetCho = <T extends Dong>(ds: T[], xong: { id: string; edited_at: string }[]) => { const s = new Set(xong.map((d) => d.id + d.edited_at)); return ds.map((d) => (d.cho && s.has(d.id + d.edited_at) ? { ...d, cho: false } : d)) }
+const choLai = <T extends Dong>(d: T): T => ({ ...d, cho: true })
 
-khaiNguon('muc', { cho: () => guiDi('muc', tatCaMuc()), daDay: (ds) => ghiThangMuc(hetCho(tatCaMuc(), ds)), nhan: (ds) => ghiThangMuc(gopDong<Muc>(tatCaMuc(), ds)), theoDoi: theoDoiMuc })
-const nguonBang = (khoa: string): Nguon => { const b = bang<object>(khoa); return { cho: () => guiDi(khoa, b.tatCa()), daDay: (ds) => b.ghiThang(hetCho(b.tatCa(), ds)), nhan: (ds) => b.ghiThang(gopDong(b.tatCa(), ds)), theoDoi: b.theoDoi } }
+khaiNguon('muc', { cho: () => guiDi('muc', tatCaMuc()), daDay: (ds) => ghiThangMuc(hetCho(tatCaMuc(), ds)), nhan: (ds) => ghiThangMuc(gopDong<Muc>(tatCaMuc(), ds)), theoDoi: theoDoiMuc, dayLai: () => ghiThangMuc(tatCaMuc().map(choLai)) })
+const nguonBang = (khoa: string): Nguon => { const b = bang<object>(khoa); return { cho: () => guiDi(khoa, b.tatCa()), daDay: (ds) => b.ghiThang(hetCho(b.tatCa(), ds)), nhan: (ds) => b.ghiThang(gopDong(b.tatCa(), ds)), theoDoi: b.theoDoi, dayLai: () => b.ghiThang(b.tatCa().map(choLai)) } }
 /** Bảng của tiện ích chưa mở trong phiên này vẫn phải đẩy, nên lấy cả theo khóa đang có trên máy. */
 const BANG_MUC = new Set(['data_events', 'data_tasks', 'data_milestones', 'data_notes'])
 const LA_BANG = /^(data|plan|notes)_(?!.*_hong$|nhac_cai_dat$)/
@@ -37,6 +40,7 @@ function moiNguon() {
 
 export const layRev = () => Number(localStorage.getItem(KHOA_REV) ?? 0)
 export const quenRev = () => localStorage.removeItem(KHOA_REV)
+export const dayLaiHet = () => { for (const n of [...moiNguon().values()]) n.dayLai() }
 /** Kéo rồi đẩy. Lỗi giữa chừng thì lần sau làm tiếp, đẩy lại cùng một thay đổi không sinh bản thứ hai. */
 export async function dongBo(mc: MayChu) {
   for (;;) {

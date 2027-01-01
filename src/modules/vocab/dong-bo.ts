@@ -44,4 +44,5 @@ khaiNguon('vocab', {
     ghi({ khoi })
   },
   theoDoi,
+  dayLai: () => { guiOn.clear(); localStorage.removeItem(KHOA) },
 })

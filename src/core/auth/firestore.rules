@@ -1,0 +1,22 @@
+// Dán vào Firebase, Firestore, Rules. Mỗi người chỉ đọc ghi được phần của mình; mọi chỗ khác đóng.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /nguoi/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['rev']) && request.resource.data.rev is int
+        && (resource == null || request.resource.data.rev > resource.data.rev);
+      match /dong/{muc} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        // Không cho xóa: xóa trong app chỉ là đánh dấu. Không cho ghi lùi `rev`.
+        allow create, update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['bang', 'id', 'edited_at', 'rev', 'noi_dung'])
+          && request.resource.data.bang is string && request.resource.data.bang.size() <= 40
+          && request.resource.data.id is string && request.resource.data.id.size() <= 120
+          && request.resource.data.edited_at is string && request.resource.data.noi_dung is string
+          && request.resource.data.rev is int && (resource == null || request.resource.data.rev > resource.data.rev);
+      }
+    }
+  }
+}

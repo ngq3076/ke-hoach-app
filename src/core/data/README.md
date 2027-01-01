@@ -57,3 +57,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); Supabase thật: đạt, giữa hai trình duyệt.
 - 31/12/2026: tự lưu hằng tuần trên điện thoại (`tuXuat`), chưa thử trên máy thật.
 - 01/01/2027: thêm lịch học nhập tay (`lop`), sự kiện cả ngày. Người dùng yêu cầu.
+- 01/01/2027: nguồn đồng bộ thêm `dayLai`, để đẩy lại hết khi đổi máy chủ.
