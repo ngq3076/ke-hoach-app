@@ -36,3 +36,4 @@ Phải thử trên điện thoại thật: app đã đóng (và xem trong cài �
 - 31/12/2026: `nhac-muc.ts` ra danh sách nhắc từ lịch, việc, mốc; bản cài đã đặt nhắc thật.
 - 31/12/2026: nhắc lịch, việc, mốc chuyển sang mã Android tự viết (`HangViec.java`, `NhacViec.java` ở `ban-thu/nhac-hen`): nút không mở app, nhắc bù, nhắc tối, đếm hoãn. `cai-dat.ts` giữ giờ nhắc tối.
 - 31/12/2026: nhắc từng buổi của lịch lặp và môn học, bỏ tuần nghỉ; bước trùng giờ mốc thì chỉ nhắc một.
+- 01/01/2027: nhắc của lịch học kèm nhãn lớp (Trực tuyến...).

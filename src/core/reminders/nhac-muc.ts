@@ -1,5 +1,5 @@
 // Từ các mục ra gói nhắc gửi cho Android: từng lần nhắc, và nhắc tối. Hàm thuần.
-import { type BoiCanh, cacBuoi } from '../data/buoi.ts'
+import { type BoiCanh, type Buoi, cacBuoi } from '../data/buoi.ts'
 import type { Muc } from '../data/muc.ts'
 import { chuNgay, congNgay, lucCua, ngayCua } from '../data/ngay.ts'
 import { chonNhac, GIOI_HAN, type Nhac } from './chon-nhac.ts'
@@ -16,7 +16,7 @@ export function nhacCanDat(ds: Muc[], bayGio: number, bc?: BoiCanh): NhacMuc[] {
   const ra = new Map<number, NhacMuc>()
   const them = (m: Muc, luc: number, than: string) => { const id = soNhac(m.id, luc); ra.set(id, { id, luc, loai: 'quan-trong', muc: m.id, la: m.loai, ten: m.ten, than, gio: kem(m, gioCua(m)), buoc: m.buoc, hoan: m.hoan }) }
   const tenMoc = new Map(ds.filter((m) => m.loai === 'milestone').map((m) => [m.id, m.ten]))
-  const kem = (m: Muc, chu: string) => [chu, m.loai === 'event' ? m.phong : m.moc && tenMoc.get(m.moc)].filter(Boolean).join(', ')
+  const kem = (m: Muc, chu: string) => [chu, m.loai === 'event' ? [m.phong, (m as Buoi).hinh].filter(Boolean).join(', ') : m.moc && tenMoc.get(m.moc)].filter(Boolean).join(', ')
   // Bước cuối trùng giờ mốc ("Nộp") thì chỉ nhắc bước đó.
   const trungBuoc = (m: Muc) => m.loai === 'milestone' && ds.some((b) => b.moc === m.id && conNhac(b) && b.ngay === m.ngay && b.gio === m.gio)
   // Nhắc trước nhiều ngày thì phải nhìn xa thêm chừng đó.
