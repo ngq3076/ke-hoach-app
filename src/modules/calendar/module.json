@@ -8,6 +8,8 @@
   "routes": [
     "/calendar",
     "/calendar/new",
+    "/calendar/new/:ngay",
+    "/calendar/class/new",
     "/calendar/edit/:id",
     "/calendar/edit/:id/:goc",
     "/calendar/makeup/:id/:goc",

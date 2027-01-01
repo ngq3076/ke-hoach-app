@@ -3,25 +3,26 @@ import { useState } from 'preact/hooks'
 import { ONhac } from '../../core/capture/ONhac.tsx'
 import { Bao } from '../../core/capture/Tam.tsx'
 import { type HocKy, hocKy, mon, tiet } from '../../core/data/lich-hoc.ts'
-import { khoiPhuc, layMuc, type Muc, sua, them, xoa } from '../../core/data/muc.ts'
+import { khoiPhuc, layMuc, type Muc, sua, them, useMuc, xoa } from '../../core/data/muc.ts'
 import { chuNgay, congNgay, thuCua } from '../../core/data/ngay.ts'
 import { ChonNhan } from '../../core/ui/DayChon.tsx'
 import { Hinh } from '../../core/ui/Hinh.tsx'
 import { luiVe, TrangCon } from '../../core/ui/TrangCon.tsx'
 
-const THU = ['', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ Nhật']
+export const THU = ['', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ Nhật']
 const buoiCua = (idMon: string) => layMuc().filter((m) => m.mon === idMon && m.tiet)
 const chuBuoi = (m: Muc) => `${THU[thuCua(m.ngay!)]}, tiết ${m.tiet![0]} đến ${m.tiet![1]}`
 
 export const DanhSach = () => {
-  const ds = hocKy.dung(), dsMon = mon.dung()
+  const ds = hocKy.dung(), dsMon = mon.dung(), lop = useMuc().filter((m) => m.lop)
   return (
     <TrangCon ten="Học kỳ và môn" cha="#/calendar" phai={<a class="nut-chu" href="#/calendar/term/new">Thêm học kỳ</a>}>
+      {lop.length > 0 && <section class="muc"><h2>Lịch học</h2>{lop.sort((a, b) => a.lop!.thu - b.lop!.thu || (a.gio ?? '').localeCompare(b.gio ?? '')).map((m) => <a key={m.id} class="dong" href={`#/calendar/edit/${m.id}`}><span class="gian">{m.ten}<span class="phu">{[THU[m.lop!.thu], m.tiet ? `tiết ${m.tiet[0]} đến ${m.tiet[1]}` : m.gio, m.phong].filter(Boolean).join(', ')}</span></span></a>)}</section>}
       {[...ds].sort((a, b) => b.dau.localeCompare(a.dau)).map((k) => <section key={k.id} class="muc">
         <a class="dong" href={`#/calendar/term/${k.id}`}><span class="gian"><strong>{k.ten}</strong><span class="phu">{`${chuNgay(k.dau)}, ${k.tuan} tuần`}</span></span></a>
         {dsMon.filter((m) => m.ky === k.id).map((m) => <a key={m.id} class="dong" href={`#/calendar/course/${m.id}`}><span class="gian">{m.ten}<span class="phu">{buoiCua(m.id).map(chuBuoi).join('; ') || 'Chưa có buổi'}</span></span></a>)}
         <a class="nut-chu" href={`#/calendar/course/new-${k.id}`}>Thêm môn</a></section>)}
-      {!ds.length && <p class="trong">Chưa có học kỳ</p>}
+      {!ds.length && !lop.length && <p class="trong">Chưa có học kỳ</p>}
       <a class="dong" href="#/calendar/periods">Giờ từng tiết</a>
     </TrangCon>
   )
