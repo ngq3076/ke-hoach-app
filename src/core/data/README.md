@@ -35,6 +35,8 @@
 - Mỗi mục giữ thêm: `buoc` (việc khó, 10 phút đầu làm gì), `hoan` (đã hoãn mấy lần, -1 là đang làm 10 phút đầu), `nhac_lai` (giờ nhắc lại), `hoi_lai` (việc chưa có ngày, nhắc tối hỏi lại từ ngày này). Đổi ngày, giờ hay đánh dấu xong thì xóa lần hoãn cũ.
 - `bang.ts`: một bảng bất kỳ (`bang('tên_bảng')`), đủ trường đồng bộ, xóa hoàn tác được. Nhãn, học kỳ, môn, giờ tiết (`lich-hoc.ts`), mẫu, ý tưởng đều dùng nó.
 - `buoi.ts`: trải lịch lặp và buổi của môn thành từng buổi; ngoại lệ một buổi giữ ở `ngoai` theo ngày gốc. Mọi nơi cần "ngày này có gì" phải gọi `cacBuoi`, đừng đọc thẳng `ngay` của lịch.
+- Lịch học nhập tay là một sự kiện có `lop`: thứ, từ ngày, đến ngày (trống được), nhãn tự ghi `hinh`, và các giai đoạn đổi phòng hay nhãn (`dot`). Giờ theo `tiet` hoặc giờ riêng. `laHoc` tách lịch học với lịch cá nhân.
+- Sự kiện không có giờ là sự kiện cả ngày, không nhắc.
 - `moc.ts`: giờ của bước theo mốc. Dời mốc, xong mốc, xóa mốc thì các bước theo (`sua`, `xoa` trong `muc.ts`).
 - `sao-luu.ts`: xuất và nhập một tệp JSON, đi theo tiền tố bảng.
 - `ngay.ts`: phép tính ngày, thứ, giờ dùng chung.
@@ -54,3 +56,4 @@ Sửa lúc mất mạng rồi nối lại; 2 máy sửa cùng mục; người d�
 - 31/12/2026: có mã nhãn, học kỳ, môn, giờ tiết, lịch lặp, bước của mốc, xuất và nhập dữ liệu.
 - 31/12/2026: có mã đồng bộ. Hàm máy chủ đã chạy thử trên Postgres (PGlite); Supabase thật: đạt, giữa hai trình duyệt.
 - 31/12/2026: tự lưu hằng tuần trên điện thoại (`tuXuat`), chưa thử trên máy thật.
+- 01/01/2027: thêm lịch học nhập tay (`lop`), sự kiện cả ngày. Người dùng yêu cầu.

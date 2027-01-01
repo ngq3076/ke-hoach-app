@@ -1,6 +1,6 @@
 import { beforeEach, expect, test, vi } from 'vitest'
 import { bang } from './bang.ts'
-import { type BoiCanh, cacBuoi, tuanHoc } from './buoi.ts'
+import { type BoiCanh, cacBuoi, laChuoi, laHoc, tuanHoc } from './buoi.ts'
 import { nhan, themNhan } from './lich-hoc.ts'
 import { doiBuoc, lucBuoc } from './moc.ts'
 import { khoiPhuc, layMuc, type Muc, type NoiDung, PHU, type Phu, sua, them, timMuc, xoa } from './muc.ts'
@@ -32,6 +32,15 @@ test('buổi của môn theo học kỳ: giờ theo tiết, bỏ tuần nghỉ, 
   expect(cacBuoi([m], '2027-01-01', '2027-03-01', { ...bc, ky: [] })).toEqual([])
   expect(tuanHoc('2027-01-12', [ky])).toMatchObject({ tuan: 2, nghi: true })
   expect(tuanHoc('2027-02-01', [ky])).toBeUndefined()
+})
+test('lịch học nhập tay: thứ, khoảng ngày, giai đoạn trực tuyến, trống ngày thì không giới hạn', () => {
+  const bc = { ky: [], mon: [], tiet: [{ tu: '06:30', den: '07:20' }, { tu: '07:20', den: '08:10' }] }
+  const lop = { thu: 2, tu: '2026-12-28', den: '2027-01-19', hinh: 'Trực tiếp', dot: [{ tu: '2027-01-05', den: '2027-01-12', hinh: 'Trực tuyến', phong: '' }] }
+  const m = e({ tiet: [1, 2], phong: 'B1', lop, ngoai: { '2027-01-12': { nghi: true } } })
+  expect(cacBuoi([m], '2026-12-01', '2027-03-01', bc).map((b) => [b.ngay, b.gio, b.den, b.phong, b.hinh])).toEqual([['2026-12-29', '06:30', '08:10', 'B1', 'Trực tiếp'], ['2027-01-05', '06:30', '08:10', '', 'Trực tuyến'], ['2027-01-19', '06:30', '08:10', 'B1', 'Trực tiếp']])
+  expect(ngay([e({ lop: { thu: 7, tu: null, den: null, hinh: '', dot: [] } })], '2031-06-02', '2031-06-15')).toEqual(['2031-06-08', '2031-06-15'])
+  expect([laHoc(m), laHoc(e({})), laChuoi(m)]).toEqual([true, false, true])
+  expect(cacBuoi([e({ id: 'b' }), e({ gio: null, den: null })], '2026-12-29', '2026-12-29').map((b) => b.id)).toEqual(['a', 'b'])
 })
 test('bước tính theo mốc', () => {
   const nay = lucCua('2026-12-31', '10:00'), moc = { ngay: '2027-01-05', gio: '00:10' }

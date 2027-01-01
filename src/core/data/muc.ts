@@ -1,7 +1,7 @@
 // Sự kiện, việc, mốc, ghi chú cất trên máy. Mỗi loại một bảng, đủ trường để đồng bộ ở chặng 5.
 import { useEffect, useState } from 'preact/hooks'
 import { conGiu, dau, docBang } from './bang.ts'
-import type { Lap, NgoaiLe } from './buoi.ts'
+import type { Lap, Lop, NgoaiLe } from './buoi.ts'
 import { type Cach, doiBuoc } from './moc.ts'
 
 export type Loai = 'event' | 'task' | 'milestone' | 'note'
@@ -30,10 +30,11 @@ export interface Phu {
   ngoai: Record<string, NgoaiLe>
   /** Buổi của môn: tiết đầu, tiết cuối. Giờ lấy từ bảng tiết, ngày theo học kỳ. */
   tiet: [number, number] | null
+  lop: Lop | null
   /** Việc là một bước của mốc này; ghi chú gắn với mốc này. */
   moc: string | null
   cach: Cach | null
-  /** Nội dung ghi chú. */
+  /** Nội dung ghi chú, hoặc ghi chú kèm sự kiện. */
   than: string
 }
 export interface Muc extends NoiDung, Phu {
@@ -51,7 +52,7 @@ export interface Muc extends NoiDung, Phu {
 }
 const BANG: Record<Loai, string> = { event: 'events', task: 'tasks', milestone: 'milestones', note: 'notes' }
 const LOAI = Object.keys(BANG) as Loai[]
-export const PHU: Phu = { nhan: null, mon: null, phong: '', vai: null, lap: null, ngoai: {}, tiet: null, moc: null, cach: null, than: '' }
+export const PHU: Phu = { nhan: null, mon: null, phong: '', vai: null, lap: null, ngoai: {}, tiet: null, lop: null, moc: null, cach: null, than: '' }
 const THEM = { ...PHU, buoc: '', hoan: 0, nhac_lai: null, hoi_lai: null }
 
 const doc = (): Muc[] => LOAI.flatMap((loai) => docBang<Muc>(`data_${BANG[loai]}`).map((m) => ({ ...THEM, ...m, loai })))
