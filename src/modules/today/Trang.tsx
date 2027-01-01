@@ -42,7 +42,7 @@ function HomNay({ thamSo, tienIch }: TrangProps) {
       <header class="t-dau"><h1>Hôm nay</h1><a class="u-icon" href="#/search" aria-label="Tìm kiếm"><Hinh ten="tim" /></a></header>
       <p class="t-mo t-nay">{chuNgay(nay)}</p>
       <section><h2>Lịch</h2>
-        {lich.map((m) => <a key={m.id + m.goc} class="dong t-hang" href={duongMuc(m)!}><Gio m={m} /><span class="t-gian">{m.ten}{m.phong && <span class="t-mo">{m.phong}</span>}</span></a>)}
+        {lich.map((m) => <a key={m.id + m.goc} class="dong t-hang" href={duongMuc(m)!}><Gio m={m} /><span class="t-gian">{m.ten}{(m.phong || m.hinh) && <span class="t-mo">{[m.phong, m.hinh].filter(Boolean).join(', ')}</span>}</span></a>)}
         {!lich.length && <p class="t-mo t-trong">Không có buổi nào</p>}
       </section>
       <section><h2>Cần làm</h2>
@@ -59,7 +59,7 @@ function HomNay({ thamSo, tienIch }: TrangProps) {
         {han.map((m) => { const n = cachNgay(nay, m.ngay!); return <a key={m.id} class="dong t-hang" href={duongMuc(m)!}><span class="t-gian">{m.ten}<span class="t-mo">{[chuNgay(m.ngay!), m.gio].filter(Boolean).join(', ')}</span></span><strong class={n < 0 ? 't-tre' : ''}>{conLai(n)}</strong></a> })}
       </section>}
       {toi.length > 0 && <section><h2>Sắp tới</h2>
-        {toi.map((m) => <button key={m.id} type="button" class="dong t-hang" onClick={() => mo(m.id)}><span class="t-gian">{m.ten}<span class="t-mo">{[chuNgay(m.ngay!), m.gio && (m.den ? `${m.gio} đến ${m.den}` : m.gio)].filter(Boolean).join(', ')}</span></span><span class="t-mo">{TEN_LOAI[m.loai]}</span></button>)}
+        {toi.map((m) => <button key={m.id} type="button" class="dong t-hang" onClick={() => { if (m.loai === 'event') location.hash = duongMuc(m)!; else mo(m.id) }}><span class="t-gian">{m.ten}<span class="t-mo">{[chuNgay(m.ngay!), m.gio && (m.den ? `${m.gio} đến ${m.den}` : m.gio)].filter(Boolean).join(', ')}</span></span><span class="t-mo">{TEN_LOAI[m.loai]}</span></button>)}
       </section>}
       <section>{tienIch.filter((t) => t.homNay).map((t) => <a key={t.id} class="dong" href={t.duong}>{t.ten}</a>)}
         <a class="dong" href="#/toi">Mai có gì</a></section>
