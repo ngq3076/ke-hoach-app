@@ -6,7 +6,7 @@
 | Mục | Đợt 1 | Đợt 2 | Đợt 3 |
 |---|---|---|---|
 | Hôm nay | lịch trong ngày, sắp đến hạn, chi tiết việc | | |
-| Lịch | tuần và ngày, thêm sự kiện | nhập TKB từ ảnh, xem lại rồi lưu | |
+| Lịch | bảng tuần và tháng, chi tiết ở dưới; chọn lịch học, cá nhân; thêm lịch học, sự kiện | nhập TKB từ ảnh, xem lại rồi lưu | |
 | Kế hoạch | mốc và checklist, việc cần làm | xếp giờ chuẩn bị | lộ trình học |
 | Ghi chú | tìm và lọc, soạn, hộp ý tưởng | | |
 | Tiện ích | bật tắt module, Học tiếng Anh, nhãn, mẫu checklist, quyền thông báo, tài khoản | | |

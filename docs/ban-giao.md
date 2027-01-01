@@ -1,5 +1,5 @@
 # Bàn giao: app kế hoạch cá nhân
-Đúng tới: 16e60c9, 31/12/2026. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
+Đúng tới: 40143c9, 01/01/2027. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
@@ -7,6 +7,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
 - Địa chỉ máy chủ: `src/core/auth/may-chu.ts`. Bản web: `.github/workflows/web.yml`. Không có mã đang dở.
+- 01/01: Lịch có bảng tuần và tháng, chọn lịch học hay cá nhân, lịch học nhập tay (`lop`), sự kiện không cần giờ. Thời khóa biểu thật đã giao người dùng bằng tệp riêng để nhập ở Sao lưu, không nằm trong repo.
 
 ## Việc tiếp theo
 1. Bản web lên mạng, rồi thử điện thoại thật cùng web.
@@ -37,13 +38,13 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Trên điện thoại thật: nút trên mọi thông báo, đồng hồ 10 phút, nhắc tối, widget, cài đè từ 0.1.6 giữ được từ đã học, nhắc của mục ghi nhanh.
 - Ghi nhanh mới thử 40 câu tự soạn, chưa có 20 câu thật của người dùng.
 - Đồng bộ mới thử giữa hai trình duyệt, chưa thử trên điện thoại thật. Chưa có quên mật khẩu. Nhắc cho mục thêm trên web: mới là đặc tả.
-- Mọi màn của chặng 5, tệp xuất, tự lưu, giọng đọc: chưa ai bấm trên điện thoại thật.
+- Mọi màn của chặng 5, lịch mới và nhập tệp thời khóa biểu, tệp xuất, tự lưu, giọng đọc: chưa ai bấm trên điện thoại thật.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 - Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.
 
 ## Chạy và kiểm
-- `npm install`, `npm run kiem`, `npm run build`: đạt 31/12.
-- Trong `ban-thu/nhac-hen` (Node 24): `npm install`, `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome, playwright): đạt 31/12.
+- `npm install`, `npm run kiem`, `npm run build`: đạt 01/01.
+- Trong `ban-thu/nhac-hen` (Node 24): `npm install`, `npm test`, `npx tsc -p .`, `python3 thu/thu-giao-dien.py` (cần Chrome, playwright): đạt 01/01.
 - Máy ảo: GitHub Actions, "Bản thử nhắc hẹn". Android 13 và 16: đạt 31/12, kể cả nhắc bù sau khi tắt nguồn.
 
 ## Tra thêm

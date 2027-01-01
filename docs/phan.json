@@ -7,7 +7,7 @@
   "capture": { "ten": "Ghi nhanh", "lop": "Dùng chung", "trangThai": "building", "viec": "Thử với 20 câu thật của người dùng" },
   "search": { "ten": "Tìm kiếm", "lop": "Dùng chung", "trangThai": "building", "viec": "Chờ người dùng báo lỗi" },
   "today": { "viec": "Chờ người dùng báo lỗi" },
-  "calendar": { "viec": "Chờ người dùng báo lỗi" },
+  "calendar": { "viec": "Người dùng nhập thời khóa biểu rồi báo lỗi" },
   "plan": { "viec": "Chờ người dùng báo lỗi" },
   "notes": { "viec": "Chờ người dùng báo lỗi" },
   "tools": { "viec": "Bật tắt tiện ích, tài khoản (cùng đăng nhập)" },

@@ -9,7 +9,7 @@ Tự sinh bằng `node scripts/bang.mjs`, đừng sửa tay. Đổi việc tiế
 ## Tính năng
 | Phần | Tên | Trạng thái | Việc tiếp theo | Thư mục |
 |---|---|---|---|---|
-| `calendar` | Lịch | Đang làm | Chờ người dùng báo lỗi | `src/modules/calendar/` |
+| `calendar` | Lịch | Đang làm | Người dùng nhập thời khóa biểu rồi báo lỗi | `src/modules/calendar/` |
 | `notes` | Ghi chú | Đang làm | Chờ người dùng báo lỗi | `src/modules/notes/` |
 | `plan` | Kế hoạch | Đang làm | Chờ người dùng báo lỗi | `src/modules/plan/` |
 | `today` | Hôm nay | Đang làm | Chờ người dùng báo lỗi | `src/modules/today/` |

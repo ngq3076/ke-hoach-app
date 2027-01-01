@@ -37,7 +37,7 @@ Bằng chứng hiện có: lời bạn mô tả nhu cầu. Persona và empathy m
 | Từ ra ngoài app | widget và thông báo nổi, mỗi lần một từ, vào các giờ tự đặt; học được mà không mở app |
 | Tắt app là tắt hẳn | vuốt tắt app thì không còn phần nào của app chạy nền, thông báo vẫn tới |
 | Đăng nhập và đồng bộ | hai máy thấy cùng dữ liệu; người khác không đọc được; sửa lúc mất mạng vẫn lên sau khi nối lại |
-| Lịch tuần và ngày | thêm, sửa, xóa; lặp theo tuần từ ngày đến ngày; nghỉ một buổi không mất cả chuỗi; giờ kết thúc sớm hơn giờ bắt đầu thì báo lỗi |
+| Lịch tuần và tháng | tách lịch học và lịch cá nhân; nhập lịch học theo tiết hoặc giờ; thêm, sửa, xóa; lặp theo tuần từ ngày đến ngày; nghỉ một buổi không mất cả chuỗi; giờ kết thúc sớm hơn giờ bắt đầu thì báo lỗi |
 | Mốc có checklist | mẫu tự thêm, có sẵn 3; bước đặt tới từng phút, trước hoặc sau mốc; mốc ngay hôm nay vẫn tạo được |
 | Nhắc hẹn trên điện thoại | đặt tới từng phút, một buổi nhiều lần nhắc; nổ khi app đóng và sau khi khởi động lại máy; nhiều nhất hai nút (Xong, Hoãn), chạm vào thì mở đúng mục để dời; sửa hay xóa mục thì lời nhắc đổi theo |
 | Ghi nhanh | một ô, một hay nhiều việc; xem lại rồi mới lưu; chỗ mơ hồ tô màu và để trống; vẫn nhập tay được |

@@ -78,3 +78,6 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 31/12/2026 | Đăng nhập bằng email và mật khẩu trước, Google thêm sau. Thay dòng 29/12 "đăng nhập Google" | người dùng chọn; ít bước phải tự cài nhất |
 | 31/12/2026 | Máy chủ dùng một bảng `dong` chứa mọi loại mục, thay cho mỗi loại một bảng | thêm tiện ích không phải đổi máy chủ; luật gộp chỉ viết một lần |
 | 31/12/2026 | Bản web đặt ở GitHub Pages của repo app, tự đưa lên khi `main` đổi mã | miễn phí, không thêm tài khoản; đổi chỗ khác lúc nào cũng được |
+| 01/01/2027 | Lịch xem theo tuần và tháng: bảng gọn ở trên, chi tiết ở dưới, bấm ngày để xem ngày đó. Thay dòng 29/12 "chỉ xem theo tuần và ngày"; bỏ lưới giờ | người dùng muốn như app lịch; bảng chỉ ghi tiết, phòng, tên việc |
+| 01/01/2027 | Chọn xem Lịch học, Cá nhân hoặc Cả hai; việc và mốc có ngày nằm trong Cá nhân | người dùng yêu cầu |
+| 01/01/2027 | Lịch học nhập tay không cần học kỳ: thứ, tiết hoặc giờ, khoảng ngày trống được, nhãn tự ghi, các giai đoạn đổi phòng hay hình thức. Cách nhập theo học kỳ vẫn giữ | người dùng yêu cầu; lịch trường mỗi môn một khoảng ngày riêng |
