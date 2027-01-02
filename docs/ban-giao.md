@@ -1,9 +1,9 @@
 # Bàn giao: app kế hoạch cá nhân
-Đúng tới: 40143c9, 01/01/2027. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
+Đúng tới: 99c205c, 02/01/2027. Repo công khai `ngq3076/ke-hoach-app`, nhánh `main`. Kho từ: `ngq3076/dictionary`, đúng tới f96c4ff.
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong đã nối Supabase thật, thử hai trình duyệt đạt.
+- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nối Supabase từ 31/12, chuyển sang Firebase 02/01 (dự án thật đạt).
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
 - Địa chỉ máy chủ: `src/core/auth/may-chu.ts`. Bản web: `.github/workflows/web.yml`. Không có mã đang dở.
@@ -18,7 +18,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
 
 ## Chờ người dùng
-- Bật GitHub Pages: Settings, Pages, Source chọn GitHub Actions (Claude trên web không có quyền bật). Máy chủ còn mấy tài khoản thử `thu-…@example.com`, xóa được ở Supabase, Authentication.
+- Bật GitHub Pages: Settings, Pages, Source chọn GitHub Actions (Claude trên web không có quyền bật). Tạo lại tài khoản trong app bằng email cũ trên từng máy (máy chủ nay là Firebase). Xong hết thì xóa dự án Supabase và đường lùi trong `core/auth`.
 - Máy chủ Vercel? Đề xuất: chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do: `docs/TOI-UU.md` mục 4.
 - Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Đề xuất: có, để Claude Code cũng dùng được.
 - Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later; web hiện "điện thoại đã nhận"; mẫu ghi chú sau buổi dạy vào đợt nào. Hỏi khi làm tới.

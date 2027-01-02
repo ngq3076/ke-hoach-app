@@ -81,3 +81,4 @@ Chỉ thêm dòng mới. Muốn đổi một quyết định thì thêm dòng th
 | 01/01/2027 | Lịch xem theo tuần và tháng: bảng gọn ở trên, chi tiết ở dưới, bấm ngày để xem ngày đó. Thay dòng 29/12 "chỉ xem theo tuần và ngày"; bỏ lưới giờ | người dùng muốn như app lịch; bảng chỉ ghi tiết, phòng, tên việc |
 | 01/01/2027 | Chọn xem Lịch học, Cá nhân hoặc Cả hai; việc và mốc có ngày nằm trong Cá nhân | người dùng yêu cầu |
 | 01/01/2027 | Lịch học nhập tay không cần học kỳ: thứ, tiết hoặc giờ, khoảng ngày trống được, nhãn tự ghi, các giai đoạn đổi phòng hay hình thức. Cách nhập theo học kỳ vẫn giữ | người dùng yêu cầu; lịch trường mỗi môn một khoảng ngày riêng |
+| 02/01/2027 | Đăng nhập và đồng bộ qua Firebase gói Spark (Auth, Firestore). Thay dòng 25/12 "Supabase lo đăng nhập và đồng bộ" | Supabase miễn phí tự ngưng khi ít dùng, người dùng sợ quên mở lại; phiên Firebase không tự hết hạn |

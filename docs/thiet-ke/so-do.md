@@ -34,4 +34,4 @@
 9. Nhãn (đợt 1): bấm + ở dãy nhãn (Ghi chú, Thêm buổi) → gõ tên, Enter → dùng được ở mọi nơi; đổi tên, đổi màu, xóa ở Tiện ích, Nhãn.
 
 ## Kiến trúc
-Web và Android (cùng mã Preact, TypeScript; Capacitor) ↔ Supabase (đăng nhập, dữ liệu, đồng bộ). Từ đợt 2: hàm máy chủ (giữ khóa AI, giới hạn lượt) → dịch vụ AI (đọc ảnh TKB, gợi ý lộ trình).
+Web và Android (cùng mã Preact, TypeScript; Capacitor) ↔ Firebase (đăng nhập, dữ liệu, đồng bộ). Từ đợt 2: hàm máy chủ (giữ khóa AI, giới hạn lượt) → dịch vụ AI (đọc ảnh TKB, gợi ý lộ trình).
