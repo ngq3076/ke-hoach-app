@@ -30,3 +30,4 @@ Từ chối từng quyền; máy không có tài khoản Google; đăng nhập l
 - 31/12/2026: nối máy chủ thật. Hai trình duyệt cùng tài khoản thấy việc của nhau, tài khoản khác không thấy gì. Chưa có "quên mật khẩu".
 - 01/01/2027: viết bản thử Firebase trên nhánh riêng, thử với máy giả lập đạt.
 - 02/01/2027: chuyển sang Firebase thật. Bài thử và luật đạt trên dự án thật, trình duyệt Chromium đạt; chưa thử trên điện thoại thật.
+- 02/01/2027: người dùng báo bản 0.1.16 trên điện thoại thật đồng bộ tốt, từ vựng còn đủ.

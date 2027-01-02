@@ -3,7 +3,7 @@
 App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. Người dùng xài trước, sau chia cho người giống mình.
 
 ## Đang ở đâu
-- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nối Supabase từ 31/12, chuyển sang Firebase 02/01 (dự án thật đạt).
+- Đã có mã cả 5 chặng, gồm phần nghe và 120 từ mẫu. Chặng 5: lịch, học kỳ, mốc, ghi chú, tìm kiếm, thùng rác, sao lưu; đăng nhập email và đồng bộ viết xong nối Supabase từ 31/12, chuyển sang Firebase 02/01 (điện thoại thật đạt, bản 0.1.16).
 - Người dùng chốt 31/12: nhắc đã nổ trên điện thoại thật, **không chờ dùng thử nữa, làm liền các chặng cho xong**, lỗi thì báo rồi sửa đúng phần đó.
 - Tải: https://github.com/ngq3076/ke-hoach-app/releases/tag/ban-thu-nhac. Vỏ Android: `ban-thu/nhac-hen/`.
 - Địa chỉ máy chủ: `src/core/auth/may-chu.ts`. Bản web: `.github/workflows/web.yml`. Không có mã đang dở.
@@ -18,7 +18,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 - Không ghi được GitHub Secrets từ phiên Claude trên web (bị chặn quyền, 31/12). Chưa cần cho bản thử. App thật thì người dùng phải tự thêm khóa.
 
 ## Chờ người dùng
-- Bật GitHub Pages: Settings, Pages, Source chọn GitHub Actions (Claude trên web không có quyền bật). Tạo lại tài khoản trong app bằng email cũ trên từng máy (máy chủ nay là Firebase). Xong hết thì xóa dự án Supabase và đường lùi trong `core/auth`.
+- Bật GitHub Pages: Settings, Pages, Source chọn GitHub Actions (Claude trên web không có quyền bật). Dự án Supabase cũ giữ làm đường lùi; người dùng chịu xóa thì bỏ luôn mã Supabase trong `core/auth`.
 - Máy chủ Vercel? Đề xuất: chỉ dùng ở chặng 5, để đẩy mục thêm trên web. Lý do: `docs/TOI-UU.md` mục 4.
 - Chép skill `quan-ly-qlcn` vào `.claude/skills/`? Đề xuất: có, để Claude Code cũng dùng được.
 - Bốn chỗ giao diện ở `docs/ROADMAP.md` mục Later; web hiện "điện thoại đã nhận"; mẫu ghi chú sau buổi dạy vào đợt nào. Hỏi khi làm tới.
@@ -37,7 +37,7 @@ App trị lười, trì hoãn và ghi chú lộn xộn, trên web và Android. N
 ## Chưa kiểm chứng
 - Trên điện thoại thật: nút trên mọi thông báo, đồng hồ 10 phút, nhắc tối, widget, cài đè từ 0.1.6 giữ được từ đã học, nhắc của mục ghi nhanh.
 - Ghi nhanh mới thử 40 câu tự soạn, chưa có 20 câu thật của người dùng.
-- Đồng bộ mới thử giữa hai trình duyệt, chưa thử trên điện thoại thật. Chưa có quên mật khẩu. Nhắc cho mục thêm trên web: mới là đặc tả.
+- Đồng bộ giữa điện thoại thật và web: chưa thử. Chưa có quên mật khẩu. Nhắc cho mục thêm trên web: mới là đặc tả.
 - Mọi màn của chặng 5, lịch mới và nhập tệp thời khóa biểu, tệp xuất, tự lưu, giọng đọc: chưa ai bấm trên điện thoại thật.
 - Bộ CNTT và 200 từ thường do AI soạn, chưa có người soát.
 - Lịch `giu-khoa.yml` chưa tới lượt chạy lần đầu.
