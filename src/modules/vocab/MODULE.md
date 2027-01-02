@@ -32,7 +32,7 @@ Còn dùng bản khung sườn cũ ở `docs/thiet-ke/man-hinh/`: `VocabReview` 
 Web dùng cùng bố cục, chỉ rộng hơn (chưa vẽ riêng).
 
 ## Dữ liệu
-Bảng riêng, đồng bộ qua Supabase. Cột `bo` ghi từ thuộc mục nào: `en` hoặc `it`. Một chữ có ở cả hai mục (branch, thread) được học và ôn riêng, vì nghĩa khác nhau.
+Bảng riêng, đồng bộ qua `core/data`. Cột `bo` ghi từ thuộc mục nào: `en` hoặc `it`. Một chữ có ở cả hai mục (branch, thread) được học và ôn riêng, vì nghĩa khác nhau.
 
 | Bảng | Giữ gì |
 |---|---|

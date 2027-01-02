@@ -1,5 +1,5 @@
 import { beforeEach, expect, test, vi } from 'vitest'
-import { MAY_CHU } from '../../core/auth/may-chu.ts'
+import { FIREBASE, MAY_CHU } from '../../core/auth/may-chu.ts'
 import { conCho, dangNhap, dangXuat, dongBoNgay } from '../../core/auth/tai-khoan.ts'
 import { layMuc, them } from '../../core/data/muc.ts'
 import { doi, lay } from './luu.ts'
@@ -9,7 +9,7 @@ const dong: any[] = []; let hetHan = false, goi: string[] = []
 const tra = (ma: number, than: unknown) => new Response(than === null ? '' : JSON.stringify(than), { status: ma })
 const phien = (n: number) => ({ access_token: `a${n}`, refresh_token: `r${n}`, expires_in: 3600, user: { id: 'toi', email: 'a@b.c' } })
 beforeEach(() => {
-  MAY_CHU.url = 'https://x.test'; MAY_CHU.khoa = 'k'; goi = []
+  FIREBASE.khoa = ''; MAY_CHU.url = 'https://x.test'; MAY_CHU.khoa = 'k'; goi = []
   vi.stubGlobal('fetch', async (u: string, o: any) => {
     goi.push(u.replace('https://x.test', '').split('?')[0]); const than = o.body && JSON.parse(o.body)
     if (u.includes('grant_type=password')) return than.password === 'dung' ? tra(200, phien(1)) : tra(400, { error_code: 'invalid_credentials' })
